@@ -1,7 +1,13 @@
 name: Kokoro audio and Pages
 on:
   push:
-    branches: [main, kokoro-audio-preview]
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - 'scripts/publish-inbox.mjs'
+      - '.github/workflows/newsroom-publisher.yml'
+      - '.github/workflows/content-distribution.yml'
+      - '.github/workflows/seo-validation.yml'
   schedule:
     - cron: '17 10 * * *'
   workflow_dispatch:

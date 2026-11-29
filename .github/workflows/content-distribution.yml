@@ -1,8 +1,9 @@
 name: Acting UK content distribution
 on:
   push:
-    branches: [main]
+    branches: [main, newsroom-inbox]
     paths:
+      - 'inbox/**'
       - 'news/**'
       - 'content/story-registry.json'
       - 'london-fringe-theatre/**'
@@ -16,6 +17,7 @@ on:
 permissions:
   contents: write
   pages: write
+  actions: write
 concurrency:
   group: actinguk-distribution
   cancel-in-progress: false
@@ -27,10 +29,47 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
           package-manager-cache: false
+      - name: Recover ready editorial submissions atomically
+        if: github.event_name != 'push' || github.ref == 'refs/heads/newsroom-inbox'
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! git ls-remote --exit-code --heads origin newsroom-inbox >/dev/null; then
+            echo 'No submission branch yet.'
+            exit 0
+          fi
+          git fetch --no-tags origin refs/heads/newsroom-inbox:refs/remotes/origin/newsroom-inbox
+          git worktree add --detach "$RUNNER_TEMP/newsroom-inbox" origin/newsroom-inbox
+          git config user.name "actinguk-newsroom[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            git reset --hard origin/main
+            git clean -fd -- news/ london-fringe-theatre/
+            node scripts/publish-inbox.mjs "$RUNNER_TEMP/newsroom-inbox/inbox"
+            git add -- news/ london-fringe-theatre/ content/story-registry.json index.html sitemap.xml news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml casting-opportunities/index.html follow/index.html
+            if git diff --cached --quiet; then
+              echo 'No new publication required or ready.'
+              exit 0
+            fi
+            git commit -m "Publish verified Acting UK newsroom submissions"
+            if git push origin HEAD:main; then
+              echo "Committed and pushed $(git rev-parse HEAD)"
+              echo "published=true" >> "$GITHUB_OUTPUT"
+              gh workflow run kokoro-audio.yml --ref main || echo "::error::Pages workflow dispatch failed; committed editorial files are preserved"
+              exit 0
+            fi
+            echo "Branch changed; retrying with latest main"
+          done
+          echo "::error::Publication push failed after three attempts"
+          exit 1
       - name: Generate and validate discovery files
         run: |
           node scripts/editorial-guard.mjs --check

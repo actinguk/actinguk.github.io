@@ -10,6 +10,8 @@ import re
 import shutil
 import subprocess
 import tempfile
+import urllib.request
+from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 
@@ -128,18 +130,43 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--site",type=Path,required=True)
     parser.add_argument("--cache",type=Path,required=True)
-    parser.add_argument("--today",type=dt.date.fromisoformat,default=dt.datetime.now(dt.timezone.utc).date())
+    parser.add_argument("--today",type=dt.date.fromisoformat,default=dt.datetime.now(ZoneInfo("Europe/London")).date())
     parser.add_argument("--require-audio",action="store_true")
     parser.add_argument("--limit",type=int,default=0)
     args=parser.parse_args()
     args.cache.mkdir(parents=True,exist_ok=True)
     out=args.site/"assets"/"audio"
-    if out.exists(): shutil.rmtree(out)
-    out.mkdir(parents=True)
+    out.mkdir(parents=True, exist_ok=True)
+    req = urllib.request.Request("https://actinguk.com/assets/audio/manifest.json", headers={"User-Agent": "ActingUK-Audio-Preservation/1.0", "Cache-Control": "no-cache"})
+    with urllib.request.urlopen(req, timeout=40) as response:
+        previous = json.load(response)
+    if not previous.get("articles"):
+        raise RuntimeError("Cannot establish existing audio inventory; refusing to replace live deployment")
     pipeline=None
     active=set()
     report=[]
     errors=[]
+    preserved={}
+    for row in previous["articles"]:
+        name=row["audio"].removeprefix("/assets/audio/")
+        if not re.fullmatch(r"[0-9a-f]{64}\.mp3", name) or row["audio"] != "/assets/audio/"+name:
+            raise RuntimeError("Unexpected existing audio URL; refusing to change it")
+        if not re.fullmatch(r"/(?:news|london-fringe-theatre)/[a-z0-9-]+\.html", row["article"]):
+            raise RuntimeError("Unexpected article URL")
+        target=out/name
+        if not target.exists():
+            cached=args.cache/name
+            if cached.is_file() and cached.stat().st_size==row.get("bytes"):
+                shutil.copyfile(cached,target)
+            else:
+                request=urllib.request.Request("https://actinguk.com"+row["audio"],headers={"User-Agent":"ActingUK-Audio-Preservation/1.0"})
+                with urllib.request.urlopen(request,timeout=60) as response:
+                    with target.open("xb") as f: shutil.copyfileobj(response,f)
+        if row.get("bytes") and target.stat().st_size!=row["bytes"]:
+            raise RuntimeError("Existing audio byte count mismatch: "+row["audio"])
+        duration(target)
+        preserved[row["article"]]=row
+        report.append(row)
     eligible=[]
     for section in SECTIONS:
         for path in sorted((args.site/section).glob("*.html")):
@@ -147,7 +174,8 @@ def main():
             if not item: continue
             soup,hero,published,parts=item
             age=(args.today-published).days
-            if 0<=age<RETENTION:
+            article_url="/"+str(path.relative_to(args.site))
+            if article_url in preserved or age==0:
                 eligible.append((path,soup,hero,published,parts))
     if args.limit:
         selected=[]
@@ -156,6 +184,14 @@ def main():
             if match: selected.append(match)
         eligible=selected[:args.limit]
     for path,soup,hero,published,parts in eligible:
+        article_url="/"+str(path.relative_to(args.site))
+        if article_url in preserved:
+            row=preserved[article_url]
+            if not hero.select_one("audio"):
+                attach(soup,hero,row["audio"],row["duration_seconds"])
+                formatted=subprocess.run(["node",str(ROOT/"scripts/format_articles.mjs"),"--stdin"],input=str(soup),text=True,capture_output=True,check=True).stdout
+                path.write_text(formatted,encoding="utf-8")
+            continue
         digest=key_for(parts)
         name=f"{digest}.mp3"
         cached=args.cache/name
@@ -163,12 +199,12 @@ def main():
         try:
             if cached.exists():
                 try: duration(cached)
-                except Exception: cached.unlink()
+                except Exception as exc: raise RuntimeError("Existing cache invalid; not overwriting "+name) from exc
             if not cached.exists():
                 if pipeline is None: pipeline=engine()
                 render(pipeline,parts,cached)
             seconds=duration(cached)
-            shutil.copyfile(cached,out/name)
+            if not (out/name).exists(): shutil.copyfile(cached,out/name)
             attach(soup,hero,"/assets/audio/"+name,seconds)
             formatted = subprocess.run(
                 ["node", str(ROOT / "scripts/format_articles.mjs"), "--stdin"],
@@ -182,12 +218,9 @@ def main():
         except Exception as exc:
             errors.append({"article":str(path.relative_to(args.site)),"error":str(exc)})
             print("WARNING:",path.name,exc,flush=True)
-    if not args.limit:
-        for path in args.cache.glob("*.mp3"):
-            if path.name not in active: path.unlink()
     if args.require_audio and (errors or not report):
         raise SystemExit("Audio preview failed: "+str(errors))
-    (out/"manifest.json").write_text(json.dumps({"voice":VOICE,"retention_days":RETENTION,
+    (out/"manifest.json").write_text(json.dumps({"voice":VOICE,"retention_days":None,
         "generated_at":dt.datetime.now(dt.timezone.utc).isoformat(),"articles":report,"errors":errors},indent=2))
     total=sum(p.stat().st_size for p in args.site.rglob("*") if p.is_file())
     if total>MAX_BYTES:

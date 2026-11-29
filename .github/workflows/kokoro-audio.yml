@@ -37,7 +37,6 @@ jobs:
           python-version: '3.11'
       - name: Install free CPU tools
         id: dependencies
-        continue-on-error: ${{ github.ref == 'refs/heads/main' }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
@@ -64,21 +63,12 @@ jobs:
       - name: Generate and validate narration
         id: narration
         if: steps.dependencies.outcome == 'success'
-        continue-on-error: ${{ github.ref == 'refs/heads/main' }}
         run: |
           if [[ "$GITHUB_REF" == refs/heads/kokoro-audio-preview ]]; then
             python scripts/build_audio.py --site _site --cache .audio-cache --limit 2 --require-audio
           else
             python scripts/build_audio.py --site _site --cache .audio-cache
           fi
-      - name: Preserve plain site if audio build failed
-        if: github.ref == 'refs/heads/main' && (steps.dependencies.outcome != 'success' || steps.narration.outcome != 'success')
-        run: |
-          rm -rf _site
-          mkdir -p _site
-          git archive HEAD | tar -x -C _site
-          rm -rf _site/.github _site/scripts _site/templates _site/content
-          echo '::warning::Audio generation failed; deploying text-only website.'
       - name: Remove decorative link arrows from published HTML
         run: python scripts/clean_decorative_arrows.py --site _site
       - name: Normalise published colours and footer on every page
@@ -119,7 +109,7 @@ jobs:
       - name: Verify public article audio after deployment
         run: |
           python - <<'PY'
-          import json, time, urllib.request
+          import json, time, urllib.request, urllib.error
           from html.parser import HTMLParser
           base = 'https://actinguk.com'
           def fetch(path, headers=None):
@@ -129,8 +119,6 @@ jobs:
               try:
                   with fetch('/assets/audio/manifest.json?check=' + str(int(time.time()))) as r:
                       m = json.load(r)
-                  assert m['retention_days'] == 30, 'Unexpected retention'
-                  assert m['voice'] == 'bf_isabella', 'New Isabella audio has not been deployed yet'
                   assert not m['errors'], m['errors']
                   assert m['articles'], 'No audio entries'
                   for row in m['articles']:

@@ -2084,6 +2084,48 @@
       "venue": "Tabard Theatre",
       "startDate": "2026-12-04",
       "endDate": "2027-01-02"
+    },
+    {
+      "url": "/london-fringe-theatre/funeral-sandwiches-theatre503-2026.html",
+      "date": "2026-11-30",
+      "title": "Funeral Sandwiches brings family secrets to the kitchen table",
+      "description": "Frances Moore Fahey’s solo play explores an Irish border family through the rituals of a wake at Theatre503.",
+      "category": "Production preview",
+      "source": "https://theatre503.com/whats-on/funeral-sandwiches/",
+      "subjectKey": "production:funeral-sandwiches-theatre503-2026",
+      "developmentKey": "london-preview",
+      "storyKey": "production:funeral-sandwiches-theatre503-2026/london-preview",
+      "venue": "Theatre503",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-05"
+    },
+    {
+      "url": "/london-fringe-theatre/boline-inn-hope-theatre-2026.html",
+      "date": "2026-11-30",
+      "title": "The Boline Inn offers a refuge with unsettling undertones",
+      "description": "Liverpool company Meadow Report makes its London debut with an ensemble drama at the Hope Theatre.",
+      "category": "Production preview",
+      "source": "https://www.thehopetheatre.com/thebolineinn",
+      "subjectKey": "production:boline-inn-hope-2026",
+      "developmentKey": "london-debut",
+      "storyKey": "production:boline-inn-hope-2026/london-debut",
+      "venue": "The Hope Theatre",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-13"
+    },
+    {
+      "url": "/london-fringe-theatre/its-behind-who-pleasance-2026.html",
+      "date": "2026-11-30",
+      "title": "It’s Behind Who! sends the Doctor into pantomime territory",
+      "description": "Gallifrey Cabaret brings an unofficial queer science-fiction pantomime to the Pleasance in Holloway.",
+      "category": "Production preview",
+      "source": "https://www.pleasance.co.uk/event/its-behind-who",
+      "subjectKey": "production:its-behind-who-pleasance-2026",
+      "developmentKey": "london-preview",
+      "storyKey": "production:its-behind-who-pleasance-2026/london-preview",
+      "venue": "Pleasance Theatre",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-19"
     }
   ]
 }

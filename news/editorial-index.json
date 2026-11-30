@@ -2126,6 +2126,39 @@
       "venue": "Pleasance Theatre",
       "startDate": "2026-12-09",
       "endDate": "2026-12-19"
+    },
+    {
+      "url": "/news/pelicot-trial-young-vic-livestream-2026.html",
+      "date": "2026-11-30",
+      "title": "The Young Vic opens The Pelicot Trial to a worldwide audience",
+      "description": "Tonight’s sold-out documentary theatre performance at County Hall will be streamed free and remain available until 5th December.",
+      "category": "Theatre and digital access",
+      "source": "https://www.youngvic.org/whats-on/the-pelicot-trial/",
+      "subjectKey": "production:pelicot-trial-county-hall-2026",
+      "developmentKey": "uk-premiere-livestream",
+      "storyKey": "production:pelicot-trial-county-hall-2026/uk-premiere-livestream"
+    },
+    {
+      "url": "/news/mousetrap-southend-anniversary-tour-2026.html",
+      "date": "2026-11-30",
+      "title": "The Mousetrap takes its enduring mystery to Southend",
+      "description": "Agatha Christie’s long-running stage thriller begins its Southend engagement today as part of its anniversary tour.",
+      "category": "Regional theatre",
+      "source": "https://www.whatsonstage.com/tours/the-mousetrap-75th-anniversary-tour/",
+      "subjectKey": "production:mousetrap-75-anniversary-tour",
+      "developmentKey": "southend-engagement-2026",
+      "storyKey": "production:mousetrap-75-anniversary-tour/southend-engagement-2026"
+    },
+    {
+      "url": "/news/six-outdoor-tour-tickets-2027.html",
+      "date": "2026-11-30",
+      "title": "Six prepares to take its queens into the open air",
+      "description": "Tickets are now on sale for the musical’s first outdoor tour, marking its tenth anniversary in summer 2027.",
+      "category": "Touring theatre",
+      "source": "https://www.whatsonstage.com/news/six-to-embark-on-first-ever-outdoor-tour_1737749/",
+      "subjectKey": "production:six-outdoor-tour-2027",
+      "developmentKey": "ticket-launch-november-2026",
+      "storyKey": "production:six-outdoor-tour-2027/ticket-launch-november-2026"
     }
   ]
 }

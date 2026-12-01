@@ -1296,6 +1296,30 @@
       "subjectKey": "production:six-outdoor-tour-2027",
       "developmentKey": "ticket-launch-november-2026",
       "status": "published"
+    },
+    {
+      "url": "/news/together-harold-pinter-repertory-2027.html",
+      "date": "2026-12-01",
+      "title": "TOGETHER brings repertory theatre back into the West End conversation",
+      "description": "Hugh Jackman and Sonia Friedman announce a five-play London season with Ian Rickson and a substantial allocation of £10 tickets.",
+      "category": "Theatre and access",
+      "source": "https://theatreweekly.com/hugh-jackman-returns-to-london-stage-as-together-launches-harold-pinter-theatre-season/",
+      "storyKey": "company:together-london-2027/repertory-season-announcement",
+      "subjectKey": "company:together-london-2027",
+      "developmentKey": "repertory-season-announcement",
+      "status": "published"
+    },
+    {
+      "url": "/news/evita-too-lowry-tour-2027.html",
+      "date": "2026-12-01",
+      "title": "Sh!t Theatre takes its alternative presidential musical on tour",
+      "description": "Louise Mothersole and Rebecca Biscuit bring Evita Too to Salford in January before an international tour.",
+      "category": "Touring theatre",
+      "source": "https://northernartsreview.co.uk/central-north/multi-award-winning-sht-theatre-to-launch-first-uk-and-international-tour-of-evita-too-at-lowry-in-january-2027/",
+      "storyKey": "production:evita-too/international-tour-announcement-2026",
+      "subjectKey": "production:evita-too",
+      "developmentKey": "international-tour-announcement-2026",
+      "status": "published"
     }
   ],
   "removed": [

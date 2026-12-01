@@ -1320,6 +1320,57 @@
       "subjectKey": "production:evita-too",
       "developmentKey": "international-tour-announcement-2026",
       "status": "published"
+    },
+    {
+      "url": "/news/four-dogs-and-a-bone-west-end-cast-2027.html",
+      "date": "2026-12-01",
+      "title": "Aimee Lou Wood joins a quartet of Hollywood hopefuls on stage",
+      "description": "John Patrick Shanley’s Four Dogs and a Bone receives its West End premiere in April 2027 with Scott Ellis directing.",
+      "category": "Casting news",
+      "source": "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone",
+      "storyKey": "production:four-dogs-and-a-bone-west-end-2027/cast-announcement",
+      "subjectKey": "production:four-dogs-and-a-bone-west-end-2027",
+      "developmentKey": "cast-announcement",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/antarctican-white-bear-december-2026.html",
+      "date": "2026-12-01",
+      "title": "The Antarctican looks back at the cost of polar exploration",
+      "description": "A drama about Apsley Cherry-Garrard opens in Kennington for a run from 1 to 12 December.",
+      "category": "Production preview",
+      "source": "https://www.whitebeartheatre.co.uk/whatson/the-antarctican",
+      "storyKey": "production:antarctican-white-bear-2026/december-run",
+      "subjectKey": "production:antarctican-white-bear-2026",
+      "developmentKey": "december-run",
+      "venue": "White Bear Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/they-weave-string-bread-roses-2026.html",
+      "date": "2026-12-01",
+      "title": "Three performers untangle the inheritance of Greek tragedy",
+      "description": "Zazi the Artist’s They Weave with String that Suffocates runs in Clapham from 1 to 5 December.",
+      "category": "Production preview",
+      "source": "https://www.londonpubtheatres.com/whats-on-bread-and-roses",
+      "storyKey": "production:they-weave-string-2026/clapham-run",
+      "subjectKey": "production:they-weave-string-2026",
+      "developmentKey": "clapham-run",
+      "venue": "The Bread and Roses Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/nosy-little-troll-omnibus-2026.html",
+      "date": "2026-12-01",
+      "title": "Garlic Theatre brings a Norwegian forest to Clapham",
+      "description": "The Nosy Little Troll uses puppetry and music to tell a winter adventure for younger audiences from 3 to 13 December.",
+      "category": "Production preview",
+      "source": "https://www.omnibus-clapham.org/whatson/the-nosy-little-troll",
+      "storyKey": "production:nosy-little-troll-omnibus-2026/winter-run",
+      "subjectKey": "production:nosy-little-troll-omnibus-2026",
+      "developmentKey": "winter-run",
+      "venue": "Omnibus Theatre",
+      "status": "published"
     }
   ],
   "removed": [

@@ -2256,6 +2256,59 @@
       "subjectKey": "production:seagull-globe-2027",
       "developmentKey": "cast-announcement",
       "storyKey": "production:seagull-globe-2027/cast-announcement"
+    },
+    {
+      "url": "/news/joy-musical-halfpenny-casting.html",
+      "date": "2026-12-02",
+      "title": "Chelsea Halfpenny takes the lead in a musical about invention",
+      "description": "The UK premiere of Joy brings three generations of women to Southwark Playhouse Elephant.",
+      "category": "Theatre news",
+      "source": "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
+      "subjectKey": "production:joy-southwark-2027",
+      "developmentKey": "cast-announcement",
+      "storyKey": "production:joy-southwark-2027/cast-announcement"
+    },
+    {
+      "url": "/london-fringe-theatre/sherlocks-last-tape-southwark-2026.html",
+      "date": "2026-12-02",
+      "title": "Sherlock Holmes encounters the unsettling possibilities of recorded sound",
+      "description": "Rosanna Mallinson’s psychological thriller opens in Southwark’s Little theatre on 10 December.",
+      "category": "Production preview",
+      "source": "https://southwarkplayhouse.co.uk/productions/sherlocks-last-tape/",
+      "subjectKey": "production:sherlocks-last-tape-southwark-2026",
+      "developmentKey": "winter-run",
+      "storyKey": "production:sherlocks-last-tape-southwark-2026/winter-run",
+      "venue": "Southwark Playhouse Borough",
+      "startDate": "2026-12-10",
+      "endDate": "2027-01-09"
+    },
+    {
+      "url": "/london-fringe-theatre/parfait-cockpit-december-2026.html",
+      "date": "2026-12-02",
+      "title": "A wedding planner confronts the limits of perfection in Parfait",
+      "description": "Alexander Prosser’s ensemble comedy plays at the Cockpit from 14 to 16 December.",
+      "category": "Production preview",
+      "source": "https://www.thecockpit.org.uk/show/parfait",
+      "subjectKey": "production:parfait-cockpit-2026",
+      "developmentKey": "december-run",
+      "storyKey": "production:parfait-cockpit-2026/december-run",
+      "venue": "The Cockpit",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-16"
+    },
+    {
+      "url": "/london-fringe-theatre/you-cant-find-love-london-cockpit-2026.html",
+      "date": "2026-12-02",
+      "title": "London’s romantic contradictions find a voice at the Cockpit",
+      "description": "Scene-opsis Productions returns with a two-night blend of music, spoken word and drama.",
+      "category": "Production preview",
+      "source": "https://www.thecockpit.org.uk/show/you_cant_find_love_in_london",
+      "subjectKey": "production:you-cant-find-love-in-london-2026",
+      "developmentKey": "december-return",
+      "storyKey": "production:you-cant-find-love-in-london-2026/december-return",
+      "venue": "The Cockpit",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-10"
     }
   ]
 }

@@ -2234,6 +2234,28 @@
       "venue": "Omnibus Theatre",
       "startDate": "2026-12-03",
       "endDate": "2026-12-13"
+    },
+    {
+      "url": "/news/shooters-alfred-enoch-royal-exchange-2027.html",
+      "date": "2026-12-02",
+      "title": "Alfred Enoch takes on the gaze of Gordon Parks",
+      "description": "Tolu Yesufu’s Bruntwood Prize-winning play brings the photographer’s work to Manchester’s Royal Exchange.",
+      "category": "Theatre news",
+      "source": "https://www.royalexchange.co.uk/event/shooters/",
+      "subjectKey": "production:shooters-royal-exchange-2027",
+      "developmentKey": "lead-casting-announcement",
+      "storyKey": "production:shooters-royal-exchange-2027/lead-casting-announcement"
+    },
+    {
+      "url": "/news/seagull-globe-cast-2027.html",
+      "date": "2026-12-02",
+      "title": "Michelle Terry leads Chekhov’s uneasy gathering at the Globe",
+      "description": "Caroline Steinbeis directs The Seagull with Angus Imrie, Margot Escourbiac and Edward Hogg among the ensemble.",
+      "category": "Theatre news",
+      "source": "https://www.shakespearesglobe.com/whats-on/the-seagull/",
+      "subjectKey": "production:seagull-globe-2027",
+      "developmentKey": "cast-announcement",
+      "storyKey": "production:seagull-globe-2027/cast-announcement"
     }
   ]
 }

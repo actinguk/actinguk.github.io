@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Unify published page background and footer without changing article content or audio."""
 import argparse
+import hashlib
 from pathlib import Path
 import re
 
@@ -27,18 +28,19 @@ FOOTER = '''<footer class="site-footer" aria-label="Site footer">
   </div>
 </footer>'''
 FOOTER_RE = re.compile(r'<footer\b[^>]*>[\s\S]*?</footer\s*>', re.I)
+CSS_TAG_RE = re.compile(r'<link\b[^>]*\bhref=["\x27]/assets/site-consistency\.css(?:\?[^"\x27]*)?["\x27][^>]*>', re.I)
 HEAD_RE = re.compile(r'</head\s*>', re.I)
 BODY_RE = re.compile(r'</body\s*>', re.I)
 THEME_RE = re.compile(r'<meta\b(?=[^>]*\bname\s*=\s*["\x27]theme-color["\x27])[^>]*>', re.I)
 CONTENT_RE = re.compile(r'(\bcontent\s*=\s*)(["\x27]).*?\2', re.I)
 
 
-def normalise(html):
+def normalise(html, css_link=CSS_LINK):
     if not re.search(r'<body(?:\s|>)', html, re.I) or not BODY_RE.search(html):
         return html
     theme_tag = THEME_RE.search(html)
     if (html.count('<footer class="site-footer"') == 1
-            and CSS_LINK in html and theme_tag and THEME in theme_tag.group(0)):
+            and css_link in html and theme_tag and THEME in theme_tag.group(0)):
         return html
     # Remove the previous footer regardless of whether it sat inside main or a wrapper.
     html = FOOTER_RE.sub('', html)
@@ -53,8 +55,10 @@ def normalise(html):
         html = html[:pos] + FOOTER + '\n' + html[pos:]
     else:
         html = BODY_RE.sub(lambda m: '\n' + FOOTER + '\n' + m.group(0), html, count=1)
-    if not re.search(r'<link\b[^>]+href=["\x27]/assets/site-consistency\.css["\x27]', html, re.I):
-        html = HEAD_RE.sub(lambda m: '  ' + CSS_LINK + '\n' + m.group(0), html, count=1)
+    if CSS_TAG_RE.search(html):
+        html = CSS_TAG_RE.sub(lambda _: css_link, html, count=1)
+    else:
+        html = HEAD_RE.sub(lambda m: '  ' + css_link + '\n' + m.group(0), html, count=1)
     if THEME_RE.search(html):
         html = THEME_RE.sub(
             lambda m: CONTENT_RE.sub(
@@ -74,6 +78,11 @@ def main():
     parser.add_argument('--site', type=Path, required=True)
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
+    css_file = args.site / 'assets/site-consistency.css'
+    css_link = CSS_LINK
+    if css_file.is_file():
+        digest = hashlib.sha256(css_file.read_bytes()).hexdigest()[:12]
+        css_link = CSS_LINK.replace('.css"', f'.css?v={digest}"')
     count = 0
     pages = 0
     issues = []
@@ -82,7 +91,7 @@ def main():
         if path.relative_to(args.site).as_posix() in {'statistics/index.html', 'news/automation-probe.html'}:
             continue
         old = path.read_text(encoding='utf-8')
-        new = normalise(old)
+        new = normalise(old, css_link)
         if new == old and not BODY_RE.search(old):
             continue
         pages += 1

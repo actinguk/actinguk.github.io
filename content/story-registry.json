@@ -1470,6 +1470,57 @@
       "subjectKey": "production:before-i-go-to-sleep-tour-2027",
       "developmentKey": "full-cast-announcement",
       "status": "published"
+    },
+    {
+      "url": "/news/little-shop-of-horrors-liverpool-jessie-elland-2026.html",
+      "date": "2026-12-03",
+      "title": "Jessie Elland takes over as Audrey in Liverpool",
+      "description": "The Little Shop of Horrors revival opens its Playhouse run today after a Manchester engagement with Maisie Smith.",
+      "category": "Regional theatre",
+      "source": "https://www.thproductions.co.uk/little-shop-of-horrors/",
+      "storyKey": "production:little-shop-of-horrors-manchester-liverpool-2026/liverpool-cast-start",
+      "subjectKey": "production:little-shop-of-horrors-manchester-liverpool-2026",
+      "developmentKey": "liverpool-cast-start",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/little-match-girl-wiltons-arthur-pita-2026.html",
+      "date": "2026-12-03",
+      "title": "Arthur Pita lights a last match at Wilton’s",
+      "description": "Ballo Arthur Pita brings its dance-theatre adaptation of Andersen to the East End from 3 December to 2 January.",
+      "category": "Production preview",
+      "source": "https://wiltons.org.uk/whats-on/the-little-match-girl/",
+      "storyKey": "production:little-match-girl-wiltons-arthur-pita-2026/wiltons-opening",
+      "subjectKey": "production:little-match-girl-wiltons-arthur-pita-2026",
+      "developmentKey": "wiltons-opening",
+      "venue": "Wilton’s Music Hall",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/mother-russia-lauren-yee-hampstead-downstairs-2026.html",
+      "date": "2026-12-03",
+      "title": "Listening becomes a liability in Mother Russia",
+      "description": "Lauren Yee’s comedy about two friends in post-Soviet St Petersburg receives its UK premiere at Hampstead Downstairs.",
+      "category": "Production preview",
+      "source": "https://www.hampsteadtheatre.com/production/mother-russia/?tab=dates",
+      "storyKey": "production:mother-russia-hampstead-2026/uk-premiere-preview",
+      "subjectKey": "production:mother-russia-hampstead-2026",
+      "developmentKey": "uk-premiere-preview",
+      "venue": "Hampstead Theatre, Downstairs",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/christmas-carol-clive-francis-tabard-2026.html",
+      "date": "2026-12-03",
+      "title": "Clive Francis gives Scrooge the room to himself",
+      "description": "The actor returns to Chiswick’s Tabard with his one-man Dickens adaptation from 15 to 24 December.",
+      "category": "Production preview",
+      "source": "https://www.tabard.org.uk/production/a-christmas-carol-2026",
+      "storyKey": "production:christmas-carol-clive-francis-tabard-2026/return-preview",
+      "subjectKey": "production:christmas-carol-clive-francis-tabard-2026",
+      "developmentKey": "return-preview",
+      "venue": "Tabard Theatre",
+      "status": "published"
     }
   ],
   "removed": [

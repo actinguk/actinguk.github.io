@@ -2351,6 +2351,99 @@
         "height": 3334,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/little-shop-of-horrors-liverpool-jessie-elland-2026.html",
+      "date": "2026-12-03",
+      "title": "Jessie Elland takes over as Audrey in Liverpool",
+      "description": "The Little Shop of Horrors revival opens its Playhouse run today after a Manchester engagement with Maisie Smith.",
+      "category": "Regional theatre",
+      "source": "https://www.thproductions.co.uk/little-shop-of-horrors/",
+      "subjectKey": "production:little-shop-of-horrors-manchester-liverpool-2026",
+      "developmentKey": "liverpool-cast-start",
+      "storyKey": "production:little-shop-of-horrors-manchester-liverpool-2026/liverpool-cast-start",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Playhouse_Theatre%2C_Liverpool_2018-2.jpg",
+        "alt": "Liverpool Playhouse on Williamson Square, photographed in 2018; archive venue photograph",
+        "credit": "Rodhullandemu · CC BY-SA 4.0 · contextual photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:Playhouse_Theatre%2C_Liverpool_2018-2.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4740,
+        "height": 2876,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/little-match-girl-wiltons-arthur-pita-2026.html",
+      "date": "2026-12-03",
+      "title": "Arthur Pita lights a last match at Wilton’s",
+      "description": "Ballo Arthur Pita brings its dance-theatre adaptation of Andersen to the East End from 3 December to 2 January.",
+      "category": "Production preview",
+      "source": "https://wiltons.org.uk/whats-on/the-little-match-girl/",
+      "subjectKey": "production:little-match-girl-wiltons-arthur-pita-2026",
+      "developmentKey": "wiltons-opening",
+      "storyKey": "production:little-match-girl-wiltons-arthur-pita-2026/wiltons-opening",
+      "venue": "Wilton’s Music Hall",
+      "startDate": "2026-12-03",
+      "endDate": "2027-01-02",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Wilton%27s_Music_Hall%2C_London_01.jpg",
+        "alt": "Interior of Wilton’s Music Hall; archive photograph of the venue",
+        "credit": "Paul the Archivist · CC BY-SA 4.0 · contextual photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:Wilton%27s_Music_Hall%2C_London_01.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4608,
+        "height": 3456,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/mother-russia-lauren-yee-hampstead-downstairs-2026.html",
+      "date": "2026-12-03",
+      "title": "Listening becomes a liability in Mother Russia",
+      "description": "Lauren Yee’s comedy about two friends in post-Soviet St Petersburg receives its UK premiere at Hampstead Downstairs.",
+      "category": "Production preview",
+      "source": "https://www.hampsteadtheatre.com/production/mother-russia/?tab=dates",
+      "subjectKey": "production:mother-russia-hampstead-2026",
+      "developmentKey": "uk-premiere-preview",
+      "storyKey": "production:mother-russia-hampstead-2026/uk-premiere-preview",
+      "venue": "Hampstead Theatre, Downstairs",
+      "startDate": "2026-12-11",
+      "endDate": "2027-02-06",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Hampstead_Theatre_in_2010.jpg/960px-Hampstead_Theatre_in_2010.jpg",
+        "alt": "Hampstead Theatre in 2010; archive venue photograph",
+        "credit": "HampsteadTheatre / Daisy Hutchison",
+        "source": "https://commons.wikimedia.org/wiki/File:Hampstead_Theatre_in_2010.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 1223,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/christmas-carol-clive-francis-tabard-2026.html",
+      "date": "2026-12-03",
+      "title": "Clive Francis gives Scrooge the room to himself",
+      "description": "The actor returns to Chiswick’s Tabard with his one-man Dickens adaptation from 15 to 24 December.",
+      "category": "Production preview",
+      "source": "https://www.tabard.org.uk/production/a-christmas-carol-2026",
+      "subjectKey": "production:christmas-carol-clive-francis-tabard-2026",
+      "developmentKey": "return-preview",
+      "storyKey": "production:christmas-carol-clive-francis-tabard-2026/return-preview",
+      "venue": "Tabard Theatre",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-24",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Tabard_pub_Chiswick735.JPG",
+        "alt": "Exterior of the Tabard pub and theatre in Chiswick; archive venue photograph",
+        "credit": "Patche99z · CC BY-SA 3.0 · contextual photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Tabard_pub_Chiswick735.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3920,
+        "height": 2613,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

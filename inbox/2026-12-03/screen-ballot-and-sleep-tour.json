@@ -1,0 +1,55 @@
+[
+  {
+    "section": "news",
+    "slug": "equity-pact-screen-agreement-ballot-result-2026",
+    "date": "2026-12-03",
+    "title": "Screen performers vote for a new set of working rules",
+    "description": "Equity says 98 per cent of votes backed the Pact deal, which introduces limits on self-tapes and new terms on digital likeness.",
+    "category": "Screen working conditions",
+    "subjectKey": "agreement:equity-pact-screen-2026",
+    "developmentKey": "ballot-result",
+    "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+    "paragraphs": [
+      "Equity has announced that 98 per cent of votes cast in its featured artist ballot backed the new Pact film and television agreement, on a turnout of 66 per cent. The result moves the deal beyond the proposal stage. The union says the three-year terms apply to productions budgeted from 1 January 2027, a distinction worth checking before assuming the new provisions covered a job already in the pipeline.",
+      "For performers, the most immediate change may show up well before the first shooting day. The agreement sets limits on self-tape requests, including a six-page ceiling, no more than two scenes per role and no requirement to find a reader. The announced notice period is 72 hours, excluding weekends and bank holidays. Those rules give actors and their representatives a concrete reference point when a brief arrives with an unrealistic turnaround.",
+      "The deal also covers how a performer’s digital likeness can be used and brings changes to pay, hair and make-up provision, and access for disabled artists. The stunt appendix was voted on separately and also passed. We would start with the agreement covering the specific production rather than treating a headline pay rise as a rate for every engagement: Equity lists different increases for television and for films at different budget levels."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Clapperboardinuse.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Clapperboardinuse.jpg",
+      "alt": "Clapperboard on the set of the London short film The Flies; archive image, not linked to the agreement",
+      "credit": "Girolamo Savonarola · CC BY-SA 3.0 · contextual photograph",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "width": 1419,
+      "height": 1194
+    }
+  },
+  {
+    "section": "news",
+    "slug": "before-i-go-to-sleep-tour-full-cast-2027",
+    "date": "2026-12-03",
+    "title": "Before I Go to Sleep completes its touring company",
+    "description": "Obioma Ugoala and Sally Hodgkiss join the stage adaptation, which opens at Richmond Theatre in January.",
+    "category": "Casting news",
+    "subjectKey": "production:before-i-go-to-sleep-tour-2027",
+    "developmentKey": "full-cast-announcement",
+    "source": "https://norwichtheatre.org/full-cast-and-creative-announced-for-before-i-go-to-sleep/",
+    "paragraphs": [
+      "Obioma Ugoala and Sally Hodgkiss have joined the stage premiere of Before I Go to Sleep, the psychological thriller adapted from S J Watson’s novel. Norwich Theatre announced the company as rehearsals began. Giovanna Fletcher plays Christine and Tom Chambers plays Ben, with Ugoala as Dr Nash and Hodgkiss as Claire. The production opens at Richmond Theatre on 15 January before touring the UK and Ireland through 26 June 2027.",
+      "Rachel Wagstaff adapts the novel and Loveday Ingram directs. The production reunites both with Fletcher after their work on The Girl on the Train. It also gives members of the cast more than one role: Jemma Geanaus plays Kay and Dr Wilson, while Steffan Rizzi plays Dr Paxton and a nurse. Chambers is scheduled to stay with the tour through its Sheffield dates, 30 March to 3 April, before returning to filming.",
+      "Christine’s unreliable memory is the hinge of the story. Onstage, the company will have to make an audience reassess an encounter without losing sight of the person having it. We are especially interested in what the actors can make legible through small changes in familiarity or distance, and what Justin Nardella’s video design can reveal without doing the work of the performance for them."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Richmond_Theatre%2C_facade.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Richmond_Theatre%2C_facade.jpg",
+      "alt": "Richmond Theatre façade; archive photograph of the opening venue",
+      "credit": "AndyScott · CC BY-SA 4.0 · contextual photograph",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 5000,
+      "height": 3334
+    },
+    "sources": [
+      "https://beforeigotosleep.com/cast-creatives"
+    ]
+  }
+]

@@ -928,3 +928,32 @@ header .links a:hover,.portrait-link:hover,.quiet-link:hover,.entry a:hover,.new
 .route:hover{background:#F4E0D5}
 .route:hover p,.route:hover .num{color:#193548}
 .cta{color:#193548}
+
+/* The cropped Acting UK emblem replaces the masthead wordmark visually.
+   The original link text remains intact for assistive technology. */
+header .nav > a.logo {
+  display: inline-block;
+  box-sizing: border-box;
+  inline-size: 82px;
+  block-size: 62px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  text-indent: -1000em;
+  background: url("/assets/acting-uk-masthead-20261203.webp") center / contain no-repeat;
+  border-radius: 5px;
+}
+@media (max-width: 650px) {
+  header .nav > a.logo {
+    inline-size: 70px;
+    block-size: 53px;
+  }
+}
+@media (forced-colors: active), print {
+  header .nav > a.logo {
+    inline-size: auto;
+    block-size: auto;
+    overflow: visible;
+    text-indent: 0;
+    background: none;
+  }
+}

@@ -1446,6 +1446,30 @@
       "developmentKey": "december-return",
       "venue": "The Cockpit",
       "status": "published"
+    },
+    {
+      "url": "/news/equity-pact-screen-agreement-ballot-result-2026.html",
+      "date": "2026-12-03",
+      "title": "Screen performers vote for a new set of working rules",
+      "description": "Equity says 98 per cent of votes backed the Pact deal, which introduces limits on self-tapes and new terms on digital likeness.",
+      "category": "Screen working conditions",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "storyKey": "agreement:equity-pact-screen-2026/ballot-result",
+      "subjectKey": "agreement:equity-pact-screen-2026",
+      "developmentKey": "ballot-result",
+      "status": "published"
+    },
+    {
+      "url": "/news/before-i-go-to-sleep-tour-full-cast-2027.html",
+      "date": "2026-12-03",
+      "title": "Before I Go to Sleep completes its touring company",
+      "description": "Obioma Ugoala and Sally Hodgkiss join the stage adaptation, which opens at Richmond Theatre in January.",
+      "category": "Casting news",
+      "source": "https://norwichtheatre.org/full-cast-and-creative-announced-for-before-i-go-to-sleep/",
+      "storyKey": "production:before-i-go-to-sleep-tour-2027/full-cast-announcement",
+      "subjectKey": "production:before-i-go-to-sleep-tour-2027",
+      "developmentKey": "full-cast-announcement",
+      "status": "published"
     }
   ],
   "removed": [

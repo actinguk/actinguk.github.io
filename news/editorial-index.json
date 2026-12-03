@@ -2309,6 +2309,48 @@
       "venue": "The Cockpit",
       "startDate": "2026-12-09",
       "endDate": "2026-12-10"
+    },
+    {
+      "url": "/news/equity-pact-screen-agreement-ballot-result-2026.html",
+      "date": "2026-12-03",
+      "title": "Screen performers vote for a new set of working rules",
+      "description": "Equity says 98 per cent of votes backed the Pact deal, which introduces limits on self-tapes and new terms on digital likeness.",
+      "category": "Screen working conditions",
+      "source": "https://www.equity.org.uk/news/2026/performers-98-backing-for-new-tv-and-film-agreement",
+      "subjectKey": "agreement:equity-pact-screen-2026",
+      "developmentKey": "ballot-result",
+      "storyKey": "agreement:equity-pact-screen-2026/ballot-result",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Clapperboardinuse.jpg",
+        "alt": "Clapperboard on the set of the London short film The Flies; archive image, not linked to the agreement",
+        "credit": "Girolamo Savonarola · CC BY-SA 3.0 · contextual photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:Clapperboardinuse.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1419,
+        "height": 1194,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/before-i-go-to-sleep-tour-full-cast-2027.html",
+      "date": "2026-12-03",
+      "title": "Before I Go to Sleep completes its touring company",
+      "description": "Obioma Ugoala and Sally Hodgkiss join the stage adaptation, which opens at Richmond Theatre in January.",
+      "category": "Casting news",
+      "source": "https://norwichtheatre.org/full-cast-and-creative-announced-for-before-i-go-to-sleep/",
+      "subjectKey": "production:before-i-go-to-sleep-tour-2027",
+      "developmentKey": "full-cast-announcement",
+      "storyKey": "production:before-i-go-to-sleep-tour-2027/full-cast-announcement",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Richmond_Theatre%2C_facade.jpg",
+        "alt": "Richmond Theatre façade; archive photograph of the opening venue",
+        "credit": "AndyScott · CC BY-SA 4.0 · contextual photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:Richmond_Theatre%2C_facade.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5000,
+        "height": 3334,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

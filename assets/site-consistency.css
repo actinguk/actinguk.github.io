@@ -77,3 +77,34 @@ html,body {
   .site-footer .site-footer-right { text-align:left; }
   .site-footer .site-footer-links { justify-content:flex-start; }
 }
+
+/* The cropped Acting UK emblem replaces the masthead wordmark visually.
+   The original link text remains intact for assistive technology. */
+header a:is(.auk-logo,.logo) {
+  display: inline-block;
+  box-sizing: border-box;
+  inline-size: 82px;
+  block-size: 62px;
+  flex: 0 0 auto;
+  overflow: hidden;
+  text-indent: -1000em;
+  font-size: 0;
+  background: url("/assets/acting-uk-masthead-20261203.webp") center / contain no-repeat;
+  border-radius: 5px;
+}
+@media (max-width: 650px) {
+  header a:is(.auk-logo,.logo) {
+    inline-size: 70px;
+    block-size: 53px;
+  }
+}
+@media (forced-colors: active), print {
+  header a:is(.auk-logo,.logo) {
+    inline-size: auto;
+    block-size: auto;
+    overflow: visible;
+    text-indent: 0;
+    font-size: 23px;
+    background: none;
+  }
+}

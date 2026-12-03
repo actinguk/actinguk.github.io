@@ -2,11 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {validate} from './editorial-guard.mjs';
+import {ordinalDateLabel as visible} from './editorial-date-labels.mjs';
 const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()),base='https://actinguk.com',sections=['news','london-fringe-theatre'];
 const read=p=>fs.readFileSync(p,'utf8'),write=(p,s)=>fs.writeFileSync(p,s),json=p=>JSON.parse(read(p)),save=(p,x)=>write(p,JSON.stringify(x,null,2)+'\n');
 const e=x=>String(x??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const url=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!u.username&&!u.password}catch{return false}};
-const visible=d=>{const n=Number(d.slice(8)),suffix=n%100>=11&&n%100<=13?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th');return n+suffix+' '+new Intl.DateTimeFormat('en-GB',{timeZone:'UTC',month:'long',year:'numeric'}).format(new Date(d+'T12:00:00Z'))};
 function originalIllustration(r,section){
  const fringe=section!=='news';
  const palette=Array.from(r.url).reduce((n,c)=>(Math.imul(n,31)+c.charCodeAt(0))>>>0,0)%3;
@@ -26,13 +26,14 @@ function candidate(x){
  const words=x.paragraphs.join(' ').trim().split(/\s+/).length;if(words<150||words>400)throw Error('Body must be 150–400 words, got '+words);
  if(x.date!==day)throw Error('Only current London day may be published');
  if(x.section!=='news'&&(!x.venue||!x.endDate||!(/^\d{4}-\d{2}-\d{2}$/.test(x.endDate))||x.endDate<day))throw Error('Fringe requires current venue and end date');
- const r={url:'/'+x.section+'/'+x.slug+'.html',date:day,title:x.title,description:x.description,category:x.category,source:x.source,subjectKey:x.subjectKey,developmentKey:x.developmentKey,storyKey:x.subjectKey+'/'+x.developmentKey};
+ const [title,description,...paragraphs]=JSON.parse(execFileSync('python3',['scripts/editorial_dates.py','--stdin-json'],{input:JSON.stringify([x.title,x.description,...x.paragraphs]),encoding:'utf8'}));
+ const r={url:'/'+x.section+'/'+x.slug+'.html',date:day,title,description,category:x.category,source:x.source,subjectKey:x.subjectKey,developmentKey:x.developmentKey,storyKey:x.subjectKey+'/'+x.developmentKey};
  for(const k of ['venue','startDate','endDate'])if(typeof x[k]==='string'&&x[k])r[k]=x[k];
  const sources=[...new Set([x.source,...(Array.isArray(x.sources)?x.sources:[])])];if(sources.length>8||sources.some(s=>!url(s)))throw Error('Invalid sources');
  let image=null;if(x.image){const i=x.image;if(!['src','alt','credit','source','license'].every(k=>typeof i[k]==='string'&&i[k].trim())||!url(i.src)||!url(i.source)||!url(i.license)||!Number.isInteger(i.width)||!Number.isInteger(i.height)||i.width<1||i.height<1)throw Error('Invalid image rights metadata');image={src:i.src,alt:i.alt,credit:i.credit,source:i.source,license:i.license,width:i.width,height:i.height,kind:'contextual photograph'};}
  const illustration=image?null:originalIllustration(r,x.section);
  image=image??illustration.image;r.image=image;
- return {r,paragraphs:x.paragraphs,sources,image,illustration,section:x.section};
+ return {r,paragraphs,sources,image,illustration,section:x.section};
 }
 function card(a,home){const r=a.r,i=a.image;return '<a class="'+(home?'news-card':'tile')+'" href="'+r.url+'">'+(i?'<img class="newsroom-thumb" src="'+e(i.src)+'" alt="'+e(i.alt)+'" width="'+i.width+'" height="'+i.height+'" loading="lazy" decoding="async"><span class="newsroom-credit">'+e(i.credit)+'</span>':'')+'<span class="eyebrow">'+e(r.category)+' · '+visible(r.date)+'</span><'+(home?'h3':'strong')+'>'+e(r.title)+'</'+(home?'h3':'strong')+'><p>'+e(r.description)+'</p><span'+(home?' class="out"':'')+'>Read article</span></a>'}
 function page(a,template){const {r,image,section,paragraphs,sources}=a,fringe=section!=='news',label=fringe?'London fringe':'Industry news',feed=fringe?'fringe-rss.xml':'industry-rss.xml';

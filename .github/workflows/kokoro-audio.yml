@@ -21,7 +21,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 55
+    timeout-minutes: 90
     outputs:
       deploy: ${{ steps.mode.outputs.deploy }}
     steps:
@@ -49,6 +49,8 @@ jobs:
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
           python -m pip install kokoro==0.9.4 transformers==4.51.3 huggingface-hub==0.30.2 numpy==2.2.6 soundfile==0.13.1 beautifulsoup4==4.13.4
           python -m spacy download en_core_web_sm
+      - name: Verify editorial date and narration rules
+        run: python -m unittest discover -s scripts -p 'test_editorial_dates.py'
       - name: Restore model cache
         uses: actions/cache@v5
         with:
@@ -75,6 +77,10 @@ jobs:
           else
             python scripts/build_audio.py --site _site --cache .audio-cache
           fi
+      - name: Spell out visible ordinal dates and ranks across the site
+        run: |
+          python scripts/editorial_dates.py --site _site
+          python scripts/editorial_dates.py --site _site --check
       - name: Remove decorative link arrows from published HTML
         run: python scripts/clean_decorative_arrows.py --site _site
       - name: Normalise published colours and footer on every page

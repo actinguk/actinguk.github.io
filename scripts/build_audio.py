@@ -14,9 +14,11 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
+from editorial_dates import normalise_text
 
 VOICE = os.getenv("KOKORO_VOICE", "bf_isabella")
-VERSION = "kokoro-0.9.4-v1-0-64k-v1"
+VERSION = "kokoro-0.9.4-v1-0-64k-v2"
+ORDINAL_POLICY = "spoken-en-gb-ordinals-v1"
 RATE = 24000
 SECTIONS = ("news", "london-fringe-theatre")
 RETENTION = 30
@@ -56,6 +58,28 @@ def extract(path):
     if len(parts) < 3:
         return None
     return soup, hero, published, parts
+
+def narration_parts(parts):
+    return [normalise_text(part, speech=True) for part in parts]
+
+def needs_regeneration(original, spoken, prior):
+    return prior is None or (prior.get("ordinal_policy") != ORDINAL_POLICY and original != spoken)
+
+def audio_records(row):
+    """Keep existing direct MP3 links available after publishing a corrected rendition."""
+    yield row
+    yield from row.get("audio_history", [])
+
+def record_replacement(url, published, name, seconds, size, prior):
+    result = {"article":url,"audio":"/assets/audio/"+name,"published":published.isoformat(),
+              "duration_seconds":round(seconds,1),"bytes":size,"ordinal_policy":ORDINAL_POLICY}
+    if prior:
+        history = {v["audio"]: {"audio":v["audio"], "bytes":v["bytes"]} for v in audio_records(prior)
+                   if v["audio"] != result["audio"] and v.get("bytes")}
+        if history:
+            result["audio_history"] = list(history.values())
+        result["ordinal_revision"] = "regenerated"
+    return result
 
 def key_for(parts):
     return hashlib.sha256((VERSION+"\n"+VOICE+"\n"+"\n".join(parts)).encode()).hexdigest()
@@ -143,30 +167,30 @@ def main():
     if not previous.get("articles"):
         raise RuntimeError("Cannot establish existing audio inventory; refusing to replace live deployment")
     pipeline=None
-    active=set()
-    report=[]
+    report={}
     errors=[]
     preserved={}
     for row in previous["articles"]:
-        name=row["audio"].removeprefix("/assets/audio/")
-        if not re.fullmatch(r"[0-9a-f]{64}\.mp3", name) or row["audio"] != "/assets/audio/"+name:
-            raise RuntimeError("Unexpected existing audio URL; refusing to change it")
         if not re.fullmatch(r"/(?:news|london-fringe-theatre)/[a-z0-9-]+\.html", row["article"]):
             raise RuntimeError("Unexpected article URL")
-        target=out/name
-        if not target.exists():
-            cached=args.cache/name
-            if cached.is_file() and cached.stat().st_size==row.get("bytes"):
-                shutil.copyfile(cached,target)
-            else:
-                request=urllib.request.Request("https://actinguk.com"+row["audio"],headers={"User-Agent":"ActingUK-Audio-Preservation/1.0"})
-                with urllib.request.urlopen(request,timeout=60) as response:
-                    with target.open("xb") as f: shutil.copyfileobj(response,f)
-        if row.get("bytes") and target.stat().st_size!=row["bytes"]:
-            raise RuntimeError("Existing audio byte count mismatch: "+row["audio"])
-        duration(target)
+        for entry in audio_records(row):
+            name=entry["audio"].removeprefix("/assets/audio/")
+            if not re.fullmatch(r"[0-9a-f]{64}\.mp3", name) or entry["audio"] != "/assets/audio/"+name:
+                raise RuntimeError("Unexpected existing audio URL; refusing to change it")
+            target=out/name
+            if not target.exists():
+                cached=args.cache/name
+                if cached.is_file() and cached.stat().st_size==entry.get("bytes"):
+                    shutil.copyfile(cached,target)
+                else:
+                    request=urllib.request.Request("https://actinguk.com"+entry["audio"],headers={"User-Agent":"ActingUK-Audio-Preservation/1.0"})
+                    with urllib.request.urlopen(request,timeout=60) as response:
+                        with target.open("xb") as f: shutil.copyfileobj(response,f)
+            if entry.get("bytes") and target.stat().st_size!=entry["bytes"]:
+                raise RuntimeError("Existing audio byte count mismatch: "+entry["audio"])
+            duration(target)
         preserved[row["article"]]=row
-        report.append(row)
+        report[row["article"]]=row
     eligible=[]
     for section in SECTIONS:
         for path in sorted((args.site/section).glob("*.html")):
@@ -183,45 +207,67 @@ def main():
             match=next((item for item in eligible if item[0].parent.name==section),None)
             if match: selected.append(match)
         eligible=selected[:args.limit]
-    for path,soup,hero,published,parts in eligible:
+    regenerated=0
+    reviewed_unchanged=0
+    def write_player(soup,hero,path,row):
+        player=hero.select_one("audio")
+        if player:
+            src=player.select_one("source")
+            if src:
+                src["src"]=row["audio"]
+            player["src"]=row["audio"] if not src else None
+            if src and "src" in player.attrs:
+                del player["src"]
+            for fallback in player.select("a[href]"):
+                fallback["href"]=row["audio"]
+        else:
+            attach(soup,hero,row["audio"],row["duration_seconds"])
+        formatted=subprocess.run(["node",str(ROOT/"scripts/format_articles.mjs"),"--stdin"],
+            input=str(soup),text=True,capture_output=True,check=True).stdout
+        path.write_text(formatted,encoding="utf-8")
+
+    for path,soup,hero,published,original in eligible:
         article_url="/"+str(path.relative_to(args.site))
-        if article_url in preserved:
-            row=preserved[article_url]
-            if not hero.select_one("audio"):
-                attach(soup,hero,row["audio"],row["duration_seconds"])
-                formatted=subprocess.run(["node",str(ROOT/"scripts/format_articles.mjs"),"--stdin"],input=str(soup),text=True,capture_output=True,check=True).stdout
-                path.write_text(formatted,encoding="utf-8")
+        prior=preserved.get(article_url)
+        parts=narration_parts(original)
+        if not needs_regeneration(original,parts,prior):
+            row=dict(prior)
+            if row.get("ordinal_policy")!=ORDINAL_POLICY:
+                reviewed_unchanged+=1
+                row.update(ordinal_policy=ORDINAL_POLICY,ordinal_revision="unchanged")
+            report[article_url]=row
+            write_player(soup,hero,path,row)
             continue
         digest=key_for(parts)
         name=f"{digest}.mp3"
         cached=args.cache/name
-        active.add(name)
         try:
             if cached.exists():
-                try: duration(cached)
-                except Exception as exc: raise RuntimeError("Existing cache invalid; not overwriting "+name) from exc
-            if not cached.exists():
-                if pipeline is None: pipeline=engine()
+                duration(cached)
+            else:
+                if pipeline is None:
+                    pipeline=engine()
                 render(pipeline,parts,cached)
             seconds=duration(cached)
-            if not (out/name).exists(): shutil.copyfile(cached,out/name)
-            attach(soup,hero,"/assets/audio/"+name,seconds)
-            formatted = subprocess.run(
-                ["node", str(ROOT / "scripts/format_articles.mjs"), "--stdin"],
-                input=str(soup), text=True, capture_output=True, check=True,
-            ).stdout
-            path.write_text(formatted, encoding="utf-8")
-            report.append({"article":"/"+str(path.relative_to(args.site)),"audio":"/assets/audio/"+name,
-                "published":published.isoformat(),"duration_seconds":round(seconds,2),
-                "bytes":cached.stat().st_size})
-            print("AUDIO",path.name,round(seconds,1),flush=True)
+            if not (out/name).exists():
+                shutil.copyfile(cached,out/name)
+            row=record_replacement(article_url,published,name,seconds,cached.stat().st_size,prior)
+            write_player(soup,hero,path,row)
+            report[article_url]=row
+            if prior:
+                regenerated+=1
+            print("REGENERATED" if prior else "AUDIO",path.name,round(seconds,1),flush=True)
         except Exception as exc:
             errors.append({"article":str(path.relative_to(args.site)),"error":str(exc)})
             print("WARNING:",path.name,exc,flush=True)
+            if prior:
+                # Retain working playback and retry this unmarked row on a later build.
+                write_player(soup,hero,path,prior)
     if args.require_audio and (errors or not report):
         raise SystemExit("Audio preview failed: "+str(errors))
-    (out/"manifest.json").write_text(json.dumps({"voice":VOICE,"retention_days":None,
-        "generated_at":dt.datetime.now(dt.timezone.utc).isoformat(),"articles":report,"errors":errors},indent=2))
+    (out/"manifest.json").write_text(json.dumps({"voice":VOICE,"retention_days":None,"ordinal_policy":ORDINAL_POLICY,
+        "ordinal_regenerated_this_run":regenerated,"ordinal_reviewed_unchanged_this_run":reviewed_unchanged,
+        "generated_at":dt.datetime.now(dt.timezone.utc).isoformat(),"articles":list(report.values()),"errors":errors},indent=2))
     total=sum(p.stat().st_size for p in args.site.rglob("*") if p.is_file())
     if total>MAX_BYTES:
         raise SystemExit("Website exceeds safe Pages storage budget")

@@ -66,8 +66,8 @@ for(const width of [1440,390]){
   if(masthead.gradient!=='none'||masthead.headerColor!==masthead.body||masthead.body!=='rgb(230, 239, 240)'||
     masthead.current.length!==1||masthead.current[0]!==expectedSection||masthead.color!=='rgb(25, 53, 72)'||
     masthead.underline!=='underline'||masthead.underlineColor!=='rgb(25, 53, 72)'||!masthead.allNavy||!masthead.logoImage.includes('acting-uk-logo-transparent-20261204.webp')||
-    (width===1440&&(masthead.height>94||Math.abs(masthead.logoWidth-106.6)>1||masthead.alignment>2||Math.abs(masthead.logoTop-(path==='/'?1.8:4.2))>1))||
-    (width===390&&(Math.abs(masthead.logoWidth-91)>1||Math.abs(masthead.logoTop-(path==='/'?2.1:3.6))>1)))errors.push('Compact masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
+    (width===1440&&(masthead.height>104||Math.abs(masthead.logoWidth-106.6)>1||masthead.alignment>2||Math.abs(masthead.logoTop-(path==='/'?11.8:14.2))>1))||
+    (width===390&&(Math.abs(masthead.logoWidth-91)>1||Math.abs(masthead.logoTop-(path==='/'?12.1:13.6))>1)))errors.push('Compact masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
   const spacing=await page.evaluate(()=>{
     const head=document.querySelector('#acting-uk-header .auk-logo, header .logo'),foot=document.querySelector('footer.site-footer .site-footer-logo'),main=document.querySelector('main.wrap, main .wrap'),nav=document.querySelector('#acting-uk-header .auk-masthead, header .wrap.nav');
     if(!head||!main||!nav)return null;

@@ -14,11 +14,11 @@ header:has(a:is(.auk-logo,.logo)) {
 }
 body #acting-uk-header .auk-masthead {
   min-height:0 !important;
-  padding-block:4.2px 7px !important;
+  padding-block:14.2px 7px !important;
   align-items:center !important;
 }
 body:has(.call-sheet) #acting-uk-header .auk-masthead {
-  padding-block:1.8px 3px !important;
+  padding-block:11.8px 3px !important;
 }
 body #acting-uk-header .auk-links a,
 body #acting-uk-header .auk-toggle { color:#193548 !important; }
@@ -29,11 +29,11 @@ body #acting-uk-header .auk-links a[aria-current] {
   text-decoration-thickness:2px;
   text-underline-offset:5px;
 }
-html { scroll-padding-top:100px; }
+html { scroll-padding-top:110px; }
 @media(max-width:650px) {
-  body #acting-uk-header .auk-masthead { padding-block:3.6px 6px !important; }
-  body:has(.call-sheet) #acting-uk-header .auk-masthead { padding-block:2.1px 3.5px !important; }
-  html { scroll-padding-top:85px; }
+  body #acting-uk-header .auk-masthead { padding-block:13.6px 6px !important; }
+  body:has(.call-sheet) #acting-uk-header .auk-masthead { padding-block:12.1px 3.5px !important; }
+  html { scroll-padding-top:95px; }
 }
 .site-footer {
   display:block;

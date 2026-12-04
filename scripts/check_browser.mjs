@@ -37,8 +37,12 @@ for(const width of [1440,390]){
   }
   if(path==='/london-fringe-theatre/'&&!await page.locator('main a[href="/london-fringe-theatre/calendar/"]').first().isVisible())errors.push('Missing fringe calendar entry point');
   if(path==='/london-fringe-theatre/calendar/'){
-   for(const id of ['opening-soon','last-chance']){
-    if(!await page.locator('main a[href="#'+id+'"]').first().isVisible()||!await page.locator('#'+id).first().isVisible())errors.push('Missing calendar quick view '+id);
+   const views=page.getByRole('navigation',{name:'Fringe calendar quick views'});
+   for(const id of ['opening-soon','last-chance','this-week']){
+    const link=views.locator('a[href="#'+id+'"]');
+    if(!await link.isVisible()){errors.push('Missing calendar quick link '+id);continue;}
+    await link.click();
+    if(!await page.locator('#'+id).isVisible())errors.push('Calendar quick view did not open '+id);
    }
   }
   const spacing=await page.evaluate(()=>{

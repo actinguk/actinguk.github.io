@@ -14,7 +14,7 @@ export const DASHBOARD = `<!doctype html>
 <form id="date-filter" class="date-filter" aria-label="Reporting period">
 <label class="period-label" for="period">Period <select id="period"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option><option value="all">All time</option><option value="custom">Custom dates</option></select></label>
 <div id="custom-dates" hidden><label for="start-date">Start date <input id="start-date" type="date"></label><label for="end-date">End date <input id="end-date" type="date"></label><button type="submit">Apply dates</button></div>
-</form></section>
+</form><button type="button" id="refresh">Refresh stats</button></section>
 <p id="status" role="status" class="status">Loading statistics…</p>
 <section class="metrics" aria-label="Summary">
 <div class="metric"><span>Page views</span><strong id="views">—</strong></div>
@@ -83,9 +83,9 @@ function dateParams(){
  } else q.set("days",period);
  return q.toString();
 }
-let serial=0;
+let serial=0,lastLoaded=0,loading=false;
 async function load(){
- const own=++serial;status.textContent="Loading statistics…";
+ const own=++serial;loading=true;id("refresh").disabled=true;status.textContent="Loading statistics…";
  try{
    const response=await fetch("/api/stats?"+dateParams(),{credentials:"same-origin",cache:"no-store"});
    if(response.status===401){location.reload();return;}if(!response.ok){const error=await response.json().catch(()=>({}));throw Error(error.error||"Server returned "+response.status);}
@@ -103,14 +103,19 @@ async function load(){
    table("actions",data.actions,[x=>x.label.replaceAll("_"," "),x=>fmt(x.value)]);
    for(const key of ["browsers","systems","channels","engines"])table(key,data[key],[x=>x.label,x=>fmt(x.value)]);
    table("keywords",data.terms,[x=>x.label,x=>fmt(x.clicks),x=>fmt(x.impressions),x=>(Number(x.ctr)*100).toFixed(1)+"%",x=>Number(x.position).toFixed(1)]);
-   status.textContent="Showing stored statistics. Google search queries are reported separately." ;
- }catch(e){if(own===serial)status.textContent=e.message;}
+   lastLoaded=Date.now();status.textContent="Updated "+new Date(lastLoaded).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",second:"2-digit"})+". Google search queries are reported separately.";
+ }catch(e){if(own===serial)status.textContent=e.message;}finally{if(own===serial){loading=false;id("refresh").disabled=false;}}
 }
 const today=new Date().toISOString().slice(0,10),monthAgo=new Date(Date.now()-29*86400000).toISOString().slice(0,10);
 id("start-date").max=today;id("start-date").value=monthAgo;
 id("end-date").max=today;id("end-date").value=today;
 id("period").addEventListener("change",()=>{const custom=id("period").value==="custom";id("custom-dates").hidden=!custom;if(!custom)load();});
 id("date-filter").addEventListener("submit",e=>{e.preventDefault();load();});
+id("refresh").addEventListener("click",()=>load());
+const onReturn=()=>{if(!document.hidden&&!loading&&Date.now()-lastLoaded>=3000&&
+  (id("period").value!=="custom"||(id("start-date").value&&id("end-date").value)))load();};
+document.addEventListener("visibilitychange",onReturn);
+window.addEventListener("focus",onReturn);
 id("import").addEventListener("click",async()=>{
  const file=id("csv").files[0],notice=id("import-status");if(!file){notice.textContent="Choose a CSV first";return;}
  if(file.size>200000){notice.textContent="CSV must be below 200 KB";return;}

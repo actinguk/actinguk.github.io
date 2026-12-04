@@ -198,14 +198,43 @@
   }
   if (browserOptOut) { stop(); return; }
 
-  // Controls are inline on the Privacy page only. No prompts on page load.
+  // Keep the prompt compact and non-modal; the Privacy page has permanent controls.
+  let prompt;
+  function showPrompt() {
+    if (prompt) { prompt.hidden = false; return; }
+    const style = document.createElement("style");
+    style.textContent = [
+      "#auk-ga-prompt{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) auto;z-index:200;width:min(350px,calc(100% - 24px));padding:12px 14px;background:#f7faf9;color:#273534;border:1px solid #a3b9b8;border-radius:12px;box-shadow:0 2px 10px #18252520;font:14px/1.35 system-ui,sans-serif}",
+      "#auk-ga-prompt[hidden]{display:none}",
+      "#auk-ga-prompt h2{margin:0 0 4px;font:650 15px/1.3 system-ui,sans-serif}",
+      "#auk-ga-prompt p{margin:0 0 8px}",
+      "#auk-ga-prompt a{color:inherit;text-decoration:underline}",
+      "#auk-ga-prompt .auk-ga-buttons{display:flex;flex-wrap:wrap;gap:8px}",
+      "#auk-ga-prompt button{flex:1 1 auto;min-height:44px;padding:5px 10px;background:#e6eff0;border:1px solid #97aeac;border-radius:6px;color:#273534;cursor:pointer;font:600 14px/1.2 system-ui,sans-serif}",
+      "#auk-ga-prompt :is(button,a):focus-visible{outline:2px solid #314f49;outline-offset:2px}"
+    ].join("\n");
+    document.head.appendChild(style);
+    prompt = document.createElement("section");
+    prompt.id = "auk-ga-prompt";
+    prompt.setAttribute("aria-labelledby", "auk-ga-title");
+    prompt.innerHTML = '<h2 id="auk-ga-title">Help us improve Acting UK</h2>' +
+      '<p>Optional Google Analytics cookies help us see what’s useful. <a href="/privacy/#google-analytics">Privacy</a></p>' +
+      '<div class="auk-ga-buttons"><button type="button" data-ga4-choice="reject">No thanks</button>' +
+      '<button type="button" data-ga4-choice="allow">Allow analytics</button></div>';
+    prompt.addEventListener("click", saveChoice);
+    document.body.appendChild(prompt);
+  }
   const controls = document.getElementById("google-analytics-controls");
   let inPageChoice;
   function reconcile() {
     const current = inPageChoice ?? choice();
     if (current === "allow") start();
     else stop();
-    if (!controls) return;
+    if (!controls) {
+      if (!current) showPrompt();
+      else if (prompt) prompt.hidden = true;
+      return;
+    }
     controls.hidden = false;
     controls.querySelector("[data-ga4-status]").textContent =
       current === "allow" ? "Google Analytics is on in this browser." :
@@ -213,7 +242,7 @@
     controls.querySelector('[data-ga4-choice="allow"]').disabled = current === "allow";
     controls.querySelector('[data-ga4-choice="reject"]').disabled = current !== "allow";
   }
-  if (controls) controls.addEventListener("click", event => {
+  function saveChoice(event) {
     const selection = event.target.dataset.ga4Choice;
     if (selection !== "allow" && selection !== "reject") return;
     try {
@@ -225,7 +254,8 @@
       try { localStorage.removeItem(preference); } catch {}
     }
     reconcile();
-  });
+  }
+  if (controls) controls.addEventListener("click", saveChoice);
   addEventListener("storage", event => {
     if (event.key === preference || event.key === null) reconcile();
   });

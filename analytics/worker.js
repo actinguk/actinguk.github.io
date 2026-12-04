@@ -202,7 +202,9 @@ export default {
       }
       if(pathname==="/app.css" && request.method==="GET")return respond(STYLES,200,"text/css; charset=utf-8");
       const authorised=await session(request,env);
-      if(pathname==="/" && request.method==="GET")return respond(authorised?DASHBOARD:LOGIN);
+      // Native same-origin sign-in and sign-out forms need a non-null Origin.
+      // Keep cross-origin referrers suppressed and keep both POST origin checks strict.
+      if(pathname==="/" && request.method==="GET")return respond(authorised?DASHBOARD:LOGIN,200,"text/html; charset=utf-8",{"Referrer-Policy":"same-origin"});
       if(!authorised)return respond("Unauthorised",401,"text/plain");
       if(pathname==="/app.js" && request.method==="GET")return respond(CLIENT,200,"text/javascript; charset=utf-8");
       if(pathname==="/api/stats" && request.method==="GET") {

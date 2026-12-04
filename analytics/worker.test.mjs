@@ -29,6 +29,7 @@ test("dashboard and statistics never reveal private data before login",async()=>
   const root=await worker.fetch(request("/"),env);
   assert.equal(root.status,200);
   assert.match(await root.text(),/Unlock dashboard/);
+  assert.equal(root.headers.get("Referrer-Policy"),"same-origin");
   assert.equal((await worker.fetch(request("/app.js"),env)).status,401);
   assert.equal((await worker.fetch(request("/api/stats"),env)).status,401);
   assert.match(root.headers.get("content-security-policy"),/frame-ancestors 'none'/);
@@ -60,6 +61,8 @@ test("login grants an expiring signed session and logout clears it",async()=>{
   assert.equal(stats.status,200);
   const data=await stats.json();
   assert.equal(data.days,7);
+  const dashboard=await worker.fetch(request("/",{headers:{Cookie:token}}),env);
+  assert.equal(dashboard.headers.get("Referrer-Policy"),"same-origin");
   const logout=await worker.fetch(request("/logout",{method:"POST",headers:{Origin:url,Cookie:token}}),env);
   assert.equal(logout.status,303);
   assert.match(logout.headers.get("set-cookie"),/Max-Age=0/);

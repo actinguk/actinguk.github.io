@@ -25,7 +25,7 @@
       "#acting-uk-header *,#acting-uk-header *::before,#acting-uk-header *::after{box-sizing:border-box;}",
       "#acting-uk-header .auk-masthead{width:100%;max-width:1260px;margin:0 auto;padding-inline:var(--site-gutter,48px);min-height:137px;padding-block:24px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;position:relative;}",
       "#acting-uk-header .auk-logo{flex:none;white-space:nowrap;text-decoration:none;color:#193548;font:900 23px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.1em;}",
-      "#acting-uk-header .auk-logo span{color:#C8102E;letter-spacing:-.08em;}",
+      "#acting-uk-header .auk-logo span{color:#E99129;letter-spacing:-.08em;}",
       "#acting-uk-header .auk-links{display:flex;align-items:center;justify-content:flex-end;flex-wrap:nowrap;gap:clamp(9px,1.4vw,18px);min-width:0;margin-left:auto;}",
       "#acting-uk-header .auk-links a{color:#193548;text-decoration:none;white-space:nowrap;font:700 13px/1.5 Arial,Helvetica,sans-serif;letter-spacing:0;}",
       "#acting-uk-header .auk-links a:hover,#acting-uk-header .auk-links a[aria-current]{text-decoration:underline;text-decoration-color:#193548;text-decoration-thickness:2px;text-underline-offset:5px;}",

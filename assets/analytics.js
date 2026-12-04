@@ -198,31 +198,96 @@
   }
   if (browserOptOut) { stop(); return; }
 
-  // Keep the prompt compact and non-modal; the Privacy page has permanent controls.
+  // Both views use the same compact panel, with a one-click decline on the first view.
   let prompt;
-  function showPrompt() {
-    if (prompt) { prompt.hidden = false; return; }
+  let settingsOpener;
+  function ensurePrompt() {
+    if (prompt) return;
     const style = document.createElement("style");
     style.textContent = [
-      "#auk-ga-prompt{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) auto;z-index:200;width:min(350px,calc(100% - 24px));padding:12px 14px;background:#f7faf9;color:#273534;border:1px solid #a3b9b8;border-radius:12px;box-shadow:0 2px 10px #18252520;font:14px/1.35 system-ui,sans-serif}",
+      "#auk-ga-prompt{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) auto;z-index:200;width:min(380px,calc(100% - 24px));max-height:85vh;max-height:85dvh;overflow:auto;background:#f8f9f9;color:#282d2d;border:1px solid #a1a8a8;box-shadow:0 3px 14px #20272724;font:14px/1.4 system-ui,sans-serif}",
       "#auk-ga-prompt[hidden]{display:none}",
-      "#auk-ga-prompt h2{margin:0 0 4px;font:650 15px/1.3 system-ui,sans-serif}",
-      "#auk-ga-prompt p{margin:0 0 8px}",
+      "#auk-ga-prompt .auk-ga-titlebar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px;border-bottom:1px solid #a1a8a8;min-height:44px;box-sizing:border-box}",
+      "#auk-ga-prompt h2{margin:0;font:600 14px/1.3 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase}",
+      "#auk-ga-prompt .auk-ga-body{padding:11px 14px 13px}",
+      "#auk-ga-prompt p{margin:0 0 10px}",
       "#auk-ga-prompt a{color:inherit;text-decoration:underline}",
-      "#auk-ga-prompt .auk-ga-buttons{display:flex;flex-wrap:wrap;gap:8px}",
-      "#auk-ga-prompt button{flex:1 1 auto;min-height:44px;padding:5px 10px;background:#e6eff0;border:1px solid #97aeac;border-radius:6px;color:#273534;cursor:pointer;font:600 14px/1.2 system-ui,sans-serif}",
-      "#auk-ga-prompt :is(button,a):focus-visible{outline:2px solid #314f49;outline-offset:2px}"
+      "#auk-ga-prompt .auk-ga-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}",
+      "#auk-ga-prompt button{min-height:44px;padding:5px 10px;background:#eaeded;border:1px solid #8d9595;color:#282d2d;cursor:pointer;font:600 14px/1.2 system-ui,sans-serif}",
+      "#auk-ga-prompt button.auk-ga-link{min-height:44px;border:0;padding-inline:0;background:transparent;text-decoration:underline}",
+      "#auk-ga-prompt .auk-ga-save{width:100%;margin-top:10px}",
+      "#auk-ga-prompt label{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:5px 0;border-block:1px solid #c5caca;cursor:pointer}",
+      "#auk-ga-prompt input[type=checkbox]{width:20px;height:20px;accent-color:#4d5c5b}",
+      "#auk-ga-prompt :is(button,a,input):focus-visible{outline:2px solid #314f49;outline-offset:2px}"
     ].join("\n");
     document.head.appendChild(style);
     prompt = document.createElement("section");
     prompt.id = "auk-ga-prompt";
     prompt.setAttribute("aria-labelledby", "auk-ga-title");
-    prompt.innerHTML = '<h2 id="auk-ga-title">Help us improve Acting UK</h2>' +
-      '<p>Optional cookies from Google help us see which pages people use. <a href="/privacy/#google-analytics">Privacy</a></p>' +
-      '<div class="auk-ga-buttons"><button type="button" data-ga4-choice="reject">No thanks</button>' +
-      '<button type="button" data-ga4-choice="allow">Allow cookies</button></div>';
-    prompt.addEventListener("click", saveChoice);
+    prompt.addEventListener("click", event => {
+      if (event.target.dataset.ga4Open !== undefined) {
+        settingsOpener = event.target;
+        showPrompt(true);
+      } else if (event.target.dataset.ga4Back !== undefined) {
+        closeSettings();
+      } else if (event.target.dataset.ga4Save !== undefined) {
+        applyChoice(prompt.querySelector("input").checked ? "allow" : "reject");
+      } else {
+        saveChoice(event);
+      }
+    });
+    prompt.addEventListener("keydown", event => {
+      if (event.key === "Escape" && prompt.querySelector("[data-ga4-back]")) {
+        event.preventDefault();
+        closeSettings();
+      }
+    });
     document.body.appendChild(prompt);
+  }
+  function closeSettings() {
+    const opener = settingsOpener;
+    settingsOpener = null;
+    if (!(inPageChoice ?? choice()) && !controls) {
+      showPrompt();
+      prompt.querySelector("[data-ga4-open]").focus({ preventScroll: true });
+    } else {
+      prompt.hidden = true;
+      if (opener?.isConnected) opener.focus({ preventScroll: true });
+    }
+  }
+  function showPrompt(settings = false) {
+    ensurePrompt();
+    prompt.innerHTML = settings
+      ? '<div class="auk-ga-titlebar"><h2 id="auk-ga-title" tabindex="-1">Cookie settings</h2>' +
+        '<button type="button" class="auk-ga-link" data-ga4-back>Close</button></div>' +
+        '<div class="auk-ga-body"><p>These optional cookies from Google help us see which pages people use. ' +
+        'The site works without them. <a href="/privacy/#google-analytics">Privacy details</a></p>' +
+        '<label>Optional measurement cookies <input type="checkbox"></label>' +
+        '<button type="button" class="auk-ga-save" data-ga4-save>Save preferences</button></div>'
+      : '<div class="auk-ga-titlebar"><h2 id="auk-ga-title">Your cookie settings</h2></div>' +
+        '<div class="auk-ga-body"><p>Optional cookies from Google help us see which pages people use.</p>' +
+        '<div class="auk-ga-buttons"><button type="button" data-ga4-choice="reject">No thanks</button>' +
+        '<button type="button" data-ga4-choice="allow">Allow cookies</button></div>' +
+        '<button type="button" class="auk-ga-link" data-ga4-open>Cookie settings</button></div>';
+    prompt.hidden = false;
+    if (settings) {
+      prompt.querySelector("input").checked = (inPageChoice ?? choice()) === "allow";
+      prompt.querySelector("h2").focus({ preventScroll: true });
+    }
+  }
+  const footer = document.querySelector("footer");
+  const privacyLink = footer?.querySelector('a[href="/privacy/"], a[href="/privacy"]');
+  if (privacyLink) {
+    const link = document.createElement("a");
+    link.href = "/privacy/#google-analytics";
+    link.textContent = "Cookie settings";
+    link.addEventListener("click", event => {
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+      event.preventDefault();
+      settingsOpener = link;
+      showPrompt(true);
+    });
+    privacyLink.after(document.createTextNode(" · "), link);
   }
   const controls = document.getElementById("google-analytics-controls");
   let inPageChoice;
@@ -235,6 +300,7 @@
       else if (prompt) prompt.hidden = true;
       return;
     }
+    if (prompt) prompt.hidden = true;
     controls.hidden = false;
     controls.querySelector("[data-ga4-status]").textContent =
       current === "allow" ? "Google Analytics is on in this browser." :
@@ -243,8 +309,12 @@
     controls.querySelector('[data-ga4-choice="reject"]').disabled = current !== "allow";
   }
   function saveChoice(event) {
-    const selection = event.target.dataset.ga4Choice;
+    applyChoice(event.target.dataset.ga4Choice);
+  }
+  function applyChoice(selection) {
     if (selection !== "allow" && selection !== "reject") return;
+    const opener = settingsOpener;
+    settingsOpener = null;
     try {
       localStorage.setItem(preference, JSON.stringify({ value: selection, until: Date.now() + lifetime }));
       inPageChoice = undefined;
@@ -254,6 +324,7 @@
       try { localStorage.removeItem(preference); } catch {}
     }
     reconcile();
+    if (opener?.isConnected) opener.focus({ preventScroll: true });
   }
   if (controls) controls.addEventListener("click", saveChoice);
   addEventListener("storage", event => {

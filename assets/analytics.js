@@ -311,7 +311,7 @@
       : '<div class="auk-ga-titlebar"><h2 id="auk-ga-title">Your cookie settings</h2></div>' +
         '<div class="auk-ga-body"><p>Optional cookies from Google help us see which pages people use.</p>' +
         '<button type="button" class="auk-ga-settings" data-ga4-open>Cookie settings</button>' +
-        '<div class="auk-ga-buttons"><button type="button" data-ga4-choice="reject">No thanks</button>' +
+        '<div class="auk-ga-buttons"><button type="button" data-ga4-choice="reject">Continue without accepting</button>' +
         '<button type="button" data-ga4-choice="allow">Allow cookies</button></div></div>';
     prompt.hidden = false;
     if (settings) {

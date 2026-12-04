@@ -6,6 +6,11 @@
 html,body {
   background-color:#E6EFF0 !important;
 }
+/* Match the masthead to the page canvas without changing its geometry. */
+header:has(a:is(.auk-logo,.logo)) {
+  background-color:#E6EFF0 !important;
+  border-bottom-color:transparent !important;
+}
 .site-footer {
   display:block;
   clear:both;

@@ -53,10 +53,10 @@ for(const width of [1440,390]){
     const active=[...nav.querySelectorAll('a[aria-current]')],current=active[0];
     const lb=logo.getBoundingClientRect(),hb=header.getBoundingClientRect(),nb=nav.getBoundingClientRect();
     return {gradient:style.backgroundImage,headerColor:style.backgroundColor,body:getComputedStyle(document.body).backgroundColor,
-      height:hb.height,logoWidth:lb.width,logoImage:getComputedStyle(logo).backgroundImage,
+      height:hb.height,logoTop:lb.top-hb.top,logoWidth:lb.width,logoImage:getComputedStyle(logo).backgroundImage,
       alignment:Math.abs((nb.top+nb.bottom-lb.top-lb.bottom)/2),
       current:active.map(a=>a.textContent),color:current?getComputedStyle(current).color:null,
-      underline:current?getComputedStyle(current).textDecorationLine:null};
+      underline:current?getComputedStyle(current).textDecorationLine:null,underlineColor:current?getComputedStyle(current).textDecorationColor:null,allNavy:[...nav.querySelectorAll('a')].every(a=>getComputedStyle(a).color==='rgb(25, 53, 72)')};
   });
   const expectedSection=path.startsWith('/resources/training/')||path==='/training/'?'Training':
     path.startsWith('/agents/')?'Agents':path.startsWith('/casting')?'Casting':
@@ -65,9 +65,9 @@ for(const width of [1440,390]){
     path.startsWith('/london-fringe-theatre/')?'London Fringe':'Start here';
   if(masthead.gradient!=='none'||masthead.headerColor!==masthead.body||masthead.body!=='rgb(230, 239, 240)'||
     masthead.current.length!==1||masthead.current[0]!==expectedSection||masthead.color!=='rgb(25, 53, 72)'||
-    masthead.underline!=='underline'||!masthead.logoImage.includes('acting-uk-logo-transparent-20261204.webp')||
-    (width===1440&&(masthead.height>80||Math.abs(masthead.logoWidth-82)>1||masthead.alignment>2))||
-    (width===390&&(Math.abs(masthead.logoWidth-70)>1)))errors.push('Compact masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
+    masthead.underline!=='underline'||masthead.underlineColor!=='rgb(25, 53, 72)'||!masthead.allNavy||!masthead.logoImage.includes('acting-uk-logo-transparent-20261204.webp')||
+    (width===1440&&(masthead.height>94||Math.abs(masthead.logoWidth-106.6)>1||masthead.alignment>2||Math.abs(masthead.logoTop-(path==='/'?1.8:4.2))>1))||
+    (width===390&&(Math.abs(masthead.logoWidth-91)>1||Math.abs(masthead.logoTop-(path==='/'?2.1:3.6))>1)))errors.push('Compact masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
   const spacing=await page.evaluate(()=>{
     const head=document.querySelector('#acting-uk-header .auk-logo, header .logo'),foot=document.querySelector('footer.site-footer .site-footer-logo'),main=document.querySelector('main.wrap, main .wrap'),nav=document.querySelector('#acting-uk-header .auk-masthead, header .wrap.nav');
     if(!head||!main||!nav)return null;

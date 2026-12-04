@@ -21,36 +21,47 @@
     const style = document.createElement("style");
     style.id = "acting-uk-navigation-style";
     style.textContent = [
-      "#acting-uk-header{position:sticky!important;top:0!important;z-index:100!important;background:#E6EFF0!important;backdrop-filter:blur(12px);border-bottom:1px solid transparent;color:#20211d;}",
+      "#acting-uk-header{position:sticky!important;top:0!important;z-index:100!important;background:#193548 linear-gradient(to right,#214969,#193548)!important;border-bottom:1px solid transparent;color:#fff;}",
       "#acting-uk-header *,#acting-uk-header *::before,#acting-uk-header *::after{box-sizing:border-box;}",
-      "#acting-uk-header .auk-masthead{width:100%;max-width:1260px;margin:0 auto;padding-inline:var(--site-gutter,48px);min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;}",
-      "#acting-uk-header .auk-logo{flex:none;white-space:nowrap;text-decoration:none;color:#20211d;font:900 23px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.1em;}",
-      "#acting-uk-header .auk-logo span{color:#777b65;letter-spacing:-.08em;}",
+      "#acting-uk-header .auk-masthead{width:100%;max-width:1260px;margin:0 auto;padding-inline:var(--site-gutter,48px);min-height:137px;padding-block:24px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;position:relative;}",
+      "#acting-uk-header .auk-logo{flex:none;white-space:nowrap;text-decoration:none;color:#fff;font:900 23px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.1em;}",
+      "#acting-uk-header .auk-logo span{color:#EFCF86;letter-spacing:-.08em;}",
       "#acting-uk-header .auk-links{display:flex;align-items:center;justify-content:flex-end;flex-wrap:nowrap;gap:clamp(9px,1.4vw,18px);min-width:0;margin-left:auto;}",
-      "#acting-uk-header .auk-links a{color:#20211d;text-decoration:none;white-space:nowrap;font:700 13px/1.5 Arial,Helvetica,sans-serif;letter-spacing:0;}",
-      "#acting-uk-header .auk-links a:hover{text-decoration:underline;}",
-      "#acting-uk-header a:focus-visible,#acting-uk-header button:focus-visible{outline:3px solid #879a20;outline-offset:3px;}",
-      "#acting-uk-header .auk-toggle{display:none;border:0;background:transparent;color:#20211d;cursor:pointer;width:44px;height:44px;flex:none;align-items:center;justify-content:center;padding:0;font:26px/1 Arial,Helvetica,sans-serif;}",
+      "#acting-uk-header .auk-links a{color:#fff;text-decoration:none;white-space:nowrap;font:700 13px/1.5 Arial,Helvetica,sans-serif;letter-spacing:0;}",
+      "#acting-uk-header .auk-links a:hover,#acting-uk-header .auk-links a[aria-current]{text-decoration:underline;text-decoration-color:#fff;text-decoration-thickness:2px;text-underline-offset:5px;}",
+      "#acting-uk-header a:focus-visible,#acting-uk-header button:focus-visible{outline:3px solid #fff;outline-offset:3px;}",
+      "#acting-uk-header .auk-toggle{display:none;border:0;background:transparent;color:#fff;cursor:pointer;width:44px;height:44px;flex:none;align-items:center;justify-content:center;padding:0;font:26px/1 Arial,Helvetica,sans-serif;}",
       "@media(max-width:1060px){",
-      "  #acting-uk-header .auk-masthead{min-height:65px;}",
+      "  #acting-uk-header .auk-masthead{min-height:97px;padding-block:16px;align-items:center;}",
       "  #acting-uk-header .auk-toggle{display:flex;}",
-      "  #acting-uk-header .auk-links{display:none;position:absolute;left:var(--site-gutter,24px);right:var(--site-gutter,24px);top:100%;background:#f5f2eb;border:1px solid #d9d7ce;box-shadow:0 12px 20px rgba(0,0,0,.12);padding:9px 12px;z-index:101;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 85px);overflow-y:auto;}",
+      "  #acting-uk-header .auk-links{display:none;position:absolute;left:var(--site-gutter,24px);right:var(--site-gutter,24px);top:100%;background:#193548;border:1px solid #516A76;box-shadow:0 12px 20px rgba(0,0,0,.12);padding:9px 12px;z-index:101;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 98px);overflow-y:auto;}",
       "  #acting-uk-header .auk-links.is-open{display:flex;}",
       "  #acting-uk-header .auk-links a{display:flex;align-items:center;min-height:44px;padding:8px 10px;white-space:normal;}",
       "}",
       "@media(max-width:950px){#acting-uk-header .auk-masthead{padding-inline:var(--site-gutter,24px);}}",
       "@media(max-width:650px){#acting-uk-header .auk-masthead{padding-inline:var(--site-gutter,17px);}#acting-uk-header .auk-links{left:var(--site-gutter,17px);right:var(--site-gutter,17px);}}",
-      "body:has(.call-sheet) #acting-uk-header .auk-masthead{min-height:68px;}",
-      "@media(max-width:1060px){body:has(.call-sheet) #acting-uk-header .auk-masthead{min-height:60px;}}",
       "@media(prefers-reduced-motion:reduce){#acting-uk-header *{scroll-behavior:auto!important;}}"
     ].join("\n");
     document.head.appendChild(style);
 
     const masthead = document.createElement("header");
     masthead.id = "acting-uk-header";
+    // Select the current section by URL, including deep links and article pages.
+    const pathname = location.pathname.replace(/\/index\.html$/, "/");
+    const section = [
+      [/^\/(?:resources\/)?training(?:\/|\.html$|$)/, "Training"],
+      [/^\/(?:resources\/)?agents(?:\/|\.html$|$)/, "Agents"],
+      [/^\/(?:resources\/)?casting(?:\/|-opportunities(?:\/|$)|\.html$|$)/, "Casting"],
+      [/^\/(?:resources\/)?coaches(?:\/|\.html$|$)/, "Coaches"],
+      [/^\/(?:guides|headshots)(?:\/|\.html$|$)/, "Guides"],
+      [/^\/journal(?:\/|\.html$|$)/, "Journal"],
+      [/^\/news(?:\/|\.html$|$)/, "News"],
+      [/^\/london-fringe-theatre(?:\/|$)/, "London Fringe"]
+    ].find(([pattern]) => pattern.test(pathname))?.[1] || "Start here";
     const anchors = destinations.map(([label, path]) => {
-      const current = location.pathname === path || (path.endsWith("/") && location.pathname === path + "index.html");
-      return '<a href="' + path + '"' + (current ? ' aria-current="page"' : "") + ">" + label + "</a>";
+      const current = label === section;
+      const exact = pathname === path || (label === "Start here" && pathname === "/");
+      return '<a href="' + path + '"' + (current ? ' aria-current="' + (exact ? "page" : "location") + '"' : "") + ">" + label + "</a>";
     }).join("");
     masthead.innerHTML =
       '<div class="auk-masthead">' +

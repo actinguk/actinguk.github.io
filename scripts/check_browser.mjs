@@ -45,13 +45,30 @@ for(const width of [1440,390]){
     if(!await page.locator('#'+id).isVisible())errors.push('Calendar quick view did not open '+id);
    }
   }
-  const mastheadColors=await page.evaluate(()=>{
-    const header=document.querySelector('#acting-uk-header')||document.querySelector('header:has(a.logo)');
-    if(!header)return null;
+  await page.waitForSelector('#acting-uk-header');
+  const masthead=await page.evaluate(()=>{
+    const header=document.querySelector('#acting-uk-header');
     const style=getComputedStyle(header);
-    return {header:style.backgroundColor,body:getComputedStyle(document.body).backgroundColor,border:style.borderBottomColor,borderWidth:style.borderBottomWidth};
+    const logo=header.querySelector('.auk-logo'), nav=header.querySelector('.auk-links');
+    const active=[...nav.querySelectorAll('a[aria-current]')], current=active[0];
+    const lb=logo.getBoundingClientRect(), hb=header.getBoundingClientRect(), nb=nav.getBoundingClientRect();
+    return {gradient:style.backgroundImage,body:getComputedStyle(document.body).backgroundColor,
+      height:hb.height,logoWidth:lb.width,logoTop:lb.top-hb.top,navBottom:nb.bottom,logoBottom:lb.bottom,
+      logoImage:getComputedStyle(logo).backgroundImage,
+      current:active.map(a=>a.textContent),color:current?getComputedStyle(current).color:null,
+      underline:current?getComputedStyle(current).textDecorationLine:null};
   });
-  if(!mastheadColors||mastheadColors.header!==mastheadColors.body||mastheadColors.body!=='rgb(230, 239, 240)'||(mastheadColors.borderWidth!=='0px'&&mastheadColors.border!=='rgba(0, 0, 0, 0)'))errors.push('Masthead canvas or divider mismatch '+path+' '+width+' '+JSON.stringify(mastheadColors));
+  const expectedSection=path.startsWith('/resources/training/')||path==='/training/'?'Training':
+    path.startsWith('/agents/')?'Agents':path.startsWith('/casting')?'Casting':
+    path.startsWith('/coaches')?'Coaches':path.startsWith('/guides/')||path.startsWith('/headshots/')?'Guides':
+    path.startsWith('/journal')?'Journal':path.startsWith('/news/')?'News':
+    path.startsWith('/london-fringe-theatre/')?'London Fringe':'Start here';
+  if(!masthead.gradient.includes('rgb(33, 73, 105)')||!masthead.gradient.includes('rgb(25, 53, 72)')||
+    masthead.body!=='rgb(230, 239, 240)'||masthead.current.length!==1||masthead.current[0]!==expectedSection||
+    masthead.color!=='rgb(255, 255, 255)'||masthead.underline!=='underline'||
+    !masthead.logoImage.includes('acting-uk-logo-white-masthead.png')||
+    (width===1440&&(Math.abs(masthead.height-138)>2||Math.abs(masthead.logoWidth-118)>1||masthead.logoTop<23||Math.abs(masthead.navBottom-masthead.logoBottom)>2))||
+    (width===390&&(masthead.height<97||masthead.logoTop<15)))errors.push('Editorial masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
   const spacing=await page.evaluate(()=>{
     const head=document.querySelector('#acting-uk-header .auk-logo, header .logo'),foot=document.querySelector('footer.site-footer .site-footer-logo'),main=document.querySelector('main.wrap, main .wrap'),nav=document.querySelector('#acting-uk-header .auk-masthead, header .wrap.nav');
     if(!head||!main||!nav)return null;
@@ -82,6 +99,7 @@ for(const width of [1440,390]){
  }
  await nav.getByRole('link',{name:'Training',exact:true}).click();
  await page.waitForURL('**/training/');
+ await page.waitForFunction(()=>document.querySelector('#acting-uk-header a[aria-current]')?.textContent==='Training');
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  await page.locator('#search').fill('RADA');
  if(!(await page.locator('#entries').innerText()).includes('RADA'))errors.push('Directory search failed');

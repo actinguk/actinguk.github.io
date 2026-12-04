@@ -1,10 +1,10 @@
 # Acting UK private analytics
 
-This is a standalone Worker and D1 database. It does **not** change any existing Cloudflare Worker, database, or GitHub audio workflow. It runs on the existing free Cloudflare account, under `https://actinguk-analytics.kuletski2013.workers.dev/` once provisioned.
+This is a standalone Worker and D1 database. It does **not** change any existing Cloudflare Worker, database, or GitHub audio workflow. It runs on the dedicated Acting UK Cloudflare Free account, under `https://actinguk-analytics.actinguk.workers.dev/` once provisioned.
 
 ## Provision and deploy — one-time authenticated Cloudflare step
 
-From this directory, while signed in to the existing `kuletski2013` Cloudflare account via Wrangler OAuth:
+From this directory, while signed in to the dedicated Acting UK Cloudflare account via Wrangler OAuth:
 
 ```sh
 npx wrangler login
@@ -21,7 +21,7 @@ npx wrangler secret put HASH_SECRET
 npx wrangler deploy
 ```
 
-For the last two secrets, use **independently generated high-entropy random strings**, at least 32 bytes each; do not put them into GitHub, commit history, or chat. Use a strong unique owner password. All secrets are stored at Cloudflare, not in the public repository. The initial URL is `https://actinguk-analytics.kuletski2013.workers.dev/`; optionally map a hostname after verifying DNS and access.
+For the last two secrets, use **independently generated high-entropy random strings**, at least 32 bytes each; do not put them into GitHub, commit history, or chat. Use a strong unique owner password. All secrets are stored at Cloudflare, not in the public repository. The initial URL is `https://actinguk-analytics.actinguk.workers.dev/`; optionally map a hostname after verifying DNS and access.
 
 Verify that `/health` returns `{"ready":true}`, the owner login works, the live `/collect` endpoint accepts a view from actinguk.com, and `/api/stats` returns 401 when not logged in. Never claim the tracker is collecting live data until this verification succeeds.
 

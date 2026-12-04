@@ -99,7 +99,7 @@
   if (navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
   if (location.pathname.startsWith("/statistics/")) return;
   if (document.querySelector('meta[http-equiv="refresh"]')) return;
-  const endpoint = "https://actinguk-analytics.kuletski2013.workers.dev/collect";
+  const endpoint = "https://actinguk-analytics.actinguk.workers.dev/collect";
   const path = location.pathname;
   const ref = (() => {
     try { return document.referrer ? new URL(document.referrer).origin : ""; }

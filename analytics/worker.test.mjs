@@ -86,6 +86,8 @@ test("archives older days without losing views or doubling the live total",async
   const details=JSON.stringify({browser:"Edge",os:"Windows",engine:"Bing",channel:"Organic search (referrer)"});
   insert.run("2015-02-03","old-hash",details);
   insert.run("2015-02-03","old-hash",details);
+  const track=sql.prepare("INSERT INTO au_events (day,kind,path,referrer,country,device,daily_visitor,detail) VALUES ('2015-02-03',?,'/news/test.html','Internal','GB','Desktop','old-hash','')");
+  track.run("audio_play");track.run("audio_play");track.run("headshot_click");
   const form=new URLSearchParams({password:env.ADMIN_PASSWORD});
   const login=await worker.fetch(request("/login",{method:"POST",headers:{Origin:url},body:form}),live);
   const cookie=login.headers.get("Set-Cookie").split(";")[0];
@@ -94,6 +96,10 @@ test("archives older days without losing views or doubling the live total",async
   assert.equal(before.overview.views,2);
   assert.equal(before.overview.visitor_days,1);
   assert.deepEqual(before.engines,[{label:"Bing",value:2}]);
+  assert.deepEqual(before.trends.visitors,[{label:"2015",value:1}]);
+  assert.deepEqual(before.trends.headshots,[{label:"2015",value:1}]);
+  assert.deepEqual(before.trends.audio,[{label:"2015",value:2}]);
+  assert.deepEqual(before.country_visitors,[{label:"GB",value:1}]);
   let arch;
   await worker.scheduled({},live,{waitUntil(p){arch=p;}});
   await arch;

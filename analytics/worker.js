@@ -163,6 +163,7 @@ const METRICS = {
   visitor_days:["summary","SELECT day,'summary' AS metric,'visitor_days' AS label,COUNT(DISTINCT daily_visitor) AS total "+P+" GROUP BY day"," AND label='visitor_days'"],
   pages:["pages",group("pages","path")], referrers:["referrers",group("referrers","referrer")],
   countries:["countries",group("countries","country")], devices:["devices",group("devices","device")],
+  country_visitors:["country_visitors","SELECT day,'country_visitors' AS metric,country AS label,COUNT(DISTINCT daily_visitor) AS total "+P+" GROUP BY day,country"],
   browsers:["browsers",group("browsers",jsonField("browser"))], systems:["systems",group("systems",jsonField("os"))],
   channels:["channels",group("channels",jsonField("channel"))],
   engines:["engines",group("engines",jsonField("engine")," AND "+jsonField("engine")+"!='Other / unknown'")],
@@ -198,11 +199,18 @@ async function stats(env,range) {
     return env.DB.prepare(sql).bind(start,end,metric,start,end);
   }
   const names=Object.keys(METRICS);
-  const reports=[...names.map(k=>report(METRICS[k])),report(METRICS.views,bucket,""),
+  const trendMetrics=[
+    METRICS.views,METRICS.visitor_days,
+    ["actions","SELECT day,'actions' AS metric,kind AS label,COUNT(*) AS total FROM selected WHERE kind='headshot_click' GROUP BY day,kind"," AND label='headshot_click'"],
+    ["actions","SELECT day,'actions' AS metric,kind AS label,COUNT(*) AS total FROM selected WHERE kind='audio_play' GROUP BY day,kind"," AND label='audio_play'"]
+  ];
+  const reports=[...names.map(k=>report(METRICS[k],"label",k==="countries"||k==="country_visitors"?" LIMIT 260":" LIMIT 100")),
+    ...trendMetrics.map(spec=>report(spec,bucket,"")),
     env.DB.prepare("SELECT query AS label,clicks,impressions,ctr,position FROM au_search_queries ORDER BY clicks DESC,impressions DESC LIMIT 100")];
   const rows=await env.DB.batch(reports);
   const by=Object.fromEntries(names.map((name,i)=>[name,rows[i].results]));
-  return {start,end,since:start,all,granularity,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:rows[names.length].results,pages:by.pages,referrers:by.referrers,countries:by.countries,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+1].results,days:Math.floor(period/DAY_MS)+1};
+  const trends=Object.fromEntries(["views","visitors","headshots","audio"].map((key,i)=>[key,rows[names.length+i].results]));
+  return {start,end,since:start,all,granularity,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:trends.views,trends,pages:by.pages,referrers:by.referrers,countries:by.countries,country_visitors:by.country_visitors,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+trendMetrics.length].results,days:Math.floor(period/DAY_MS)+1};
 }
 async function archive(env) {
   // 03:11 UTC: archive completed days. Commit counters and erase raw rows

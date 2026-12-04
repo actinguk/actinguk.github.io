@@ -1,3 +1,5 @@
+import { WORLD_LAND, COUNTRY_POINTS } from "./world-map.js";
+
 export const LOGIN = `<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Private statistics | Acting UK</title><link rel="stylesheet" href="/app.css"></head>
@@ -21,7 +23,19 @@ export const DASHBOARD = `<!doctype html>
 <div class="metric"><span>Estimated visitor-days</span><strong id="visitors">—</strong></div>
 <div class="metric"><span>Headshot website clicks</span><strong id="headshots">—</strong></div>
 <div class="metric"><span>Audio plays</span><strong id="audio">—</strong></div></section>
-<section class="panel"><div class="heading"><h2>Page views over time</h2><small id="range"></small></div><div id="trend" class="trend" aria-label="Page views for the selected period"></div></section>
+<section class="panel trend-panel"><div class="heading"><h2>Page views over time</h2><small id="range"></small></div><div id="trend" class="trend" aria-label="Pageviews for the selected period"></div></section>
+<div class="twocol">
+<section class="panel trend-panel"><h2>Estimated visitors over time</h2><p class="muted">Daily estimates, not unique people across the whole range.</p><div id="trend-visitors" class="trend"></div></section>
+<section class="panel trend-panel"><h2>Headshot website clicks over time</h2><p class="muted">Clicks from Acting UK to kirill.co.uk.</p><div id="trend-headshots" class="trend"></div></section>
+<section class="panel trend-panel"><h2>Audio plays over time</h2><p class="muted">Article narration playback starts.</p><div id="trend-audio" class="trend"></div></section>
+</div>
+<section class="panel map-panel">
+<div class="heading"><h2>Where visits came from</h2><label for="map-metric">Map shows <select id="map-metric"><option value="visitors">Estimated visitor-days</option><option value="views">Pageviews</option></select></label></div>
+<p class="muted">Dots are placed at country markers, not at visitor locations. Busy countries are grouped and show their exact count.</p>
+<div id="country-map" class="country-map"></div>
+<p id="map-info" class="map-info" aria-live="polite"></p>
+<p class="muted">Country geography: <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a>.</p>
+</section>
 <div class="twocol"><section class="panel"><h2>Popular pages</h2><table><thead><tr><th>Page</th><th>Views</th></tr></thead><tbody id="pages"></tbody></table></section>
 <section class="panel"><h2>Traffic sources</h2><table><thead><tr><th>Source</th><th>Views</th></tr></thead><tbody id="referrers"></tbody></table></section></div>
 <div class="twocol"><section class="panel"><h2>Countries</h2><table><thead><tr><th>Country code</th><th>Views</th></tr></thead><tbody id="countries"></tbody></table></section>
@@ -52,9 +66,20 @@ th{color:#64716b;font-size:.75rem;font-weight:600}td:last-child,th:last-child{te
 .trend{min-height:182px}.trend svg{display:block;width:100%;height:auto;overflow:visible}
 .chart-grid{stroke:#e5e9e4;stroke-width:1;vector-effect:non-scaling-stroke}
 .chart-axis{stroke:#aab4ad;stroke-width:1;vector-effect:non-scaling-stroke}
-.chart-bar{fill:#789489}.chart-bar:hover,.chart-bar:focus{fill:#9b683b;outline:none}
+.chart-bar{fill:#789489}.chart-visitors .chart-bar{fill:#6f82a0}.chart-headshots .chart-bar{fill:#a76d4d}.chart-audio .chart-bar{fill:#8472a2}.chart-bar:hover,.chart-bar:focus{fill:#9b683b;outline:none}
 .chart-label{fill:#4d5e56;font:15px Arial,sans-serif}.chart-count{fill:#26312b;font:700 16px Arial,sans-serif}
 .chart-caption{margin:8px 0 0;color:#66706f;font-size:.82rem}
+.country-map{margin-top:16px;border:1px solid #e2e9e5;border-radius:8px;overflow:hidden;background:#eef3f0}
+.country-map svg{display:block;width:100%;height:auto}.map-land{fill:#d6e1d9;stroke:#a9b7ae;stroke-width:.7;vector-effect:non-scaling-stroke}
+.map-dot{fill:#ad5d39;stroke:white;stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
+.map-hit{fill:transparent;stroke:transparent;stroke-width:2;vector-effect:non-scaling-stroke}
+.map-country{cursor:pointer;outline:none}.map-country:hover .map-hit,.map-country:focus .map-hit{stroke:#253830}
+.map-badge{fill:#784529;stroke:white;stroke-width:1;vector-effect:non-scaling-stroke}
+.map-count{fill:white;font:700 11px Arial,sans-serif;pointer-events:none}
+.map-info{margin:12px 0 5px;min-height:1.5em;color:#35493d;font-size:.9rem}
+.map-panel .heading{flex-wrap:wrap}.map-panel .heading label{font-size:.85rem}
+.trend-panel .heading small{white-space:nowrap}
+@media(max-width:750px){.trend-panel{grid-column:1/-1}}
 .import{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:18px 0 20px;font-size:.82rem}.import input{max-width:100%}
 .foot{border-top:1px solid #dfded7;padding-top:22px;margin-top:16px}.login-body{display:grid;place-items:center;min-height:100vh;padding:24px;background:#26312b}
 .login-panel{max-width:440px;width:100%;padding:42px;background:#f9f8f4;border-radius:6px;box-shadow:0 25px 90px #151b17aa}.login-panel h1{margin:10px 0 18px}
@@ -64,6 +89,8 @@ th{color:#64716b;font-size:.75rem;font-weight:600}td:last-child,th:last-child{te
 @media(max-width:460px){.metrics,.twocol{grid-template-columns:1fr}.container{padding:24px 14px 60px}.metric{padding:16px}.mast h1{font-size:1.7rem}}`;
 export const CLIENT = `(() => {
 "use strict";
+const LAND=${JSON.stringify(WORLD_LAND)};
+const CENTRES=${JSON.stringify(COUNTRY_POINTS)};
 const id=(x)=>document.getElementById(x);
 const fmt=(value)=>Number(value||0).toLocaleString("en-GB");
 const status=id("status");
@@ -72,10 +99,10 @@ function table(name,items,columns) {
   if(!items.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=columns.length;td.textContent="No data yet";tr.append(td);target.append(tr);return;}
   for(const item of items){const tr=document.createElement("tr");for(const fn of columns){const td=document.createElement("td");td.textContent=fn(item);tr.append(td);}target.append(tr);}
 }
-function trend(data) {
-  const target=id("trend");target.replaceChildren();
-  const timed=data.daily.filter(row=>Number(row.value)>0);
-  if(!timed.length){target.textContent="No pageviews recorded in this period.";return;}
+function trend(data,targetId,series,metric,singular,plural) {
+  const target=id(targetId);target.replaceChildren();
+  const timed=series.filter(row=>Number(row.value)>0);
+  if(!timed.length){target.textContent="No "+plural+" recorded in this period.";return;}
   const unit=data.granularity;
   const millis=86400000;
   const pad=n=>String(n).padStart(2,"0");
@@ -92,7 +119,7 @@ function trend(data) {
     return Number(full.slice(8,10))+" "+month+(includeYear?" "+full.slice(0,4):"");
   };
   const points=timed.map(r=>({i:offset(r.label),value:Number(r.value)})).filter(r=>Number.isFinite(r.i)).sort((a,b)=>a.i-b.i);
-  if(!points.length){target.textContent="No pageviews recorded in this period.";return;}
+  if(!points.length){target.textContent="No "+plural+" recorded in this period.";return;}
   const first=data.all?points[0].i:offset(data.start);const last=offset(data.end);
   if(!Number.isFinite(first)||!Number.isFinite(last)||last<first)return;
   const slots=last-first+1;
@@ -111,9 +138,9 @@ function trend(data) {
     if(value!==undefined)node.textContent=value;
     parent?.append(node);return node;
   };
-  const viewLabel=value=>fmt(value)+(value===1?" pageview":" pageviews");
-  const summary=points.length===1?shortDate(points[0].i,true)+": "+viewLabel(points[0].value):fmt(points.length)+" "+unit+" buckets with recorded traffic";
-  const svg=add("svg",{viewBox:"0 0 "+width+" "+height,role:"img","aria-label":"Page views over time. "+summary});
+  const viewLabel=value=>fmt(value)+" "+(value===1?singular:plural);
+  const summary=points.length===1?shortDate(points[0].i,true)+": "+viewLabel(points[0].value):fmt(points.length)+" "+unit+" buckets with recorded "+plural;
+  const svg=add("svg",{viewBox:"0 0 "+width+" "+height,role:"img",class:"chart-"+metric,"aria-label":plural+" over time. "+summary});
   for(let value=0;value<=high;value+=tick){
     add("line",{x1:left,y1:y(value),x2:width-right,y2:y(value),class:value===0?"chart-axis":"chart-grid"},undefined,svg);
     add("text",{x:left-11,y:y(value)+5,"text-anchor":"end",class:"chart-label"},fmt(value),svg);
@@ -132,9 +159,56 @@ function trend(data) {
     add("text",{x:number(xpos),y:225,"text-anchor":anchor,class:"chart-label"},shortDate(i,crossYear),svg);
   }
   target.append(svg);
-  const caption=document.createElement("p");caption.className="chart-caption";caption.textContent=summary+". Blank stretches have no recorded pageviews.";
+  const caption=document.createElement("p");caption.className="chart-caption";caption.textContent=summary+". Blank stretches have no recorded "+plural+".";
   target.append(caption);
 }
+let mapData=null;
+const regionName=typeof Intl.DisplayNames==="function"?new Intl.DisplayNames(["en-GB"],{type:"region",fallback:"code"}):null;
+function countryName(code){
+  try{return regionName?.of(code)||code;}catch{return code;}
+}
+function renderMap(data){
+  const container=id("country-map"),info=id("map-info");
+  const visitors=id("map-metric").value!=="views";
+  const rows=visitors?(data.country_visitors||[]):(data.countries||[]);
+  const unit=visitors?"estimated visitor-days":"pageviews";
+  const countText=n=>fmt(n)+" "+(n===1?(visitors?"estimated visitor-day":"pageview"):unit);
+  const NS="http://www.w3.org/2000/svg";
+  function make(tag,attrs,parent,text){
+    const e=document.createElementNS(NS,tag);
+    for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));
+    if(text!==undefined)e.textContent=text;
+    parent?.append(e);return e;
+  }
+  const svg=make("svg",{viewBox:"0 0 960 445",role:"group","aria-label":"Approximate geographic distribution of "+unit});
+  make("path",{d:LAND,class:"map-land","fill-rule":"evenodd"},svg);
+  let shown=0,missing=0,countries=0;
+  for(const row of rows){
+    const n=Number(row.value),point=CENTRES[row.label];
+    if(!Number.isSafeInteger(n)||n<1)continue;
+    if(!point){missing+=n;continue;}
+    shown+=n;countries++;
+    const [x,y]=point,name=countryName(row.label),description=name+": "+countText(n);
+    const g=make("g",{class:"map-country",tabindex:0,role:"button","aria-label":description},svg);
+    make("title",{},g,description);
+    const large=n>8,r=large?Math.min(24,Math.max(12,8+2*Math.log2(n))):n===1?8:13;
+    make("circle",{cx:x,cy:y,r:r+2,class:"map-hit"},g);
+    if(large){
+      make("circle",{cx:x,cy:y,r,class:"map-badge"},g);
+      make("text",{x,y:y+4,"text-anchor":"middle",class:"map-count"},g,n>999?"999+":String(n));
+    }else for(let i=0;i<n;i++){
+      const angle=i*2.39996323,rad=i===0?0:3.5*Math.sqrt(i);
+      make("circle",{cx:x+Math.cos(angle)*rad,cy:y+Math.sin(angle)*rad,r:n===1?5:3,class:"map-dot"},g);
+    }
+    const show=()=>{info.textContent=description;};
+    g.addEventListener("click",show);g.addEventListener("focus",show);
+    g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();show();}});
+  }
+  container.replaceChildren(svg);
+  info.textContent=(countries?countText(shown)+" mapped across "+countries+(countries===1?" country.":" countries."):"No country data recorded for this period.")+
+    (missing?" "+countText(missing)+" could not be mapped.":"");
+}
+id("map-metric").addEventListener("change",()=>{if(mapData)renderMap(mapData);});
 function dateParams(){
  const period=id("period").value, q=new URLSearchParams();
  if(period==="all")q.set("period","all");
@@ -157,7 +231,12 @@ async function load(){
    id("range").textContent=(data.all?"All time":data.start+" to "+data.end)+" · "+data.granularity+" buckets";
    const find=(key)=>Number((data.actions.find(x=>x.label===key)||{}).value||0);
    id("headshots").textContent=fmt(find("headshot_click"));id("audio").textContent=fmt(find("audio_play"));
-   trend(data);
+   const trends=data.trends||{};
+   trend(data,"trend",trends.views||data.daily||[],"views","pageview","pageviews");
+   trend(data,"trend-visitors",trends.visitors||[],"visitors","estimated visitor-day","estimated visitor-days");
+   trend(data,"trend-headshots",trends.headshots||[],"headshots","headshot click","headshot clicks");
+   trend(data,"trend-audio",trends.audio||[],"audio","audio play","audio plays");
+   mapData=data;renderMap(data);
    table("pages",data.pages,[x=>x.label,x=>fmt(x.value)]);
    table("referrers",data.referrers,[x=>x.label,x=>fmt(x.value)]);
    table("countries",data.countries,[x=>x.label,x=>fmt(x.value)]);

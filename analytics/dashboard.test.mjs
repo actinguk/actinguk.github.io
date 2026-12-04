@@ -6,14 +6,14 @@ import { CLIENT, DASHBOARD } from "./dashboard.js";
 test("stats refresh preserves the selected dates and doesn't poll a hidden tab",async()=>{
   const elements=new Map(), docEvents={}, winEvents={}, calls=[];
   const element=()=>({
-    listeners:{}, value:"",textContent:"",disabled:false,hidden:false,style:{},
+    listeners:{}, value:"",textContent:"",disabled:false,hidden:false,style:{},setAttribute(){},
     addEventListener(name,fn){this.listeners[name]=fn;},
     replaceChildren(){},append(){},
   });
   const get=id=>{if(!elements.has(id))elements.set(id,element());return elements.get(id);};
   let now=Date.parse("2026-12-04T02:15:00Z");
   class Clock extends Date { static now(){return now;} }
-  const document={hidden:false,getElementById:get,createElement:element,addEventListener(name,fn){docEvents[name]=fn;}};
+  const document={hidden:false,getElementById:get,createElement:element,createElementNS:element,addEventListener(name,fn){docEvents[name]=fn;}};
   const window={addEventListener(name,fn){winEvents[name]=fn;}};
   const data={start:"2026-12-01",end:"2026-12-04",granularity:"day",overview:{views:3,visitor_days:2},
     daily:[],actions:[{label:"headshot_click",value:1},{label:"audio_play",value:2}],
@@ -36,14 +36,14 @@ async function chartTest(data){
   const elements=new Map();
   function el(kind){return {kind,attrs:{},children:[],listeners:{},value:"",textContent:"",style:{},
     addEventListener(name,fn){this.listeners[name]=fn;},setAttribute(name,value){this.attrs[name]=value;},
-    replaceChildren(){this.children=[];},append(...items){this.children.push(...items);} };}
+    replaceChildren(...items){this.children=items;},append(...items){this.children.push(...items);} };}
   const get=id=>{if(!elements.has(id))elements.set(id,el(id));return elements.get(id);};
   get("period").value="30";
   const obj={overview:{views:1,visitor_days:1},actions:[],pages:[],referrers:[],countries:[],devices:[],browsers:[],systems:[],channels:[],engines:[],terms:[],...data};
   const document={getElementById:get,createElement:el,createElementNS:(_,kind)=>el(kind),addEventListener(){}};
   vm.runInNewContext(CLIENT,{document,window:{addEventListener(){}},URLSearchParams,fetch:async()=>({ok:true,status:200,json:async()=>obj})});
   await new Promise(setImmediate);
-  return get("trend");
+  const chart=get("trend");chart.reportElements=elements;return chart;
 }
 test("a lone nonzero day occupies one narrow, dated bar within the whole selected period",async()=>{
   const t=await chartTest({start:"2026-11-05",end:"2026-12-04",granularity:"day",daily:[{label:"2026-12-04",value:1}]});
@@ -73,4 +73,28 @@ test("two distant days remain distinct with gaps; a truly empty selection displa
   const empty=await chartTest({start:"2026-11-05",end:"2026-12-04",granularity:"day",daily:[]});
   assert.match(empty.textContent,/No pageviews recorded/);
   assert.equal(empty.children.length,0);
+});
+
+
+test("additional timeline panels and map show the chosen period without precise locations",async()=>{
+  const range={start:"2026-12-01",end:"2026-12-04",granularity:"day",
+    trends:{views:[{label:"2026-12-04",value:18}],visitors:[{label:"2026-12-04",value:9}],headshots:[{label:"2026-12-02",value:3}],audio:[{label:"2026-12-03",value:6}]},
+    country_visitors:[{label:"GB",value:3},{label:"US",value:15},{label:"ZZ",value:2}],countries:[{label:"GB",value:45}]};
+  const t=await chartTest(range);
+  const e=t.reportElements;
+  const titleFor=key=>e.get(key).children[0].children.find(n=>n.kind==="rect").children[0].textContent;
+  assert.match(titleFor("trend-visitors"),/4 Dec 2026: 9 estimated visitor-days/);
+  assert.match(titleFor("trend-headshots"),/2 Dec 2026: 3 headshot clicks/);
+  assert.match(titleFor("trend-audio"),/3 Dec 2026: 6 audio plays/);
+  const map=e.get("country-map").children[0];
+  assert.ok(map.children.some(n=>n.kind==="path"&&n.attrs.d.startsWith("M")));
+  const gb=map.children.find(n=>n.attrs["aria-label"]?.startsWith("United Kingdom:"));
+  const us=map.children.find(n=>n.attrs["aria-label"]?.startsWith("United States:"));
+  assert.equal(gb.children.filter(n=>n.attrs.class==="map-dot").length,3);
+  assert.equal(us.children.filter(n=>n.attrs.class==="map-badge").length,1);
+  assert.ok(us.children.some(n=>n.textContent==="15"));
+  assert.match(e.get("map-info").textContent,/2 estimated visitor-days could not be mapped/);
+  gb.listeners.click();assert.match(e.get("map-info").textContent,/United Kingdom: 3/);
+  e.get("map-metric").value="views";e.get("map-metric").listeners.change();
+  assert.match(e.get("map-info").textContent,/45 pageviews mapped/);
 });

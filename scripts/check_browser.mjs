@@ -30,6 +30,13 @@ for(const width of [1440,390]){
     if(!box||box.y+box.height>900)errors.push('Call Sheet quick link not visible in first screen '+route+' '+width);
    }
   }
+  if(path==='/journal/acting-headshots-london.html'){
+   const photos=await page.locator('main img').evaluateAll(images=>images.map(img=>{
+    const link=img.closest('a');
+    return {href:link?.href,target:link?.target,rel:link?.rel,visible:img.getBoundingClientRect().width>0};
+   }));
+   if(!photos.length||photos.some(photo=>photo.href!=='https://www.kirill.co.uk/'||photo.target!=='_blank'||!photo.rel?.includes('noopener')||!photo.visible))errors.push('Headshot portfolio image link missing or incorrect '+width+' '+JSON.stringify(photos));
+  }
   if(path==='/news/'||path==='/london-fringe-theatre/'){
    const card=page.locator('main .tile').first();
    const headline=await card.locator('strong').boundingBox(), photo=await card.locator('img').boundingBox();

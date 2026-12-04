@@ -9,7 +9,7 @@ html,body {
 /* Owner-approved editorial masthead; the page canvas stays light blue. */
 body #acting-uk-header,
 header:has(a:is(.auk-logo,.logo)) {
-  background:#193548 linear-gradient(to right,#214969,#193548) !important;
+  background:#fff !important;
   border-bottom-color:transparent !important;
   padding-top:0;
 }
@@ -106,7 +106,7 @@ header a:is(.auk-logo,.logo) {
   overflow: hidden;
   text-indent: -1000em;
   font-size: 0;
-  background: url("/assets/acting-uk-logo-red-masthead.png") center / contain no-repeat;
+  background: url("/assets/acting-uk-logo-navy-red-masthead.png") center / contain no-repeat;
   border-radius: 5px;
 }
 @media (max-width: 1060px) {

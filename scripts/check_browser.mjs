@@ -66,7 +66,7 @@ for(const width of [1440,390]){
   if(!masthead.gradient.includes('rgb(33, 73, 105)')||!masthead.gradient.includes('rgb(25, 53, 72)')||
     masthead.body!=='rgb(230, 239, 240)'||masthead.current.length!==1||masthead.current[0]!==expectedSection||
     masthead.color!=='rgb(255, 255, 255)'||masthead.underline!=='underline'||
-    !masthead.logoImage.includes('acting-uk-logo-white-masthead.png')||
+    !masthead.logoImage.includes('acting-uk-logo-red-masthead.png')||
     (width===1440&&(Math.abs(masthead.height-138)>2||Math.abs(masthead.logoWidth-118)>1||masthead.logoTop<23||Math.abs(masthead.navBottom-masthead.logoBottom)>2))||
     (width===390&&(masthead.height<97||masthead.logoTop<15)))errors.push('Editorial masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
   const spacing=await page.evaluate(()=>{

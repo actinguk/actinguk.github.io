@@ -46,15 +46,15 @@ for(const width of [1440,390]){
    }
   }
   await page.waitForSelector('#acting-uk-header');
+  await page.waitForSelector('#acting-uk-header');
   const masthead=await page.evaluate(()=>{
-    const header=document.querySelector('#acting-uk-header');
-    const style=getComputedStyle(header);
-    const logo=header.querySelector('.auk-logo'), nav=header.querySelector('.auk-links');
-    const active=[...nav.querySelectorAll('a[aria-current]')], current=active[0];
-    const lb=logo.getBoundingClientRect(), hb=header.getBoundingClientRect(), nb=nav.getBoundingClientRect();
-    return {gradient:style.backgroundImage,body:getComputedStyle(document.body).backgroundColor,
-      height:hb.height,logoWidth:lb.width,logoTop:lb.top-hb.top,navBottom:nb.bottom,logoBottom:lb.bottom,
-      logoImage:getComputedStyle(logo).backgroundImage,
+    const header=document.querySelector('#acting-uk-header'), style=getComputedStyle(header);
+    const logo=header.querySelector('.auk-logo'),nav=header.querySelector('.auk-links');
+    const active=[...nav.querySelectorAll('a[aria-current]')],current=active[0];
+    const lb=logo.getBoundingClientRect(),hb=header.getBoundingClientRect(),nb=nav.getBoundingClientRect();
+    return {gradient:style.backgroundImage,headerColor:style.backgroundColor,body:getComputedStyle(document.body).backgroundColor,
+      height:hb.height,logoWidth:lb.width,logoImage:getComputedStyle(logo).backgroundImage,
+      alignment:Math.abs((nb.top+nb.bottom-lb.top-lb.bottom)/2),
       current:active.map(a=>a.textContent),color:current?getComputedStyle(current).color:null,
       underline:current?getComputedStyle(current).textDecorationLine:null};
   });
@@ -63,12 +63,11 @@ for(const width of [1440,390]){
     path.startsWith('/coaches')?'Coaches':path.startsWith('/guides/')||path.startsWith('/headshots/')?'Guides':
     path.startsWith('/journal')?'Journal':path.startsWith('/news/')?'News':
     path.startsWith('/london-fringe-theatre/')?'London Fringe':'Start here';
-  if(!masthead.gradient.includes('rgb(33, 73, 105)')||!masthead.gradient.includes('rgb(25, 53, 72)')||
-    masthead.body!=='rgb(230, 239, 240)'||masthead.current.length!==1||masthead.current[0]!==expectedSection||
-    masthead.color!=='rgb(255, 255, 255)'||masthead.underline!=='underline'||
-    !masthead.logoImage.includes('acting-uk-logo-white-masthead.png')||
-    (width===1440&&(Math.abs(masthead.height-138)>2||Math.abs(masthead.logoWidth-118)>1||masthead.logoTop<23||Math.abs(masthead.navBottom-masthead.logoBottom)>2))||
-    (width===390&&(masthead.height<97||masthead.logoTop<15)))errors.push('Editorial masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
+  if(masthead.gradient!=='none'||masthead.headerColor!==masthead.body||masthead.body!=='rgb(230, 239, 240)'||
+    masthead.current.length!==1||masthead.current[0]!==expectedSection||masthead.color!=='rgb(25, 53, 72)'||
+    masthead.underline!=='underline'||!masthead.logoImage.includes('acting-uk-logo-transparent-20261204.webp')||
+    (width===1440&&(masthead.height>80||Math.abs(masthead.logoWidth-82)>1||masthead.alignment>2))||
+    (width===390&&(Math.abs(masthead.logoWidth-70)>1)))errors.push('Compact masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
   const spacing=await page.evaluate(()=>{
     const head=document.querySelector('#acting-uk-header .auk-logo, header .logo'),foot=document.querySelector('footer.site-footer .site-footer-logo'),main=document.querySelector('main.wrap, main .wrap'),nav=document.querySelector('#acting-uk-header .auk-masthead, header .wrap.nav');
     if(!head||!main||!nav)return null;

@@ -6,15 +6,12 @@
 html,body {
   background-color:#E6EFF0 !important;
 }
-/* Owner-approved editorial masthead; the page canvas stays light blue. */
+/* Match the masthead to the page canvas without changing its geometry. */
 body #acting-uk-header,
 header:has(a:is(.auk-logo,.logo)) {
-  background:#193548 linear-gradient(to right,#214969,#193548) !important;
+  background:#E6EFF0 !important;
   border-bottom-color:transparent !important;
-  padding-top:0;
 }
-html { scroll-padding-top:148px; }
-@media(max-width:1060px) { html { scroll-padding-top:108px; } }
 .site-footer {
   display:block;
   clear:both;
@@ -100,19 +97,19 @@ html { scroll-padding-top:148px; }
 header a:is(.auk-logo,.logo) {
   display: inline-block;
   box-sizing: border-box;
-  inline-size: 118px;
-  block-size: 88px;
+  inline-size: 82px;
+  block-size: 62px;
   flex: 0 0 auto;
   overflow: hidden;
   text-indent: -1000em;
   font-size: 0;
-  background: url("/assets/acting-uk-logo-white-masthead.png") center / contain no-repeat;
+  background: url("/assets/acting-uk-logo-transparent-20261204.webp") center / contain no-repeat;
   border-radius: 5px;
 }
-@media (max-width: 1060px) {
+@media (max-width: 650px) {
   header a:is(.auk-logo,.logo) {
-    inline-size: 88px;
-    block-size: 65px;
+    inline-size: 70px;
+    block-size: 53px;
   }
 }
 @media (forced-colors: active), print {

@@ -1533,6 +1533,69 @@
       "subjectKey": "production:cinderella-theatre-royal-plymouth-2026",
       "developmentKey": "opening",
       "status": "published"
+    },
+    {
+      "url": "/news/northern-broadsides-crime-and-punishment-tour-2027.html",
+      "date": "2026-12-04",
+      "title": "Northern Broadsides takes its three-actor Crime and Punishment back on tour",
+      "description": "The adaptation of Dostoevsky returns in spring 2027, with dates confirmed in Salford, Birmingham, Leicester and Huddersfield.",
+      "category": "Touring theatre",
+      "source": "https://www.curveonline.co.uk/shows/crime-and-punishment-2027/",
+      "storyKey": "production:crime-and-punishment-northern-broadsides/tour-2027",
+      "subjectKey": "production:crime-and-punishment-northern-broadsides",
+      "developmentKey": "tour-2027",
+      "status": "published"
+    },
+    {
+      "url": "/news/choir-of-man-marble-arch-return-2026.html",
+      "date": "2026-12-04",
+      "title": "The Choir of Man brings its onstage pub to Marble Arch",
+      "description": "The ensemble musical returns to London on 10th December and is now booking until 7th March 2027.",
+      "category": "London theatre",
+      "source": "https://thechoirofman.com/",
+      "storyKey": "production:choir-of-man-marble-arch-2026/london-return",
+      "subjectKey": "production:choir-of-man-marble-arch-2026",
+      "developmentKey": "london-return",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/an-ode-to-the-casting-director-sophie-fisher-2027.html",
+      "date": "2026-12-04",
+      "title": "Sophie Fisher puts the audition room on stage at The Other Palace",
+      "description": "An Ode to the Casting Director, Fisher’s solo show directed by Linda Ludwig, comes to The Other Palace Studio in January.",
+      "category": "Production preview",
+      "source": "https://theotherpalace.co.uk/an-ode-to-the-casting-director/",
+      "storyKey": "production:an-ode-to-the-casting-director-other-palace-2027/london-premiere",
+      "subjectKey": "production:an-ode-to-the-casting-director-other-palace-2027",
+      "developmentKey": "london-premiere",
+      "venue": "The Other Palace Studio",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/mat-jones-christmas-carol-cockpit-2026.html",
+      "date": "2026-12-04",
+      "title": "Mat Jones takes Dickens back to the reading desk at The Cockpit",
+      "description": "A solo Christmas Carol drawn from Dickens’s own public reading script plays twice on 6th December.",
+      "category": "Production preview",
+      "source": "https://www.thecockpit.org.uk/show/a_christmas_carol_-_a_one-man_performance",
+      "storyKey": "production:mat-jones-christmas-carol-cockpit-2026/production-preview",
+      "subjectKey": "production:mat-jones-christmas-carol-cockpit-2026",
+      "developmentKey": "production-preview",
+      "venue": "The Cockpit",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/the-woolgatherer-finborough-2027.html",
+      "date": "2026-12-04",
+      "title": "The Woolgatherer returns to London at the Finborough",
+      "description": "Poppy Allen-Quarmby and Harry Harrington star in William Mastrosimone’s two-hander, directed by Myles O’Gorman.",
+      "category": "Production preview",
+      "source": "https://www.finboroughtheatre.co.uk/productions/the-woolgatherer",
+      "storyKey": "production:woolgatherer-finborough-2027/revival-preview",
+      "subjectKey": "production:woolgatherer-finborough-2027",
+      "developmentKey": "revival-preview",
+      "venue": "Finborough Theatre",
+      "status": "published"
     }
   ],
   "removed": [

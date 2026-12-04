@@ -2465,6 +2465,119 @@
         "height": 681,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/northern-broadsides-crime-and-punishment-tour-2027.html",
+      "date": "2026-12-04",
+      "title": "Northern Broadsides takes its three-actor Crime and Punishment back on tour",
+      "description": "The adaptation of Dostoevsky returns in spring 2027, with dates confirmed in Salford, Birmingham, Leicester and Huddersfield.",
+      "category": "Touring theatre",
+      "source": "https://www.curveonline.co.uk/shows/crime-and-punishment-2027/",
+      "subjectKey": "production:crime-and-punishment-northern-broadsides",
+      "developmentKey": "tour-2027",
+      "storyKey": "production:crime-and-punishment-northern-broadsides/tour-2027",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Curve_Theatre_in_Leicester_-_geograph.org.uk_-_4648149.jpg",
+        "alt": "Curve Theatre in Leicester; archive venue photograph",
+        "credit": "Mat Fascione",
+        "source": "https://commons.wikimedia.org/wiki/File:Curve_Theatre_in_Leicester_-_geograph.org.uk_-_4648149.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 800,
+        "height": 592,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/choir-of-man-marble-arch-return-2026.html",
+      "date": "2026-12-04",
+      "title": "The Choir of Man brings its onstage pub to Marble Arch",
+      "description": "The ensemble musical returns to London on 10th December and is now booking until 7th March 2027.",
+      "category": "London theatre",
+      "source": "https://thechoirofman.com/",
+      "subjectKey": "production:choir-of-man-marble-arch-2026",
+      "developmentKey": "london-return",
+      "storyKey": "production:choir-of-man-marble-arch-2026/london-return",
+      "image": {
+        "src": "https://actinguk.com/news/choir-of-man-marble-arch-return-2026-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/choir-of-man-marble-arch-return-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/an-ode-to-the-casting-director-sophie-fisher-2027.html",
+      "date": "2026-12-04",
+      "title": "Sophie Fisher puts the audition room on stage at The Other Palace",
+      "description": "An Ode to the Casting Director, Fisher’s solo show directed by Linda Ludwig, comes to The Other Palace Studio in January.",
+      "category": "Production preview",
+      "source": "https://theotherpalace.co.uk/an-ode-to-the-casting-director/",
+      "subjectKey": "production:an-ode-to-the-casting-director-other-palace-2027",
+      "developmentKey": "london-premiere",
+      "storyKey": "production:an-ode-to-the-casting-director-other-palace-2027/london-premiere",
+      "venue": "The Other Palace Studio",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-16",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/St_James_Theatre%2C_Palace_Street.jpg/500px-St_James_Theatre%2C_Palace_Street.jpg",
+        "alt": "The Other Palace in 2012, when named St James Theatre; archive venue photograph",
+        "credit": "PAUL FARMER",
+        "source": "https://commons.wikimedia.org/wiki/File:St_James_Theatre,_Palace_Street.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 500,
+        "height": 554,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/mat-jones-christmas-carol-cockpit-2026.html",
+      "date": "2026-12-04",
+      "title": "Mat Jones takes Dickens back to the reading desk at The Cockpit",
+      "description": "A solo Christmas Carol drawn from Dickens’s own public reading script plays twice on 6th December.",
+      "category": "Production preview",
+      "source": "https://www.thecockpit.org.uk/show/a_christmas_carol_-_a_one-man_performance",
+      "subjectKey": "production:mat-jones-christmas-carol-cockpit-2026",
+      "developmentKey": "production-preview",
+      "storyKey": "production:mat-jones-christmas-carol-cockpit-2026/production-preview",
+      "venue": "The Cockpit",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Cockpit_Theatre_%28Marylebone%29_-_Exterior.jpg",
+        "alt": "The Cockpit’s Gateforth Street exterior; archive venue photograph",
+        "credit": "Onthemat",
+        "source": "https://commons.wikimedia.org/wiki/File:Cockpit_Theatre_(Marylebone)_-_Exterior.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 450,
+        "height": 287,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/the-woolgatherer-finborough-2027.html",
+      "date": "2026-12-04",
+      "title": "The Woolgatherer returns to London at the Finborough",
+      "description": "Poppy Allen-Quarmby and Harry Harrington star in William Mastrosimone’s two-hander, directed by Myles O’Gorman.",
+      "category": "Production preview",
+      "source": "https://www.finboroughtheatre.co.uk/productions/the-woolgatherer",
+      "subjectKey": "production:woolgatherer-finborough-2027",
+      "developmentKey": "revival-preview",
+      "storyKey": "production:woolgatherer-finborough-2027/revival-preview",
+      "venue": "Finborough Theatre",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-30",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Finborough_Theatre%2C_near_Earl%27s_Court%2C_London.JPG/500px-Finborough_Theatre%2C_near_Earl%27s_Court%2C_London.JPG",
+        "alt": "Exterior of the Finborough Theatre near Earl’s Court, contextual photograph",
+        "credit": "Kim Traynor",
+        "source": "https://commons.wikimedia.org/wiki/File:Finborough_Theatre,_near_Earl%27s_Court,_London.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 500,
+        "height": 672,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

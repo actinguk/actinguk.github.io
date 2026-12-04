@@ -1,0 +1,14 @@
+.calendar-links{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1rem}
+.calendar-links a{display:inline-flex;align-items:center;min-height:44px;padding:.2rem .75rem;border:1px solid #54727d;border-radius:2px;color:#163647;font-weight:600;text-underline-offset:.18em}
+.calendar-links a:focus-visible{outline:2px solid #163647;outline-offset:2px}
+.calendar-view{scroll-margin-top:9rem}
+.calendar-views h3{margin-top:1.25rem}
+.calendar-views article h3{margin-top:.25rem}
+@supports selector(:has(*)){
+  .calendar-views:not(:has(.calendar-view:target)) .calendar-view:not(#this-week),
+  .calendar-views:has(.calendar-view:target) .calendar-view:not(:target){display:none}
+  main:not(:has(.calendar-view:target)) .calendar-links a[href="#this-week"],
+  main:has(#this-week:target) .calendar-links a[href="#this-week"],
+  main:has(#opening-soon:target) .calendar-links a[href="#opening-soon"],
+  main:has(#last-chance:target) .calendar-links a[href="#last-chance"]{background:#163647;color:#fff}
+}

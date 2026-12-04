@@ -439,3 +439,6 @@ header .nav > a.logo {
     background: none;
   }
 }
+.actor-takeaway{margin-block:26px;padding:16px 20px;border-inline-start:3px solid #917447;background:#f8fbfa}
+.actor-takeaway h2{margin-top:0;font-size:1.25rem}
+.actor-takeaway p:last-child{margin-bottom:0}

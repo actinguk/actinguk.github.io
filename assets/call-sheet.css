@@ -1,0 +1,50 @@
+.call-sheet{padding:clamp(1.25rem,3vw,3rem) 0 clamp(1.8rem,4vw,3.5rem);border-block-end:1px solid var(--line);scroll-margin-top:1rem}
+.call-sheet-intro{display:grid;gap:.2rem;margin-block-end:1.25rem}
+.call-sheet-label,.call-sheet-edition span{display:block;font-size:.68rem;line-height:1.4;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.call-sheet-intro h1{font-size:clamp(3.2rem,8.5vw,6.25rem);letter-spacing:-.07em;line-height:.94;margin:.15em 0 .08em;color:var(--ink);font-weight:800}
+.call-sheet-intro h1 span{color:#97602c}
+.call-sheet-intro p{font-size:clamp(1rem,2vw,1.2rem);margin:0;max-width:37rem;color:var(--muted)}
+.call-sheet-actions,.call-sheet-archives{display:flex;gap:.2rem clamp(.7rem,2vw,1.6rem);align-items:center;flex-wrap:wrap}
+.call-sheet-actions{border-block:1px solid var(--line);padding-block:.1rem}
+.call-sheet a{text-decoration-thickness:.08em;text-underline-offset:.18em}
+.call-sheet-actions a,.call-sheet-archives a{display:inline-flex;align-items:center;min-height:44px;font-size:clamp(.82rem,1.8vw,.98rem);font-weight:700;color:#2a3e49}
+.call-sheet-edition{display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin:.9rem 0 .55rem}
+.call-sheet-edition time{font-size:.82rem;font-weight:700}
+.call-sheet-grid{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:clamp(.85rem,3vw,2.4rem);align-items:stretch}
+.call-sheet-lead{display:grid;grid-template-columns:1fr minmax(0,.95fr);gap:clamp(.7rem,2.6vw,1.8rem);grid-template-areas:"copy image";background:#f8fbfa;border:1px solid var(--line)}
+.call-sheet-lead-text{grid-template-columns:1fr;grid-template-areas:"copy"}
+.call-sheet-lead-copy{grid-area:copy;padding:clamp(1rem,2.1vw,1.7rem);padding-inline-end:.4rem}
+.call-sheet-lead h2{font-size:clamp(1.6rem,3.15vw,2.55rem);line-height:1.04;letter-spacing:-.04em;margin:.26em 0 .34em}
+.call-sheet-lead p,.call-sheet-side p{margin:0;color:var(--muted);line-height:1.45}
+.call-sheet-lead h2 a,.call-sheet-side h3 a{text-decoration:none}
+.call-sheet-lead h2 a:hover,.call-sheet-side h3 a:hover{text-decoration:underline}
+.call-sheet-image{grid-area:image;align-self:start;min-width:0;margin:0}
+.call-sheet-image img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#dbe8ea}
+.call-sheet-image figcaption{font-size:.68rem;color:var(--muted);padding:.35rem .55rem;line-height:1.4}
+.call-sheet-side,.call-sheet-more ul,.call-sheet-friday ul{list-style:none;padding:0;margin:0;display:grid;gap:.65rem}
+.call-sheet-side{align-content:start}
+.call-sheet-side li{min-width:0;border-block-start:1px solid var(--line);padding:.65rem 0 .1rem}
+.call-sheet-side h3,.call-sheet-more h4{font-size:clamp(1rem,2vw,1.28rem);line-height:1.18;letter-spacing:-.015em;margin:.26em 0 .32em}
+.call-sheet-side p{font-size:.86rem}
+.call-sheet-more,.call-sheet-friday{border-block-start:1px solid var(--line);margin-top:clamp(.9rem,2.2vw,1.5rem);padding-top:.8rem}
+.call-sheet-more h3,.call-sheet-friday h3{font-size:1.03rem;margin:0 0 .4rem}
+.call-sheet-more ul,.call-sheet-friday ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+.call-sheet-friday li a{font-weight:700}
+.call-sheet-friday li p{font-size:.86rem;margin:.2rem 0;color:var(--muted)}
+.call-sheet-friday>p{font-size:.86rem;margin:.55rem 0 0}
+.call-sheet-archives{margin-top:.5rem}
+@media(max-width:950px){
+ .call-sheet-grid{grid-template-columns:minmax(0,1fr)}
+ .call-sheet-side{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+}
+@media(max-width:650px){
+ .call-sheet-intro{margin-bottom:.85rem}
+ .call-sheet-intro h1{font-size:clamp(2.7rem,10vw,4.2rem)}
+ .call-sheet-actions{column-gap:.75rem;justify-content:space-between}
+ .call-sheet-lead{grid-template-columns:1fr;grid-template-areas:"copy" "image";gap:.2rem}
+ .call-sheet-lead-copy{padding:1rem}
+ .call-sheet-image img{aspect-ratio:16/9}
+ .call-sheet-side p{display:none}
+ .call-sheet-more ul,.call-sheet-friday ul{grid-template-columns:minmax(0,1fr);gap:.5rem}
+ .call-sheet-more li,.call-sheet-friday li{border-block-end:1px solid var(--line);padding-block-end:.45rem}
+}

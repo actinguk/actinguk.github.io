@@ -91,6 +91,9 @@ jobs:
         run: python scripts/install_favicons.py --site _site
       - name: Install privacy-conscious analytics on all published pages
         run: python scripts/install_analytics.py --site _site
+      - name: Stamp the exact release for live checks
+        if: steps.mode.outputs.deploy == 'true'
+        run: printf '%s\n' "$GITHUB_SHA" > _site/release-id.txt
       - name: Upload preview MP3s
         if: steps.mode.outputs.deploy != 'true'
         uses: actions/upload-artifact@v6
@@ -147,3 +150,10 @@ jobs:
                   if attempt == 11: raise
                   time.sleep(10)
           PY
+  verify-live:
+    name: Verify the deployed site
+    needs: deploy
+    uses: ./.github/workflows/live-seo.yml
+    with:
+      release_sha: ${{ github.sha }}
+      notify_indexnow: ${{ github.event_name == 'push' }}

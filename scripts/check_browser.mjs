@@ -1,21 +1,48 @@
 import { chromium } from 'playwright';
 const base=process.env.SITE_BASE || 'https://actinguk.com';
-const browser=await chromium.launch({headless:true});
+const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
 const errors=[];
 for(const width of [1440,390]){
  const page=await browser.newPage({viewport:{width,height:900}});
- await page.addInitScript(()=>{window.__seoPerf={lcp:0,cls:0};try{new PerformanceObserver(list=>{for(const e of list.getEntries())window.__seoPerf.lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true});new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput)window.__seoPerf.cls+=e.value}).observe({type:'layout-shift',buffered:true});}catch(e){}});
+ // The UI test must neither change production consent nor record synthetic traffic.
+ await page.route('https://actinguk-analytics.actinguk.workers.dev/**',route=>route.abort());
+ await page.addInitScript(()=>{Object.defineProperty(navigator,'globalPrivacyControl',{value:true,configurable:true});window.__seoPerf={lcp:0,cls:0};try{new PerformanceObserver(list=>{for(const e of list.getEntries())window.__seoPerf.lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true});new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput)window.__seoPerf.cls+=e.value}).observe({type:'layout-shift',buffered:true});}catch(e){}});
  page.on('pageerror',e=>errors.push('JS '+e.message));
- for(const path of ['/','/resources/training/rada.html','/resources/training/lamda.html','/training/','/agents/','/casting/','/guides/','/headshots/','/journal/acting-headshots-london.html','/coaches.html','/journal.html','/news/','/london-fringe-theatre/','/news/national-theatre-nationwide-funding.html','/london-fringe-theatre/cranford-orange-tree.html']){
-  await page.goto(base+path,{waitUntil:'domcontentloaded',timeout:30000});
+ for(const path of ['/','/resources/training/rada.html','/resources/training/lamda.html','/training/','/agents/','/casting/','/casting-opportunities/','/guides/','/headshots/','/journal/acting-headshots-london.html','/coaches.html','/journal.html','/news/','/london-fringe-theatre/','/london-fringe-theatre/calendar/','/news/national-theatre-nationwide-funding.html','/london-fringe-theatre/cranford-orange-tree.html']){
+  const response=await page.goto(base+path,{waitUntil:'domcontentloaded',timeout:30000});
+  if(!response?.ok())errors.push('HTTP '+response?.status()+' '+path+' '+width);
   await page.waitForSelector('h1');
   if(path==='/'||path.includes('/rada.html')){await page.waitForLoadState('load');await page.waitForTimeout(300);const perf=await page.evaluate(()=>({lcp:Math.round(window.__seoPerf?.lcp||0),cls:window.__seoPerf?.cls||0,domReady:Math.round(performance.getEntriesByType('navigation')[0]?.domContentLoadedEventEnd||0)}));console.log('LAB',width,path,JSON.stringify(perf));}
   const info=await page.evaluate(()=>({title:document.title,h1:document.querySelector('h1')?.textContent.trim(),bg:getComputedStyle(document.body).backgroundColor,layout:document.querySelector('.layout')?getComputedStyle(document.querySelector('.layout')).display:null,width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,css:[...document.styleSheets].map(x=>x.href).filter(Boolean)}));
   console.log(width,path,JSON.stringify(info));
   if(!info.h1||!info.css.length||info.bg==='rgba(0, 0, 0, 0)'||(path.includes('/resources/')&&info.layout!=='grid'))errors.push('Unstyled page '+path+' '+width);
   if(info.scroll>info.width+5)errors.push('Horizontal overflow '+path+' '+width);
+  if(path==='/'){
+   const cover=page.locator('.call-sheet');
+   const edition=cover.locator('.call-sheet-edition time');
+   const hero=cover.locator('.call-sheet-lead h2 a');
+   const links=cover.getByRole('navigation',{name:'Acting UK quick links'});
+   if(!/^\d{4}-\d{2}-\d{2}$/.test(await edition.getAttribute('datetime')||''))errors.push('Missing dated Call Sheet edition');
+   if(!/^\/(news|london-fringe-theatre)\/.+\.html$/.test(await hero.getAttribute('href')||''))errors.push('Missing current lead story');
+   for(const route of ['/casting-opportunities/','/london-fringe-theatre/calendar/','#start']){
+    const link=links.locator('a[href="'+route+'"]');
+    const box=await link.boundingBox();
+    if(!box||box.y+box.height>900)errors.push('Call Sheet quick link not visible in first screen '+route+' '+width);
+   }
+  }
+  if(path==='/news/'||path==='/london-fringe-theatre/'){
+   const card=page.locator('main .tile').first();
+   const headline=await card.locator('strong').boundingBox(), photo=await card.locator('img').boundingBox();
+   if(!headline||!photo||headline.y>=photo.y)errors.push('Archive image comes before the headline '+path+' '+width);
+  }
+  if(path==='/london-fringe-theatre/'&&!await page.locator('main a[href="/london-fringe-theatre/calendar/"]').first().isVisible())errors.push('Missing fringe calendar entry point');
+  if(path==='/london-fringe-theatre/calendar/'){
+   for(const id of ['opening-soon','last-chance']){
+    if(!await page.locator('main a[href="#'+id+'"]').first().isVisible()||!await page.locator('#'+id).first().isVisible())errors.push('Missing calendar quick view '+id);
+   }
+  }
   const spacing=await page.evaluate(()=>{
-    const head=document.querySelector('header .logo'),foot=document.querySelector('footer .logo'),main=document.querySelector('main.wrap, main .wrap'),nav=document.querySelector('header .wrap.nav');
+    const head=document.querySelector('#acting-uk-header .auk-logo, header .logo'),foot=document.querySelector('footer.site-footer .site-footer-logo'),main=document.querySelector('main.wrap, main .wrap'),nav=document.querySelector('#acting-uk-header .auk-masthead, header .wrap.nav');
     if(!head||!main||!nav)return null;
     const bounds=main.getBoundingClientRect(), style=getComputedStyle(main);
     const left=bounds.left+parseFloat(style.paddingLeft),right=bounds.right-parseFloat(style.paddingRight);
@@ -25,10 +52,24 @@ for(const width of [1440,390]){
   if(spacing&&(Math.abs(spacing.logo-spacing.left)>2||(spacing.footer!=null&&Math.abs(spacing.footer-spacing.left)>2)||spacing.navLeft<spacing.left-2||spacing.navRight>spacing.right+2))errors.push('Inconsistent header/footer gutters '+path+' '+width+' '+JSON.stringify(spacing));
  }
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+ await page.waitForSelector('#acting-uk-header');
  await page.keyboard.press('Tab');
- const focus=await page.evaluate(()=>document.activeElement?.className);if(!String(focus).includes('skip'))errors.push('Keyboard skip link not first focus');
- if(width===390){await page.locator('#menu').click();if(await page.locator('#menu').getAttribute('aria-expanded')!=='true')errors.push('Mobile menu failed');}
- await page.locator('nav a[href="/training/"]').click();
+ const focus=await page.evaluate(()=>document.activeElement?.className);
+ if(!String(focus).includes('skip'))errors.push('Keyboard skip link not first focus');
+ const header=page.locator('#acting-uk-header');
+ const nav=header.getByRole('navigation',{name:'Main navigation'});
+ if(width===390){
+  const toggle=header.getByRole('button',{name:/navigation/i});
+  await toggle.focus();
+  await page.keyboard.press('Enter');
+  if(await toggle.getAttribute('aria-expanded')!=='true')errors.push('Mobile keyboard could not open the menu');
+  await page.keyboard.press('Tab');
+  if(!await nav.locator('a').first().evaluate(link=>link===document.activeElement))errors.push('Tab did not reach the first mobile navigation link');
+  await page.keyboard.press('Escape');
+  if(await toggle.getAttribute('aria-expanded')!=='false'||!await toggle.evaluate(button=>button===document.activeElement))errors.push('Escape did not close the mobile menu and restore focus');
+  await toggle.click();
+ }
+ await nav.getByRole('link',{name:'Training',exact:true}).click();
  await page.waitForURL('**/training/');
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  await page.locator('#search').fill('RADA');

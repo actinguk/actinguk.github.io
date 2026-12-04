@@ -1,28 +1,43 @@
 name: Live SEO and browser checks
 on:
-  push:
-    branches: [main]
+  workflow_call:
+    inputs:
+      release_sha:
+        description: Exact commit published to GitHub Pages
+        required: true
+        type: string
+      notify_indexnow:
+        description: Notify IndexNow of changed URLs after verification
+        default: false
+        type: boolean
   workflow_dispatch:
+    inputs:
+      release_sha:
+        description: Commit currently deployed to GitHub Pages (blank uses this run’s commit)
+        type: string
+        required: false
 permissions:
   contents: read
 jobs:
   live:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 12
+    env:
+      SITE_RELEASE_SHA: ${{ inputs.release_sha || github.sha }}
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.sha }}
+          ref: ${{ inputs.release_sha || github.sha }}
           fetch-depth: 2
       - name: Check public HTTPS, assets, redirects and every sitemap URL
         run: python3 scripts/check_live.py
-      - name: Notify IndexNow about changed pages
-        if: ${{ github.event_name == 'push' }}
-        continue-on-error: true
-        run: python3 scripts/notify_indexnow.py
       - name: Install browser test dependency
         run: npm install --no-save --ignore-scripts playwright@1.56.1
       - name: Install Chromium
         run: npx playwright install chromium
       - name: Check desktop and mobile layouts and interactive navigation
         run: node scripts/check_browser.mjs
+      - name: Notify IndexNow about changed pages
+        if: ${{ inputs.notify_indexnow }}
+        continue-on-error: true
+        run: python3 scripts/notify_indexnow.py

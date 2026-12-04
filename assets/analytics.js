@@ -40,6 +40,8 @@
       "}",
       "@media(max-width:950px){#acting-uk-header .auk-masthead{padding-inline:var(--site-gutter,24px);}}",
       "@media(max-width:650px){#acting-uk-header .auk-masthead{padding-inline:var(--site-gutter,17px);}#acting-uk-header .auk-links{left:var(--site-gutter,17px);right:var(--site-gutter,17px);}}",
+      "body:has(.call-sheet) #acting-uk-header .auk-masthead{min-height:68px;}",
+      "@media(max-width:1060px){body:has(.call-sheet) #acting-uk-header .auk-masthead{min-height:60px;}}",
       "@media(prefers-reduced-motion:reduce){#acting-uk-header *{scroll-behavior:auto!important;}}"
     ].join("\n");
     document.head.appendChild(style);
@@ -53,8 +55,8 @@
     masthead.innerHTML =
       '<div class="auk-masthead">' +
         '<a class="auk-logo" href="/" aria-label="Acting UK homepage">Acting<span> UK</span></a>' +
-        '<nav class="auk-links" id="acting-uk-menu-links" aria-label="Main navigation">' + anchors + '</nav>' +
         '<button type="button" class="auk-toggle" aria-label="Open navigation" aria-controls="acting-uk-menu-links" aria-expanded="false">☰</button>' +
+        '<nav class="auk-links" id="acting-uk-menu-links" aria-label="Main navigation">' + anchors + '</nav>' +
       '</div>';
     existing.replaceWith(masthead);
 
@@ -72,6 +74,9 @@
     });
     menu.addEventListener("click", event => {
       if (event.target.closest("a")) closeMenu();
+    });
+    masthead.addEventListener("focusout", event => {
+      if (event.relatedTarget && !masthead.contains(event.relatedTarget)) closeMenu();
     });
     document.addEventListener("click", event => {
       if (!masthead.contains(event.target)) closeMenu();

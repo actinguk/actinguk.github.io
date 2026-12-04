@@ -28,7 +28,7 @@ jobs:
       - name: Syntax and duplicate guard tests
         run: |
           node --check scripts/publish-inbox.mjs
-          node --test scripts/editorial-guard.test.mjs
+          node --test scripts/editorial-guard.test.mjs scripts/render-home-edition.test.mjs
       - name: Recover ready editorial submissions atomically
         id: publish
         env:

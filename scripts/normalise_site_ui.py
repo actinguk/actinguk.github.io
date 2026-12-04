@@ -10,7 +10,7 @@ CSS_LINK = '<link rel="stylesheet" href="/assets/site-consistency.css">'
 FOOTER = '''<footer class="site-footer" aria-label="Site footer">
   <div class="site-footer-inner">
     <div class="site-footer-brand">
-      <a class="logo site-footer-logo" href="/">Acting<span> UK</span></a>
+      <a class="logo site-footer-logo" href="/"><img src="/assets/acting-uk-logo-transparent-20261204.webp" width="600" height="442" alt="Acting UK homepage" decoding="async" loading="lazy"></a>
       <p>Your independent guide to the craft, the career and everything in between.</p>
     </div>
     <div class="site-footer-right">
@@ -40,7 +40,8 @@ def normalise(html, css_link=CSS_LINK):
         return html
     theme_tag = THEME_RE.search(html)
     if (html.count('<footer class="site-footer"') == 1
-            and css_link in html and theme_tag and THEME in theme_tag.group(0)):
+            and css_link in html and theme_tag and THEME in theme_tag.group(0)
+            and FOOTER in html):
         return html
     # Remove the previous footer regardless of whether it sat inside main or a wrapper.
     html = FOOTER_RE.sub('', html)
@@ -95,7 +96,8 @@ def main():
         if new == old and not BODY_RE.search(old):
             continue
         pages += 1
-        if new.count('class="site-footer"') != 1 or new.count('/assets/site-consistency.css') != 1:
+        if (new.count('class="site-footer"') != 1 or new.count('/assets/site-consistency.css') != 1
+                or new.count('class="logo site-footer-logo"') != 1 or FOOTER not in new):
             issues.append(str(path))
         if new != old:
             count += 1

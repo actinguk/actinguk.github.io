@@ -41,7 +41,15 @@ html,body {
   white-space:nowrap;
   text-decoration:none;
 }
-.site-footer .site-footer-logo span { color:#A65338; }
+/* Keep the footer mark the same size as the header, without a background tile. */
+.site-footer .site-footer-logo img {
+  display:block;
+  inline-size:82px;
+  block-size:auto;
+}
+@media(max-width:650px) {
+  .site-footer .site-footer-logo img { inline-size:70px; }
+}
 .site-footer p {
   margin:10px 0 0;
   font-size:13px;
@@ -78,7 +86,7 @@ html,body {
   .site-footer .site-footer-links { justify-content:flex-start; }
 }
 
-/* The cropped Acting UK emblem replaces the masthead wordmark visually.
+/* The transparent Acting UK emblem replaces the masthead wordmark visually.
    The original link text remains intact for assistive technology. */
 header a:is(.auk-logo,.logo) {
   display: inline-block;
@@ -89,7 +97,7 @@ header a:is(.auk-logo,.logo) {
   overflow: hidden;
   text-indent: -1000em;
   font-size: 0;
-  background: url("/assets/acting-uk-masthead-20261204.webp") center / contain no-repeat;
+  background: url("/assets/acting-uk-logo-transparent-20261204.webp") center / contain no-repeat;
   border-radius: 5px;
 }
 @media (max-width: 650px) {

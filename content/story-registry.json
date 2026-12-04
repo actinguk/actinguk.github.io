@@ -1521,6 +1521,18 @@
       "developmentKey": "return-preview",
       "venue": "Tabard Theatre",
       "status": "published"
+    },
+    {
+      "url": "/news/cinderella-theatre-royal-plymouth-2026.html",
+      "date": "2026-12-04",
+      "title": "Cinderella opens in Plymouth with Will Young as Fairy Godfather",
+      "description": "Eve Shanu-Wilson leads the Theatre Royal Plymouth pantomime, which brings musical theatre and screen performers together from 4th December.",
+      "category": "Regional theatre",
+      "source": "https://theatreroyal.com/press/news/furthercastingannouncedfforcinderelle/",
+      "storyKey": "production:cinderella-theatre-royal-plymouth-2026/opening",
+      "subjectKey": "production:cinderella-theatre-royal-plymouth-2026",
+      "developmentKey": "opening",
+      "status": "published"
     }
   ],
   "removed": [

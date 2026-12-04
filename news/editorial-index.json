@@ -2444,6 +2444,27 @@
         "height": 2613,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/cinderella-theatre-royal-plymouth-2026.html",
+      "date": "2026-12-04",
+      "title": "Cinderella opens in Plymouth with Will Young as Fairy Godfather",
+      "description": "Eve Shanu-Wilson leads the Theatre Royal Plymouth pantomime, which brings musical theatre and screen performers together from 4th December.",
+      "category": "Regional theatre",
+      "source": "https://theatreroyal.com/press/news/furthercastingannouncedfforcinderelle/",
+      "subjectKey": "production:cinderella-theatre-royal-plymouth-2026",
+      "developmentKey": "opening",
+      "storyKey": "production:cinderella-theatre-royal-plymouth-2026/opening",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Theatre_Royal_Plymouth_-_geograph.org.uk_-_5908646.jpg",
+        "alt": "Exterior of Theatre Royal Plymouth in 2018; archive venue photograph",
+        "credit": "N Chadwick",
+        "source": "https://commons.wikimedia.org/wiki/File:Theatre_Royal_Plymouth_-_geograph.org.uk_-_5908646.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1024,
+        "height": 681,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

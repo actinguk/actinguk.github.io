@@ -205,17 +205,20 @@
     if (prompt) return;
     const style = document.createElement("style");
     style.textContent = [
-      "#auk-ga-prompt{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) auto;z-index:200;width:min(380px,calc(100% - 24px));max-height:85vh;max-height:85dvh;overflow:auto;background:#f8f9f9;color:#282d2d;border:1px solid #a1a8a8;box-shadow:0 3px 14px #20272724;font:14px/1.4 system-ui,sans-serif}",
+      "#auk-ga-prompt{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) auto;z-index:200;width:min(450px,calc(100% - 24px));max-height:85vh;max-height:85dvh;overflow:auto;background:#fff;color:#181818;border:1px solid #242424;box-shadow:0 4px 15px #20272720;font:15px/1.45 system-ui,sans-serif}",
+      "@media(max-width:600px){#auk-ga-prompt{inset:auto 0 0;width:100%;border-inline:0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom)}}",
       "#auk-ga-prompt[hidden]{display:none}",
-      "#auk-ga-prompt .auk-ga-titlebar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 14px;border-bottom:1px solid #a1a8a8;min-height:44px;box-sizing:border-box}",
-      "#auk-ga-prompt h2{margin:0;font:600 14px/1.3 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase}",
-      "#auk-ga-prompt .auk-ga-body{padding:11px 14px 13px}",
-      "#auk-ga-prompt p{margin:0 0 10px}",
+      "#auk-ga-prompt .auk-ga-titlebar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 16px;border-bottom:1px solid #242424;min-height:48px;box-sizing:border-box}",
+      "#auk-ga-prompt h2{margin:0;font:500 14px/1.3 system-ui,sans-serif;letter-spacing:.065em;text-transform:uppercase}",
+      "#auk-ga-prompt .auk-ga-body{padding:15px 16px 16px}",
+      "#auk-ga-prompt p{margin:0 0 14px}",
       "#auk-ga-prompt a{color:inherit;text-decoration:underline}",
       "#auk-ga-prompt .auk-ga-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}",
-      "#auk-ga-prompt button{min-height:44px;padding:5px 10px;background:#eaeded;border:1px solid #8d9595;color:#282d2d;cursor:pointer;font:600 14px/1.2 system-ui,sans-serif}",
-      "#auk-ga-prompt button.auk-ga-link{min-height:44px;border:0;padding-inline:0;background:transparent;text-decoration:underline}",
-      "#auk-ga-prompt .auk-ga-save{width:100%;margin-top:10px}",
+      "#auk-ga-prompt button{min-height:44px;padding:5px 10px;background:#171717;border:1px solid #171717;color:#fff;cursor:pointer;font:500 14px/1.2 system-ui,sans-serif}",
+      "#auk-ga-prompt button.auk-ga-link{min-height:44px;border:0;padding-inline:0;background:transparent;color:#181818;text-decoration:underline}",
+      "#auk-ga-prompt .auk-ga-settings,#auk-ga-prompt .auk-ga-save{width:100%;background:#fff;color:#181818}",
+      "#auk-ga-prompt .auk-ga-settings{margin-bottom:8px;letter-spacing:.045em;text-transform:uppercase}",
+      "#auk-ga-prompt .auk-ga-save{margin-top:12px;letter-spacing:.045em;text-transform:uppercase}",
       "#auk-ga-prompt label{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:5px 0;border-block:1px solid #c5caca;cursor:pointer}",
       "#auk-ga-prompt input[type=checkbox]{width:20px;height:20px;accent-color:#4d5c5b}",
       "#auk-ga-prompt :is(button,a,input):focus-visible{outline:2px solid #314f49;outline-offset:2px}"
@@ -266,9 +269,9 @@
         '<button type="button" class="auk-ga-save" data-ga4-save>Save preferences</button></div>'
       : '<div class="auk-ga-titlebar"><h2 id="auk-ga-title">Your cookie settings</h2></div>' +
         '<div class="auk-ga-body"><p>Optional cookies from Google help us see which pages people use.</p>' +
+        '<button type="button" class="auk-ga-settings" data-ga4-open>Cookie settings</button>' +
         '<div class="auk-ga-buttons"><button type="button" data-ga4-choice="reject">No thanks</button>' +
-        '<button type="button" data-ga4-choice="allow">Allow cookies</button></div>' +
-        '<button type="button" class="auk-ga-link" data-ga4-open>Cookie settings</button></div>';
+        '<button type="button" data-ga4-choice="allow">Allow cookies</button></div></div>';
     prompt.hidden = false;
     if (settings) {
       prompt.querySelector("input").checked = (inPageChoice ?? choice()) === "allow";

@@ -220,7 +220,7 @@
     prompt.innerHTML = '<h2 id="auk-ga-title">Help us improve Acting UK</h2>' +
       '<p>Optional cookies from Google help us see which pages people use. <a href="/privacy/#google-analytics">Privacy</a></p>' +
       '<div class="auk-ga-buttons"><button type="button" data-ga4-choice="reject">No thanks</button>' +
-      '<button type="button" data-ga4-choice="allow">Allow additional cookies</button></div>';
+      '<button type="button" data-ga4-choice="allow">Allow cookies</button></div>';
     prompt.addEventListener("click", saveChoice);
     document.body.appendChild(prompt);
   }

@@ -189,7 +189,8 @@ async function stats(env,range) {
   const period=Date.parse(end)-Date.parse(start);
   const granularity=all?"month":period>DAY_MS*2000?"year":period>DAY_MS*95?"month":"day";
   const bucket=granularity==="year"?"substr(day,1,4)":granularity==="month"?"substr(day,1,7)":"day";
-  function report([metric,raw,labelFilter=""],key="label",limit=" LIMIT 100") {
+  function report(spec,key="label",limit=" LIMIT 100") {
+    const [metric,raw,labelFilter=""]=spec;
     const sql="WITH selected AS (SELECT * FROM au_events WHERE day BETWEEN ? AND ?), combined AS ("+raw+
       " UNION ALL SELECT day,metric,label,total FROM au_daily_stats WHERE metric=? AND day BETWEEN ? AND ?"+labelFilter+
       ") SELECT "+key+" AS label,SUM(total) AS value FROM combined GROUP BY "+key+

@@ -1,8 +1,8 @@
-.call-sheet{padding:clamp(1.25rem,3vw,3rem) 0 clamp(1.8rem,4vw,3.5rem);border-block-end:1px solid var(--line);scroll-margin-top:1rem}
+.call-sheet{--call-sheet-accent:#97602c;padding:clamp(1.25rem,3vw,3rem) 0 clamp(1.8rem,4vw,3.5rem);border-block-end:1px solid var(--line);scroll-margin-top:1rem}
 .call-sheet-intro{display:grid;gap:.2rem;margin-block-end:1.25rem}
 .call-sheet-label,.call-sheet-edition span{display:block;font-size:.68rem;line-height:1.4;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .call-sheet-intro h1{font-size:clamp(3.2rem,8.5vw,6.25rem);letter-spacing:-.07em;line-height:.94;margin:.15em 0 .08em;color:var(--ink);font-weight:800}
-.call-sheet-intro h1 span{color:#97602c}
+.call-sheet-intro h1 span{color:var(--call-sheet-accent)}
 .call-sheet-intro p{font-size:clamp(1rem,2vw,1.2rem);margin:0;max-width:37rem;color:var(--muted)}
 .call-sheet-actions,.call-sheet-archives{display:flex;gap:.2rem clamp(.7rem,2vw,1.6rem);align-items:center;flex-wrap:wrap}
 .call-sheet-actions{border-block:1px solid var(--line);padding-block:.1rem}
@@ -11,7 +11,7 @@
 .call-sheet-edition{display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin:.9rem 0 .55rem}
 .call-sheet-edition time{font-size:.82rem;font-weight:700}
 .call-sheet-grid{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:clamp(.85rem,3vw,2.4rem);align-items:stretch}
-.call-sheet-lead{display:grid;grid-template-columns:1fr minmax(0,.95fr);gap:clamp(.7rem,2.6vw,1.8rem);grid-template-areas:"copy image";background:#f8fbfa;border:1px solid var(--line)}
+.call-sheet-lead{display:grid;grid-template-columns:1fr minmax(0,.95fr);gap:clamp(.7rem,2.6vw,1.8rem);grid-template-areas:"copy image";background:#f8fbfa;border:1px solid var(--line);border-inline-start:3px solid var(--call-sheet-accent)}
 .call-sheet-lead-text{grid-template-columns:1fr;grid-template-areas:"copy"}
 .call-sheet-lead-copy{grid-area:copy;padding:clamp(1rem,2.1vw,1.7rem);padding-inline-end:.4rem}
 .call-sheet-lead h2{font-size:clamp(1.6rem,3.15vw,2.55rem);line-height:1.04;letter-spacing:-.04em;margin:.26em 0 .34em}

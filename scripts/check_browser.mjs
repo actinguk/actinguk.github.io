@@ -20,6 +20,8 @@ for(const width of [1440,390]){
   if(path==='/'){
    const cover=page.locator('.call-sheet');
    const edition=cover.locator('.call-sheet-edition time');
+   const leadAccent=await cover.locator('.call-sheet-lead').evaluate(el=>({color:getComputedStyle(el).borderLeftColor,width:getComputedStyle(el).borderLeftWidth,dot:getComputedStyle(document.querySelector('.call-sheet-intro h1 span')).color}));
+   if(leadAccent.color!==leadAccent.dot||leadAccent.color!=='rgb(151, 96, 44)'||leadAccent.width!=='3px')errors.push('Lead story accent mismatch '+width+' '+JSON.stringify(leadAccent));
    const hero=cover.locator('.call-sheet-lead h2 a');
    const links=cover.getByRole('navigation',{name:'Acting UK quick links'});
    if(!/^\d{4}-\d{2}-\d{2}$/.test(await edition.getAttribute('datetime')||''))errors.push('Missing dated Call Sheet edition');

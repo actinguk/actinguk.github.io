@@ -122,7 +122,8 @@ async function collect(request, env) {
   if (typeof path !== "string" || !path.startsWith("/") || path.startsWith("//") || path.length > 240 || /[\r\n<>]/.test(path)) return respond("", 400, "text/plain");
   if (path.startsWith("/statistics/")) return respond("", 204, "text/plain", {"Access-Control-Allow-Origin":origin,"Vary":"Origin"});
   const now = new Date();
-  const day = now.toISOString().slice(0,10);
+  const at = now.toISOString();
+  const day = at.slice(0,10);
   const key = await visitorKey(request, env, day);
   const country = code(request.cf?.country || "ZZ").slice(0,2);
   const ua = request.headers.get("User-Agent") || "";
@@ -130,8 +131,8 @@ async function collect(request, env) {
   // Never retain the text entered into the visitor-facing directory search box.
   const detail = type==="pageview" ? JSON.stringify({browser:browserFamily(ua),os:operatingSystem(ua),engine:engine(ref),channel:channel(ref)}) : "";
   await env.DB.prepare(
-    "INSERT INTO au_events (day, kind, path, referrer, country, device, daily_visitor, detail) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
-  ).bind(day, type, path, ref, country, device(ua), key, detail).run();
+    "INSERT INTO au_events (day, kind, path, referrer, country, device, daily_visitor, detail, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)"
+  ).bind(day, type, path, ref, country, device(ua), key, detail, at).run();
   return respond("", 204, "text/plain", {"Access-Control-Allow-Origin":origin,"Vary":"Origin"});
 }
 async function login(request, env) {
@@ -169,6 +170,18 @@ const METRICS = {
   engines:["engines",group("engines",jsonField("engine")," AND "+jsonField("engine")+"!='Other / unknown'")],
   actions:["actions","SELECT day,'actions' AS metric,kind AS label,COUNT(*) AS total FROM selected WHERE kind!='pageview' GROUP BY day,kind"]
 };
+// Hourly totals use the existing UTC event timestamps. No visitor key is archived.
+const HOUR = "substr(at,12,2)";
+const hourlyMetric = (metric,kind,count="COUNT(*)") => [
+  metric,"SELECT day,'"+metric+"' AS metric,"+HOUR+" AS label,"+count+
+    " AS total FROM selected WHERE kind='"+kind+"' GROUP BY day,"+HOUR
+];
+const HOURLY = {
+  views:hourlyMetric("hourly_views","pageview"),
+  visitors:hourlyMetric("hourly_visitors","pageview","COUNT(DISTINCT daily_visitor)"),
+  headshots:hourlyMetric("hourly_headshots","headshot_click"),
+  audio:hourlyMetric("hourly_audio","audio_play")
+};
 function validDate(date) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date || "") || date.startsWith("0000-")) return false;
   const stamp=Date.parse(date+"T00:00:00.000Z");
@@ -178,7 +191,7 @@ function reportRange(params,now=new Date()) {
   const today=now.toISOString().slice(0,10);
   const days=Number(params.get("days")||30);
   const all=params.get("period")==="all";
-  const fallback=new Date(now.getTime()-([7,30,90,365].includes(days)?days-1:29)*DAY_MS).toISOString().slice(0,10);
+  const fallback=new Date(now.getTime()-([1,7,30,90,365].includes(days)?days-1:29)*DAY_MS).toISOString().slice(0,10);
   const start=all?"0001-01-01":(params.get("start")||fallback);
   const end=params.get("end")||today;
   return validDate(start)&&validDate(end)&&start<=end&&end<=today?{start,end,all}:null;
@@ -207,17 +220,32 @@ async function stats(env,range) {
   const reports=[...names.map(k=>report(METRICS[k],"label",k==="countries"||k==="country_visitors"?" LIMIT 260":" LIMIT 100")),
     ...trendMetrics.map(spec=>report(spec,bucket,"")),
     env.DB.prepare("SELECT query AS label,clicks,impressions,ctr,position FROM au_search_queries ORDER BY clicks DESC,impressions DESC LIMIT 100")];
+  const oneDay=!all&&start===end;
+  const hourlyNames=Object.keys(HOURLY);
+  if(oneDay) {
+    reports.push(...hourlyNames.map(k=>report(HOURLY[k],"label","")));
+    reports.push(env.DB.prepare("SELECT EXISTS(SELECT 1 FROM au_events WHERE day=?) AS live").bind(start));
+  }
   const rows=await env.DB.batch(reports);
   const by=Object.fromEntries(names.map((name,i)=>[name,rows[i].results]));
   const trends=Object.fromEntries(["views","visitors","headshots","audio"].map((key,i)=>[key,rows[names.length+i].results]));
-  return {start,end,since:start,all,granularity,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:trends.views,trends,pages:by.pages,referrers:by.referrers,countries:by.countries,country_visitors:by.country_visitors,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+trendMetrics.length].results,days:Math.floor(period/DAY_MS)+1};
+  const hourlyOffset=names.length+trendMetrics.length+1;
+  let hourly=null;
+  if(oneDay){
+    const series=Object.fromEntries(hourlyNames.map((key,i)=>[key,rows[hourlyOffset+i].results]));
+    const now=new Date();
+    const inProgress=start===now.toISOString().slice(0,10);
+    const available=inProgress||hourlyNames.some(k=>series[k].length)||!!rows[hourlyOffset+hourlyNames.length].results[0]?.live;
+    hourly={available,inProgress,throughHour:inProgress?now.getUTCHours():23,series};
+  }
+  return {start,end,since:start,all,granularity,hourly,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:trends.views,trends,pages:by.pages,referrers:by.referrers,countries:by.countries,country_visitors:by.country_visitors,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+trendMetrics.length].results,days:Math.floor(period/DAY_MS)+1};
 }
 async function archive(env) {
   // 03:11 UTC: archive completed days. Commit counters and erase raw rows
   // atomically per day. Never delete a day's rows if its summary failed.
   const pending=await env.DB.prepare("SELECT DISTINCT day FROM au_events WHERE day<date('now') ORDER BY day LIMIT 3").all();
   for (const {day} of pending.results) {
-    const counters=Object.values(METRICS).map(([,raw])=>env.DB.prepare(
+    const counters=[...Object.values(METRICS),...Object.values(HOURLY)].map(([,raw])=>env.DB.prepare(
       "INSERT OR REPLACE INTO au_daily_stats(day,metric,label,total) WITH selected AS (SELECT * FROM au_events WHERE day=?) "+raw
     ).bind(day));
     await env.DB.batch([...counters,env.DB.prepare("DELETE FROM au_events WHERE day=?").bind(day)]);

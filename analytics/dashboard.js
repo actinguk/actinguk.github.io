@@ -14,18 +14,19 @@ export const DASHBOARD = `<!doctype html>
 <form method="post" action="/logout"><button class="quiet" type="submit">Sign out</button></form></header>
 <main class="container"><section class="toolbar"><p class="muted">Reports start when tracking was activated. Calendar dates use UTC.</p>
 <form id="date-filter" class="date-filter" aria-label="Reporting period">
-<label class="period-label" for="period">Period <select id="period"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option><option value="all">All time</option><option value="custom">Custom dates</option></select></label>
+<label class="period-label" for="period">Period <select id="period"><option value="1">One day (hourly)</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option><option value="all">All time</option><option value="custom">Custom dates</option></select></label>
+<div id="single-date" hidden><label for="day-date">UTC date <input id="day-date" type="date"><small> Leave blank for today</small></label><button type="submit">Apply date</button></div>
 <div id="custom-dates" hidden><label for="start-date">Start date <input id="start-date" type="date"></label><label for="end-date">End date <input id="end-date" type="date"></label><button type="submit">Apply dates</button></div>
 </form><button type="button" id="refresh">Refresh stats</button></section>
 <p id="status" role="status" class="status">Loading statistics…</p>
 <section class="metrics" aria-label="Summary">
 <div class="metric"><span>Page views</span><strong id="views">—</strong></div>
-<div class="metric"><span>Estimated visitor-days</span><strong id="visitors">—</strong></div>
+<div class="metric"><span id="visitor-total-label">Estimated visitor-days</span><strong id="visitors">—</strong></div>
 <div class="metric"><span>Headshot website clicks</span><strong id="headshots">—</strong></div>
 <div class="metric"><span>Audio plays</span><strong id="audio">—</strong></div></section>
 <section class="panel trend-panel"><div class="heading"><h2>Page views over time</h2><small id="range"></small></div><div id="trend" class="trend" aria-label="Pageviews for the selected period"></div></section>
 <div class="twocol">
-<section class="panel trend-panel"><h2>Estimated visitors over time</h2><p class="muted">Daily estimates, not unique people across the whole range.</p><div id="trend-visitors" class="trend"></div></section>
+<section class="panel trend-panel"><h2>Estimated visitors over time</h2><p id="visitor-note" class="muted">Daily estimates, not unique people across the whole range.</p><div id="trend-visitors" class="trend"></div><details id="hour-table" hidden><summary>Show hourly counts</summary><table aria-label="Estimated visitors by hour in UTC"><thead><tr><th scope="col">Hour (UTC)</th><th scope="col">Estimated visitors</th></tr></thead><tbody id="hour-rows"></tbody></table></details></section>
 <section class="panel trend-panel"><h2>Headshot website clicks over time</h2><p class="muted">Clicks from Acting UK to kirill.co.uk.</p><div id="trend-headshots" class="trend"></div></section>
 <section class="panel trend-panel"><h2>Audio plays over time</h2><p class="muted">Article narration playback starts.</p><div id="trend-audio" class="trend"></div></section>
 </div>
@@ -49,7 +50,7 @@ export const DASHBOARD = `<!doctype html>
 <p class="muted">Google hides some search queries. This separate snapshot shows real terms from your latest Search Console Queries CSV. It is not filtered by the visitor date picker and does not identify visitors.</p>
 <div class="import"><label for="csv">Import Search Console Queries CSV</label><input type="file" id="csv" accept=".csv,text/csv"><button type="button" id="import">Import</button><span id="import-status" role="status"></span></div>
 <div class="table-scroll"><table><thead><tr><th>Search query</th><th>Clicks</th><th>Impressions</th><th>CTR</th><th>Position</th></tr></thead><tbody id="keywords"></tbody></table></div></section>
-<footer class="foot">Data begins when the collector is activated. Visitor-days count anonymous daily estimates, not identifiable people; totals exclude blocked scripts and browsers respecting tracking opt-outs. Completed days are kept as daily totals without visitor identifiers. Individual event rows are removed after successful aggregation.</footer>
+<footer class="foot">Data begins when the collector is activated. Visitor-days count anonymous daily estimates, not identifiable people; totals exclude blocked scripts and browsers respecting tracking opt-outs. Completed days are kept as aggregate totals without visitor identifiers. Individual event rows are removed after successful aggregation.</footer>
 </main><script src="/app.js" defer></script></body></html>`;
 export const STYLES = `:root{color-scheme:light;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f6f3ee;color:#242a29}*{box-sizing:border-box}
 body{margin:0;line-height:1.5}h1,h2,p{margin-top:0}h1{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:500;letter-spacing:-.045em;margin-bottom:0}h2{font-family:Georgia,serif;font-size:1.35rem;font-weight:500;letter-spacing:-.02em}
@@ -58,7 +59,7 @@ body{margin:0;line-height:1.5}h1,h2,p{margin-top:0}h1{font-family:Georgia,serif;
 .container{max-width:1248px;margin:0 auto;padding:34px 24px 80px}.toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
 select,input,button{font:inherit;border-radius:4px}select,input[type=password],input[type=file]{padding:10px;border:1px solid #aab1ae;background:white;color:#242a29}
 button{padding:10px 16px;border:0;background:#26312b;color:white;cursor:pointer}button:hover{background:#414f44}button.quiet{background:transparent;border:1px solid #b9c0b8;color:#f5efe5}.period-label{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.86rem}
-.date-filter,#custom-dates{display:flex;gap:10px;align-items:center;flex-wrap:wrap}#custom-dates[hidden]{display:none}input[type=date]{padding:9px;border:1px solid #aab1ae;background:white}.trend{min-width:0}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin:22px 0}.metric,.panel{border:1px solid #e6e4df;background:#fff;border-radius:6px}
+.date-filter,#custom-dates,#single-date{display:flex;gap:10px;align-items:center;flex-wrap:wrap}#custom-dates[hidden],#single-date[hidden],#hour-table[hidden]{display:none}input[type=date]{padding:9px;border:1px solid #aab1ae;background:white}.trend{min-width:0}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin:22px 0}.metric,.panel{border:1px solid #e6e4df;background:#fff;border-radius:6px}
 .metric{padding:22px}.metric span{display:block;color:#66706f;font-size:.79rem;margin-bottom:12px}.metric strong{font-size:clamp(1.55rem,2.6vw,2.3rem);font-weight:600;font-variant-numeric:tabular-nums}
 .panel{padding:24px;margin-bottom:16px;min-width:0}.heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.heading a{color:#406154;font-size:.8rem}.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 table{width:100%;border-collapse:collapse;text-align:left;font-size:.83rem}th,td{padding:9px 4px;border-bottom:1px solid #edf0ed;overflow-wrap:anywhere}
@@ -101,17 +102,23 @@ function table(name,items,columns) {
 }
 function trend(data,targetId,series,metric,singular,plural) {
   const target=id(targetId);target.replaceChildren();
-  const timed=series.filter(row=>Number(row.value)>0);
-  if(!timed.length){target.textContent="No "+plural+" recorded in this period.";return;}
   const unit=data.granularity;
+  if(unit==="hour"&&!data.hourly.available){
+    target.textContent="Hourly breakdown wasn’t saved for this date. The daily totals above are still available.";
+    return;
+  }
+  const timed=series.filter(row=>Number(row.value)>0);
+  if(!timed.length&&unit!=="hour"){target.textContent="No "+plural+" recorded in this period.";return;}
   const millis=86400000;
   const pad=n=>String(n).padStart(2,"0");
   const offset=label=>{
+    if(unit==="hour")return Number(label);
     if(unit==="year")return Number(label.slice(0,4));
     if(unit==="month")return Number(label.slice(0,4))*12+Number(label.slice(5,7))-1;
     return Math.floor(Date.parse(label+"T00:00:00Z")/millis);
   };
   const shortDate=(i,includeYear=false)=>{
+    if(unit==="hour")return pad(i)+":00"+(includeYear?" UTC":"");
     if(unit==="year")return String(i);
     const full=unit==="month"?String(Math.floor(i/12)).padStart(4,"0")+"-"+pad(i%12+1)+"-01":new Date(i*millis).toISOString().slice(0,10);
     const month=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][Number(full.slice(5,7))-1];
@@ -119,8 +126,8 @@ function trend(data,targetId,series,metric,singular,plural) {
     return Number(full.slice(8,10))+" "+month+(includeYear?" "+full.slice(0,4):"");
   };
   const points=timed.map(r=>({i:offset(r.label),value:Number(r.value)})).filter(r=>Number.isFinite(r.i)).sort((a,b)=>a.i-b.i);
-  if(!points.length){target.textContent="No "+plural+" recorded in this period.";return;}
-  const first=data.all?points[0].i:offset(data.start);const last=offset(data.end);
+  if(!points.length&&unit!=="hour"){target.textContent="No "+plural+" recorded in this period.";return;}
+  const first=unit==="hour"?0:data.all?points[0].i:offset(data.start);const last=unit==="hour"?23:offset(data.end);
   if(!Number.isFinite(first)||!Number.isFinite(last)||last<first)return;
   const slots=last-first+1;
   const width=800,height=246,left=64,right=26,top=24,base=196,plot=width-left-right;
@@ -159,7 +166,7 @@ function trend(data,targetId,series,metric,singular,plural) {
     add("text",{x:number(xpos),y:225,"text-anchor":anchor,class:"chart-label"},shortDate(i,crossYear),svg);
   }
   target.append(svg);
-  const caption=document.createElement("p");caption.className="chart-caption";caption.textContent=summary+". Blank stretches have no recorded "+plural+".";
+  const caption=document.createElement("p");caption.className="chart-caption";caption.textContent=summary+(unit==="hour"?". Times are UTC.":". Blank stretches have no recorded "+plural+".");
   target.append(caption);
 }
 let mapData=null;
@@ -212,7 +219,11 @@ id("map-metric").addEventListener("change",()=>{if(mapData)renderMap(mapData);})
 function dateParams(){
  const period=id("period").value, q=new URLSearchParams();
  if(period==="all")q.set("period","all");
- else if(period==="custom"){
+ else if(period==="1"){
+  const day=id("day-date").value;
+  q.set("days","1");
+  if(day){q.set("start",day);q.set("end",day);}
+ } else if(period==="custom"){
   const start=id("start-date").value,end=id("end-date").value;
   if(!start||!end||start>end)throw Error("Choose a start and end date in order.");
   q.set("start",start);q.set("end",end);
@@ -228,14 +239,26 @@ async function load(){
    const data=await response.json();if(own!==serial)return;
    id("views").textContent=fmt(data.overview.views);
    id("visitors").textContent=fmt(data.overview.visitor_days);
-   id("range").textContent=(data.all?"All time":data.start+" to "+data.end)+" · "+data.granularity+" buckets";
+   const hourly=data.hourly;
+   id("visitor-total-label").textContent=hourly?"Estimated visitors in this day":"Estimated visitor-days";
+   id("visitor-note").textContent=hourly?
+     "Estimates are deduplicated within each hour. Someone active in two hours is counted in both, but only once in the daily total.":
+     "Daily estimates, not unique people across the whole range.";
+   id("range").textContent=hourly?data.start+" · hourly (UTC)":(data.all?"All time":data.start+" to "+data.end)+" · "+data.granularity+" buckets";
+   id("hour-table").hidden=!hourly?.available;
+   if(hourly?.available){
+     const counts=Object.fromEntries(hourly.series.visitors.map(x=>[Number(x.label),x.value]));
+     const hours=Array.from({length:24},(_,hour)=>({hour,value:hour<=hourly.throughHour?fmt(counts[hour]):"—"}));
+     table("hour-rows",hours,[x=>String(x.hour).padStart(2,"0")+":00",x=>x.value]);
+   }
    const find=(key)=>Number((data.actions.find(x=>x.label===key)||{}).value||0);
    id("headshots").textContent=fmt(find("headshot_click"));id("audio").textContent=fmt(find("audio_play"));
-   const trends=data.trends||{};
-   trend(data,"trend",trends.views||data.daily||[],"views","pageview","pageviews");
-   trend(data,"trend-visitors",trends.visitors||[],"visitors","estimated visitor-day","estimated visitor-days");
-   trend(data,"trend-headshots",trends.headshots||[],"headshots","headshot click","headshot clicks");
-   trend(data,"trend-audio",trends.audio||[],"audio","audio play","audio plays");
+   const trends=(hourly?hourly.series:data.trends)||{};
+   const view=hourly?{...data,granularity:"hour"}:data;
+   trend(view,"trend",trends.views||data.daily||[],"views","pageview","pageviews");
+   trend(view,"trend-visitors",trends.visitors||[],"visitors",hourly?"estimated visitor":"estimated visitor-day",hourly?"estimated visitors":"estimated visitor-days");
+   trend(view,"trend-headshots",trends.headshots||[],"headshots","headshot click","headshot clicks");
+   trend(view,"trend-audio",trends.audio||[],"audio","audio play","audio plays");
    mapData=data;renderMap(data);
    table("pages",data.pages,[x=>x.label,x=>fmt(x.value)]);
    table("referrers",data.referrers,[x=>x.label,x=>fmt(x.value)]);
@@ -248,9 +271,10 @@ async function load(){
  }catch(e){if(own===serial)status.textContent=e.message;}finally{if(own===serial){loading=false;id("refresh").disabled=false;}}
 }
 const today=new Date().toISOString().slice(0,10),monthAgo=new Date(Date.now()-29*86400000).toISOString().slice(0,10);
+id("day-date").max=today;
 id("start-date").max=today;id("start-date").value=monthAgo;
 id("end-date").max=today;id("end-date").value=today;
-id("period").addEventListener("change",()=>{const custom=id("period").value==="custom";id("custom-dates").hidden=!custom;if(!custom)load();});
+id("period").addEventListener("change",()=>{const custom=id("period").value==="custom";id("custom-dates").hidden=!custom;id("single-date").hidden=id("period").value!=="1";if(!custom)load();});
 id("date-filter").addEventListener("submit",e=>{e.preventDefault();load();});
 id("refresh").addEventListener("click",()=>load());
 const onReturn=()=>{if(!document.hidden&&!loading&&Date.now()-lastLoaded>=3000&&

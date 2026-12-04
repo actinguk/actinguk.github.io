@@ -30,6 +30,11 @@ test("stats refresh preserves the selected dates and doesn't poll a hidden tab",
   now+=5000;document.hidden=true;docEvents.visibilitychange();assert.equal(calls.length,2);
   document.hidden=false;docEvents.visibilitychange();winEvents.focus();await new Promise(setImmediate);
   assert.equal(calls.length,3);assert.equal(calls[1],calls[2]);
+  get("period").value="1";get("period").listeners.change();await new Promise(setImmediate);
+  assert.equal(calls.at(-1),"/api/stats?days=1");
+  assert.equal(get("single-date").hidden,false);
+  get("day-date").value="2026-12-03";get("refresh").listeners.click();await new Promise(setImmediate);
+  assert.equal(calls.at(-1),"/api/stats?days=1&start=2026-12-03&end=2026-12-03");
 });
 
 async function chartTest(data){
@@ -97,4 +102,23 @@ test("additional timeline panels and map show the chosen period without precise 
   gb.listeners.click();assert.match(e.get("map-info").textContent,/United Kingdom: 3/);
   e.get("map-metric").value="views";e.get("map-metric").listeners.change();
   assert.match(e.get("map-info").textContent,/45 pageviews mapped/);
+});
+
+
+test("one-day view shows UTC hourly counts and labels older archive data unavailable",async()=>{
+  const range={start:"2026-12-04",end:"2026-12-04",granularity:"day",
+    hourly:{available:true,inProgress:true,throughHour:10,
+      series:{views:[{label:"09",value:3}],visitors:[{label:"09",value:2}],headshots:[],audio:[]}}};
+  const t=await chartTest(range);
+  const els=t.reportElements;
+  const visitors=els.get("trend-visitors").children[0];
+  assert.match(visitors.children.find(n=>n.kind==="rect").children[0].textContent,/09:00 UTC: 2 estimated visitors/);
+  assert.equal(els.get("hour-table").hidden,false);
+  const rows=els.get("hour-rows").children;
+  assert.equal(rows.length,24);
+  assert.deepEqual(rows[9].children.map(td=>td.textContent),["09:00","2"]);
+  assert.deepEqual(rows[11].children.map(td=>td.textContent),["11:00","—"]);
+  const unavailable=await chartTest({...range,hourly:{available:false}});
+  assert.match(unavailable.reportElements.get("trend-visitors").textContent,/wasn’t saved/);
+  assert.equal(unavailable.reportElements.get("hour-table").hidden,true);
 });

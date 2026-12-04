@@ -8,16 +8,19 @@ from build_audio import ORDINAL_POLICY, narration_parts, needs_regeneration, rec
 class EditorialDateTests(unittest.TestCase):
     def test_single_dates_and_ranges(self):
         examples = {
-            "on 2 January and 3rd March": "on second January and third March",
-            "12th December 2026": "twelfth December 2026",
-            "10–13 Nov": "tenth–thirteenth Nov",
-            "15 to 24 December": "fifteenth to twenty-fourth December",
-            "2, 3 and 4 December": "second, third and fourth December",
-            "from 31st December to 1 January": "from thirty-first December to first January",
+            "on 2 January and 3rd March": "on 2nd January and 3rd March",
+            "12th December 2026": "12th December 2026",
+            "10–13 Nov": "10th–13th Nov",
+            "15 to 24 December": "15th to 24th December",
+            "2, 3 and 4 December": "2nd, 3rd and 4th December",
+            "from 31st December to 1 January": "from 31st of December to 1st January",
             "It opens on two November and runs until twenty-one November.":
-                "It opens on second November and runs until twenty-first November.",
-            "on 2&nbsp;November": "on second&nbsp;November",
-            "3RD DECEMBER": "THIRD DECEMBER",
+                "It opens on 2nd November and runs until 21st November.",
+            "on 2&nbsp;November": "on 2nd&nbsp;November",
+            "3RD DECEMBER": "3RD DECEMBER",
+            "third December to second January": "3rd of December to 2nd January",
+            "on the 23 March": "on the 23rd of March",
+            "11st, 12nd and 13rd January": "11th, 12th and 13th January",
         }
         for a,b in examples.items():
             with self.subTest(a=a):
@@ -26,10 +29,10 @@ class EditorialDateTests(unittest.TestCase):
 
     def test_ranks_are_ordinals_not_counts(self):
         examples = {
-            "Finished 2, came 3 overall.": "Finished second, came third overall.",
-            "a 21st-century run in 2 place": "a twenty-first-century run in second place",
-            "the 101st performance": "the one hundred and first performance",
-            "the 3 of January": "the third of January",
+            "Finished 2, came 3 overall.": "Finished 2nd, came 3rd overall.",
+            "a 21st-century run in 2 place": "a 21st-century run in 2nd place",
+            "the 101st performance": "the 101st performance",
+            "the 3 of January": "the 3rd of January",
             "Run 2 times; three actors came.": "Run 2 times; three actors came.",
             "We booked two May performances.": "We booked two May performances.",
             "finished 10 minutes later": "finished 10 minutes later",
@@ -46,7 +49,7 @@ class EditorialDateTests(unittest.TestCase):
                '</head><body><a href="/2-november.html">Tickets</a>'
                '<time datetime="2026-11-02">2 November</time>'
                '<script>const show="3 January";</script><cite>2 November</cite></body></html>')
-        want=old.replace('>2 November</time>','>second November</time>')
+        want=old.replace('>2 November</time>','>2nd November</time>')
         self.assertEqual(normalise_html(old),want)
         self.assertEqual(normalise_html(want),want)
 
@@ -57,6 +60,11 @@ class EditorialDateTests(unittest.TestCase):
         self.assertEqual(spoken,["Show opens second November","Two performers finished third."])
         self.assertTrue(needs_regeneration(old,spoken,prior))
         self.assertFalse(needs_regeneration(spoken,spoken,prior))
+        v1={**prior,"ordinal_policy":"spoken-en-gb-ordinals-v1"}
+        self.assertFalse(needs_regeneration(old,spoken,v1))
+        recent=["third December to second January"]
+        self.assertEqual(narration_parts(recent),["third of December to second January"])
+        self.assertTrue(needs_regeneration(recent,narration_parts(recent),v1))
         fixed=record_replacement("/news/show.html",dt.date(2026,11,2),"b"*64+".mp3",53,234,prior)
         self.assertEqual(fixed["ordinal_policy"],ORDINAL_POLICY)
         self.assertEqual(fixed["audio_history"],[{"audio":prior["audio"],"bytes":123}])

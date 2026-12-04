@@ -1,7 +1,6 @@
-import fs from 'node:fs';
-const { ordinals } = JSON.parse(fs.readFileSync(new URL('./editorial-dates.json', import.meta.url), 'utf8'));
 const monthYear = new Intl.DateTimeFormat('en-GB', {timeZone:'UTC', month:'long', year:'numeric'});
 export function ordinalDateLabel(iso) {
   const n = Number(iso.slice(8, 10));
-  return ordinals[n - 1] + ' ' + monthYear.format(new Date(iso + 'T12:00:00Z'));
+  const suffix = n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({1:'st',2:'nd',3:'rd'}[n % 10] ?? 'th');
+  return n + suffix + ' ' + monthYear.format(new Date(iso + 'T12:00:00Z'));
 }

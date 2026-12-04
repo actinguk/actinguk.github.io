@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Spell UK calendar days as ordinals, without modifying machine dates or HTML tags."""
+"""Format display ordinals as digits and speak them as English words."""
 import argparse
 from html.parser import HTMLParser
 import json
@@ -23,7 +23,7 @@ SEP = r"(?:" + S + r"*[-–—]" + S + r"*|" + S + r"+(?:to|and)" + S + r"+|," +
 DAY_MATCH = re.compile(r"(?<![A-Za-z0-9])" + DAY + r"(?![A-Za-z0-9])", re.I)
 UK_DATE = re.compile(
     r"(?<![A-Za-z0-9_./£€$@+:#-])(?P<days>" + DAY + "(?:" + SEP + DAY + r"){0,5})"
-    + S + r"+(?P<month>" + MON + r")(?![A-Za-z0-9_-])", re.I
+    + S + r"+(?:(?P<of>of)" + S + r"+)?(?P<month>" + MON + r")(?![A-Za-z0-9_-])", re.I
 )
 AFTER_DATE = re.compile(r"^(?:" + S + r")*(?:$|[,.;:!?()\]–—/]|\d{4}\b|(?:at|to|and|until|through|in|from)\b)", re.I)
 BEFORE_DATE = re.compile(
@@ -67,10 +67,20 @@ def spell(n, *, ordinal=False):
             return lead + join + spell(low, ordinal=ordinal)
 
 
-def normalise_text(text, *, speech=False):
+def suffix(n):
+    return "th" if 11 <= n % 100 <= 13 else {1:"st",2:"nd",3:"rd"}.get(n % 10,"th")
+
+NEXT_ENDPOINT = re.compile(r"^"+S+r"+to"+S+r"+(?:"+DAY+r")"+S+r"+(?:of"+S+r"+)?(?:"+MON+r")\b",re.I)
+WITH_THE = re.compile(r"\bthe"+S+r"+$", re.I)
+WORD_CENTURY = re.compile(r"(?<![\w-])(?P<word>"+WORD_DAY+r")(?=[- ‐‑]+centur(?:y|ies)\b)", re.I)
+
+def normalise_text(text, *, speech=False, legacy=False):
+    if speech and not legacy:
+        text = normalise_text(text)
+
     def match(m):
         mon = m["month"]
-        if not mon[0].isupper():
+        if not mon[0].isupper() or (legacy and m["of"]):
             return m[0]
         days = m["days"]
         tokens = list(DAY_MATCH.finditer(days))
@@ -86,7 +96,7 @@ def normalise_text(text, *, speech=False):
             raw = t[0]
             key = re.sub(r"[-‐‑ ]", "-", raw.lower())
             n = int(re.match(r"\d+", raw)[0]) if raw[0].isdigit() else WORDS[key]
-            word = ORDINALS[n-1]
+            word = ORDINALS[n-1] if speech else str(n) + suffix(n)
             if upper_label:
                 return word.upper()
             if raw[0].isupper():
@@ -102,18 +112,31 @@ def normalise_text(text, *, speech=False):
                 spoken.append(convert(token))
             changed = "".join(spoken)
             mon = MONTH[mon.lower()]
-        return changed + text[m.end("days"):m.start("month")] + mon
+        gap = text[m.end("days"):m.start("month")]
+        if not speech and not m["of"] and len(tokens)==1 and (WITH_THE.search(left) or NEXT_ENDPOINT.match(right)):
+            gap = gap + ("OF" if upper_label else "of") + gap
+        return changed + gap + mon
     text = UK_DATE.sub(match, text)
     def order(m):
         prefix = m.groupdict().get("cue") or ""
-        result = spell(int(m["n"]), ordinal=True)
+        n = int(m["n"])
+        result = spell(n, ordinal=True) if speech else str(n)+suffix(n)
         if m[0].isupper():
             result = result.upper()
         return prefix + result
     text = NUMERIC_ORDINAL.sub(order, text)
     text = OF_MONTH.sub(order, text)
     text = RANK.sub(order, text)
-    return PLACE.sub(order, text)
+    text = PLACE.sub(order, text)
+    if not speech:
+        def century(m):
+            key = re.sub(r"[-‐‑ ]", "-", m["word"].lower())
+            if key not in ORDINALS:
+                return m[0]
+            n = WORDS[key]
+            return str(n)+suffix(n)
+        text = WORD_CENTURY.sub(century,text)
+    return text
 
 
 SKIP = {

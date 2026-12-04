@@ -18,7 +18,7 @@ from editorial_dates import normalise_text
 
 VOICE = os.getenv("KOKORO_VOICE", "bf_isabella")
 VERSION = "kokoro-0.9.4-v1-0-64k-v2"
-ORDINAL_POLICY = "spoken-en-gb-ordinals-v1"
+ORDINAL_POLICY = "spoken-en-gb-ordinals-v2"
 RATE = 24000
 SECTIONS = ("news", "london-fringe-theatre")
 RETENTION = 30
@@ -63,7 +63,17 @@ def narration_parts(parts):
     return [normalise_text(part, speech=True) for part in parts]
 
 def needs_regeneration(original, spoken, prior):
-    return prior is None or (prior.get("ordinal_policy") != ORDINAL_POLICY and original != spoken)
+    if prior is None:
+        return True
+    old_policy = prior.get("ordinal_policy")
+    if old_policy == ORDINAL_POLICY:
+        return False
+    if prior.get("audio", "").endswith("/"+key_for(spoken)+".mp3"):
+        return False
+    if old_policy == "spoken-en-gb-ordinals-v1":
+        previous = [normalise_text(part, speech=True, legacy=True) for part in original]
+        return previous != spoken
+    return original != spoken
 
 def audio_records(row):
     """Keep existing direct MP3 links available after publishing a corrected rendition."""

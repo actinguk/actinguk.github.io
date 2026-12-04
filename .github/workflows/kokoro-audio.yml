@@ -77,7 +77,7 @@ jobs:
           else
             python scripts/build_audio.py --site _site --cache .audio-cache
           fi
-      - name: Spell out visible ordinal dates and ranks across the site
+      - name: Format visible dates and ordinals across the site
         run: |
           python scripts/editorial_dates.py --site _site
           python scripts/editorial_dates.py --site _site --check

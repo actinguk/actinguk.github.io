@@ -201,13 +201,38 @@
   // Both views use the same compact panel, with a one-click decline on the first view.
   let prompt;
   let settingsOpener;
+  const previouslyInteractive = new Set();
+  function setExpanded(expanded) {
+    if (!prompt) return;
+    prompt.classList.toggle("auk-ga-expanded", expanded);
+    if (expanded) {
+      prompt.setAttribute("role", "dialog");
+      prompt.setAttribute("aria-modal", "true");
+      for (const child of document.body.children) {
+        if (child === prompt || child.inert) continue;
+        previouslyInteractive.add(child);
+        child.inert = true;
+      }
+    } else {
+      prompt.removeAttribute("role");
+      prompt.removeAttribute("aria-modal");
+      for (const child of previouslyInteractive) child.inert = false;
+      previouslyInteractive.clear();
+    }
+  }
+  function hidePrompt() {
+    if (!prompt) return;
+    setExpanded(false);
+    prompt.hidden = true;
+  }
   function ensurePrompt() {
     if (prompt) return;
     const style = document.createElement("style");
     style.textContent = [
       "#auk-ga-prompt{box-sizing:border-box;position:fixed;inset:auto max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) auto;z-index:200;width:min(450px,calc(100% - 24px));max-height:85vh;max-height:85dvh;overflow:auto;background:#fff;color:#181818;border:1px solid #242424;box-shadow:0 4px 15px #20272720;font:15px/1.45 system-ui,sans-serif}",
-      "@media(max-width:600px){#auk-ga-prompt{inset:auto 0 0;width:100%;border-inline:0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom)}}",
-      "#auk-ga-prompt[hidden]{display:none}",
+      "#auk-ga-prompt.auk-ga-expanded{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(540px,calc(100% - 24px));box-shadow:0 0 0 100vmax #0005}",
+      "@media(max-width:600px){#auk-ga-prompt{inset:auto 0 0;width:100%;border-inline:0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 0 0 100vmax #0005}#auk-ga-prompt.auk-ga-expanded{inset:0;transform:none;width:100%;max-height:none;border:0;display:flex;flex-direction:column}#auk-ga-prompt.auk-ga-expanded .auk-ga-body{flex:1;display:flex;flex-direction:column}#auk-ga-prompt.auk-ga-expanded .auk-ga-save{margin-top:auto}#auk-ga-prompt:not(.auk-ga-expanded) .auk-ga-buttons{grid-template-columns:1fr}}",
+      "#auk-ga-prompt[hidden]{display:none!important}",
       "#auk-ga-prompt .auk-ga-titlebar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 16px;border-bottom:1px solid #242424;min-height:48px;box-sizing:border-box}",
       "#auk-ga-prompt h2{margin:0;font:500 14px/1.3 system-ui,sans-serif;letter-spacing:.065em;text-transform:uppercase}",
       "#auk-ga-prompt .auk-ga-body{padding:15px 16px 16px}",
@@ -218,6 +243,7 @@
       "#auk-ga-prompt button.auk-ga-link{min-height:44px;border:0;padding-inline:0;background:transparent;color:#181818;text-decoration:underline}",
       "#auk-ga-prompt .auk-ga-settings,#auk-ga-prompt .auk-ga-save{width:100%;background:#fff;color:#181818}",
       "#auk-ga-prompt .auk-ga-settings{margin-bottom:8px;letter-spacing:.045em;text-transform:uppercase}",
+      "#auk-ga-prompt .auk-ga-preferences-title{margin:18px 0 10px;font:500 19px/1.3 system-ui,sans-serif}",
       "#auk-ga-prompt .auk-ga-save{margin-top:12px;letter-spacing:.045em;text-transform:uppercase}",
       "#auk-ga-prompt label{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:5px 0;border-block:1px solid #c5caca;cursor:pointer}",
       "#auk-ga-prompt input[type=checkbox]{width:20px;height:20px;accent-color:#4d5c5b}",
@@ -240,9 +266,22 @@
       }
     });
     prompt.addEventListener("keydown", event => {
-      if (event.key === "Escape" && prompt.querySelector("[data-ga4-back]")) {
+      if (!prompt.classList.contains("auk-ga-expanded")) return;
+      if (event.key === "Escape") {
         event.preventDefault();
         closeSettings();
+      }
+      if (event.key === "Tab") {
+        const items = prompt.querySelectorAll("a[href], button:not([disabled]), input:not([disabled])");
+        const first = items[0], last = items[items.length - 1];
+        const focused = document.activeElement;
+        if (event.shiftKey && (focused === first || focused === prompt.querySelector("h2"))) {
+          event.preventDefault();
+          last?.focus();
+        } else if (!event.shiftKey && focused === last) {
+          event.preventDefault();
+          first?.focus();
+        }
       }
     });
     document.body.appendChild(prompt);
@@ -254,17 +293,19 @@
       showPrompt();
       prompt.querySelector("[data-ga4-open]").focus({ preventScroll: true });
     } else {
-      prompt.hidden = true;
+      hidePrompt();
       if (opener?.isConnected) opener.focus({ preventScroll: true });
     }
   }
   function showPrompt(settings = false) {
     ensurePrompt();
+    setExpanded(settings);
     prompt.innerHTML = settings
       ? '<div class="auk-ga-titlebar"><h2 id="auk-ga-title" tabindex="-1">Cookie settings</h2>' +
         '<button type="button" class="auk-ga-link" data-ga4-back>Close</button></div>' +
         '<div class="auk-ga-body"><p>These optional cookies from Google help us see which pages people use. ' +
         'The site works without them. <a href="/privacy/#google-analytics">Privacy details</a></p>' +
+        '<h3 class="auk-ga-preferences-title">Manage cookie preferences</h3>' +
         '<label>Optional measurement cookies <input type="checkbox"></label>' +
         '<button type="button" class="auk-ga-save" data-ga4-save>Save preferences</button></div>'
       : '<div class="auk-ga-titlebar"><h2 id="auk-ga-title">Your cookie settings</h2></div>' +
@@ -300,10 +341,10 @@
     else stop();
     if (!controls) {
       if (!current) showPrompt();
-      else if (prompt) prompt.hidden = true;
+      else hidePrompt();
       return;
     }
-    if (prompt) prompt.hidden = true;
+    hidePrompt();
     controls.hidden = false;
     controls.querySelector("[data-ga4-status]").textContent =
       current === "allow" ? "Google Analytics is on in this browser." :

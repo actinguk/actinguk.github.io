@@ -128,10 +128,9 @@
       if (host === "kirill.co.uk" || host === "www.kirill.co.uk") send("headshot_click");
     } catch { /* Ignore invalid URLs */ }
   }, true);
-  // Track completed directory searches, never each keystroke or emails/numbers.
+  // Count completed directory searches without sending the text people entered.
   const search = document.querySelector("input#search");
   if (search) search.addEventListener("change", () => {
-    const term = search.value.trim().replace(/\s+/g, " ");
-    if (/^[\p{L}\s'-]{3,48}$/u.test(term)) send("site_search", term);
+    if (search.value.trim()) send("site_search");
   });
 })();

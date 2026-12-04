@@ -66,6 +66,38 @@ function device(agent) {
   if (/Mobile|Android|iPhone|iPod/i.test(agent)) return "Mobile";
   return "Desktop";
 }
+function browserFamily(ua) {
+  if (/Edg(?:e|A|iOS)?\//i.test(ua)) return "Edge";
+  if (/OPR\/|Opera/i.test(ua)) return "Opera";
+  if (/SamsungBrowser\//i.test(ua)) return "Samsung Internet";
+  if (/Firefox\/|FxiOS\//i.test(ua)) return "Firefox";
+  if (/Chrome\/|CriOS\//i.test(ua)) return "Chrome";
+  if (/Safari\//i.test(ua)) return "Safari";
+  return "Other / unknown";
+}
+function operatingSystem(ua) {
+  if (/iPhone|iPad|iPod/i.test(ua)) return "iOS / iPadOS";
+  if (/Android/i.test(ua)) return "Android";
+  if (/Windows/i.test(ua)) return "Windows";
+  if (/CrOS/i.test(ua)) return "ChromeOS";
+  if (/Macintosh|Mac OS X/i.test(ua)) return "macOS";
+  if (/Linux/i.test(ua)) return "Linux";
+  return "Other / unknown";
+}
+function engine(host) {
+  if (/^(?:[a-z0-9-]+\.)*google\.(?:com|[a-z]{2}|co\.[a-z]{2}|com\.[a-z]{2})$/i.test(host)) return "Google";
+  for (const [domain,name] of Object.entries({"bing.com":"Bing","yahoo.com":"Yahoo","duckduckgo.com":"DuckDuckGo","ecosia.org":"Ecosia","search.brave.com":"Brave Search","yandex.com":"Yandex","yandex.ru":"Yandex","baidu.com":"Baidu","startpage.com":"Startpage"})) {
+    if (host===domain || host.endsWith("."+domain)) return name;
+  }
+  return "";
+}
+function channel(host) {
+  if (engine(host)) return "Organic search (referrer)";
+  if (host==="Internal") return "Internal navigation";
+  if (host==="Direct / unknown") return host;
+  if (/(^|\.)(facebook\.com|instagram\.com|linkedin\.com|reddit\.com|tiktok\.com|x\.com|twitter\.com|t\.co|threads\.com|bsky\.app|youtube\.com)$/i.test(host)) return "Social";
+  return "Other websites";
+}
 function referer(value) {
   try {
     const u = new URL(value);
@@ -89,20 +121,17 @@ async function collect(request, env) {
   if (!["pageview","audio_play","headshot_click","site_search"].includes(type)) return respond("", 400, "text/plain");
   if (typeof path !== "string" || !path.startsWith("/") || path.startsWith("//") || path.length > 240 || /[\r\n<>]/.test(path)) return respond("", 400, "text/plain");
   if (path.startsWith("/statistics/")) return respond("", 204, "text/plain", {"Access-Control-Allow-Origin":origin,"Vary":"Origin"});
-  let detail = "";
-  if (type === "site_search") {
-    detail = String(payload.detail || "").trim().toLowerCase().replace(/\s+/g," ");
-    // Ignore personal identifiers, numbers and long free-form text.
-    if (!/^[\p{L}\s'-]{3,48}$/u.test(detail) || /@/.test(detail)) return respond("",204,"text/plain");
-  }
   const now = new Date();
   const day = now.toISOString().slice(0,10);
-  const key = await visitorKey(request, env, day); // Daily rotating hash; no IP or UA is saved.
-  const country = code(request.cf?.country || "Unknown").slice(0,2);
+  const key = await visitorKey(request, env, day);
+  const country = code(request.cf?.country || "ZZ").slice(0,2);
   const ua = request.headers.get("User-Agent") || "";
+  const ref = referer(payload.ref);
+  // Never retain the text entered into the visitor-facing directory search box.
+  const detail = type==="pageview" ? JSON.stringify({browser:browserFamily(ua),os:operatingSystem(ua),engine:engine(ref),channel:channel(ref)}) : "";
   await env.DB.prepare(
     "INSERT INTO au_events (day, kind, path, referrer, country, device, daily_visitor, detail) VALUES (?, ?, ?, ?, ?, ?, ?, ?)"
-  ).bind(day, type, path, referer(payload.ref), country, device(ua), key, detail).run();
+  ).bind(day, type, path, ref, country, device(ua), key, detail).run();
   return respond("", 204, "text/plain", {"Access-Control-Allow-Origin":origin,"Vary":"Origin"});
 }
 async function login(request, env) {
@@ -125,21 +154,61 @@ async function login(request, env) {
   const cookie = await makeSession(env);
   return respond("",303,"text/plain",{"Location":"/","Set-Cookie":"au_session="+cookie+"; HttpOnly; Secure; SameSite=Strict; Path=/; Max-Age=43200"});
 }
-async function stats(env, days) {
-  const start = new Date(Date.now() - (days-1)*DAY_MS).toISOString().slice(0,10);
-  const bind = (sql) => env.DB.prepare(sql).bind(start).all().then(r=>r.results);
-  const [overview, daily, pages, referrers, countries, devices, actions, searches, terms] = await Promise.all([
-    bind("SELECT COUNT(*) AS views, COUNT(DISTINCT daily_visitor) AS visitor_days FROM au_events WHERE day>=? AND kind='pageview'"),
-    bind("SELECT day AS label,COUNT(*) AS value FROM au_events WHERE day>=? AND kind='pageview' GROUP BY day ORDER BY day"),
-    bind("SELECT path AS label,COUNT(*) AS value FROM au_events WHERE day>=? AND kind='pageview' GROUP BY path ORDER BY value DESC LIMIT 30"),
-    bind("SELECT referrer AS label,COUNT(*) AS value FROM au_events WHERE day>=? AND kind='pageview' GROUP BY referrer ORDER BY value DESC LIMIT 15"),
-    bind("SELECT country AS label,COUNT(*) AS value FROM au_events WHERE day>=? AND kind='pageview' GROUP BY country ORDER BY value DESC LIMIT 15"),
-    bind("SELECT device AS label,COUNT(*) AS value FROM au_events WHERE day>=? AND kind='pageview' GROUP BY device ORDER BY value DESC"),
-    bind("SELECT kind AS label,COUNT(*) AS value FROM au_events WHERE day>=? AND kind!='pageview' GROUP BY kind ORDER BY value DESC"),
-    bind("SELECT detail AS label,COUNT(*) AS value FROM au_events WHERE day>=? AND kind='site_search' AND detail!='' GROUP BY detail ORDER BY value DESC LIMIT 20"),
-    env.DB.prepare("SELECT query AS label, clicks, impressions, ctr, position FROM au_search_queries ORDER BY clicks DESC, impressions DESC LIMIT 30").all().then(r=>r.results)
+const P = "FROM selected WHERE kind='pageview'";
+const jsonField = key => "COALESCE(NULLIF(json_extract(CASE WHEN json_valid(detail) THEN detail ELSE '{}' END, '$."+key+"'),''),'Other / unknown')";
+const group = (metric, field, extra="") => "SELECT day,'"+metric+"' AS metric,"+field+" AS label,COUNT(*) AS total "+P+extra+" GROUP BY day,"+field;
+const ROLLUP = [
+  "SELECT day,'summary' AS metric,'views' AS label,COUNT(*) AS total "+P+" GROUP BY day",
+  "SELECT day,'summary','visitor_days',COUNT(DISTINCT daily_visitor) "+P+" GROUP BY day",
+  group("pages","path"), group("referrers","referrer"), group("countries","country"), group("devices","device"),
+  group("browsers",jsonField("browser")), group("systems",jsonField("os")),
+  group("channels",jsonField("channel")),
+  group("engines",jsonField("engine")," AND "+jsonField("engine")+"!='Other / unknown'"),
+  "SELECT day,'actions',kind,COUNT(*) FROM selected WHERE kind!='pageview' GROUP BY day,kind"
+].join(" UNION ALL ");
+function validDate(date) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date || "") || date.startsWith("0000-")) return false;
+  const stamp=Date.parse(date+"T00:00:00.000Z");
+  return Number.isFinite(stamp)&&new Date(stamp).toISOString().slice(0,10)===date;
+}
+function reportRange(params,now=new Date()) {
+  const today=now.toISOString().slice(0,10);
+  const days=Number(params.get("days")||30);
+  const all=params.get("period")==="all";
+  const fallback=new Date(now.getTime()-([7,30,90,365].includes(days)?days-1:29)*DAY_MS).toISOString().slice(0,10);
+  const start=all?"0001-01-01":(params.get("start")||fallback);
+  const end=params.get("end")||today;
+  return validDate(start)&&validDate(end)&&start<=end&&end<=today?{start,end,all}:null;
+}
+async function stats(env,range) {
+  const {start,end,all}=range;
+  // Today's rows and archived days are disjoint: the archive write and raw
+  // deletion commit together. Reports never add the same visit twice.
+  const period=Date.parse(end)-Date.parse(start);
+  const granularity=all?"month":period>DAY_MS*2000?"year":period>DAY_MS*95?"month":"day";
+  const bucket=granularity==="year"?"substr(day,1,4)":granularity==="month"?"substr(day,1,7)":"day";
+  const sql="WITH selected AS (SELECT * FROM au_events WHERE day BETWEEN ? AND ?), raw_totals AS ("+ROLLUP+"), combined AS (SELECT day,metric,label,total FROM raw_totals UNION ALL SELECT day,metric,label,total FROM au_daily_stats WHERE day BETWEEN ? AND ?), grouped AS (SELECT metric,label,SUM(total) AS value FROM combined GROUP BY metric,label UNION ALL SELECT 'trend',"+bucket+",SUM(total) FROM combined WHERE metric='summary' AND label='views' GROUP BY "+bucket+"), ranked AS (SELECT metric,label,value,ROW_NUMBER() OVER(PARTITION BY metric ORDER BY value DESC,label) AS rank FROM grouped) SELECT metric,label,value FROM ranked WHERE metric='trend' OR rank<=100 ORDER BY metric, CASE WHEN metric='trend' THEN label END, value DESC,label";
+  const [result,legacy]=await Promise.all([
+    env.DB.prepare(sql).bind(start,end,start,end).all(),
+    env.DB.prepare("SELECT query AS label,clicks,impressions,ctr,position FROM au_search_queries ORDER BY clicks DESC,impressions DESC LIMIT 100").all()
   ]);
-  return {days, since:start, overview:overview[0] || {views:0,visitor_days:0}, daily, pages, referrers, countries, devices, actions, searches, terms};
+  const by={};
+  for (const {metric,label,value} of result.results) (by[metric]??=[]).push({label,value});
+  const get=metric=>by[metric]||[];
+  const sum=(m,k)=>Number((get(m).find(x=>x.label===k)||{}).value||0);
+  return {start,end,since:start,all,granularity,overview:{views:sum("summary","views"),visitor_days:sum("summary","visitor_days")},daily:get("trend"),pages:get("pages"),referrers:get("referrers"),countries:get("countries"),devices:get("devices"),browsers:get("browsers"),systems:get("systems"),engines:get("engines"),channels:get("channels"),actions:get("actions"),terms:legacy.results,days:Math.floor(period/DAY_MS)+1};
+}
+async function archive(env) {
+  // 03:11 UTC: archive completed days. Commit counters and erase raw rows
+  // atomically per day. Never delete a day's rows if its summary failed.
+  const pending=await env.DB.prepare("SELECT DISTINCT day FROM au_events WHERE day<date('now') ORDER BY day LIMIT 14").all();
+  for (const {day} of pending.results) {
+    await env.DB.batch([
+      env.DB.prepare("INSERT OR REPLACE INTO au_daily_stats(day,metric,label,total) SELECT day,metric,label,total FROM (WITH selected AS (SELECT * FROM au_events WHERE day=?) "+ROLLUP+")").bind(day),
+      env.DB.prepare("DELETE FROM au_events WHERE day=?").bind(day)
+    ]);
+  }
+  await env.DB.prepare("DELETE FROM au_login_attempts WHERE window_start < ?").bind(Date.now()-2*DAY_MS).run();
 }
 function parseCSV(text) {
   const rows = [];
@@ -189,7 +258,7 @@ export default {
     const pathname=new URL(request.url).pathname;
     if(pathname==="/health") {
       let ready=!!(env.DB&&env.ADMIN_PASSWORD&&env.SESSION_SECRET&&env.HASH_SECRET);
-      if(ready) {try{await env.DB.prepare("SELECT 1 FROM au_events LIMIT 1").first();}catch{ready=false;}}
+      if(ready) {try{await env.DB.prepare("SELECT 1 FROM au_events LIMIT 1").first();await env.DB.prepare("SELECT 1 FROM au_daily_stats LIMIT 1").first();}catch{ready=false;}}
       return json({ready});
     }
     if(!env.DB || !env.ADMIN_PASSWORD || !env.SESSION_SECRET || !env.HASH_SECRET) return respond("Analytics not configured",503,"text/plain");
@@ -208,17 +277,15 @@ export default {
       if(!authorised)return respond("Unauthorised",401,"text/plain");
       if(pathname==="/app.js" && request.method==="GET")return respond(CLIENT,200,"text/javascript; charset=utf-8");
       if(pathname==="/api/stats" && request.method==="GET") {
-        const days=Number(new URL(request.url).searchParams.get("days")||30);
-        return json(await stats(env,[7,30,90].includes(days)?days:30));
+        const range=reportRange(new URL(request.url).searchParams);
+        if(!range)return json({error:"Choose valid dates: start before or on end, and end no later than today (UTC)."},400);
+        return json(await stats(env,range));
       }
       if(pathname==="/api/import" && request.method==="POST")return await importCSV(request,env);
       return respond("Not found",404,"text/plain");
     }catch(e){ console.error("Analytics request failed",e.message);return respond("Service unavailable",503,"text/plain"); }
   },
   async scheduled(_event,env,ctx) {
-    ctx.waitUntil(Promise.all([
-      env.DB.prepare("DELETE FROM au_events WHERE day < date('now','-90 days')").run(),
-      env.DB.prepare("DELETE FROM au_login_attempts WHERE window_start < ?").bind(Date.now()-2*DAY_MS).run()
-    ]));
+    ctx.waitUntil(archive(env));
   }
 };

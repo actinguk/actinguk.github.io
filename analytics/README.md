@@ -27,9 +27,9 @@ Verify that `/health` returns `{"ready":true}`, the owner login works, the live 
 
 ## Statistics and privacy
 
-A first-party script embedded in each Acting UK HTML page sends page views, referring **host** (not full query strings), browser's broad device class, Cloudflare country code, HTML5 audio plays, clicks to kirill.co.uk and optional on-site directory searches. No client cookie or persistent visitor ID is created. IP and User-Agent are used only in-memory to create a daily rotating HMAC, stored for an estimated **visitor-day** count; the raw values are not written to the database. Events older than 90 days are automatically deleted daily. The script skips Global Privacy Control and Do Not Track requests; do not add third-party tracking or fingerprinting.
+A first-party script embedded in each Acting UK HTML page sends page views, referring **host** (not full query strings), browser/device and operating-system families, broad acquisition channel and recognised referring search engine, Cloudflare country code, HTML5 audio plays, clicks to kirill.co.uk and counts of on-site directory searches. It does not store visitors’ directory search text. No client cookie or persistent visitor ID is created. IP and User-Agent are used only in-memory to create a daily rotating HMAC, stored for an estimated **visitor-day** count; the raw values are not written to the database. The 03:11 UTC job aggregates each completed UTC day into per-dimension totals in `au_daily_stats` and deletes its event rows in the same database transaction. No identifier or event timestamp enters the archive. The calendar has no application retention or lookback cap; cloud quotas still apply. Trends group longer selections into months or years. Browser/OS detail is available only after the upgrade; past events without it are shown as unknown. The script skips Global Privacy Control and Do Not Track requests; do not add third-party tracking or fingerprinting.
 
-The collector restricts browser Origins to Acting UK, but this is not an anti-bot guarantee and numbers are not exact. Browsers and content blockers can prevent tracking. Keyword data cannot be obtained from a pixel; the dashboard accepts a Search Console **Queries CSV** (from Search Console > Performance > Export). Such imports are authenticated and replace the previous imported report; they must not be mistaken for automatic or complete search query reporting. Google may anonymise some terms.
+The collector restricts browser Origins to Acting UK, but this is not an anti-bot guarantee and numbers are not exact. Browsers and content blockers can prevent tracking. Keyword data cannot be obtained from a pixel or a referring domain. Search-engine attribution is separate from query reporting; the dashboard accepts a Search Console **Queries CSV** (from Search Console > Performance > Export). Such imports are authenticated and replace the previous imported report; they must not be mistaken for automatic or complete search query reporting. Google may anonymise some terms. The imported query snapshot is not filtered by the visitor-traffic calendar.
 
 The dashboard is served dynamically by Cloudflare **after** checking an HttpOnly, Secure, SameSite=Strict, expiring HMAC-signed cookie. Static GitHub Pages never has access to the password, secrets, raw database, or reporting API. Authentication is rate-limited in D1. Log out to invalidate the browser cookie; signing sessions are stateless until expiry (12 hours), and changing SESSION_SECRET invalidates all sessions.
 
@@ -43,6 +43,7 @@ GitHub Pages cannot host or protect a server-side analytics database. The Worker
 node --check analytics/worker.js
 node --check analytics/dashboard.js
 node --check assets/analytics.js
+node --test analytics/worker.test.mjs # Node 24+ (SQLite archive integration test)
 python3 scripts/install_analytics.py --check
 python3 scripts/validate_seo.py
 ```

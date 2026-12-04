@@ -67,3 +67,50 @@ test("login grants an expiring signed session and logout clears it",async()=>{
   assert.equal(logout.status,303);
   assert.match(logout.headers.get("set-cookie"),/Max-Age=0/);
 });
+
+test("archives older days without losing views or doubling the live total",async()=>{
+  const {DatabaseSync}=await import("node:sqlite");
+  const {readFileSync}=await import("node:fs");
+  const sql=new DatabaseSync(":memory:");
+  sql.exec(readFileSync(new URL("./schema.sql",import.meta.url),"utf8"));
+  const d1={
+    prepare(query){
+      const stmt=sql.prepare(query);
+      return{ bind(...args){this.args=args;return this;}, async first(){return stmt.get(...(this.args||[]));}, async all(){return {results:stmt.all(...(this.args||[]))};}, async run(){return stmt.run(...(this.args||[]));} };
+    },
+    async batch(jobs){sql.exec("BEGIN");try{for(const job of jobs)await job.run();sql.exec("COMMIT");}catch(e){sql.exec("ROLLBACK");throw e;}}
+  };
+  const live={...env,DB:d1};
+  const insert=sql.prepare("INSERT INTO au_events(day,kind,path,referrer,country,device,daily_visitor,detail) VALUES (?, 'pageview','/news/test.html','www.bing.com','GB','Desktop',?,?)");
+  const details=JSON.stringify({browser:"Edge",os:"Windows",engine:"Bing",channel:"Organic search (referrer)"});
+  insert.run("2015-02-03","old-hash",details);
+  insert.run("2015-02-03","old-hash",details);
+  const form=new URLSearchParams({password:env.ADMIN_PASSWORD});
+  const login=await worker.fetch(request("/login",{method:"POST",headers:{Origin:url},body:form}),live);
+  const cookie=login.headers.get("Set-Cookie").split(";")[0];
+  const call=async q=>worker.fetch(request("/api/stats?"+q,{headers:{Cookie:cookie}}),live);
+  const before=await (await call("start=2010-01-01&end=2025-12-31")).json();
+  assert.equal(before.overview.views,2);
+  assert.equal(before.overview.visitor_days,1);
+  assert.deepEqual(before.engines,[{label:"Bing",value:2}]);
+  let arch;
+  await worker.scheduled({},live,{waitUntil(p){arch=p;}});
+  await arch;
+  assert.equal(sql.prepare("SELECT COUNT(*) AS n FROM au_events").get().n,0);
+  assert.equal(sql.prepare("SELECT SUM(total) AS n FROM au_daily_stats WHERE metric='summary' AND label='views'").get().n,2);
+  assert.ok(!JSON.stringify(sql.prepare("SELECT * FROM au_daily_stats").all()).includes("old-hash"));
+  const after=await (await call("start=2010-01-01&end=2025-12-31")).json();
+  assert.deepEqual(after,before);
+  const all=await (await call("period=all")).json();
+  assert.equal(all.overview.views,2);
+  assert.equal((await call("start=2025-02-29&end=2025-12-31")).status,400);
+  assert.equal((await call("start=2020-01-01&end=2019-01-01")).status,400);
+});
+
+test("collects coarse browser, OS and engine without retaining directory search text",async()=>{
+  const send=(type,detail)=>worker.fetch(request("/collect",{method:"POST",headers:{Origin:"https://actinguk.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 Chrome/128.0 Safari/537.36 Edg/128.0"},body:JSON.stringify({type,path:"/directory.html",ref:"https://www.bing.com/search?q=private",detail})}),env);
+  await send("pageview","");
+  assert.deepEqual(JSON.parse(sqlCalls.at(-1).params[7]),{browser:"Edge",os:"Windows",engine:"Bing",channel:"Organic search (referrer)"});
+  await send("site_search","Name should never be kept");
+  assert.equal(sqlCalls.at(-1).params[7],"");
+});

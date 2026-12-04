@@ -27,3 +27,13 @@ CREATE TABLE IF NOT EXISTS au_search_queries (
   position REAL NOT NULL,
   updated_at TEXT NOT NULL
 );
+
+
+-- Retain daily, separate metric totals without an identifier or event timestamps.
+CREATE TABLE IF NOT EXISTS au_daily_stats (
+  day TEXT NOT NULL,
+  metric TEXT NOT NULL,
+  label TEXT NOT NULL,
+  total INTEGER NOT NULL,
+  PRIMARY KEY(day,metric,label)
+) WITHOUT ROWID;

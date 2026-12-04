@@ -45,6 +45,13 @@ for(const width of [1440,390]){
     if(!await page.locator('#'+id).isVisible())errors.push('Calendar quick view did not open '+id);
    }
   }
+  const mastheadColors=await page.evaluate(()=>{
+    const header=document.querySelector('#acting-uk-header')||document.querySelector('header:has(a.logo)');
+    if(!header)return null;
+    const style=getComputedStyle(header);
+    return {header:style.backgroundColor,body:getComputedStyle(document.body).backgroundColor,border:style.borderBottomColor,borderWidth:style.borderBottomWidth};
+  });
+  if(!mastheadColors||mastheadColors.header!==mastheadColors.body||mastheadColors.body!=='rgb(230, 239, 240)'||(mastheadColors.borderWidth!=='0px'&&mastheadColors.border!=='rgba(0, 0, 0, 0)'))errors.push('Masthead canvas or divider mismatch '+path+' '+width+' '+JSON.stringify(mastheadColors));
   const spacing=await page.evaluate(()=>{
     const head=document.querySelector('#acting-uk-header .auk-logo, header .logo'),foot=document.querySelector('footer.site-footer .site-footer-logo'),main=document.querySelector('main.wrap, main .wrap'),nav=document.querySelector('#acting-uk-header .auk-masthead, header .wrap.nav');
     if(!head||!main||!nav)return null;

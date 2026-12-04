@@ -21,7 +21,7 @@
     const style = document.createElement("style");
     style.id = "acting-uk-navigation-style";
     style.textContent = [
-      "#acting-uk-header{position:sticky!important;top:0!important;z-index:100!important;background:rgba(245,242,235,.97)!important;backdrop-filter:blur(12px);border-bottom:1px solid #d9d7ce;color:#20211d;}",
+      "#acting-uk-header{position:sticky!important;top:0!important;z-index:100!important;background:#E6EFF0!important;backdrop-filter:blur(12px);border-bottom:1px solid transparent;color:#20211d;}",
       "#acting-uk-header *,#acting-uk-header *::before,#acting-uk-header *::after{box-sizing:border-box;}",
       "#acting-uk-header .auk-masthead{width:100%;max-width:1260px;margin:0 auto;padding-inline:var(--site-gutter,48px);min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative;}",
       "#acting-uk-header .auk-logo{flex:none;white-space:nowrap;text-decoration:none;color:#20211d;font:900 23px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.1em;}",

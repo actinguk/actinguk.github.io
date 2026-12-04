@@ -12,7 +12,7 @@ const DB={
       async all(){return {results:[]};}
     };
   },
-  async batch(statements){for(const s of statements)await s.run();return [];}
+  async batch(statements){return Promise.all(statements.map(s=>s.all()));}
 };
 const env={DB,ADMIN_PASSWORD:"a-very-long-test-password",HASH_SECRET:"test-hash-secret-123456789abcdef",SESSION_SECRET:"test-session-secret-123456789abcdef"};
 const url="https://actinguk-analytics.example.workers.dev";
@@ -75,10 +75,11 @@ test("archives older days without losing views or doubling the live total",async
   sql.exec(readFileSync(new URL("./schema.sql",import.meta.url),"utf8"));
   const d1={
     prepare(query){
+      assert.ok((query.match(/UNION ALL/g)||[]).length<=1,"one compound term pair at most on D1");
       const stmt=sql.prepare(query);
       return{ bind(...args){this.args=args;return this;}, async first(){return stmt.get(...(this.args||[]));}, async all(){return {results:stmt.all(...(this.args||[]))};}, async run(){return stmt.run(...(this.args||[]));} };
     },
-    async batch(jobs){sql.exec("BEGIN");try{for(const job of jobs)await job.run();sql.exec("COMMIT");}catch(e){sql.exec("ROLLBACK");throw e;}}
+    async batch(jobs){sql.exec("BEGIN");try{const results=[];for(const job of jobs)results.push(await job.all());sql.exec("COMMIT");return results;}catch(e){sql.exec("ROLLBACK");throw e;}}
   };
   const live={...env,DB:d1};
   const insert=sql.prepare("INSERT INTO au_events(day,kind,path,referrer,country,device,daily_visitor,detail) VALUES (?, 'pageview','/news/test.html','www.bing.com','GB','Desktop',?,?)");

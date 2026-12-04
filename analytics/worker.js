@@ -157,15 +157,17 @@ async function login(request, env) {
 const P = "FROM selected WHERE kind='pageview'";
 const jsonField = key => "COALESCE(NULLIF(json_extract(CASE WHEN json_valid(detail) THEN detail ELSE '{}' END, '$."+key+"'),''),'Other / unknown')";
 const group = (metric, field, extra="") => "SELECT day,'"+metric+"' AS metric,"+field+" AS label,COUNT(*) AS total "+P+extra+" GROUP BY day,"+field;
-const ROLLUP = [
-  "SELECT day,'summary' AS metric,'views' AS label,COUNT(*) AS total "+P+" GROUP BY day",
-  "SELECT day,'summary','visitor_days',COUNT(DISTINCT daily_visitor) "+P+" GROUP BY day",
-  group("pages","path"), group("referrers","referrer"), group("countries","country"), group("devices","device"),
-  group("browsers",jsonField("browser")), group("systems",jsonField("os")),
-  group("channels",jsonField("channel")),
-  group("engines",jsonField("engine")," AND "+jsonField("engine")+"!='Other / unknown'"),
-  "SELECT day,'actions',kind,COUNT(*) FROM selected WHERE kind!='pageview' GROUP BY day,kind"
-].join(" UNION ALL ");
+// Cloudflare D1 enforces a smaller compound SELECT limit than desktop SQLite.
+const METRICS = {
+  views:["summary","SELECT day,'summary' AS metric,'views' AS label,COUNT(*) AS total "+P+" GROUP BY day"," AND label='views'"],
+  visitor_days:["summary","SELECT day,'summary' AS metric,'visitor_days' AS label,COUNT(DISTINCT daily_visitor) AS total "+P+" GROUP BY day"," AND label='visitor_days'"],
+  pages:["pages",group("pages","path")], referrers:["referrers",group("referrers","referrer")],
+  countries:["countries",group("countries","country")], devices:["devices",group("devices","device")],
+  browsers:["browsers",group("browsers",jsonField("browser"))], systems:["systems",group("systems",jsonField("os"))],
+  channels:["channels",group("channels",jsonField("channel"))],
+  engines:["engines",group("engines",jsonField("engine")," AND "+jsonField("engine")+"!='Other / unknown'")],
+  actions:["actions","SELECT day,'actions' AS metric,kind AS label,COUNT(*) AS total FROM selected WHERE kind!='pageview' GROUP BY day,kind"]
+};
 function validDate(date) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date || "") || date.startsWith("0000-")) return false;
   const stamp=Date.parse(date+"T00:00:00.000Z");
@@ -187,26 +189,29 @@ async function stats(env,range) {
   const period=Date.parse(end)-Date.parse(start);
   const granularity=all?"month":period>DAY_MS*2000?"year":period>DAY_MS*95?"month":"day";
   const bucket=granularity==="year"?"substr(day,1,4)":granularity==="month"?"substr(day,1,7)":"day";
-  const sql="WITH selected AS (SELECT * FROM au_events WHERE day BETWEEN ? AND ?), raw_totals AS ("+ROLLUP+"), combined AS (SELECT day,metric,label,total FROM raw_totals UNION ALL SELECT day,metric,label,total FROM au_daily_stats WHERE day BETWEEN ? AND ?), grouped AS (SELECT metric,label,SUM(total) AS value FROM combined GROUP BY metric,label UNION ALL SELECT 'trend',"+bucket+",SUM(total) FROM combined WHERE metric='summary' AND label='views' GROUP BY "+bucket+"), ranked AS (SELECT metric,label,value,ROW_NUMBER() OVER(PARTITION BY metric ORDER BY value DESC,label) AS rank FROM grouped) SELECT metric,label,value FROM ranked WHERE metric='trend' OR rank<=100 ORDER BY metric, CASE WHEN metric='trend' THEN label END, value DESC,label";
-  const [result,legacy]=await Promise.all([
-    env.DB.prepare(sql).bind(start,end,start,end).all(),
-    env.DB.prepare("SELECT query AS label,clicks,impressions,ctr,position FROM au_search_queries ORDER BY clicks DESC,impressions DESC LIMIT 100").all()
-  ]);
-  const by={};
-  for (const {metric,label,value} of result.results) (by[metric]??=[]).push({label,value});
-  const get=metric=>by[metric]||[];
-  const sum=(m,k)=>Number((get(m).find(x=>x.label===k)||{}).value||0);
-  return {start,end,since:start,all,granularity,overview:{views:sum("summary","views"),visitor_days:sum("summary","visitor_days")},daily:get("trend"),pages:get("pages"),referrers:get("referrers"),countries:get("countries"),devices:get("devices"),browsers:get("browsers"),systems:get("systems"),engines:get("engines"),channels:get("channels"),actions:get("actions"),terms:legacy.results,days:Math.floor(period/DAY_MS)+1};
+  function report([metric,raw,labelFilter=""],key="label",limit=" LIMIT 100") {
+    const sql="WITH selected AS (SELECT * FROM au_events WHERE day BETWEEN ? AND ?), combined AS ("+raw+
+      " UNION ALL SELECT day,metric,label,total FROM au_daily_stats WHERE metric=? AND day BETWEEN ? AND ?"+labelFilter+
+      ") SELECT "+key+" AS label,SUM(total) AS value FROM combined GROUP BY "+key+
+      (key==="label"?" ORDER BY value DESC,label"+limit:" ORDER BY "+key);
+    return env.DB.prepare(sql).bind(start,end,metric,start,end);
+  }
+  const names=Object.keys(METRICS);
+  const reports=[...names.map(k=>report(METRICS[k])),report(METRICS.views,bucket,""),
+    env.DB.prepare("SELECT query AS label,clicks,impressions,ctr,position FROM au_search_queries ORDER BY clicks DESC,impressions DESC LIMIT 100")];
+  const rows=await env.DB.batch(reports);
+  const by=Object.fromEntries(names.map((name,i)=>[name,rows[i].results]));
+  return {start,end,since:start,all,granularity,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:rows[names.length].results,pages:by.pages,referrers:by.referrers,countries:by.countries,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+1].results,days:Math.floor(period/DAY_MS)+1};
 }
 async function archive(env) {
   // 03:11 UTC: archive completed days. Commit counters and erase raw rows
   // atomically per day. Never delete a day's rows if its summary failed.
-  const pending=await env.DB.prepare("SELECT DISTINCT day FROM au_events WHERE day<date('now') ORDER BY day LIMIT 14").all();
+  const pending=await env.DB.prepare("SELECT DISTINCT day FROM au_events WHERE day<date('now') ORDER BY day LIMIT 3").all();
   for (const {day} of pending.results) {
-    await env.DB.batch([
-      env.DB.prepare("INSERT OR REPLACE INTO au_daily_stats(day,metric,label,total) SELECT day,metric,label,total FROM (WITH selected AS (SELECT * FROM au_events WHERE day=?) "+ROLLUP+")").bind(day),
-      env.DB.prepare("DELETE FROM au_events WHERE day=?").bind(day)
-    ]);
+    const counters=Object.values(METRICS).map(([,raw])=>env.DB.prepare(
+      "INSERT OR REPLACE INTO au_daily_stats(day,metric,label,total) WITH selected AS (SELECT * FROM au_events WHERE day=?) "+raw
+    ).bind(day));
+    await env.DB.batch([...counters,env.DB.prepare("DELETE FROM au_events WHERE day=?").bind(day)]);
   }
   await env.DB.prepare("DELETE FROM au_login_attempts WHERE window_start < ?").bind(Date.now()-2*DAY_MS).run();
 }

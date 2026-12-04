@@ -37,3 +37,4 @@ CREATE TABLE IF NOT EXISTS au_daily_stats (
   total INTEGER NOT NULL,
   PRIMARY KEY(day,metric,label)
 ) WITHOUT ROWID;
+CREATE INDEX IF NOT EXISTS au_daily_stats_metric_day ON au_daily_stats(metric,day,label);

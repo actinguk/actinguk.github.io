@@ -63,7 +63,7 @@ for(const width of [1440,390]){
     path.startsWith('/coaches')?'Coaches':path.startsWith('/guides/')||path.startsWith('/headshots/')?'Guides':
     path.startsWith('/journal')?'Journal':path.startsWith('/news/')?'News':
     path.startsWith('/london-fringe-theatre/')?'London Fringe':'Start here';
-  if(masthead.gradient!=='none'||masthead.headerColor!=='rgb(255, 255, 255)'||
+  if(masthead.gradient!=='none'||masthead.headerColor!=='rgb(248, 251, 250)'||
     masthead.body!=='rgb(230, 239, 240)'||masthead.current.length!==1||masthead.current[0]!==expectedSection||
     masthead.color!=='rgb(25, 53, 72)'||masthead.underline!=='underline'||masthead.underlineColor!=='rgb(25, 53, 72)'||
     !masthead.logoImage.includes('acting-uk-logo-transparent-20261204.webp')||

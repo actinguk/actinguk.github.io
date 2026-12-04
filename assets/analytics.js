@@ -21,7 +21,7 @@
     const style = document.createElement("style");
     style.id = "acting-uk-navigation-style";
     style.textContent = [
-      "#acting-uk-header{position:sticky!important;top:0!important;z-index:100!important;background:#fff!important;border-bottom:1px solid transparent;color:#193548;}",
+      "#acting-uk-header{position:sticky!important;top:0!important;z-index:100!important;background:#F8FBFA!important;border-bottom:1px solid transparent;color:#193548;}",
       "#acting-uk-header *,#acting-uk-header *::before,#acting-uk-header *::after{box-sizing:border-box;}",
       "#acting-uk-header .auk-masthead{width:100%;max-width:1260px;margin:0 auto;padding-inline:var(--site-gutter,48px);min-height:137px;padding-block:24px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px;position:relative;}",
       "#acting-uk-header .auk-logo{flex:none;white-space:nowrap;text-decoration:none;color:#193548;font:900 23px/1.2 Arial,Helvetica,sans-serif;letter-spacing:-.1em;}",
@@ -34,7 +34,7 @@
       "@media(max-width:1060px){",
       "  #acting-uk-header .auk-masthead{min-height:97px;padding-block:16px;align-items:center;}",
       "  #acting-uk-header .auk-toggle{display:flex;}",
-      "  #acting-uk-header .auk-links{display:none;position:absolute;left:var(--site-gutter,24px);right:var(--site-gutter,24px);top:100%;background:#fff;border:1px solid #516A76;box-shadow:0 12px 20px rgba(0,0,0,.12);padding:9px 12px;z-index:101;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 98px);overflow-y:auto;}",
+      "  #acting-uk-header .auk-links{display:none;position:absolute;left:var(--site-gutter,24px);right:var(--site-gutter,24px);top:100%;background:#F8FBFA;border:1px solid #516A76;box-shadow:0 12px 20px rgba(0,0,0,.12);padding:9px 12px;z-index:101;flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 98px);overflow-y:auto;}",
       "  #acting-uk-header .auk-links.is-open{display:flex;}",
       "  #acting-uk-header .auk-links a{display:flex;align-items:center;min-height:44px;padding:8px 10px;white-space:normal;}",
       "}",

@@ -9,7 +9,7 @@ html,body {
 /* Owner-approved editorial masthead; the page canvas stays light blue. */
 body #acting-uk-header,
 header:has(a:is(.auk-logo,.logo)) {
-  background:#fff !important;
+  background:#F8FBFA !important;
   border-bottom-color:transparent !important;
   padding-top:0;
 }

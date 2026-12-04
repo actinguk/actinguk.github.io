@@ -198,79 +198,34 @@
   }
   if (browserOptOut) { stop(); return; }
 
-  const style = document.createElement("style");
-  style.textContent = [
-    "#auk-analytics-choice{box-sizing:border-box;position:fixed;bottom:max(16px,env(safe-area-inset-bottom));right:max(16px,env(safe-area-inset-right));left:auto;width:min(440px,calc(100% - 32px));z-index:200;background:#f7faf9;color:#212725;border:1px solid #718683;border-radius:8px;padding:16px;box-shadow:0 3px 20px #0002;font:16px/1.5 system-ui,sans-serif}",
-    "#auk-analytics-choice[hidden]{display:none}",
-    "#auk-analytics-choice h2{margin:0 0 .3em;font:700 1.1rem/1.3 system-ui,sans-serif}",
-    "#auk-analytics-choice p{margin:0 0 .7em}",
-    "#auk-analytics-choice a{color:inherit;text-decoration:underline}",
-    "#auk-analytics-choice .auk-choice-buttons{display:flex;flex-wrap:wrap;gap:8px}",
-    "#auk-analytics-choice button{box-sizing:border-box;min-height:44px;padding:6px 12px;font:600 1rem system-ui,sans-serif;color:#283330;background:#e6eff0;border:1px solid #718683;border-radius:5px;cursor:pointer}",
-    "#auk-analytics-choice button:focus-visible,#auk-analytics-choice a:focus-visible{outline:2px solid #314f49;outline-offset:2px}"
-  ].join("\n");
-  document.head.appendChild(style);
-  const panel = document.createElement("section");
-  panel.id = "auk-analytics-choice";
-  panel.hidden = true;
-  panel.setAttribute("aria-labelledby", "auk-analytics-title");
-  panel.innerHTML = '<h2 id="auk-analytics-title" tabindex="-1">Optional analytics cookies</h2>' +
-    '<p>Allow Google Analytics cookies to help us understand how people use Acting UK. ' +
-    'You can change your choice at any time. <a href="/privacy/#google-analytics">Privacy details</a></p>' +
-    '<div class="auk-choice-buttons"><button type="button" data-choice="reject">Reject analytics</button>' +
-    '<button type="button" data-choice="allow">Allow analytics</button></div>';
-  document.body.appendChild(panel);
-
-  let opener;
-  function show(from) {
-    panel.hidden = false;
-    if (from) {
-      opener = from;
-      panel.querySelector("h2").focus();
-    }
-  }
-  function hide() {
-    panel.hidden = true;
-    if (opener) opener.focus();
-    opener = null;
-  }
-  panel.addEventListener("click", event => {
-    const selection = event.target.dataset.choice;
-    if (!selection) return;
-    fallbackChoice = selection;
-    try { localStorage.setItem(preference, JSON.stringify({ value: selection, until: Date.now() + lifetime })); }
-    catch { /* If storage is unavailable, the choice applies to this document only. */ }
-    hide();
-    if (selection === "allow") start();
-    else stop();
-  });
-  panel.addEventListener("keydown", event => {
-    if (event.key === "Escape" && opener) hide();
-  });
-  document.addEventListener("click", event => {
-    const link = event.target instanceof Element ? event.target.closest("[data-auk-analytics-settings]") : null;
-    if (!link) return;
-    if (link instanceof HTMLAnchorElement && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
-    event.preventDefault();
-    show(link);
-  });
-  const footer = document.querySelector("footer");
-  if (footer) {
-    const link = document.createElement("a");
-    link.href = "/privacy/#google-analytics";
-    link.textContent = "Analytics settings";
-    link.setAttribute("data-auk-analytics-settings", "");
-    const privacyLink = footer.querySelector('a[href="/privacy/"], a[href="/privacy"]');
-    if (privacyLink) privacyLink.after(document.createTextNode(" · "), link);
-    else footer.appendChild(link);
-  }
+  // Controls are inline on the Privacy page only. No prompts on page load.
+  const controls = document.getElementById("google-analytics-controls");
+  let inPageChoice;
   function reconcile() {
-    const current = choice();
+    const current = inPageChoice ?? choice();
     if (current === "allow") start();
     else stop();
-    if (current) hide();
-    else show();
+    if (!controls) return;
+    controls.hidden = false;
+    controls.querySelector("[data-ga4-status]").textContent =
+      current === "allow" ? "Google Analytics is on in this browser." :
+        "Google Analytics is off in this browser.";
+    controls.querySelector('[data-ga4-choice="allow"]').disabled = current === "allow";
+    controls.querySelector('[data-ga4-choice="reject"]').disabled = current !== "allow";
   }
+  if (controls) controls.addEventListener("click", event => {
+    const selection = event.target.dataset.ga4Choice;
+    if (selection !== "allow" && selection !== "reject") return;
+    try {
+      localStorage.setItem(preference, JSON.stringify({ value: selection, until: Date.now() + lifetime }));
+      inPageChoice = undefined;
+    } catch {
+      // Without storage, do not offer consent that cannot be remembered or revoked.
+      inPageChoice = "reject";
+      try { localStorage.removeItem(preference); } catch {}
+    }
+    reconcile();
+  });
   addEventListener("storage", event => {
     if (event.key === preference || event.key === null) reconcile();
   });

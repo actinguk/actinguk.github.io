@@ -14,6 +14,8 @@ function respond(body, status = 200, type = "text/html; charset=utf-8", extras =
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "no-referrer",
     "X-Frame-Options": "DENY",
+    "Strict-Transport-Security": "max-age=31536000",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
     "Content-Security-Policy": "default-src 'none'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; style-src 'self'; script-src 'self'; connect-src 'self'",
     ...extras
   }});
@@ -39,6 +41,60 @@ function equal(a, b) {
   for (let i=0; i<Math.max(aa.length,bb.length); i++) diff |= (aa[i] || 0) ^ (bb[i] || 0);
   return diff === 0;
 }
+class RequestError extends Error {
+  constructor(status, message) { super(message); this.status = status; }
+}
+async function readText(request, limit, media) {
+  const type=(request.headers.get("Content-Type")||"").split(";")[0].trim().toLowerCase();
+  if(!media.includes(type)) throw new RequestError(415,"Unsupported media type");
+  if(Number(request.headers.get("Content-Length")||0)>limit) throw new RequestError(413,"Request too large");
+  const reader=request.body?.getReader();
+  if(!reader) return "";
+  const decoder=new TextDecoder("utf-8",{fatal:true});
+  let size=0, text="";
+  try {
+    while(true){
+      const {value,done}=await reader.read();
+      if(done) break;
+      size+=value.byteLength;
+      if(size>limit) throw new RequestError(413,"Request too large");
+      text+=decoder.decode(value,{stream:true});
+    }
+    return text+decoder.decode();
+  } catch(error) {
+    await reader.cancel().catch(()=>{});
+    if(error instanceof RequestError) throw error;
+    throw new RequestError(400,"Invalid request body");
+  } finally { reader.releaseLock(); }
+}
+async function ipKey(request,env,scope){
+  return toBase64(await hmac(env.HASH_SECRET,scope+":"+(request.headers.get("CF-Connecting-IP")||"unknown")));
+}
+// One atomic counter update per admitted request; over-limit requests do not extend the window.
+async function allowAttempt(env,key,now,windowMs,cap){
+  const row=await env.DB.prepare(`INSERT INTO au_login_attempts(key,failures,window_start,blocked_until) VALUES (?,1,?,0)
+    ON CONFLICT(key) DO UPDATE SET
+      failures=CASE WHEN window_start <= ? THEN 1 ELSE failures+1 END,
+      window_start=CASE WHEN window_start <= ? THEN excluded.window_start ELSE window_start END
+    WHERE window_start <= ? OR failures < ?
+    RETURNING failures`).bind(key,now,now-windowMs,now-windowMs,now-windowMs,cap).first();
+  return !!row;
+}
+function usable(env){
+  return !!(env.DB && env.HASH_SECRET && env.SESSION_SECRET &&
+    (env.ADMIN_PASSWORD_VERIFIER || env.ADMIN_PASSWORD));
+}
+async function verifyPassword(password,env){
+  // Transitional fallback only when the verifier is absent. Never fall back from a configured verifier.
+  if(!env.ADMIN_PASSWORD_VERIFIER) return equal(password,env.ADMIN_PASSWORD);
+  const [version,salt,digest,...rest]=env.ADMIN_PASSWORD_VERIFIER.split("$");
+  if(version!=="pbkdf2-v1" || rest.length || !/^[A-Za-z0-9_-]{22}$/.test(salt||"") ||
+    !/^[A-Za-z0-9_-]{43}$/.test(digest||"")) return false;
+  const peppered=await hmac(env.SESSION_SECRET,password);
+  const key=await crypto.subtle.importKey("raw",peppered,"PBKDF2",false,["deriveBits"]);
+  const bits=await crypto.subtle.deriveBits({name:"PBKDF2",salt:fromBase64(salt),iterations:100000,hash:"SHA-256"},key,256);
+  return equal(toBase64(new Uint8Array(bits)),digest);
+}
 async function visitorKey(request, env, day) {
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   const agent = request.headers.get("User-Agent") || "unknown";
@@ -46,7 +102,7 @@ async function visitorKey(request, env, day) {
 }
 async function session(request, env) {
   const match = (request.headers.get("Cookie") || "").match(/(?:^|;\s*)au_session=([^;]+)/);
-  if (!match) return false;
+  if (!match || match[1].length > 512) return false;
   const parts = match[1].split(".");
   if (parts.length !== 2) return false;
   try {
@@ -109,19 +165,18 @@ function referer(value) {
 async function collect(request, env) {
   const origin = request.headers.get("Origin") || "";
   if (!ALLOWED.has(origin)) return respond("", 403, "text/plain");
-  if (Number(request.headers.get("Content-Length") || 0) > 2048) return respond("", 413, "text/plain");
+  const body=await readText(request,2048,["text/plain","application/json"]);
   let payload;
-  try {
-    const body = await request.text();
-    if (body.length > 2048) return respond("", 413, "text/plain");
-    payload = JSON.parse(body);
-  } catch { return respond("", 400, "text/plain"); }
+  try { payload=JSON.parse(body); } catch { return respond("",400,"text/plain"); }
+  if(!payload || Array.isArray(payload) || typeof payload!=="object") return respond("",400,"text/plain");
   const type = payload.type;
   const path = payload.path;
   if (!["pageview","audio_play","headshot_click","site_search"].includes(type)) return respond("", 400, "text/plain");
   if (typeof path !== "string" || !path.startsWith("/") || path.startsWith("//") || path.length > 240 || /[\r\n<>]/.test(path)) return respond("", 400, "text/plain");
   if (path.startsWith("/statistics/")) return respond("", 204, "text/plain", {"Access-Control-Allow-Origin":origin,"Vary":"Origin"});
   const now = new Date();
+  if(!await allowAttempt(env,await ipKey(request,env,"collect:"+now.toISOString().slice(0,10)),now.getTime(),60000,120))
+    return respond("",429,"text/plain",{"Retry-After":"60","Access-Control-Allow-Origin":origin,"Vary":"Origin"});
   const at = now.toISOString();
   const day = at.slice(0,10);
   const key = await visitorKey(request, env, day);
@@ -137,20 +192,13 @@ async function collect(request, env) {
 }
 async function login(request, env) {
   if (request.headers.get("Origin") !== new URL(request.url).origin) return respond("Forbidden",403,"text/plain");
-  if (Number(request.headers.get("Content-Length") || 0) > 2048) return respond("Too large",413,"text/plain");
-  const form = await request.formData();
-  const proposed = String(form.get("password") || "");
-  if (proposed.length > 512) return respond("Invalid request",400,"text/plain");
-  const token = await visitorKey(request,env,"admin-login"); // Not exposed; only short-lived attempt counters.
-  const now = Date.now();
-  const row = await env.DB.prepare("SELECT failures, window_start, blocked_until FROM au_login_attempts WHERE key = ?").bind(token).first();
-  if (row && Number(row.blocked_until) > now) return respond("Too many attempts. Try again later.",429,"text/plain",{"Retry-After":"900"});
-  if (!equal(proposed, env.ADMIN_PASSWORD)) {
-    const failures = row && (now-Number(row.window_start)) < 900000 ? Number(row.failures)+1 : 1;
-    await env.DB.prepare("INSERT INTO au_login_attempts (key,failures,window_start,blocked_until) VALUES (?,?,?,?) ON CONFLICT(key) DO UPDATE SET failures=excluded.failures,window_start=excluded.window_start,blocked_until=excluded.blocked_until")
-      .bind(token, failures, failures===1?now:Number(row.window_start), failures>=7?now+900000:0).run();
-    return respond("Incorrect password",401,"text/plain");
-  }
+  const form=new URLSearchParams(await readText(request,2048,["application/x-www-form-urlencoded"]));
+  const values=form.getAll("password");
+  if(values.length!==1 || !values[0] || values[0].length>512) return respond("Invalid request",400,"text/plain");
+  const token=await ipKey(request,env,"admin-login");
+  if(!await allowAttempt(env,token,Date.now(),900000,7))
+    return respond("Too many attempts. Try again later.",429,"text/plain",{"Retry-After":"900"});
+  if(!await verifyPassword(values[0],env)) return respond("Incorrect password",401,"text/plain");
   await env.DB.prepare("DELETE FROM au_login_attempts WHERE key=?").bind(token).run();
   const cookie = await makeSession(env);
   return respond("",303,"text/plain",{"Location":"/","Set-Cookie":"au_session="+cookie+"; HttpOnly; Secure; SameSite=Strict; Path=/; Max-Age=43200"});
@@ -269,9 +317,7 @@ function parseCSV(text) {
 }
 async function importCSV(request, env) {
   if (request.headers.get("Origin") !== new URL(request.url).origin) return json({error:"Invalid origin"},403);
-  if (Number(request.headers.get("Content-Length") || 0) > MAX_CSV) return json({error:"CSV too large"},413);
-  const csv=await request.text();
-  if(csv.length>MAX_CSV) return json({error:"CSV too large"},413);
+  const csv=await readText(request,MAX_CSV,["text/csv","text/plain"]);
   try {
     const rows=parseCSV(csv);
     const heads=(rows.shift()||[]).map(x=>x.trim().toLowerCase());
@@ -293,17 +339,20 @@ async function importCSV(request, env) {
     if(!total)return json({error:"No valid search query rows"},400);
     await env.DB.batch(stmts);
     return json({imported:total});
-  } catch(e) {return json({error:"Unable to read CSV: "+e.message},400);}
+  } catch(e) {
+    if(e.message==="Unclosed quote in CSV") return json({error:"Unclosed quote in CSV"},400);
+    throw e;
+  }
 }
 export default {
   async fetch(request,env) {
     const pathname=new URL(request.url).pathname;
-    if(pathname==="/health") {
-      let ready=!!(env.DB&&env.ADMIN_PASSWORD&&env.SESSION_SECRET&&env.HASH_SECRET);
+    if(pathname==="/health" && request.method==="GET") {
+      let ready=usable(env);
       if(ready) {try{await env.DB.prepare("SELECT 1 FROM au_events LIMIT 1").first();await env.DB.prepare("SELECT 1 FROM au_daily_stats LIMIT 1").first();}catch{ready=false;}}
       return json({ready});
     }
-    if(!env.DB || !env.ADMIN_PASSWORD || !env.SESSION_SECRET || !env.HASH_SECRET) return respond("Analytics not configured",503,"text/plain");
+    if(!usable(env)) return respond("Analytics not configured",503,"text/plain");
     try {
       if(pathname==="/collect" && request.method==="POST")return await collect(request,env);
       if(pathname==="/login" && request.method==="POST")return await login(request,env);
@@ -325,7 +374,12 @@ export default {
       }
       if(pathname==="/api/import" && request.method==="POST")return await importCSV(request,env);
       return respond("Not found",404,"text/plain");
-    }catch(e){ console.error("Analytics request failed",e.message);return respond("Service unavailable",503,"text/plain"); }
+    }catch(e){
+      if(e instanceof RequestError) return pathname==="/api/import"
+        ? json({error:e.message},e.status) : respond(e.message,e.status,"text/plain");
+      console.error("Analytics request failed");
+      return respond("Service unavailable",503,"text/plain");
+    }
   },
   async scheduled(_event,env,ctx) {
     ctx.waitUntil(archive(env));

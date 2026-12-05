@@ -66,8 +66,31 @@ jobs:
       - name: Export website
         run: |
           mkdir -p _site
-          git archive HEAD | tar -x -C _site
-          rm -rf _site/.github _site/scripts _site/templates _site/content
+          # Publish only reviewed public roots. Never copy the repository wholesale.
+          git archive HEAD -- .nojekyll CNAME ':(glob)*.html' ':(glob)*.xml' ':(glob)*.png' favicon.ico favicon.svg robots.txt site.webmanifest \
+            a94f64d2b7e148d9b22083a954e720cf.txt e69c198de4e1a2f1291e5e767f8cdd985.txt \
+            about agents assets authors casting casting-opportunities coaches contact \
+            directory-methodology editorial-policy follow guides headshots journal london-fringe-theatre news \
+            privacy resources statistics training | tar -x -C _site
+          python - <<'PYTHON'
+          from pathlib import Path
+          allowed = {'.html', '.xml', '.png', '.ico', '.svg', '.txt', '.webmanifest',
+                     '.css', '.js', '.json', '.webp', '.avif', '.jpg', '.jpeg',
+                     '.gif', '.woff', '.woff2', '.mp3'}
+          root = Path('_site')
+          expected_roots = set('about agents assets authors casting casting-opportunities coaches contact directory-methodology editorial-policy follow guides headshots journal london-fringe-theatre news privacy resources statistics training'.split())
+          for path in root.rglob('*'):
+              rel = path.relative_to(root)
+              if path.is_symlink() or (len(rel.parts) > 1 and rel.parts[0] not in expected_roots):
+                  raise SystemExit(f'Unexpected public path: {rel}')
+              if any(part.startswith('.') for part in rel.parts) and rel.as_posix() != '.nojekyll':
+                  raise SystemExit(f'Hidden file in public artifact: {rel}')
+              if path.is_file() and rel.as_posix() not in {'.nojekyll', 'CNAME'} and path.suffix.lower() not in allowed:
+                  raise SystemExit(f'Unexpected file type in public artifact: {rel}')
+              if path.is_file() and (path.name.lower() in {'package.json', 'package-lock.json', 'config.json', 'secrets.json', 'credentials.json'}):
+                  raise SystemExit(f'Configuration file in public artifact: {rel}')
+          assert (root / 'index.html').is_file()
+          PYTHON
       - name: Generate and validate narration
         id: narration
         if: steps.dependencies.outcome == 'success'

@@ -2581,6 +2581,29 @@
         "height": 672,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/life-changing-southwark-players-december-2026.html",
+      "date": "2026-12-05",
+      "title": "The Southwark Players make a show out of the changes we live through",
+      "description": "The company’s devised piece Life Changing plays two evenings in the Participation Space at Southwark Playhouse Elephant.",
+      "category": "Production preview",
+      "source": "https://southwarkplayhouse.co.uk/productions/life-changing/",
+      "subjectKey": "production:life-changing-southwark-players-2026",
+      "developmentKey": "december-two-night-preview",
+      "storyKey": "production:life-changing-southwark-players-2026/december-two-night-preview",
+      "venue": "Southwark Playhouse Elephant",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-16",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

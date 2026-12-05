@@ -118,6 +118,10 @@ jobs:
                   raise SystemExit(f'Configuration file in public artifact: {rel}')
           assert (root / 'index.html').is_file()
           PYTHON
+      - name: Build and test the latest Industry News homepage hero
+        run: |
+          node --test scripts/render-home-edition.test.mjs
+          node scripts/render-home-edition.mjs _site/index.html _site/news/editorial-index.json
       - name: Generate and validate narration
         id: narration
         if: steps.dependencies.outcome == 'success'

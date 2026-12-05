@@ -23,19 +23,25 @@ export function renderHomeEdition(html,index){
   const rows=index.articles.filter(isStory);
   const date=rows.map(r=>r.date).sort().at(-1);
   const edition=rows.filter(r=>r.date===date);
-  const news=edition.filter(isNews),fringe=edition.filter(r=>!isNews(r));
-  const lead=news.find(r=>r.image?.credit)||news[0]||fringe[0];
+  // The publisher appends accepted stories. For the same publication date,
+  // the last Industry News entry is the most recently published.
+  const lead=rows.reduce((latest,story)=>
+    isNews(story)&&(!latest||story.date>=latest.date)?story:latest,null);
+  const image=leadImage(lead?.image);
   let body='<p class="call-sheet-edition">No edition has been published yet.</p>';
-  if(lead){
+  if(edition.length){
     const others=edition.filter(r=>r!==lead);
     const firstFringe=others.find(r=>!isNews(r));
     const firstNews=others.find(isNews);
     const featured=[firstNews,firstFringe,...others].filter((r,i,a)=>r&&a.indexOf(r)===i).slice(0,2);
     const more=others.filter(r=>!featured.includes(r));
     body='<p class="call-sheet-edition"><span>Latest edition</span> <time datetime="'+e(date)+'">'+e(ordinalDateLabel(date))+'</time></p>\n'+
-      '<div class="call-sheet-grid"><article class="call-sheet-lead'+(lead.image?.src?'':' call-sheet-lead-text')+'">'+
-      '<div class="call-sheet-lead-copy"><span class="call-sheet-label">'+label(lead)+'</span><h2><a href="'+e(lead.url)+'">'+e(lead.title)+'</a></h2>'+
-      (lead.description?'<p>'+e(lead.description)+'</p>':'')+'</div>'+leadImage(lead.image)+'</article>'+
+      '<div class="call-sheet-grid">'+(lead?
+        '<article class="call-sheet-lead'+(image?'':' call-sheet-lead-text')+'">'+
+        '<div class="call-sheet-lead-copy"><span class="call-sheet-label">'+label(lead)+'</span>'+
+        (lead.date!==date?' <time class="call-sheet-label" datetime="'+e(lead.date)+'">'+e(ordinalDateLabel(lead.date))+'</time>':'')+
+        '<h2><a href="'+e(lead.url)+'">'+e(lead.title)+'</a></h2>'+
+        (lead.description?'<p>'+e(lead.description)+'</p>':'')+'</div>'+image+'</article>':'')+
       (featured.length?'<ul class="call-sheet-side" aria-label="Also in this edition">'+featured.map(r=>item(r)).join('')+'</ul>':'')+'</div>'+
       (more.length?'<section class="call-sheet-more"><h3>More from this edition</h3><ul>'+more.map(r=>item(r,true)).join('')+'</ul></section>':'');
     const friday=rows.filter(r=>!isNews(r)&&r.date<=date&&new Date(r.date+'T12:00:00Z').getUTCDay()===5).map(r=>r.date).sort().at(-1);
@@ -48,6 +54,6 @@ export function renderHomeEdition(html,index){
   return html.slice(0,html.indexOf(start)+start.length)+'\n'+body+'\n'+html.slice(html.indexOf(end));
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
-  const page='index.html';
-  fs.writeFileSync(page,renderHomeEdition(fs.readFileSync(page,'utf8'),JSON.parse(fs.readFileSync('news/editorial-index.json','utf8'))));
+  const [page='index.html',indexPath='news/editorial-index.json']=process.argv.slice(2);
+  fs.writeFileSync(page,renderHomeEdition(fs.readFileSync(page,'utf8'),JSON.parse(fs.readFileSync(indexPath,'utf8'))));
 }

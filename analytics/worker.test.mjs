@@ -8,7 +8,7 @@ const DB={
     return {
       bind(...params){this.params=params;return this;},
       async run(){sqlCalls.push({sql,params:this.params||[]});return {success:true};},
-      async first(){return null;},
+      async first(){return sql.includes("RETURNING failures")?{failures:1}:null;},
       async all(){return {results:[]};}
     };
   },
@@ -137,4 +137,52 @@ test("collects coarse browser, OS and engine without retaining directory search 
   assert.deepEqual(JSON.parse(sqlCalls.at(-1).params[7]),{browser:"Edge",os:"Windows",engine:"Bing",channel:"Organic search (referrer)"});
   await send("site_search","Name should never be kept");
   assert.equal(sqlCalls.at(-1).params[7],"");
+});
+
+test("private endpoints deny an anonymous request, even from the allowed collector origin",async()=>{
+  for(const [path,method] of [["/api/stats","GET"],["/api/import","POST"],["/app.js","GET"]]){
+    const res=await worker.fetch(request(path,{method,headers:{Origin:"https://actinguk.com"}}),env);
+    assert.equal(res.status,401);
+    assert.equal(res.headers.get("Access-Control-Allow-Origin"),null);
+    assert.equal(res.headers.get("Cache-Control"),"no-store");
+  }
+  const wrongOrigin=await worker.fetch(request("/login",{method:"POST",headers:{Origin:"https://example.net"},body:new URLSearchParams({password:env.ADMIN_PASSWORD})}),env);
+  assert.equal(wrongOrigin.status,403);
+});
+
+test("collector rejects excessive streamed bytes and malformed input before touching the DB",async()=>{
+  const headers={Origin:"https://actinguk.com","Content-Type":"text/plain"};
+  const stream=new ReadableStream({start(controller){controller.enqueue(new Uint8Array(1024));controller.enqueue(new Uint8Array(1024));controller.enqueue(new Uint8Array(1));controller.close();}});
+  let called=false;
+  const locked={...env,DB:{prepare(){called=true;throw Error("unexpected storage call");}}};
+  for(const [body,status] of [[stream,413],["null",400],["[]",400],["{",400]]){
+    const res=await worker.fetch(request("/collect",{method:"POST",headers,body,duplex:"half"}),locked);
+    assert.equal(res.status,status);
+  }
+  assert.equal(called,false);
+});
+
+test("login budgets follow connections, and a verifier cannot fall back to the old password",async()=>{
+  const {DatabaseSync}=await import("node:sqlite");
+  const {readFileSync}=await import("node:fs");
+  const {createHmac,pbkdf2Sync,randomBytes}=await import("node:crypto");
+  const sql=new DatabaseSync(":memory:");
+  sql.exec(readFileSync(new URL("./schema.sql",import.meta.url),"utf8"));
+  const DB={
+    prepare(query){
+      const stmt=sql.prepare(query);
+      return {args:[],bind(...args){this.args=args;return this;},async first(){return stmt.get(...this.args);},async run(){return stmt.run(...this.args);}};
+    }
+  };
+  const password="mock verifier login password",salt=randomBytes(16);
+  const peppered=createHmac("sha256",env.SESSION_SECRET).update(password).digest();
+  const digest=pbkdf2Sync(peppered,salt,100000,32,"sha256");
+  const hardened={...env,DB,ADMIN_PASSWORD_VERIFIER:["pbkdf2-v1",salt.toString("base64url"),digest.toString("base64url")].join("$")};
+  const attempt=(secret,agent,ip="198.51.100.20")=>worker.fetch(request("/login",{method:"POST",headers:{Origin:url,"CF-Connecting-IP":ip,"User-Agent":agent},body:new URLSearchParams({password:secret})}),hardened);
+  assert.equal((await attempt(env.ADMIN_PASSWORD,"a")).status,401);
+  for(let i=0;i<6;i++) assert.equal((await attempt("wrong",String(i))).status,401);
+  assert.equal((await attempt(password,"new agent")).status,429);
+  const success=await attempt(password,"other client","198.51.100.21");
+  assert.equal(success.status,303);
+  assert.match(success.headers.get("Set-Cookie"),/HttpOnly; Secure; SameSite=Strict/);
 });

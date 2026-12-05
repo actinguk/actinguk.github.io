@@ -1609,6 +1609,18 @@
       "developmentKey": "december-two-night-preview",
       "venue": "Southwark Playhouse Elephant",
       "status": "published"
+    },
+    {
+      "url": "/news/michael-caine-screen-acting-december-2026.html",
+      "date": "2026-12-05",
+      "title": "What Michael Caine taught actors about being still on screen",
+      "description": "The BFI remembers Caine, who died on 1st December aged 93. We look at the choices behind performances that made restraint feel alive.",
+      "category": "Screen acting",
+      "source": "https://www.bfi.org.uk/features/michael-caine-obituary-britains-unflappable-movie-star",
+      "storyKey": "person:michael-caine/obituary-screen-acting-2026-12",
+      "subjectKey": "person:michael-caine",
+      "developmentKey": "obituary-screen-acting-2026-12",
+      "status": "published"
     }
   ],
   "removed": [

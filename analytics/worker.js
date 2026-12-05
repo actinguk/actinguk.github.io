@@ -50,7 +50,7 @@ async function readText(request, limit, media) {
   if(Number(request.headers.get("Content-Length")||0)>limit) throw new RequestError(413,"Request too large");
   const reader=request.body?.getReader();
   if(!reader) return "";
-  const decoder=new TextDecoder("utf-8",{fatal:true});
+  const decoder=new TextDecoder("utf-8",{fatal:true,ignoreBOM:false});
   let size=0, text="";
   try {
     while(true){

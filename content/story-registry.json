@@ -1621,6 +1621,56 @@
       "subjectKey": "person:michael-caine",
       "developmentKey": "obituary-screen-acting-2026-12",
       "status": "published"
+    },
+    {
+      "url": "/news/dog-man-musical-uk-tour-cast-2027.html",
+      "date": "2026-12-05",
+      "title": "Dog Man assembles its touring company for 2027",
+      "description": "JG Daniels-White, Dante Nardone and Millie Robins are among the cast joining the family musical, which starts its tour in Brighton in January.",
+      "category": "Touring theatre",
+      "source": "https://www.dogman.live/",
+      "storyKey": "production:dog-man-musical-uk-tour-2027/december-full-touring-cast",
+      "subjectKey": "production:dog-man-musical-uk-tour-2027",
+      "developmentKey": "december-full-touring-cast",
+      "status": "published"
+    },
+    {
+      "url": "/news/notebook-younger-noah-allie-cast-2027.html",
+      "date": "2026-12-05",
+      "title": "The Notebook completes its three generations of Noah and Allie",
+      "description": "Jacob Dachtler and Aviva Tulley will play the youngest versions of the couple in the UK premiere at the Judi Dench Theatre.",
+      "category": "Casting news",
+      "source": "https://uk.notebookmusical.com/",
+      "storyKey": "production:notebook-judi-dench-2027/december-younger-pair-casting",
+      "subjectKey": "production:notebook-judi-dench-2027",
+      "developmentKey": "december-younger-pair-casting",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/side-by-side-sondheim-gatehouse-december-2026.html",
+      "date": "2026-12-05",
+      "title": "Four performers take on Sondheim’s early catalogue in Highgate",
+      "description": "The fiftieth-anniversary staging of Side by Side by Sondheim opens Upstairs at the Gatehouse on 10th December.",
+      "category": "Production preview",
+      "source": "https://www.upstairsatthegatehouse.com/",
+      "storyKey": "production:side-by-side-sondheim-gatehouse-2026/december-opening-preview",
+      "subjectKey": "production:side-by-side-sondheim-gatehouse-2026",
+      "developmentKey": "december-opening-preview",
+      "venue": "Upstairs at the Gatehouse",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/camp-as-christmas-purcell-room-december-2026.html",
+      "date": "2026-12-05",
+      "title": "Thick & Tight make a Christmas cabaret out of the quick change",
+      "description": "Camp as Christmas brings drag, dance, mime and lip-sync to the Purcell Room from 10th December.",
+      "category": "Production preview",
+      "source": "https://www.southbankcentre.co.uk/whats-on/thick-tight-camp-as-christmas/",
+      "storyKey": "production:camp-as-christmas-thick-and-tight-2026/purcell-room-december-preview",
+      "subjectKey": "production:camp-as-christmas-thick-and-tight-2026",
+      "developmentKey": "purcell-room-december-preview",
+      "venue": "Purcell Room, Southbank Centre",
+      "status": "published"
     }
   ],
   "removed": [

@@ -2626,6 +2626,96 @@
         "height": 2200,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/dog-man-musical-uk-tour-cast-2027.html",
+      "date": "2026-12-05",
+      "title": "Dog Man assembles its touring company for 2027",
+      "description": "JG Daniels-White, Dante Nardone and Millie Robins are among the cast joining the family musical, which starts its tour in Brighton in January.",
+      "category": "Touring theatre",
+      "source": "https://www.dogman.live/",
+      "subjectKey": "production:dog-man-musical-uk-tour-2027",
+      "developmentKey": "december-full-touring-cast",
+      "storyKey": "production:dog-man-musical-uk-tour-2027/december-full-touring-cast",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Theatre_Royal_New_Road_Brighton_BN1_1UF.jpg",
+        "alt": "Theatre Royal Brighton on New Road, archive venue photograph",
+        "credit": "Archive photograph by Spudgun67",
+        "source": "https://commons.wikimedia.org/wiki/File:Theatre_Royal_New_Road_Brighton_BN1_1UF.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 3672,
+        "height": 4896,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/notebook-younger-noah-allie-cast-2027.html",
+      "date": "2026-12-05",
+      "title": "The Notebook completes its three generations of Noah and Allie",
+      "description": "Jacob Dachtler and Aviva Tulley will play the youngest versions of the couple in the UK premiere at the Judi Dench Theatre.",
+      "category": "Casting news",
+      "source": "https://uk.notebookmusical.com/",
+      "subjectKey": "production:notebook-judi-dench-2027",
+      "developmentKey": "december-younger-pair-casting",
+      "storyKey": "production:notebook-judi-dench-2027/december-younger-pair-casting",
+      "actorTakeaway": "When sharing a role, find one behavioural detail that can survive a change of age without asking every performer to imitate the same voice.",
+      "image": {
+        "src": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/side-by-side-sondheim-gatehouse-december-2026.html",
+      "date": "2026-12-05",
+      "title": "Four performers take on Sondheim’s early catalogue in Highgate",
+      "description": "The fiftieth-anniversary staging of Side by Side by Sondheim opens Upstairs at the Gatehouse on 10th December.",
+      "category": "Production preview",
+      "source": "https://www.upstairsatthegatehouse.com/",
+      "subjectKey": "production:side-by-side-sondheim-gatehouse-2026",
+      "developmentKey": "december-opening-preview",
+      "storyKey": "production:side-by-side-sondheim-gatehouse-2026/december-opening-preview",
+      "venue": "Upstairs at the Gatehouse",
+      "startDate": "2026-12-10",
+      "endDate": "2027-01-17",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/The_Gatehouse,_Highgate.jpg",
+        "alt": "The Gatehouse in Highgate and the entrance to the upstairs theatre, archive venue photograph",
+        "credit": "Archive photograph by TheFrog001",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Gatehouse,_Highgate.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 3762,
+        "height": 2822,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/camp-as-christmas-purcell-room-december-2026.html",
+      "date": "2026-12-05",
+      "title": "Thick & Tight make a Christmas cabaret out of the quick change",
+      "description": "Camp as Christmas brings drag, dance, mime and lip-sync to the Purcell Room from 10th December.",
+      "category": "Production preview",
+      "source": "https://www.southbankcentre.co.uk/whats-on/thick-tight-camp-as-christmas/",
+      "subjectKey": "production:camp-as-christmas-thick-and-tight-2026",
+      "developmentKey": "purcell-room-december-preview",
+      "storyKey": "production:camp-as-christmas-thick-and-tight-2026/purcell-room-december-preview",
+      "venue": "Purcell Room, Southbank Centre",
+      "startDate": "2026-12-10",
+      "endDate": "2027-01-03",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/34/Queen_Elizabeth_Hall_and_Purcell_Room_-_geograph.org.uk_-_1269974.jpg",
+        "alt": "Queen Elizabeth Hall and the Purcell Room on London’s South Bank, archive venue photograph",
+        "credit": "Archive photograph by Nigel Chadwick",
+        "source": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_Hall_and_Purcell_Room_-_geograph.org.uk_-_1269974.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 430,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

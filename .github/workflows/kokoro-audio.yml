@@ -1,7 +1,7 @@
 name: Kokoro audio and Pages
 on:
   push:
-    branches: [main]
+    branches: [main, hardening/audio-dependency-upgrade]
     paths-ignore:
       - 'docs/**'
       - 'scripts/publish-inbox.mjs'
@@ -13,8 +13,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  pages: read
 concurrency:
   group: kokoro-pages-${{ github.ref }}
   cancel-in-progress: false
@@ -26,6 +25,8 @@ jobs:
       deploy: ${{ steps.mode.outputs.deploy }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
       - name: Detect Pages publishing mode
         id: mode
         env:
@@ -46,8 +47,8 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
-          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
-          python -m pip install kokoro==0.9.4 transformers==4.51.3 huggingface-hub==0.30.2 numpy==2.2.6 soundfile==0.13.1 beautifulsoup4==4.13.4
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+          python -m pip install kokoro==0.9.4 transformers==5.26.0 huggingface-hub==2.4.0 numpy==2.2.6 soundfile==0.13.1 beautifulsoup4==4.13.4
           python -m spacy download en_core_web_sm
       - name: Verify editorial date and narration rules
         run: python -m unittest discover -s scripts -p 'test_editorial_dates.py'
@@ -95,7 +96,7 @@ jobs:
         id: narration
         if: steps.dependencies.outcome == 'success'
         run: |
-          if [[ "$GITHUB_REF" == refs/heads/kokoro-audio-preview ]]; then
+          if [[ "$GITHUB_REF" == refs/heads/kokoro-audio-preview || "$GITHUB_REF" == refs/heads/hardening/audio-dependency-upgrade ]]; then
             python scripts/build_audio.py --site _site --cache .audio-cache --limit 2 --require-audio
           else
             python scripts/build_audio.py --site _site --cache .audio-cache
@@ -138,6 +139,9 @@ jobs:
   deploy:
     if: needs.build.outputs.deploy == 'true'
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     runs-on: ubuntu-24.04
     environment:
       name: github-pages

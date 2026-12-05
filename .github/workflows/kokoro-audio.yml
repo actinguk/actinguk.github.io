@@ -64,6 +64,32 @@ jobs:
           key: kokoro-audio-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             kokoro-audio-v1-
+      - name: Synthesize two fresh narration samples
+        if: github.ref == 'refs/heads/hardening/audio-dependency-upgrade'
+        run: |
+          PYTHONPATH=scripts python - <<'PYTHON'
+          from pathlib import Path
+          from build_audio import engine, render, duration
+          samples = (
+              "Acting UK reports three new opportunities for performers this week. Rehearsals start in London and the casting team is accepting self tapes until Friday afternoon.",
+              "The fringe theatre opens its winter programme on the third of December. This new production brings comedy and live music to a small stage in north London.",
+          )
+          output = Path("_fresh-narration")
+          output.mkdir()
+          pipeline = engine()
+          for i, sample in enumerate(samples, 1):
+              path = output / f"sample-{i}.mp3"
+              render(pipeline, [sample], path)
+              print(f"FRESH NARRATION {path.name}: {duration(path):.2f} seconds, {path.stat().st_size} bytes", flush=True)
+          PYTHON
+      - name: Upload fresh sample artifacts
+        if: github.ref == 'refs/heads/hardening/audio-dependency-upgrade'
+        uses: actions/upload-artifact@v6
+        with:
+          name: fresh-narration-proof
+          path: _fresh-narration/*.mp3
+          if-no-files-found: error
+          retention-days: 1
       - name: Export website
         run: |
           mkdir -p _site

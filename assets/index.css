@@ -141,16 +141,21 @@ header {
   align-items:center;
   justify-content:space-between;
   gap:28px;
-  background:var(--lime);
-  padding:14px 21px;
-  border:1px solid var(--ink);
+  background:transparent;
+  min-height:44px;
+  padding:10px 15px;
+  border:1px solid #55707e;
   text-decoration:none;
   border-radius:3px;
   font-size:13px;
   font-weight:bold
 }
 .cta:hover {
-  background:#E4BC78
+  background:var(--white)
+}
+.cta:focus-visible {
+  outline:2px solid var(--ink);
+  outline-offset:3px
 }
 .hero-art {
   min-height:460px;

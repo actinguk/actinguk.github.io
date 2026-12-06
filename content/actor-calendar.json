@@ -8,7 +8,10 @@
       "title": "WhatsOnStage shortlist announced",
       "source": "https://www.whatsonstage.com/news/hosts-announced-for-27th-annual-whatsonstage-awards_1736332/",
       "summary": "Publicly voted theatre awards shortlist, not a casting notice.",
-      "whatToDo": "Use the shortlist to discover performers and companies to follow. It is a snapshot of who is already working, not an invitation to submit a tape."
+      "whatToDo": "Use the shortlist to discover performers and companies to follow. It is a snapshot of who is already working, not an invitation to submit a tape.",
+      "whatItIs": "This is the shortlist announcement for the public-voted theatre awards, not the ceremony. It covers work already seen on stage.",
+      "whyItMatters": "Use the shortlist to identify smaller shows and companies alongside the big productions. Pick two credits to look up and see who produced or cast the work; that is more useful than adding every nominee to a mailing list.",
+      "howToApply": "There is no performer application connected with this announcement. Use the organiser’s news page for the shortlist and any separate voting instructions."
     },
     {
       "id": "2026-12-13-1",
@@ -18,7 +21,10 @@
       "source": "https://www.thisisreallynice.org/about-4",
       "summary": "Reallynice lists a freelance physical-theatre or circus performer at £175 per day, with auditions in London.",
       "whatToDo": "If your background fits the brief, lead your submission with work that shows you can adapt to a sensory audience. The separately advertised musician role has its own criteria.",
-      "time": "22:00"
+      "time": "22:00",
+      "whatItIs": "Reallynice is recruiting for a sensory physical-theatre project and lists a separate musician call. Workshops for prospective performers are expected in London in January or February.",
+      "whyItMatters": "This is a paid role for performers whose physical work can respond to the people in front of them. Give one example of how you adapted timing, movement or interaction for a particular audience, rather than sending an uncontextualised dance reel.",
+      "howToApply": "Read the physical-theatre brief, not the musician one, and use its stated submission route by 10 p.m. UK time. Check rehearsal availability, eligibility and the particulars of the freelance engagement before applying."
     },
     {
       "id": "2026-12-16-2",
@@ -28,7 +34,10 @@
       "source": "https://www.barbican.org.uk/take-part/emerging-practising-artists/open-lab/2027-applications",
       "summary": "The Open Lab team meets prospective applicants online. This is an information session, not an audition.",
       "whatToDo": "Take one concrete question about what you could test in the Pit Theatre, such as the space, access or technical support your idea would need. The application deadline is 15th January.",
-      "time": "18:00"
+      "time": "18:00",
+      "whatItIs": "The Barbican’s online session explains its Theatre Open Lab support and gives prospective applicants a chance to clarify the brief. The Q&A and application are separate.",
+      "whyItMatters": "If you are devising your own work, arrive with one question about how to use the residency: for instance, whether the experiment you want to run needs a full cast or a smaller test.",
+      "howToApply": "Follow the organiser’s Open Lab page for Q&A access and the separate proposal form. Attending the Q&A does not submit a proposal; note the January cutoff separately."
     },
     {
       "id": "2026-12-16-3",
@@ -38,7 +47,10 @@
       "source": "https://www.bfi.org.uk/get-funding-support/create-films-tv-or-new-formats-storytelling/bfi-filmmaking-fund-discovery-impact-feature-funding",
       "summary": "A film funding deadline for eligible producer-led projects by debut feature directors, not an acting application.",
       "whatToDo": "Actor-producers should check the rules with the lead producer. Everyone else can watch the later awards announcements for confirmed projects, not assume a role exists.",
-      "time": "17:00"
+      "time": "17:00",
+      "whatItIs": "Discovery is a BFI feature film funding route. The deadline is for eligible filmmaking teams, not for performers to submit headshots.",
+      "whyItMatters": "This matters if you act and develop your own screen projects. If you only want to be cast, follow public project announcements after awards and wait for a verified route rather than sending speculative tapes to the fund.",
+      "howToApply": "Producer-led teams should use the BFI eligibility and application guidance for Discovery. Confirm which funding strand and documents apply. There is no actor application at this stage."
     },
     {
       "id": "2027-01-04-4",
@@ -47,7 +59,10 @@
       "title": "Camden Fringe begins taking applications",
       "source": "https://camdenfringe.com/",
       "summary": "The London festival says show applications begin on 4th January; a closing date is not listed here.",
-      "whatToDo": "Have a short pitch, a likely running time and a realistic venue budget ready. Check the new participation guidance before committing to any fee or venue."
+      "whatToDo": "Have a short pitch, a likely running time and a realistic venue budget ready. Check the new participation guidance before committing to any fee or venue.",
+      "whatItIs": "Camden Fringe puts independently made work into venues across London. This is the application opening, not a deadline or the start of the festival.",
+      "whyItMatters": "It offers a local test for an actor with a compact show. Before committing, compare the smallest venue in which your story still works with a larger room that would cost more to fill.",
+      "howToApply": "Start at Camden Fringe’s Take Part page and use its linked application route. Check venue requirements, costs and the current closing date; do not use dates from the previous edition."
     },
     {
       "id": "2027-01-07-5",
@@ -56,7 +71,10 @@
       "title": "BAFTA Film Awards longlist",
       "source": "https://www.bafta.org/media-centre/press-releases/2027-film-awards-opens-for-entries/",
       "summary": "BAFTA publishes the film longlist ahead of the nominations later in January.",
-      "whatToDo": "Look beyond the headliners. Follow the directors, casting teams and independent producers behind the films that make sense for the work you hope to do."
+      "whatToDo": "Look beyond the headliners. Follow the directors, casting teams and independent producers behind the films that make sense for the work you hope to do.",
+      "whatItIs": "BAFTA’s longlist is an intermediate stage in the Film Awards. It is not the nominations or a new list of available productions.",
+      "whyItMatters": "Look beyond the major performances: the longlist can be a useful map of emerging UK filmmakers and the work that gets seen. Learn the credits on a film before approaching anyone about future projects.",
+      "howToApply": "There is no actor application for the longlist. Read BAFTA’s announcement and use official public screening information if you want to see the selected work."
     },
     {
       "id": "2027-01-11-6",
@@ -65,7 +83,10 @@
       "title": "Edinburgh Fringe show registration opens",
       "source": "https://www.edfringe.com/about/news-and-blogs/fringe-show-registration-updates-and-changes-ahead-of-fringe-2027/",
       "summary": "Edinburgh Festival Fringe Society opens show registration for 2027.",
-      "whatToDo": "This is registering your own production, not applying for a role or securing a venue. Settle the venue and run plan before registering, and budget separately for accommodation and marketing."
+      "whatToDo": "This is registering your own production, not applying for a role or securing a venue. Settle the venue and run plan before registering, and budget separately for accommodation and marketing.",
+      "whatItIs": "Edinburgh opens the system that registers shows with the Fringe Society. Registering with the festival is distinct from arranging where and when you perform.",
+      "whyItMatters": "An actor producing a show needs both an audience plan and a credible budget. Know the break-even audience per performance after venue, travel, accommodation and marketing costs.",
+      "howToApply": "Follow the official registration handbook. Read what needs to be agreed with the venue, make sure you hold the performance rights, and compare the early-bird and printed-programme cutoffs."
     },
     {
       "id": "2027-01-11-7",
@@ -75,7 +96,10 @@
       "source": "https://royalcourttheatre.com/write-and-create/jerwood-royal-court-commissioning-scheme/",
       "summary": "The national fund supports new play commissions through producers and venues.",
       "whatToDo": "Relevant to actor-makers working with an eligible commissioning partner. Read the scheme’s rules before treating it as individual development funding.",
-      "time": "12:00"
+      "time": "12:00",
+      "whatItIs": "The Jerwood Royal Court scheme is a commissioning opportunity with its own criteria for writers, not an audition for Royal Court productions.",
+      "whyItMatters": "It is relevant to actors who also write plays and meet the scheme criteria. A specific stage idea and a compelling sample matter more here than a headshot or acting CV.",
+      "howToApply": "Use the Royal Court’s commissioning page to check the current eligibility rules, requested materials and application method. Submit only through the stated route; do not send a casting submission."
     },
     {
       "id": "2027-01-15-8",
@@ -85,7 +109,10 @@
       "source": "https://www.barbican.org.uk/take-part/emerging-practising-artists/open-lab/2027-applications",
       "summary": "A 2027 development residency for early- and mid-career theatre and dance artists and companies, with £2,500 to help pay collaborators.",
       "whatToDo": "Use the application to explain what rehearsal time would let you discover. This is project development, not a public performance slot or a role in a Barbican production.",
-      "time": "12:00"
+      "time": "12:00",
+      "whatItIs": "Theatre Open Lab gives selected makers space and a contribution to develop a project. It is a development opportunity, not a finished-show booking.",
+      "whyItMatters": "A good use of the week is to answer a question you cannot answer on paper. Describe what you would test with performers in the room and what you would know by the end of the residency.",
+      "howToApply": "Use the official Barbican application page before noon. Check whether the format, lead applicant, dates and costs fit the scheme before preparing your proposal."
     },
     {
       "id": "2027-01-15-9",
@@ -94,7 +121,10 @@
       "title": "National Student Drama Festival show submissions close",
       "source": "https://www.curveonline.co.uk/vacancies/nsdf27-show-submissions/",
       "summary": "Curve lists 15th January as the deadline to apply to bring work to NSDF27 in Leicester.",
-      "whatToDo": "Check the age and company eligibility before filing. If the piece is still in development, make the submitted sample clear enough to show what the audience would actually see."
+      "whatToDo": "Check the age and company eligibility before filing. If the piece is still in development, make the submitted sample clear enough to show what the audience would actually see.",
+      "whatItIs": "The National Student Drama Festival accepts show proposals from eligible young theatre-makers. It is a route to share work, not a general casting call.",
+      "whyItMatters": "Useful if your group has made a show or a work in progress and would benefit from outside eyes. Explain what stage it is at and what feedback could change before your next performance.",
+      "howToApply": "Read the submission guidance and confirm age eligibility for the full team. Prepare your production details, supporting material and access needs for the official form."
     },
     {
       "id": "2027-01-18-10",
@@ -104,7 +134,10 @@
       "source": "https://theatre503.com/503-twp/rapid-write-response/",
       "summary": "Deadline for short scripts responding to Theatre503’s programme; read the edition’s instructions.",
       "whatToDo": "This one is for performers who also write. A decisive five-minute idea is a better starting point than trying to squeeze a full-length story into a short response.",
-      "time": "09:00"
+      "time": "09:00",
+      "whatItIs": "Rapid Write Response invites short plays prompted by a Theatre503 production; each call has its own rules and relationship to the original show.",
+      "whyItMatters": "Actors who also write can use it to practise building a scene that turns quickly. Start with an action one person can take in the room rather than retelling the production that prompted it.",
+      "howToApply": "Open the current Theatre503 call and check the source show, eligibility and formatting. Use the venue’s submission route, not a general enquiry or actor CV."
     },
     {
       "id": "2027-01-19-11",
@@ -113,7 +146,10 @@
       "title": "BAFTA Film Awards nominations",
       "source": "https://www.bafta.org/media-centre/press-releases/2027-film-awards-opens-for-entries/",
       "summary": "BAFTA announces the shortlist for its 2027 film awards.",
-      "whatToDo": "Create a short watchlist across two or three genres. Notice how performers in supporting roles move the scene without taking it over."
+      "whatToDo": "Create a short watchlist across two or three genres. Notice how performers in supporting roles move the scene without taking it over.",
+      "whatItIs": "The nominations narrow BAFTA’s field ahead of the Film Awards ceremony; the longlist and winners are separate announcements.",
+      "whyItMatters": "Try watching nominated work by a first-time feature director alongside an established name. That comparison is more useful preparation for an intelligent industry conversation than memorising the winners.",
+      "howToApply": "Actors do not apply to this announcement. Follow BAFTA’s news page and use official film listings or distributors to find screenings."
     },
     {
       "id": "2027-01-27-12",
@@ -122,7 +158,10 @@
       "title": "Edinburgh Fringe first on-sale proof sign-off",
       "source": "https://www.edfringe.com/for-artists-and-industry/artists-handbook/register-your-show/how-to-register-your-fringe-show/",
       "summary": "Shows targeting the first on-sale batch must approve their listing proof by 27th January.",
-      "whatToDo": "This is a proof deadline, not the general registration cutoff. Check your dates, access information and links before approving the listing."
+      "whatToDo": "This is a proof deadline, not the general registration cutoff. Check your dates, access information and links before approving the listing.",
+      "whatItIs": "This proof sign-off is for Fringe shows aiming for the first on-sale window. It is not the final registration deadline.",
+      "whyItMatters": "If you are producing, this is the point to catch a wrong venue, accessibility claim, credit or ticket time before audiences start making plans.",
+      "howToApply": "Check the Fringe Society’s proof workflow for your listing. Verify every performance time with the venue and sign off only through the official system."
     },
     {
       "id": "2027-01-31-13",
@@ -132,7 +171,10 @@
       "source": "https://www.gov.uk/self-assessment-tax-returns/deadlines",
       "summary": "For those required to file, the online deadline for the 2025–26 UK tax year is 31st January at 11.59 p.m.; tax due normally shares that deadline.",
       "whatToDo": "Freelancers can prepare statements, invoices and receipts well before the final weekend. Use HMRC to check what applies to you, especially if acting work combines PAYE and self-employment.",
-      "time": "23:59"
+      "time": "23:59",
+      "whatItIs": "The usual online Self Assessment filing and payment deadline for the preceding tax year falls on this day. Applicability depends on your situation.",
+      "whyItMatters": "Freelance performers can reduce January stress by reconciling acting, teaching and supporting-artiste income, plus relevant records, before the due date.",
+      "howToApply": "This is filing, not an application. Follow HMRC’s official deadline and sign-in guidance and verify your own payment obligations separately if unsure."
     },
     {
       "id": "2027-01-31-14",
@@ -141,7 +183,10 @@
       "title": "Theatre503 International Playwriting Award closes",
       "source": "https://theatre503.com/the-503studio/award27/",
       "summary": "Theatre503 lists 31st January for debut and early-career playwrights. Its deadline wording is inconsistent about the time.",
-      "whatToDo": "If you write as well as act, read the full eligibility criteria and submit early. Confirm the cut-off with Theatre503 rather than treating noon or midnight as established."
+      "whatToDo": "If you write as well as act, read the full eligibility criteria and submit early. Confirm the cut-off with Theatre503 rather than treating noon or midnight as established.",
+      "whatItIs": "The Theatre503 award invites eligible playwrights to submit a script according to the current competition rules. It is separate from the theatre’s shorter Rapid Write Response calls.",
+      "whyItMatters": "If you write as well as act, ask collaborators to read the play aloud so you can hear whether characters respond to each other and whether the story turns on stage.",
+      "howToApply": "Check the award’s definition of eligibility, what script format is allowed and the official submission window. Do not send an acting CV or reel instead of the requested script. The organiser’s notice describes the time inconsistently; submit well ahead of the stated date and check the live portal."
     },
     {
       "id": "2027-02-10-15",
@@ -151,7 +196,10 @@
       "source": "https://www.brightonfringe.org/fringe-info/dates-deadlines/",
       "summary": "Register in time for the printed brochure; this is earlier than final registration for the festival.",
       "whatToDo": "Have your public show copy, image permission and key production details ready in advance. Registering later may still be possible, but it is not the same as being in print.",
-      "time": "17:00"
+      "time": "17:00",
+      "whatItIs": "Brighton uses this earlier registration milestone for its printed brochure. It is distinct from the final registration date.",
+      "whyItMatters": "A printed listing helps a show be found offline, but it is not worth signing a bad venue deal to meet a deadline. Check the production terms and marketing budget first.",
+      "howToApply": "Use Brighton Fringe’s official registration link after agreeing the venue, and approve a description that matches the actual show, access and timings."
     },
     {
       "id": "2027-02-21-16",
@@ -160,7 +208,10 @@
       "title": "EE BAFTA Film Awards",
       "source": "https://www.bafta.org/media-centre/press-releases/2027-film-awards-opens-for-entries/",
       "summary": "BAFTA announces the 2027 Film Awards winners.",
-      "whatToDo": "Awards coverage is useful market research, not a list of jobs. Look at the production companies and teams behind the work, and follow only the ones relevant to your practice."
+      "whatToDo": "Awards coverage is useful market research, not a list of jobs. Look at the production companies and teams behind the work, and follow only the ones relevant to your practice.",
+      "whatItIs": "This is BAFTA’s Film Awards ceremony and winners announcement, not a casting event or an open application.",
+      "whyItMatters": "Use the results to find UK screen work you missed. Pay particular attention to makers whose next project could suit the kind of work you do, rather than cold-emailing a list of winners.",
+      "howToApply": "There is no public actor application for the ceremony. For coverage or public viewing options, follow BAFTA’s official announcements."
     },
     {
       "id": "2027-02-24-17",
@@ -170,7 +221,10 @@
       "source": "https://www.glasgowfilmfest.org/glasgow-film-festival-2027-dates-announced/",
       "summary": "The festival runs in Glasgow from 24th February to 7th March.",
       "whatToDo": "Look for filmmaker Q&As and any published industry sessions. Choose a few that connect to the kind of screen work you want to do, rather than booking a full week blind.",
-      "end": "2027-03-07"
+      "end": "2027-03-07",
+      "whatItIs": "Glasgow Film Festival is the city’s broader film festival. Glasgow Short Film Festival is separately programmed and has a different date.",
+      "whyItMatters": "Scottish and visiting screen actors can pick events useful to their craft or region. A screening with a local filmmaker Q&A gives you a clearer picture of who makes work nearby than a red carpet does.",
+      "howToApply": "Check Glasgow Film Festival’s programme, individual ticket listings and any industry accreditation criteria. A ticket is not a casting invitation."
     },
     {
       "id": "2027-02-28-18",
@@ -179,7 +233,10 @@
       "title": "WhatsOnStage Awards ceremony",
       "source": "https://www.whatsonstage.com/news/27th-annual-whatsonstage-awards-date-and-venue-announced_1729330/",
       "summary": "The publicly voted theatre awards return to the London Palladium.",
-      "whatToDo": "Look up any debut performers and small companies you did not already know. Work backwards from the productions, not just from the winners’ names."
+      "whatToDo": "Look up any debut performers and small companies you did not already know. Work backwards from the productions, not just from the winners’ names.",
+      "whatItIs": "The WhatsOnStage Awards ceremony follows the earlier shortlist and public voting. It recognises existing theatre work.",
+      "whyItMatters": "For a stage actor, the credits behind a nominated production can be more useful than the result. Look at which theatres support the scale and kinds of stories that suit your work.",
+      "howToApply": "There is no actor application for the awards night. Check the organiser’s coverage or official ticket arrangements if you want to follow or attend it."
     },
     {
       "id": "2027-03-03-19",
@@ -189,17 +246,23 @@
       "source": "https://www.edfringe.com/for-artists-and-industry/artists-handbook/register-your-show/how-to-register-your-fringe-show/",
       "summary": "The discounted registration cut-off is 5 p.m. GMT; it is not the print-programme deadline.",
       "whatToDo": "Do not let the discount rush you into a bad venue deal. Compare the saving with hire, technical costs and accommodation before committing.",
-      "time": "17:00"
+      "time": "17:00",
+      "whatItIs": "This is Edinburgh’s lower-price registration milestone, not the point at which you must have a finished show onstage.",
+      "whyItMatters": "It helps only if your production is viable. Compare the registration saving with the downside of committing to a room, run length or cancellation terms before you are ready.",
+      "howToApply": "Use the official fee schedule and registration guide. Check the date and UK cutoff time, as well as what the venue and your team have signed off."
     },
     {
       "id": "2027-03-17-20",
       "date": "2027-03-17",
       "type": "festival",
       "title": "BFI Flare: London LGBTQIA+ Film Festival",
-      "source": "https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+      "source": "https://whatson.bfi.org.uk/flare/Online/",
       "summary": "BFI Flare takes place at BFI Southbank from 17th to 28th March. This is an attendance date, not a film submission deadline.",
       "whatToDo": "Shorts programmes can be a useful introduction to new directors. Check the actual screening and filmmaker Q&A schedule as it appears.",
-      "end": "2027-03-28"
+      "end": "2027-03-28",
+      "whatItIs": "BFI Flare is the BFI’s LGBTQIA+ film festival in London. It showcases completed work and has its own programme, separate from the autumn London Film Festival.",
+      "whyItMatters": "For screen performers, a curated shorts block can reveal more filmmakers at an attainable scale than a single gala screening. Look for public discussions and the kinds of stories you want to help make.",
+      "howToApply": "Follow BFI for the programme, public tickets and any separately announced industry access. There is no actor application attached to the festival opening."
     },
     {
       "id": "2027-03-30-21",
@@ -209,7 +272,10 @@
       "source": "https://www.curveonline.co.uk/vacancies/nsdf27-show-submissions/",
       "summary": "NSDF27 runs at Curve, Leicester, from 30th March to 3rd April.",
       "whatToDo": "For young theatre-makers, the festival is a place to see how peers build and tour work. Keep attendance, workshops and the much earlier show application deadline separate.",
-      "end": "2027-04-03"
+      "end": "2027-04-03",
+      "whatItIs": "The National Student Drama Festival combines selected work with a programme for young theatre-makers. The show submission window closes before the event itself.",
+      "whyItMatters": "If you are early in your career, it can help you find collaborators outside your training cohort. Use workshops and discussions to see how different groups devise, rehearse and share work.",
+      "howToApply": "Follow NSDF’s official programming and booking information. Check eligibility for the session you want rather than assuming that attendance and entering a show are the same."
     },
     {
       "id": "2027-04-07-22",
@@ -219,7 +285,10 @@
       "source": "https://www.edfringe.com/for-artists-and-industry/artists-handbook/register-your-show/how-to-register-your-fringe-show/",
       "summary": "The last registration date for the printed programme is 7th April at 5 p.m. BST.",
       "whatToDo": "Approve the details your venue and company can stand behind. The Fringe website explains the later web-only route if print is no longer realistic.",
-      "time": "17:00"
+      "time": "17:00",
+      "whatItIs": "This is the Edinburgh Fringe printed-programme cutoff. It is distinct from the web-only window that opens after the brochure is prepared.",
+      "whyItMatters": "For a self-produced show, accurate programme copy can prevent disputes about running time, audience suitability or access. Write for the audience, not as a private pitch to casting.",
+      "howToApply": "Use EdFringeware as directed by the Fringe Society. Check the UK cutoff and approve your final proof, venue details and media rights."
     },
     {
       "id": "2027-04-11-23",
@@ -228,7 +297,10 @@
       "title": "Olivier Awards",
       "source": "https://officiallondontheatre.com/news/olivier-awards-2027-with-cunard-host-and-date-announced/",
       "summary": "The 2027 Olivier Awards take place at the Royal Albert Hall.",
-      "whatToDo": "For theatre-makers, the awards can point to directors and producers shaping London's next seasons. They are not a representation or casting deadline."
+      "whatToDo": "For theatre-makers, the awards can point to directors and producers shaping London's next seasons. They are not a representation or casting deadline.",
+      "whatItIs": "The Olivier Awards recognise London theatre productions and artists under the organiser’s rules. The public ceremony date is not an opportunity to audition.",
+      "whyItMatters": "Read the full credits on the productions that interest you, including work beyond the headline categories. Use them to discover theatres or creative teams to follow throughout the year.",
+      "howToApply": "There is no individual actor application for this date. Follow Official London Theatre for the ceremony and any public viewing or ticket information."
     },
     {
       "id": "2027-04-30-24",
@@ -238,7 +310,10 @@
       "source": "https://www.brightonfringe.org/fringe-info/dates-deadlines/",
       "summary": "Brighton Fringe lists its final show registration cut-off at 5 p.m.",
       "whatToDo": "Check the organiser’s other requirements, including any insurance evidence. Registration is for staging work, not an application to join a cast.",
-      "time": "17:00"
+      "time": "17:00",
+      "whatItIs": "This is Brighton’s last listed registration milestone, after its printed brochure cutoff. A late listing is a different proposition from a print listing.",
+      "whyItMatters": "If a new show becomes ready late, ask how audiences will find it without the printed listing. A credible local partner or modest run can matter more than registering at all costs.",
+      "howToApply": "Use the organiser’s registration guidance and confirm the listing format, venue, current fee and cancellation terms before submitting."
     },
     {
       "id": "2027-05-07-25",
@@ -248,7 +323,10 @@
       "source": "https://www.brightonfringe.org/about-us/",
       "summary": "The open-access festival runs from 7th May to 6th June in Brighton.",
       "whatToDo": "Try seeing work at two different venue scales. If you are bringing a show next year, compare what each room offers technically and how the audience finds its way there.",
-      "end": "2027-06-06"
+      "end": "2027-06-06",
+      "whatItIs": "Brighton Fringe is an open-access festival covering live performance across the city. The dates here are the festival run, not a submission window.",
+      "whyItMatters": "If you have never taken a show to a fringe, see how comparable work is staged in a small venue. You can learn what a realistic run, get-in or audience feels like without producing immediately.",
+      "howToApply": "For attendance, use the official programme and buy tickets for individual events as needed. To stage a show check the organiser’s registration calendar separately."
     },
     {
       "id": "2027-05-09-26",
@@ -257,7 +335,10 @@
       "title": "BAFTA Television Awards",
       "source": "https://www.bafta.org/awards/television-rules/",
       "summary": "BAFTA’s television ceremony is listed for 9th May.",
-      "whatToDo": "Use the performer nominations to identify programmes and makers you had overlooked. Entry dates in BAFTA's rules apply to eligible entrants, not general submissions from actors."
+      "whatToDo": "Use the performer nominations to identify programmes and makers you had overlooked. Entry dates in BAFTA's rules apply to eligible entrants, not general submissions from actors.",
+      "whatItIs": "BAFTA’s Television Awards cover broadcast and eligible television work, distinct from the Film Awards and from the television craft awards.",
+      "whyItMatters": "Explore performances on series you might not usually watch, especially the difference between single-episode guest parts and long-running ensemble work.",
+      "howToApply": "There is no open actor application for the awards ceremony. Use BAFTA’s dates and awards information to follow announcements."
     },
     {
       "id": "2027-05-24-27",
@@ -266,7 +347,10 @@
       "title": "Edinburgh Fringe web-only listing resumes",
       "source": "https://www.edfringe.com/for-artists-and-industry/artists-handbook/register-your-show/how-to-register-your-fringe-show/",
       "summary": "The Society lists 24th May as the reopening date for web-only show registration.",
-      "whatToDo": "If you missed print, build your audience plan around links and venue promotion rather than assuming a digital listing will sell the run on its own."
+      "whatToDo": "If you missed print, build your audience plan around links and venue promotion rather than assuming a digital listing will sell the run on its own.",
+      "whatItIs": "After work on the printed programme, Edinburgh resumes taking web-only listings. This is an opening, not a promise of space at a venue.",
+      "whyItMatters": "If a project comes together after the print deadline, think about how it will reach a specific audience without a brochure slot. Time the announcement with real bookable performances.",
+      "howToApply": "Confirm a venue and review the web-only guidance before registering. Check how close to opening you can make listing changes and what materials still need approval."
     },
     {
       "id": "2027-06-09-28",
@@ -276,7 +360,10 @@
       "source": "https://cdn.sheffdocfest.com/2027-industry-information",
       "summary": "The documentary festival runs from 9th to 14th June.",
       "whatToDo": "Most useful to documentary makers, narrators and performers working in hybrid forms. Check the industry programme rather than assuming a documentary market is a casting event.",
-      "end": "2027-06-14"
+      "end": "2027-06-14",
+      "whatItIs": "Sheffield DocFest focuses on non-fiction and includes an industry programme with its own access rules.",
+      "whyItMatters": "For actors exploring documentary narration, interviews or hybrid film, the most useful sessions are likely to be those about how projects are made, not pitching events you cannot enter.",
+      "howToApply": "Check the festival’s official industry guidance for eligibility, accreditation and separate public tickets. Some markets and programmes have their own application windows."
     },
     {
       "id": "2027-06-24-29",
@@ -286,7 +373,10 @@
       "source": "https://www.theatrefest.co.uk/content/page/home",
       "summary": "North Devon's Fringe TheatreFest runs from 24th to 27th June.",
       "whatToDo": "Smaller fringes are worth considering if you are testing portable work. Look at the technical limits and travel costs before assuming the economics mirror Edinburgh.",
-      "end": "2027-06-27"
+      "end": "2027-06-27",
+      "whatItIs": "Barnstaple’s Fringe TheatreFest is a smaller fringe with a different audience, venue scale and cost profile from Edinburgh.",
+      "whyItMatters": "Look at how small shows travel and adapt in Devon. If you want to tour a solo or two-hander, compare actual setup needs and audience size with your plans.",
+      "howToApply": "Check the festival website for the programme, tickets and separately announced artist route. The event dates are not a deadline to pitch work."
     },
     {
       "id": "2027-08-06-30",
@@ -296,7 +386,10 @@
       "source": "https://www.edfringe.com/plan-your-fringe/plan-your-visit/choosing-shows-and-planning-tips/",
       "summary": "The 80th edition runs from 6th to 30th August.",
       "whatToDo": "If you go to see work, leave room for small shows and the conversations after them. If you are taking a show, the dates for venues, registration and press preparation come much earlier.",
-      "end": "2027-08-30"
+      "end": "2027-08-30",
+      "whatItIs": "Edinburgh Fringe brings together a large, independently programmed mix of theatre, comedy and other live work. Each show has its own venue and terms.",
+      "whyItMatters": "Pick a clear objective before paying for the trip: see work in your form, meet collaborators through a relevant public event, or perform to the audience your show is built for.",
+      "howToApply": "Use the official listings for tickets. If you want to perform instead, plan far earlier with the Society’s registration guidance and a venue willing to host the work."
     },
     {
       "id": "2027-09-24-31",
@@ -306,16 +399,22 @@
       "source": "https://improvfestireland.com/",
       "summary": "The organiser lists its Belfast dates as 24th to 27th September; its Dublin dates are separate.",
       "whatToDo": "For actors working in improvisation, use the published programme to find workshop and performance information. Attendance is distinct from any later performer submission process.",
-      "end": "2027-09-27"
+      "end": "2027-09-27",
+      "whatItIs": "Improv Fest Ireland’s Belfast dates bring improvisers together through its event programme. This is separate from an open audition for a scripted production.",
+      "whyItMatters": "Improvisation can sharpen listening and help an actor recover when a scene changes unexpectedly. Choose a workshop by the teacher, format and skill level rather than by the festival name alone.",
+      "howToApply": "Use the organiser’s Belfast event page for workshops, tickets and any performer call. Check that the link is for Belfast and this edition before booking."
     },
     {
       "id": "lsff-industry-programme",
       "date": "2026-12-10",
       "type": "industry",
       "title": "London Short Film Festival announces its industry programme",
-      "source": "https://www.shortfilms.org.uk/how-to-lsff/",
+      "source": "https://www.shortfilms.org.uk/industry",
       "summary": "The 2027 industry programme is scheduled to go live on this date, before the January festival.",
-      "whatToDo": "Pick one session and one shorts block relevant to your work; check tickets and access before booking."
+      "whatToDo": "Pick one session and one shorts block relevant to your work; check tickets and access before booking.",
+      "whatItIs": "The festival publishes its industry schedule and starts selling passes on 10th December. The programme itself runs 25th–29th January: the first day is at Erased Tapes Sound Gallery in Victoria Park Village, then the Institute of Contemporary Arts hosts the remaining days. Expect talks, workshops and networking, not castings.",
+      "whyItMatters": "An actor can hear directors and producers discuss how they make shorts, find collaborators working at a realistic scale, and learn what happens between a script and a shoot. Pick one session tied to work you want to do and read about the speakers beforehand.",
+      "howToApply": "There is no application. Buy an Industry Pass through LSFF from 10th December. Admission is subject to capacity, and some listings require extra registration. The pass does not cover the public festival's screenings. The ICA is wheelchair-accessible; LSFF says Erased Tapes is not. Check its access guidance before booking."
     },
     {
       "id": "hidden-door-lab",
@@ -324,7 +423,10 @@
       "title": "Hidden Door theatre lab applications close",
       "source": "https://hiddendoorarts.org/theatre-open-call-for-hidden-door-2027/",
       "summary": "For theatre-makers based wholly or partly in Scotland. The Edinburgh lab on 30th January has a proposed £100 participation fee for selected artists; it is not a casting call or a guaranteed festival slot.",
-      "whatToDo": "Check you can attend the lab in person. Send an idea you want to test, a short example of your work and your availability."
+      "whatToDo": "Check you can attend the lab in person. Send an idea you want to test, a short example of your work and your availability.",
+      "whatItIs": "The Edinburgh lab brings theatre-makers together to test ideas for a festival, not to cast a finished show. Organisers propose £100 for selected participants and require attendance on 30th January.",
+      "whyItMatters": "Ideal for a Scotland-based performer who devises work, especially someone able to respond to spaces, objects or other artists. They want to understand your process, not how finished or expensive your idea is.",
+      "howToApply": "Use Hidden Door’s expression-of-interest form. Outline your response in fewer than 300 words, show a relevant sample and confirm you can attend the in-person lab. Participation does not guarantee a festival commission."
     },
     {
       "id": "fuse-application",
@@ -333,7 +435,10 @@
       "title": "FUSE International applications close",
       "source": "https://creativeyouthcharity.org/get-involved/take-part-at-fuse-international/",
       "summary": "Creative Youth invites performance proposals for its Kingston festival. The programme primarily serves young creatives; check the exact eligibility for your project.",
-      "whatToDo": "Pitch a show with a clear audience and a realistic venue and technical plan."
+      "whatToDo": "Pitch a show with a clear audience and a realistic venue and technical plan.",
+      "whatItIs": "Creative Youth programmes live work in Kingston across different scales and formats. The application precedes the summer festival.",
+      "whyItMatters": "It suits actors making a piece with a clear audience, especially young creatives working towards their first public run. Pitch the version your team can actually deliver in the proposed space.",
+      "howToApply": "Read Creative Youth’s age and project guidance and follow the application route on the call. Include your running time, team, audience and realistic technical requirements."
     },
     {
       "id": "brighton-bursaries",
@@ -343,7 +448,10 @@
       "source": "https://www.brightonfringe.org/fringe-info/dates-deadlines/",
       "summary": "Bursaries have different eligibility rules and support; the closing time is 5 p.m. UK.",
       "whatToDo": "Read the individual bursary conditions before committing to a venue or counting on reduced costs.",
-      "time": "17:00"
+      "time": "17:00",
+      "whatItIs": "Brighton offers multiple bursaries with different criteria. This is their application cutoff, not the show registration deadline.",
+      "whyItMatters": "A suitable bursary can remove part of the risk of testing a new show. Expense support is not the same as box-office income, so work out what you still have to pay before accepting a venue.",
+      "howToApply": "Choose the relevant award from Brighton Fringe’s bursaries page and use its application process by 5 p.m. UK time. Check whether it needs a venue arrangement or show registration first."
     },
     {
       "id": "lsff-festival",
@@ -353,7 +461,10 @@
       "source": "https://www.shortfilms.org.uk/how-to-lsff/",
       "summary": "London screenings and an industry programme spotlight short-form work.",
       "whatToDo": "For screen actors, go to a shorts block with a filmmaker Q&A rather than treating the event as an audition.",
-      "end": "2027-01-31"
+      "end": "2027-01-31",
+      "whatItIs": "The public festival screens short films at London cinemas and community venues. Its industry strand and pass are separate.",
+      "whyItMatters": "Shorts let you see several approaches to screen performance in one visit. Find a block that includes a Q&A and watch how the same director credits actors, writers and collaborators.",
+      "howToApply": "Use LSFF’s public programme and book tickets for individual screenings. If you want industry talks, check their separate 25th–29th January pass and any session registrations."
     },
     {
       "id": "totnes-applications",
@@ -362,7 +473,10 @@
       "title": "Totnes Fringe performance proposals close",
       "source": "https://totnesfringe.uk/apply-for-2027",
       "summary": "The Devon festival is seeking performance-ready theatre and other live work for July.",
-      "whatToDo": "Prepare your running time, setup needs and video. Ask about fees, ticket splits and travel support before agreeing to a slot."
+      "whatToDo": "Prepare your running time, setup needs and video. Ask about fees, ticket splits and travel support before agreeing to a slot.",
+      "whatItIs": "Totnes programmes finished or performance-ready work across theatres and unconventional spaces, not speculative casting for a show.",
+      "whyItMatters": "It can be a useful next stop for an actor-led solo or small ensemble that can adapt to a tight get-in. Be honest about what your show requires; that affects which spaces can host it.",
+      "howToApply": "Use the festival’s performance form. Prepare the short description, media or tour pack, access and technical needs, running time and availability. Establish the ticket split and travel terms before committing."
     },
     {
       "id": "actors-pro-expo",
@@ -371,7 +485,10 @@
       "title": "Actors Pro Expo, London",
       "source": "https://www.actorsproexpo.com/plan-visit",
       "summary": "A day of actor-facing workshops, seminars and networking at 155 Bishopsgate.",
-      "whatToDo": "Pick sessions by the speaker and subject. Check which sessions cost extra; booking one does not buy you an audition."
+      "whatToDo": "Pick sessions by the speaker and subject. Check which sessions cost extra; booking one does not buy you an audition.",
+      "whatItIs": "Actors Pro Expo is a one-day London convention for professional and aspiring performers. It combines workshops, panels and networking.",
+      "whyItMatters": "Choose the gap you want to fix: self-tape technique, voiceover, or making useful introductions. Speakers and session detail are better guides to value than promises of access to gatekeepers.",
+      "howToApply": "Use the event’s official visit and ticket information. Check which sessions require advance booking or extra payment and what you receive for each. It is not an audition."
     },
     {
       "id": "agor-drysau",
@@ -381,7 +498,10 @@
       "source": "https://aradgoch.cymru/open-call-for-productions-for-the-agor-drysau-festival-2027/?lang=en",
       "summary": "Arad Goch’s festival pairs performances for young audiences with workshops and discussions. This is the event date, not an open call.",
       "whatToDo": "If you work in family theatre, puppetry or touring, look for the programme’s public sessions and meet the people making the work.",
-      "end": "2027-03-12"
+      "end": "2027-03-12",
+      "whatItIs": "Opening Doors is Arad Goch’s Welsh festival of performing arts for younger audiences. It pairs performances with workshops and discussion.",
+      "whyItMatters": "For touring performers, it is a chance to see what theatre for young people looks like outside a school booking. Compare how artists handle language, audience participation and scale.",
+      "howToApply": "Use the organiser’s site for programme and attendance information. The cited production call is background to the event, not a current performer audition."
     },
     {
       "id": "unity-up-next",
@@ -391,7 +511,10 @@
       "source": "https://www.unitytheatreliverpool.co.uk/up-next-2027/",
       "summary": "A small festival for sharing new work, from script-in-hand material to more developed pieces.",
       "whatToDo": "Follow the programme for local makers you would actually like to work with. The organiser’s application-year labels conflict, so we are not listing an application cutoff.",
-      "end": "2027-03-13"
+      "end": "2027-03-13",
+      "whatItIs": "Unity’s Liverpool festival lets makers share work at different stages, from a script-in-hand reading to trying a fuller piece. It has confirmed March dates.",
+      "whyItMatters": "The small-scale format lets you see what early feedback actually sounds like. If you make your own work, note how groups explain what they need from their audience.",
+      "howToApply": "Follow Unity’s official event programme. Its application notice has conflicting year labels, so we are not treating its closing date as a verified live deadline."
     },
     {
       "id": "glasgow-short-film",
@@ -401,7 +524,10 @@
       "source": "https://glasgowshort.org/submissions/",
       "summary": "Glasgow’s specialist short-film festival runs alongside, but separately from, the city’s main film festival.",
       "whatToDo": "Pick a Scottish competition shorts block once the programme is out; follow the directors and producers whose work fits yours.",
-      "end": "2027-03-21"
+      "end": "2027-03-21",
+      "whatItIs": "This specialist event programmes short filmmaking separately from Glasgow’s main Film Festival. Its Scottish competition has specific criteria about where key creative roles are based.",
+      "whyItMatters": "If you want to work with Scottish filmmakers, a shorts competition programme gives you several makers to follow in one session. Choose a lineup with accessible public discussion where possible.",
+      "howToApply": "Use the festival programme for tickets as released. Its submissions page is for films, not for actors hoping to join a production."
     },
     {
       "id": "flatpack",
@@ -411,7 +537,10 @@
       "source": "https://flatpackfestival.org.uk/posts/flatpack-festival-2027-submissions-open",
       "summary": "An independent film festival with a short-film programme.",
       "whatToDo": "Use the final programme to find local filmmakers and Q&As. The festival dates do not imply an open submissions window.",
-      "end": "2027-05-09"
+      "end": "2027-05-09",
+      "whatItIs": "Flatpack’s Birmingham programme covers independent shorts and other moving-image work. Its May dates are separate from the film-entry window.",
+      "whyItMatters": "For performers working outside London, it provides a way to discover filmmakers and styles of work closer to home. Look for a block where artists discuss decisions rather than just a showcase.",
+      "howToApply": "Follow the festival’s programme and book a public session once tickets are offered. Film submissions are handled separately and are not auditions."
     },
     {
       "id": "aesthetica-film-deadline",
@@ -420,7 +549,10 @@
       "title": "Aesthetica standard film submission deadline",
       "source": "https://www.asff.co.uk/submit/",
       "summary": "A deadline for rights-holders to enter a finished film, not for actors to apply to join one. The organiser lists a later, higher-fee window.",
-      "whatToDo": "If you produced the film, check the submission terms and talk to your collaborators before paying. If you only performed in it, ask the producer about their plans."
+      "whatToDo": "If you produced the film, check the submission terms and talk to your collaborators before paying. If you only performed in it, ask the producer about their plans.",
+      "whatItIs": "This is the regular entry deadline for finished films at Aesthetica. Late entry costs more. The festival itself takes place in York in November.",
+      "whyItMatters": "If you produced a short, the standard deadline lets you plan festival submission costs ahead. If you acted in one, align with the producer on publicity permissions and when you can use a clip.",
+      "howToApply": "Only the rights-holder or authorised team should submit through Aesthetica’s linked FilmFreeway route. Check running time, copyright, subtitles and fees. No actor application."
     },
     {
       "id": "raindance",
@@ -430,7 +562,10 @@
       "source": "https://raindance.org/festival/about/",
       "summary": "The London festival combines independent screenings, industry panels and networking.",
       "whatToDo": "When tickets go live, choose a panel relevant to your next project and a screening where you can hear from its team.",
-      "end": "2027-06-25"
+      "end": "2027-06-25",
+      "whatItIs": "Raindance is a London independent film festival with public screenings and an industry programme that includes talks and networking.",
+      "whyItMatters": "An actor can find writer-directors making work at an independent scale. Seeing a filmmaker’s short and asking about its making is more useful than opening with a request for a role.",
+      "howToApply": "Check the official programme as it is released for screening and event access. Choose a relevant panel or short-film session before spending on a pass."
     },
     {
       "id": "fuse-festival",
@@ -440,7 +575,10 @@
       "source": "https://creativeyouthcharity.org/get-involved/take-part-at-fuse-international/",
       "summary": "Creative Youth’s festival brings emerging and established live-performance makers to Kingston upon Thames.",
       "whatToDo": "Watch the May ticket release and shortlist work in the form you make or want to learn.",
-      "end": "2027-07-11"
+      "end": "2027-07-11",
+      "whatItIs": "Kingston’s FUSE is a multi-venue festival serving emerging creatives and younger audiences, with a separate application round for shows.",
+      "whyItMatters": "It is a practical place to see how first productions hold up in real venues. Watch work in a comparable genre and size before deciding where to present your own.",
+      "howToApply": "Follow Creative Youth’s venue and ticket announcements, which the organiser schedules from May. The separate performer proposal cutoff is in January."
     },
     {
       "id": "totnes-festival",
@@ -450,7 +588,10 @@
       "source": "https://totnesfringe.uk/apply-for-2027",
       "summary": "A smaller-scale fringe bringing work into theatre spaces and adapted venues.",
       "whatToDo": "Find out how a show like yours works in a non-traditional space before pitching a future run.",
-      "end": "2027-07-18"
+      "end": "2027-07-18",
+      "whatItIs": "Totnes Fringe stages work in conventional and adapted spaces across Devon. These are the dates to attend or perform if programmed, not the proposal deadline.",
+      "whyItMatters": "It is a good test of what a small touring production can do outside a city theatre. Notice setup time, room layout and whether performers can be heard without extra equipment.",
+      "howToApply": "Use the public festival programme for attendance. To propose work, use the open call and February deadline separately rather than turning up to audition."
     },
     {
       "id": "national-eisteddfod",
@@ -460,7 +601,10 @@
       "source": "https://en.powys.gov.uk/article/23005/National-Eisteddfod-2026-Handover-ceremony-and-visit-from-the-First-Minister?ccp=true",
       "summary": "The Welsh-language cultural festival takes place in Glantwymyn, near Machynlleth.",
       "whatToDo": "Follow the official programme and competition rules for the strand you are interested in; not every category has the same entry requirements.",
-      "end": "2027-08-07"
+      "end": "2027-08-07",
+      "whatItIs": "The Welsh-language national festival takes place near Machynlleth. Its arts, culture and performance strands are not one competition with a single eligibility rule.",
+      "whyItMatters": "For actors working in Welsh or wanting to understand the Welsh-language sector, the programme can show who is making and presenting new performance beyond the major cities.",
+      "howToApply": "Check the official festival programme for attendance and read the rules of any specific competition before applying; language, dates and eligibility can differ by strand."
     },
     {
       "id": "encounters",
@@ -470,7 +614,10 @@
       "source": "https://www.encounters.film/submissions",
       "summary": "An independent short-film festival with industry talks and opportunities to meet filmmakers.",
       "whatToDo": "Look for the final talks schedule and watch local filmmakers’ work before introducing yourself.",
-      "end": "2027-10-03"
+      "end": "2027-10-03",
+      "whatItIs": "Encounters in Bristol brings together short films and industry events. Its festival dates do not establish an actor application window.",
+      "whyItMatters": "It is particularly useful for actors who want to understand the regional short-film scene and how a filmmaker works across projects. See work first and introduce yourself only where there is a natural fit.",
+      "howToApply": "Follow the published programme for tickets and industry sessions. The submissions route is for completed films; performers should not use it to send portfolios."
     },
     {
       "id": "aesthetica-festival",
@@ -480,7 +627,122 @@
       "source": "https://www.asff.co.uk/submit/",
       "summary": "The live festival takes place in York, with independent short films across several genres.",
       "whatToDo": "For an actor, a specific shorts programme or filmmaker Q&A is a better starting point than buying a pass blindly.",
-      "end": "2027-11-07"
+      "end": "2027-11-07",
+      "whatItIs": "York’s live short-film festival presents work across several forms. The May deadline is for submitting completed work, while November is for attending.",
+      "whyItMatters": "An actor can learn from performance in a range of forms and meet producers who work outside London. Pick specific screenings or public filmmaker sessions instead of assuming the most expensive ticket offers the best contact.",
+      "howToApply": "Check official festival tickets and what each pass includes when the programme is released. Film entries and industry attendance are separate processes."
+    },
+    {
+      "id": "syd-tour",
+      "date": "2027-01-04",
+      "type": "apply",
+      "title": "Two performers sought for a paid Rotherham schools tour",
+      "summary": "The Ballad of Syd the Hedgehog lists a £3,585 minimum fee per performer.",
+      "whatToDo": "Send a CV and headshot to the address in the producer’s brief by noon UK time. Applicants must be 18+, have UK right to work and hold a current enhanced DBS certificate. The proposed 22nd January audition is not confirmed; audition travel is not reimbursed.",
+      "source": "https://tairrafiq.wixsite.com/terrificwriter/post/open-casting-call",
+      "time": "12:00",
+      "whatItIs": "A ten-date May–June tour uses acting, song and movement to explore bullying with primary-school audiences. The minimum covers development, rehearsals, performances and feedback.",
+      "whyItMatters": "If you have led groups of children as well as performed for them, explain what you did in each role. Additional workshops or creative responsibilities are separately negotiated.",
+      "howToApply": "Send a CV and headshot to the address in the producer’s brief by noon UK time. Applicants must be 18+, have UK right to work and hold a current enhanced DBS certificate. The proposed 22nd January audition is not confirmed; audition travel is not reimbursed."
+    },
+    {
+      "id": "creative-curations",
+      "date": "2026-12-17",
+      "type": "apply",
+      "title": "Creative Curations residency applications close, Newport",
+      "summary": "Tin Shed Theatre Company offers development residencies before Newport’s Live Act Fringe.",
+      "whatToDo": "Follow the official form in Welsh or English. Check the March dates and previous-recipient exclusion. Budget fees, travel and production expenses within the published amount.",
+      "source": "https://www.tinshedtheatrecompany.com/creativecurations",
+      "whatItIs": "Five residencies support new live performance, including physical theatre and clown. The company lists a £2,000 whole-residency budget, not a personal fee on top of expenses.",
+      "whyItMatters": "Use the opportunity to test one workable idea in front of people. A small team with a clear rehearsal question will have more room in the budget than an over-sized proposal.",
+      "howToApply": "Follow the official form in Welsh or English. Check the March dates and previous-recipient exclusion. Budget fees, travel and production expenses within the published amount."
+    },
+    {
+      "id": "outdoor-arts-wales",
+      "date": "2026-12-17",
+      "type": "apply",
+      "title": "Four Nations Outdoor Arts Bursary closes for Wales-based artists",
+      "summary": "The Welsh route supports new portable outdoor work for a solo artist, duo or trio.",
+      "whatToDo": "Check the Wales-base and live performance experience requirements. Prepare the short proposal and collaborator biographies in one file, then use the organiser’s published email instructions. Other nations have separate routes.",
+      "source": "https://greenmantrust.org.uk/projects/arts-development/performing-arts/",
+      "whatItIs": "The scheme states a £5,000 creation budget and separate £150 per person per performance day, with further residency and tour terms on the official brief.",
+      "whyItMatters": "Actor-makers who can hold an audience in an outdoor public space without a full theatre setup can use this to develop something genuinely portable.",
+      "howToApply": "Check the Wales-base and live performance experience requirements. Prepare the short proposal and collaborator biographies in one file, then use the organiser’s published email instructions. Other nations have separate routes."
+    },
+    {
+      "id": "here4",
+      "date": "2027-01-10",
+      "type": "apply",
+      "title": "HERE4 London theatre proposals close",
+      "summary": "Proforca’s new-work programme asks for theatre company proposals, not actor submissions.",
+      "whatToDo": "Use the organiser’s application route by 5 p.m. UK time. Check the eligibility and pitch/performance windows. Do not submit an individual CV as an audition request.",
+      "source": "https://www.thelionandunicorntheatre.com/here42027",
+      "time": "17:00",
+      "whatItIs": "Selected companies are offered £1,000 and a five-night run at the Lion & Unicorn for a new premiere. The application leads to a pitch stage.",
+      "whyItMatters": "A company with a ready collaboration but no home for a premiere can set out what the run would prove. Work out whether your proposed scale is viable before applying.",
+      "howToApply": "Use the organiser’s application route by 5 p.m. UK time. Check the eligibility and pitch/performance windows. Do not submit an individual CV as an audition request."
+    },
+    {
+      "id": "nymt-self-tapes",
+      "date": "2027-02-01",
+      "type": "apply",
+      "title": "National Youth Music Theatre self-tape deadline",
+      "summary": "A youth musical-theatre audition route, not paid professional work.",
+      "whatToDo": "Use the official registration portal, select its self-tape route and read current age, fees and upload guidance. Check programme costs separately from in-person workshop charges.",
+      "source": "https://rolecall.nymt.org.uk/",
+      "whatItIs": "National Youth Music Theatre recruits young performers for its programme. Self-taping is a distinct route from an in-person audition workshop.",
+      "whyItMatters": "A candidate with limited travel access can use the self-tape route to be considered. Choose material suited to the instructions and make the performance clear before spending anything on production quality.",
+      "howToApply": "Use the official registration portal, select its self-tape route and read current age, fees and upload guidance. Check programme costs separately from in-person workshop charges."
+    },
+    {
+      "id": "space-proposals",
+      "date": "2027-02-28",
+      "type": "apply",
+      "title": "The Space closes production proposals for its summer season",
+      "summary": "An East London venue call for teams with a show to present, not a performer job.",
+      "whatToDo": "Read the terms and proposal guidance, then use the organiser’s official submission route. Check the meaning of its midnight cutoff and submit early rather than waiting for the last hour.",
+      "source": "https://space.org.uk/perform/",
+      "whatItIs": "The Space invites proposals for programming from June onwards. The call is directed at producers and actor-makers with a project, not individuals looking for an audition.",
+      "whyItMatters": "A small company can use this to put a London run together. Bring a realistic production budget and tell the venue what audience you can reach and how.",
+      "howToApply": "Read the terms and proposal guidance, then use the organiser’s official submission route. Check the meaning of its midnight cutoff and submit early rather than waiting for the last hour."
+    },
+    {
+      "id": "rainy-day",
+      "date": "2026-12-16",
+      "type": "extras",
+      "title": "Paid extras: bus passengers near Cardiff",
+      "summary": "Filming availability 16th–17th December, not an application deadline.",
+      "whatToDo": "Read the official role and sign in or register with the agency to apply. Check that it is still open and confirm which date or dates you must be available. Do not wait for the filming date to apply.",
+      "source": "https://universalextras.co.uk/jobs/rainy-day/",
+      "end": "2026-12-17",
+      "whatItIs": "The agency marks this call open and names bus passengers aged 18 and over. The listing specifies FAA rates and says catering is not provided.",
+      "whyItMatters": "This is paid background work, not a dialogue role. Work out the real value after travel, food and time on set, especially if reaching the location requires an early start.",
+      "howToApply": "Read the official role and sign in or register with the agency to apply. Check that it is still open and confirm which date or dates you must be available. Do not wait for the filming date to apply."
+    },
+    {
+      "id": "christmas-market-extras",
+      "date": "2026-12-19",
+      "type": "extras",
+      "title": "Paid extras: Christmas market scenes in Golders Green",
+      "summary": "A London filming date for a TV background call, not an application cutoff.",
+      "whatToDo": "Check the brief and submit through the agency’s listing while open. Confirm eligibility, expected availability and booking terms. Keep photos and measurements current in the official profile.",
+      "source": "https://universalextras.co.uk/jobs/christmas-market/",
+      "whatItIs": "The agency describes a passer-by role for the market scene and lists an FAA agreement. Its full brief gives the specific profile the production is looking for.",
+      "whyItMatters": "An early local call can be practical if you already have an active profile and current photos. This is background work and should not be treated as a featured acting credit.",
+      "howToApply": "Check the brief and submit through the agency’s listing while open. Confirm eligibility, expected availability and booking terms. Keep photos and measurements current in the official profile."
+    },
+    {
+      "id": "chop-chop-extras",
+      "date": "2027-02-04",
+      "type": "extras",
+      "title": "Paid extras: specialist culinary skills for a Liverpool shoot",
+      "summary": "Filming 4th–10th February. Fittings are advertised for December, so check the call now.",
+      "whatToDo": "Check the official listing now for filming and the 7th–18th December fitting window, then use its application route. Ask which days are needed if invited; a date range is not a guarantee of work across the whole window.",
+      "source": "https://universalextras.co.uk/jobs/chop-chop/",
+      "end": "2027-02-10",
+      "whatItIs": "The agency lists a PACT/Equity agreement and seeks people aged 17–60 with genuinely advanced culinary knife skills. Its availability windows, not a closing deadline, anchor this calendar entry.",
+      "whyItMatters": "Specialist skills can be useful for supporting work. Be precise about your experience and do not claim you can safely perform an activity that you have not actually practised.",
+      "howToApply": "Check the official listing now for filming and the 7th–18th December fitting window, then use its application route. Ask which days are needed if invited; a date range is not a guarantee of work across the whole window."
     }
   ]
 }

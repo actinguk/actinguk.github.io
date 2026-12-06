@@ -12,7 +12,7 @@ SUMMARY:London Short Film Festival announces its industry programme
 DESCRIPTION:The 2027 industry programme is scheduled to go live on this dat
  e\, before the January festival. Pick one session and one shorts block rel
  evant to your work\; check tickets and access before booking. Official inf
- ormation: https://www.shortfilms.org.uk/how-to-lsff/
+ ormation: https://www.shortfilms.org.uk/industry
 URL:https://actinguk.com/guides/actor-calendar/2026-12-10.html#lsff-industr
  y-programme
 END:VEVENT
@@ -69,6 +69,62 @@ DESCRIPTION:A film funding deadline for eligible producer-led projects by d
 URL:https://actinguk.com/guides/actor-calendar/2026-12-16.html#2026-12-16-3
 END:VEVENT
 BEGIN:VEVENT
+UID:rainy-day@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261218
+SUMMARY:Paid extras: bus passengers near Cardiff
+DESCRIPTION:Filming availability 16th–17th December\, not an application 
+ deadline. Read the official role and sign in or register with the agency t
+ o apply. Check that it is still open and confirm which date or dates you m
+ ust be available. Do not wait for the filming date to apply. Official info
+ rmation: https://universalextras.co.uk/jobs/rainy-day/
+URL:https://actinguk.com/guides/actor-calendar/2026-12-16.html#rainy-day
+END:VEVENT
+BEGIN:VEVENT
+UID:creative-curations@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Creative Curations residency applications close\, Newport
+DESCRIPTION:Tin Shed Theatre Company offers development residencies before 
+ Newport’s Live Act Fringe. Follow the official form in Welsh or English.
+  Check the March dates and previous-recipient exclusion. Budget fees\, tra
+ vel and production expenses within the published amount. Official informat
+ ion: https://www.tinshedtheatrecompany.com/creativecurations
+URL:https://actinguk.com/guides/actor-calendar/2026-12-17.html#creative-cur
+ ations
+END:VEVENT
+BEGIN:VEVENT
+UID:outdoor-arts-wales@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Four Nations Outdoor Arts Bursary closes for Wales-based artists
+DESCRIPTION:The Welsh route supports new portable outdoor work for a solo a
+ rtist\, duo or trio. Check the Wales-base and live performance experience 
+ requirements. Prepare the short proposal and collaborator biographies in o
+ ne file\, then use the organiser’s published email instructions. Other n
+ ations have separate routes. Official information: https://greenmantrust.o
+ rg.uk/projects/arts-development/performing-arts/
+URL:https://actinguk.com/guides/actor-calendar/2026-12-17.html#outdoor-arts
+ -wales
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-market-extras@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Paid extras: Christmas market scenes in Golders Green
+DESCRIPTION:A London filming date for a TV background call\, not an applica
+ tion cutoff. Check the brief and submit through the agency’s listing whi
+ le open. Confirm eligibility\, expected availability and booking terms. Ke
+ ep photos and measurements current in the official profile. Official infor
+ mation: https://universalextras.co.uk/jobs/christmas-market/
+URL:https://actinguk.com/guides/actor-calendar/2026-12-19.html#christmas-ma
+ rket-extras
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-04-4@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -80,6 +136,19 @@ DESCRIPTION:The London festival says show applications begin on 4th January
  dance before committing to any fee or venue. Official information: https:/
  /camdenfringe.com/
 URL:https://actinguk.com/guides/actor-calendar/2027-01-04.html#2027-01-04-4
+END:VEVENT
+BEGIN:VEVENT
+UID:syd-tour@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART:20270104T120000Z
+SUMMARY:Two performers sought for a paid Rotherham schools tour
+DESCRIPTION:The Ballad of Syd the Hedgehog lists a £3\,585 minimum fee per
+  performer. Send a CV and headshot to the address in the producer’s brie
+ f by noon UK time. Applicants must be 18+\, have UK right to work and hold
+  a current enhanced DBS certificate. The proposed 22nd January audition is
+  not confirmed\; audition travel is not reimbursed. Official information: 
+ https://tairrafiq.wixsite.com/terrificwriter/post/open-casting-call
+URL:https://actinguk.com/guides/actor-calendar/2027-01-04.html#syd-tour
 END:VEVENT
 BEGIN:VEVENT
 UID:fuse-application@actinguk.com
@@ -122,6 +191,18 @@ DESCRIPTION:BAFTA publishes the film longlist ahead of the nominations late
  rk you hope to do. Official information: https://www.bafta.org/media-centr
  e/press-releases/2027-film-awards-opens-for-entries/
 URL:https://actinguk.com/guides/actor-calendar/2027-01-07.html#2027-01-07-5
+END:VEVENT
+BEGIN:VEVENT
+UID:here4@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART:20270110T170000Z
+SUMMARY:HERE4 London theatre proposals close
+DESCRIPTION:Proforca’s new-work programme asks for theatre company propos
+ als\, not actor submissions. Use the organiser’s application route by 5 
+ p.m. UK time. Check the eligibility and pitch/performance windows. Do not 
+ submit an individual CV as an audition request. Official information: http
+ s://www.thelionandunicorntheatre.com/here42027
+URL:https://actinguk.com/guides/actor-calendar/2027-01-10.html#here4
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-6@actinguk.com
@@ -272,6 +353,35 @@ URL:https://actinguk.com/guides/actor-calendar/2027-01-31.html#2027-01-31-1
  4
 END:VEVENT
 BEGIN:VEVENT
+UID:nymt-self-tapes@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:National Youth Music Theatre self-tape deadline
+DESCRIPTION:A youth musical-theatre audition route\, not paid professional 
+ work. Use the official registration portal\, select its self-tape route an
+ d read current age\, fees and upload guidance. Check programme costs separ
+ ately from in-person workshop charges. Official information: https://rolec
+ all.nymt.org.uk/
+URL:https://actinguk.com/guides/actor-calendar/2027-02-01.html#nymt-self-ta
+ pes
+END:VEVENT
+BEGIN:VEVENT
+UID:chop-chop-extras@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270211
+SUMMARY:Paid extras: specialist culinary skills for a Liverpool shoot
+DESCRIPTION:Filming 4th–10th February. Fittings are advertised for Decemb
+ er\, so check the call now. Check the official listing now for filming and
+  the 7th–18th December fitting window\, then use its application route. 
+ Ask which days are needed if invited\; a date range is not a guarantee of 
+ work across the whole window. Official information: https://universalextra
+ s.co.uk/jobs/chop-chop/
+URL:https://actinguk.com/guides/actor-calendar/2027-02-04.html#chop-chop-ex
+ tras
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-10-15@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART:20270210T170000Z
@@ -339,6 +449,20 @@ URL:https://actinguk.com/guides/actor-calendar/2027-02-27.html#actors-pro-e
  xpo
 END:VEVENT
 BEGIN:VEVENT
+UID:space-proposals@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:The Space closes production proposals for its summer season
+DESCRIPTION:An East London venue call for teams with a show to present\, no
+ t a performer job. Read the terms and proposal guidance\, then use the org
+ aniser’s official submission route. Check the meaning of its midnight cu
+ toff and submit early rather than waiting for the last hour. Official info
+ rmation: https://space.org.uk/perform/
+URL:https://actinguk.com/guides/actor-calendar/2027-02-28.html#space-propos
+ als
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-28-18@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270228
@@ -404,7 +528,7 @@ DESCRIPTION:BFI Flare takes place at BFI Southbank from 17th to 28th March.
   This is an attendance date\, not a film submission deadline. Shorts progr
  ammes can be a useful introduction to new directors. Check the actual scre
  ening and filmmaker Q&A schedule as it appears. Official information: http
- s://www.bfi.org.uk/press-releases-media-enquiries/press-releases
+ s://whatson.bfi.org.uk/flare/Online/
 URL:https://actinguk.com/guides/actor-calendar/2027-03-17.html#2027-03-17-2
  0
 END:VEVENT

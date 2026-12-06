@@ -111,15 +111,13 @@ for(const width of [1440,390]){
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  await page.locator('#search').fill('RADA');
  if(!(await page.locator('#entries').innerText()).includes('RADA'))errors.push('Directory search failed');
- const task=page.locator('#tasks input[type=checkbox]').first();
- const before=await task.isChecked();
- const prev=Number((await page.locator('#progressText').innerText()).match(/\d+/)?.[0]||0);
- await task.click();
- await page.waitForFunction(({prev,before})=>Number(document.querySelector('#progressText').textContent.match(/\d+/)[0])===prev+(before?-1:1),{prev,before},{timeout:5000});
- const expected=prev+(before?-1:1);
- await page.reload({waitUntil:'domcontentloaded'});
- await page.waitForFunction(expected=>Number(document.querySelector('#progressText').textContent.match(/\d+/)[0])===expected,expected,{timeout:5000});
- console.log('Checklist persisted',width,expected);
+ const count=await page.locator('#entries .entry').count();
+ await page.locator('#search').fill('');
+ const initial=await page.locator('#entries .entry').count();
+ await page.getByRole('button',{name:'Show more',exact:true}).click();
+ if(!(await page.locator('#entries .entry').count()>initial)||count<1)errors.push('Directory pagination failed '+width);
+ if(await page.locator('#plan,#clearData,#guideGrid .guide-art').count())errors.push('Removed homepage elements remain '+width);
+ if(await page.locator('#guideGrid .guide').count()!==8)errors.push('Missing text-only guide cards '+width);
  await page.close();
 }
 await browser.close();

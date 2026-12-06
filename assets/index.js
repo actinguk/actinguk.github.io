@@ -89,13 +89,8 @@ const guides = [
 const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const categories=["All","Training","Agents","Casting","Support","News"];
 let cat="All",limit=12;
-function read(key,fallback){try{return JSON.parse(localStorage.getItem(key))||fallback}catch{return fallback}}
-function store(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch{}}
-// Remove legacy directory selections from this browser without affecting checklist progress.
+// Remove legacy directory selections from this browser.
 try{localStorage.removeItem("acting-saved")}catch{}
-const oldTaskIds=["goal","cv","reel","research","agency","tape","safety","review"];
-const savedTaskIds=read("acting-tasks-v2",null);
-let done=new Set(Array.isArray(savedTaskIds)?savedTaskIds:read("acting-tasks",[]).map(i=>oldTaskIds[i]).filter(Boolean));
 const key=(d)=>d[0]+"|"+d[1];
 
 // Permanent editorial profile URLs.
@@ -185,29 +180,9 @@ $("menu").onclick=()=>{const open=$("navlinks").classList.toggle("open");$("menu
 
 // Guide navigation and article dialog.
 const guidePaths=["guides/how-to-become-an-actor-in-the-uk.html","guides/choosing-a-drama-school.html","guides/how-to-get-an-acting-agent.html","guides/self-tapes-that-work.html","guides/headshots-cvs-and-showreels.html","guides/spot-a-casting-scam.html","guides/freelance-life-and-contracts.html","guides/a-30-day-actor-action-plan.html"];
-const colors=["#d6df9b","#e2c6af","#bdc9b6","#c5c8da","#d2b99c","#dfd6c4","#aab9a6","#d9dfb9"];
-const art=(i)=>'<svg viewBox="0 0 260 120" aria-hidden="true"><rect width="260" height="120" fill="'+colors[i]+'"/><g fill="none" stroke="#303a2e" stroke-width="1.4" opacity=".8"><circle cx="'+(75+i*12)+'" cy="60" r="43"/><circle cx="'+(130+i*5)+'" cy="60" r="33"/><path d="M15 100L245 20M15 20L245 100"/><rect x="38" y="16" width="184" height="88"/></g><text x="130" y="75" text-anchor="middle" font-family="Georgia" font-size="42" fill="#20251e">'+guides[i][0]+'</text></svg>';
-$("guideGrid").innerHTML=guides.map((g,i)=>'<a class="guide" style="text-decoration:none" href="'+guidePaths[i]+'"><div class="guide-art">'+art(i)+'</div><div class="guide-text"><span class="eyebrow">'+esc(g[1])+'</span><h3>'+esc(g[2])+'</h3><p>'+esc(g[3])+'</p><span class="read">Read guide</span></div></a>').join("");
 function openGuide(i){const g=guides[i];$("articleBody").innerHTML='<span class="eyebrow">'+esc(g[1])+' / '+esc(g[0])+'</span><h2 id="articleTitle">'+esc(g[2])+'</h2><p>'+esc(g[3])+'</p><ol>'+g[4].map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol><p>Further reading: consult the source named in the full guide.</p>';$("article").showModal()}
 $("guideGrid").onclick=e=>{const b=e.target.closest("[data-open]");if(b)openGuide(+b.dataset.open)};document.querySelectorAll("[data-guide]").forEach(a=>a.onclick=e=>{e.preventDefault();location.href=guidePaths[+a.dataset.guide]});$("closeArticle").onclick=()=>$("article").close();
 
-// Personal career checklist.
-const tasks = [
-  ["goal","Choose one acting goal for this month","guides/how-to-become-an-actor-in-the-uk.html","Starting out"],
-  ["headshots","Review or update your professional acting headshots","journal/acting-headshots-london.html","Headshot guide"],
-  ["cv","Review your headshot and CV","guides/headshots-cvs-and-showreels.html","Build your profile"],
-  ["research","Research training and suitable casting options","directory.html#casting","Casting directory"],
-  ["safety","Review contracts, rates, work permissions and casting safety","journal/scams.html","Stay safe"],
-  ["tape","Practise and record a self-tape","journal/self-tape.html","Self-tape guide"],
-  ["applications","Apply for suitable auditions and track your submissions","journal/first-audition.html","Find auditions"],
-  ["experience","Find a suitable first role or project and agree terms and footage","journal/footage.html","Build experience"],
-  ["reel","Prepare or update a short showreel","guides/headshots-cvs-and-showreels.html","Showreel guide"],
-  ["agency","Research suitable agencies when your materials are ready","journal/agent.html","Find an agent"],
-  ["review","Review your progress and plan your next month","guides/a-30-day-actor-action-plan.html","Review your goals"]
-];
-function drawTasks(){const valid=new Set(tasks.map(t=>t[0]));done=new Set([...done].filter(id=>valid.has(id)));$("tasks").innerHTML=tasks.map((t,i)=>'<div class="task '+(done.has(t[0])?'done':'')+'"><label><input type="checkbox" data-task="'+esc(t[0])+'" '+(done.has(t[0])?'checked':'')+'><span>'+String(i+1).padStart(2,"0")+'. '+esc(t[1])+'</span></label><a href="'+esc(t[2])+'">'+esc(t[3])+'</a></div>').join("");const n=Math.round(done.size/tasks.length*100);$("progressFill").style.width=n+"%";$("progress").setAttribute("aria-valuenow",n);$("progressText").textContent=done.size+" of "+tasks.length+" complete"}
-$("tasks").onchange=e=>{if(!e.target.matches("[data-task]"))return;const id=e.target.dataset.task;e.target.checked?done.add(id):done.delete(id);store("acting-tasks-v2",[...done]);drawTasks();const next=[...$("tasks").querySelectorAll("[data-task]")].find(x=>x.dataset.task===id);if(next)next.focus()};
-
 // Publisher links and initialization.
 $("newsGrid").innerHTML=data.filter(d=>d[0]==="News").map(d=>'<a class="news-card" href="'+esc(resourcePath(d))+'"><span class="eyebrow">'+esc(d[3])+'</span><h3>'+esc(d[1])+'</h3><p>'+esc(d[5])+'</p><span class="out">Read publisher guide</span></a>').join("");
-$("clearData").onclick=()=>{if(confirm("Clear your career checklist progress on this browser?")){done.clear();store("acting-tasks",[]);store("acting-tasks-v2",[]);render();drawTasks()}};render();drawTasks();
+render();

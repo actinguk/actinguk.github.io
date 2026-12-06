@@ -8,7 +8,7 @@ for(const width of [1440,390]){
  await page.route('https://actinguk-analytics.actinguk.workers.dev/**',route=>route.abort());
  await page.addInitScript(()=>{Object.defineProperty(navigator,'globalPrivacyControl',{value:true,configurable:true});window.__seoPerf={lcp:0,cls:0};try{new PerformanceObserver(list=>{for(const e of list.getEntries())window.__seoPerf.lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true});new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput)window.__seoPerf.cls+=e.value}).observe({type:'layout-shift',buffered:true});}catch(e){}});
  page.on('pageerror',e=>errors.push('JS '+e.message));
- for(const path of ['/','/resources/training/rada.html','/resources/training/lamda.html','/training/','/agents/','/casting/','/casting-opportunities/','/guides/','/headshots/','/journal/acting-headshots-london.html','/coaches.html','/journal.html','/news/','/london-fringe-theatre/','/london-fringe-theatre/calendar/','/news/national-theatre-nationwide-funding.html','/london-fringe-theatre/cranford-orange-tree.html']){
+ for(const path of ['/','/resources/training/rada.html','/resources/training/lamda.html','/training/','/agents/','/casting/','/casting-opportunities/','/guides/','/headshots/','/guides/actor-calendar/','/journal/acting-headshots-london.html','/coaches.html','/journal.html','/news/','/london-fringe-theatre/','/london-fringe-theatre/calendar/','/news/national-theatre-nationwide-funding.html','/london-fringe-theatre/cranford-orange-tree.html']){
   const response=await page.goto(base+path,{waitUntil:'domcontentloaded',timeout:30000});
   if(!response?.ok())errors.push('HTTP '+response?.status()+' '+path+' '+width);
   await page.waitForSelector('h1');
@@ -69,12 +69,12 @@ for(const width of [1440,390]){
   });
   const expectedSection=path.startsWith('/resources/training/')||path==='/training/'?'Training':
     path.startsWith('/agents/')?'Agents':path.startsWith('/casting')?'Casting':
-    path.startsWith('/coaches')?'Coaches':path.startsWith('/guides/')||path.startsWith('/headshots/')?'Guides':
+    path.startsWith('/coaches')?'Coaches':path.startsWith('/guides/actor-calendar/')?'Calendar':path.startsWith('/guides/')||path.startsWith('/headshots/')?'Guides':
     path.startsWith('/journal')?'Journal':path.startsWith('/news/')?'News':
-    path.startsWith('/london-fringe-theatre/')?'London Fringe':'Start here';
+    path.startsWith('/london-fringe-theatre/')?'London Fringe':null;
   if(masthead.gradient!=='none'||masthead.headerColor!==masthead.body||masthead.body!=='rgb(230, 239, 240)'||
-    masthead.current.length!==1||masthead.current[0]!==expectedSection||masthead.color!=='rgb(25, 53, 72)'||
-    masthead.underline!=='underline'||masthead.underlineColor!=='rgb(25, 53, 72)'||!masthead.allNavy||!masthead.logoImage.includes('acting-uk-logo-transparent-20261204.webp')||
+    (expectedSection ? masthead.current.length!==1||masthead.current[0]!==expectedSection||masthead.color!=='rgb(25, 53, 72)'||
+     masthead.underline!=='underline'||masthead.underlineColor!=='rgb(25, 53, 72)' : masthead.current.length!==0)||!masthead.allNavy||!masthead.logoImage.includes('acting-uk-logo-transparent-20261204.webp')||
     (width===1440&&(masthead.height>104||Math.abs(masthead.logoWidth-106.6)>1||masthead.alignment>2||Math.abs(masthead.logoTop-(path==='/'?11.8:14.2))>1))||
     (width===390&&(Math.abs(masthead.logoWidth-91)>1||Math.abs(masthead.logoTop-(path==='/'?12.1:13.6))>1)))errors.push('Compact masthead mismatch '+path+' '+width+' '+JSON.stringify(masthead));
   const spacing=await page.evaluate(()=>{
@@ -105,9 +105,9 @@ for(const width of [1440,390]){
   if(await toggle.getAttribute('aria-expanded')!=='false'||!await toggle.evaluate(button=>button===document.activeElement))errors.push('Escape did not close the mobile menu and restore focus');
   await toggle.click();
  }
- await nav.getByRole('link',{name:'Training',exact:true}).click();
- await page.waitForURL('**/training/');
- await page.waitForFunction(()=>document.querySelector('#acting-uk-header a[aria-current]')?.textContent==='Training');
+ await nav.getByRole('link',{name:'Calendar',exact:true}).click();
+ await page.waitForURL('**/guides/actor-calendar/');
+ await page.waitForFunction(()=>document.querySelector('#acting-uk-header a[aria-current]')?.textContent==='Calendar');
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  await page.locator('#search').fill('RADA');
  if(!(await page.locator('#entries').innerText()).includes('RADA'))errors.push('Directory search failed');

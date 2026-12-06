@@ -8,7 +8,7 @@
     if (!existing || !existing.querySelector("nav") || document.getElementById("acting-uk-header")) return;
 
     const destinations = [
-      ["Start here", "/#start"],
+      ["Calendar", "/guides/actor-calendar/"],
       ["Training", "/training/"],
       ["Agents", "/agents/"],
       ["Casting", "/casting/"],
@@ -55,14 +55,15 @@
       [/^\/(?:resources\/)?agents(?:\/|\.html$|$)/, "Agents"],
       [/^\/(?:resources\/)?casting(?:\/|-opportunities(?:\/|$)|\.html$|$)/, "Casting"],
       [/^\/(?:resources\/)?coaches(?:\/|\.html$|$)/, "Coaches"],
+      [/^\/guides\/actor-calendar(?:\/|$)/, "Calendar"],
       [/^\/(?:guides|headshots)(?:\/|\.html$|$)/, "Guides"],
       [/^\/journal(?:\/|\.html$|$)/, "Journal"],
       [/^\/news(?:\/|\.html$|$)/, "News"],
       [/^\/london-fringe-theatre(?:\/|$)/, "London Fringe"]
-    ].find(([pattern]) => pattern.test(pathname))?.[1] || "Start here";
+    ].find(([pattern]) => pattern.test(pathname))?.[1];
     const anchors = destinations.map(([label, path]) => {
       const current = label === section;
-      const exact = pathname === path || (label === "Start here" && pathname === "/");
+      const exact = pathname === path;
       return '<a href="' + path + '"' + (current ? ' aria-current="' + (exact ? "page" : "location") + '"' : "") + ">" + label + "</a>";
     }).join("");
     masthead.innerHTML =

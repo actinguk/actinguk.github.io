@@ -307,6 +307,180 @@
       "summary": "The organiser lists its Belfast dates as 24th to 27th September; its Dublin dates are separate.",
       "whatToDo": "For actors working in improvisation, use the published programme to find workshop and performance information. Attendance is distinct from any later performer submission process.",
       "end": "2027-09-27"
+    },
+    {
+      "id": "lsff-industry-programme",
+      "date": "2026-12-10",
+      "type": "industry",
+      "title": "London Short Film Festival announces its industry programme",
+      "source": "https://www.shortfilms.org.uk/how-to-lsff/",
+      "summary": "The 2027 industry programme is scheduled to go live on this date, before the January festival.",
+      "whatToDo": "Pick one session and one shorts block relevant to your work; check tickets and access before booking."
+    },
+    {
+      "id": "hidden-door-lab",
+      "date": "2027-01-06",
+      "type": "apply",
+      "title": "Hidden Door theatre lab applications close",
+      "source": "https://hiddendoorarts.org/theatre-open-call-for-hidden-door-2027/",
+      "summary": "For theatre-makers based wholly or partly in Scotland. The Edinburgh lab on 30th January has a proposed £100 participation fee for selected artists; it is not a casting call or a guaranteed festival slot.",
+      "whatToDo": "Check you can attend the lab in person. Send an idea you want to test, a short example of your work and your availability."
+    },
+    {
+      "id": "fuse-application",
+      "date": "2027-01-06",
+      "type": "apply",
+      "title": "FUSE International applications close",
+      "source": "https://creativeyouthcharity.org/get-involved/take-part-at-fuse-international/",
+      "summary": "Creative Youth invites performance proposals for its Kingston festival. The programme primarily serves young creatives; check the exact eligibility for your project.",
+      "whatToDo": "Pitch a show with a clear audience and a realistic venue and technical plan."
+    },
+    {
+      "id": "brighton-bursaries",
+      "date": "2027-01-13",
+      "type": "apply",
+      "title": "Brighton Fringe bursary applications close",
+      "source": "https://www.brightonfringe.org/fringe-info/dates-deadlines/",
+      "summary": "Bursaries have different eligibility rules and support; the closing time is 5 p.m. UK.",
+      "whatToDo": "Read the individual bursary conditions before committing to a venue or counting on reduced costs.",
+      "time": "17:00"
+    },
+    {
+      "id": "lsff-festival",
+      "date": "2027-01-22",
+      "type": "festival",
+      "title": "London Short Film Festival",
+      "source": "https://www.shortfilms.org.uk/how-to-lsff/",
+      "summary": "London screenings and an industry programme spotlight short-form work.",
+      "whatToDo": "For screen actors, go to a shorts block with a filmmaker Q&A rather than treating the event as an audition.",
+      "end": "2027-01-31"
+    },
+    {
+      "id": "totnes-applications",
+      "date": "2027-02-14",
+      "type": "apply",
+      "title": "Totnes Fringe performance proposals close",
+      "source": "https://totnesfringe.uk/apply-for-2027",
+      "summary": "The Devon festival is seeking performance-ready theatre and other live work for July.",
+      "whatToDo": "Prepare your running time, setup needs and video. Ask about fees, ticket splits and travel support before agreeing to a slot."
+    },
+    {
+      "id": "actors-pro-expo",
+      "date": "2027-02-27",
+      "type": "industry",
+      "title": "Actors Pro Expo, London",
+      "source": "https://www.actorsproexpo.com/plan-visit",
+      "summary": "A day of actor-facing workshops, seminars and networking at 155 Bishopsgate.",
+      "whatToDo": "Pick sessions by the speaker and subject. Check which sessions cost extra; booking one does not buy you an audition."
+    },
+    {
+      "id": "agor-drysau",
+      "date": "2027-03-08",
+      "type": "festival",
+      "title": "Agor Drysau / Opening Doors, Wales",
+      "source": "https://aradgoch.cymru/open-call-for-productions-for-the-agor-drysau-festival-2027/?lang=en",
+      "summary": "Arad Goch’s festival pairs performances for young audiences with workshops and discussions. This is the event date, not an open call.",
+      "whatToDo": "If you work in family theatre, puppetry or touring, look for the programme’s public sessions and meet the people making the work.",
+      "end": "2027-03-12"
+    },
+    {
+      "id": "unity-up-next",
+      "date": "2027-03-10",
+      "type": "festival",
+      "title": "Up Next at Unity Theatre, Liverpool",
+      "source": "https://www.unitytheatreliverpool.co.uk/up-next-2027/",
+      "summary": "A small festival for sharing new work, from script-in-hand material to more developed pieces.",
+      "whatToDo": "Follow the programme for local makers you would actually like to work with. The organiser’s application-year labels conflict, so we are not listing an application cutoff.",
+      "end": "2027-03-13"
+    },
+    {
+      "id": "glasgow-short-film",
+      "date": "2027-03-17",
+      "type": "festival",
+      "title": "Glasgow Short Film Festival",
+      "source": "https://glasgowshort.org/submissions/",
+      "summary": "Glasgow’s specialist short-film festival runs alongside, but separately from, the city’s main film festival.",
+      "whatToDo": "Pick a Scottish competition shorts block once the programme is out; follow the directors and producers whose work fits yours.",
+      "end": "2027-03-21"
+    },
+    {
+      "id": "flatpack",
+      "date": "2027-05-04",
+      "type": "festival",
+      "title": "Flatpack Festival, Birmingham",
+      "source": "https://flatpackfestival.org.uk/posts/flatpack-festival-2027-submissions-open",
+      "summary": "An independent film festival with a short-film programme.",
+      "whatToDo": "Use the final programme to find local filmmakers and Q&As. The festival dates do not imply an open submissions window.",
+      "end": "2027-05-09"
+    },
+    {
+      "id": "aesthetica-film-deadline",
+      "date": "2027-05-31",
+      "type": "apply",
+      "title": "Aesthetica standard film submission deadline",
+      "source": "https://www.asff.co.uk/submit/",
+      "summary": "A deadline for rights-holders to enter a finished film, not for actors to apply to join one. The organiser lists a later, higher-fee window.",
+      "whatToDo": "If you produced the film, check the submission terms and talk to your collaborators before paying. If you only performed in it, ask the producer about their plans."
+    },
+    {
+      "id": "raindance",
+      "date": "2027-06-16",
+      "type": "festival",
+      "title": "Raindance Film Festival",
+      "source": "https://raindance.org/festival/about/",
+      "summary": "The London festival combines independent screenings, industry panels and networking.",
+      "whatToDo": "When tickets go live, choose a panel relevant to your next project and a screening where you can hear from its team.",
+      "end": "2027-06-25"
+    },
+    {
+      "id": "fuse-festival",
+      "date": "2027-06-25",
+      "type": "festival",
+      "title": "FUSE International, Kingston",
+      "source": "https://creativeyouthcharity.org/get-involved/take-part-at-fuse-international/",
+      "summary": "Creative Youth’s festival brings emerging and established live-performance makers to Kingston upon Thames.",
+      "whatToDo": "Watch the May ticket release and shortlist work in the form you make or want to learn.",
+      "end": "2027-07-11"
+    },
+    {
+      "id": "totnes-festival",
+      "date": "2027-07-15",
+      "type": "festival",
+      "title": "Totnes Fringe, Devon",
+      "source": "https://totnesfringe.uk/apply-for-2027",
+      "summary": "A smaller-scale fringe bringing work into theatre spaces and adapted venues.",
+      "whatToDo": "Find out how a show like yours works in a non-traditional space before pitching a future run.",
+      "end": "2027-07-18"
+    },
+    {
+      "id": "national-eisteddfod",
+      "date": "2027-07-31",
+      "type": "festival",
+      "title": "Maldwyn Meirionnydd National Eisteddfod",
+      "source": "https://en.powys.gov.uk/article/23005/National-Eisteddfod-2026-Handover-ceremony-and-visit-from-the-First-Minister?ccp=true",
+      "summary": "The Welsh-language cultural festival takes place in Glantwymyn, near Machynlleth.",
+      "whatToDo": "Follow the official programme and competition rules for the strand you are interested in; not every category has the same entry requirements.",
+      "end": "2027-08-07"
+    },
+    {
+      "id": "encounters",
+      "date": "2027-09-29",
+      "type": "festival",
+      "title": "Encounters Film Festival, Bristol",
+      "source": "https://www.encounters.film/submissions",
+      "summary": "An independent short-film festival with industry talks and opportunities to meet filmmakers.",
+      "whatToDo": "Look for the final talks schedule and watch local filmmakers’ work before introducing yourself.",
+      "end": "2027-10-03"
+    },
+    {
+      "id": "aesthetica-festival",
+      "date": "2027-11-03",
+      "type": "festival",
+      "title": "Aesthetica Short Film Festival, York",
+      "source": "https://www.asff.co.uk/submit/",
+      "summary": "The live festival takes place in York, with independent short films across several genres.",
+      "whatToDo": "For an actor, a specific shorts programme or filmmaker Q&A is a better starting point than buying a pass blindly.",
+      "end": "2027-11-07"
     }
   ]
 }

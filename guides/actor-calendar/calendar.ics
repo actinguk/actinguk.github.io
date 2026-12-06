@@ -4,6 +4,19 @@ PRODID:-//Acting UK//Actor Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
+UID:lsff-industry-programme@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:London Short Film Festival announces its industry programme
+DESCRIPTION:The 2027 industry programme is scheduled to go live on this dat
+ e\, before the January festival. Pick one session and one shorts block rel
+ evant to your work\; check tickets and access before booking. Official inf
+ ormation: https://www.shortfilms.org.uk/how-to-lsff/
+URL:https://actinguk.com/guides/actor-calendar/2026-12-10.html#lsff-industr
+ y-programme
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-10-0@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -69,6 +82,35 @@ DESCRIPTION:The London festival says show applications begin on 4th January
 URL:https://actinguk.com/guides/actor-calendar/2027-01-04.html#2027-01-04-4
 END:VEVENT
 BEGIN:VEVENT
+UID:fuse-application@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:FUSE International applications close
+DESCRIPTION:Creative Youth invites performance proposals for its Kingston f
+ estival. The programme primarily serves young creatives\; check the exact 
+ eligibility for your project. Pitch a show with a clear audience and a rea
+ listic venue and technical plan. Official information: https://creativeyou
+ thcharity.org/get-involved/take-part-at-fuse-international/
+URL:https://actinguk.com/guides/actor-calendar/2027-01-06.html#fuse-applica
+ tion
+END:VEVENT
+BEGIN:VEVENT
+UID:hidden-door-lab@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Hidden Door theatre lab applications close
+DESCRIPTION:For theatre-makers based wholly or partly in Scotland. The Edin
+ burgh lab on 30th January has a proposed £100 participation fee for selec
+ ted artists\; it is not a casting call or a guaranteed festival slot. Chec
+ k you can attend the lab in person. Send an idea you want to test\, a shor
+ t example of your work and your availability. Official information: https:
+ //hiddendoorarts.org/theatre-open-call-for-hidden-door-2027/
+URL:https://actinguk.com/guides/actor-calendar/2027-01-06.html#hidden-door-
+ lab
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-07-5@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -106,6 +148,18 @@ DESCRIPTION:The national fund supports new play commissions through produce
  evelopment funding. Official information: https://royalcourttheatre.com/wr
  ite-and-create/jerwood-royal-court-commissioning-scheme/
 URL:https://actinguk.com/guides/actor-calendar/2027-01-11.html#2027-01-11-7
+END:VEVENT
+BEGIN:VEVENT
+UID:brighton-bursaries@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART:20270113T170000Z
+SUMMARY:Brighton Fringe bursary applications close
+DESCRIPTION:Bursaries have different eligibility rules and support\; the cl
+ osing time is 5 p.m. UK. Read the individual bursary conditions before com
+ mitting to a venue or counting on reduced costs. Official information: htt
+ ps://www.brightonfringe.org/fringe-info/dates-deadlines/
+URL:https://actinguk.com/guides/actor-calendar/2027-01-13.html#brighton-bur
+ saries
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-8@actinguk.com
@@ -159,6 +213,19 @@ DESCRIPTION:BAFTA announces the shortlist for its 2027 film awards. Create
  for-entries/
 URL:https://actinguk.com/guides/actor-calendar/2027-01-19.html#2027-01-19-1
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:lsff-festival@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270201
+SUMMARY:London Short Film Festival
+DESCRIPTION:London screenings and an industry programme spotlight short-for
+ m work. For screen actors\, go to a shorts block with a filmmaker Q&A rath
+ er than treating the event as an audition. Official information: https://w
+ ww.shortfilms.org.uk/how-to-lsff/
+URL:https://actinguk.com/guides/actor-calendar/2027-01-22.html#lsff-festiva
+ l
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-27-12@actinguk.com
@@ -218,6 +285,19 @@ URL:https://actinguk.com/guides/actor-calendar/2027-02-10.html#2027-02-10-1
  5
 END:VEVENT
 BEGIN:VEVENT
+UID:totnes-applications@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Totnes Fringe performance proposals close
+DESCRIPTION:The Devon festival is seeking performance-ready theatre and oth
+ er live work for July. Prepare your running time\, setup needs and video. 
+ Ask about fees\, ticket splits and travel support before agreeing to a slo
+ t. Official information: https://totnesfringe.uk/apply-for-2027
+URL:https://actinguk.com/guides/actor-calendar/2027-02-14.html#totnes-appli
+ cations
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-21-16@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270221
@@ -244,6 +324,19 @@ DESCRIPTION:The festival runs in Glasgow from 24th February to 7th March. L
  /glasgow-film-festival-2027-dates-announced/
 URL:https://actinguk.com/guides/actor-calendar/2027-02-24.html#2027-02-24-1
  7
+END:VEVENT
+BEGIN:VEVENT
+UID:actors-pro-expo@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Actors Pro Expo\, London
+DESCRIPTION:A day of actor-facing workshops\, seminars and networking at 15
+ 5 Bishopsgate. Pick sessions by the speaker and subject. Check which sessi
+ ons cost extra\; booking one does not buy you an audition. Official inform
+ ation: https://www.actorsproexpo.com/plan-visit
+URL:https://actinguk.com/guides/actor-calendar/2027-02-27.html#actors-pro-e
+ xpo
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-28-18@actinguk.com
@@ -274,6 +367,34 @@ URL:https://actinguk.com/guides/actor-calendar/2027-03-03.html#2027-03-03-1
  9
 END:VEVENT
 BEGIN:VEVENT
+UID:agor-drysau@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:Agor Drysau / Opening Doors\, Wales
+DESCRIPTION:Arad Goch’s festival pairs performances for young audiences w
+ ith workshops and discussions. This is the event date\, not an open call. 
+ If you work in family theatre\, puppetry or touring\, look for the program
+ me’s public sessions and meet the people making the work. Official infor
+ mation: https://aradgoch.cymru/open-call-for-productions-for-the-agor-drys
+ au-festival-2027/?lang=en
+URL:https://actinguk.com/guides/actor-calendar/2027-03-08.html#agor-drysau
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-up-next@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:Up Next at Unity Theatre\, Liverpool
+DESCRIPTION:A small festival for sharing new work\, from script-in-hand mat
+ erial to more developed pieces. Follow the programme for local makers you 
+ would actually like to work with. The organiser’s application-year label
+ s conflict\, so we are not listing an application cutoff. Official informa
+ tion: https://www.unitytheatreliverpool.co.uk/up-next-2027/
+URL:https://actinguk.com/guides/actor-calendar/2027-03-10.html#unity-up-nex
+ t
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-17-20@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270317
@@ -286,6 +407,20 @@ DESCRIPTION:BFI Flare takes place at BFI Southbank from 17th to 28th March.
  s://www.bfi.org.uk/press-releases-media-enquiries/press-releases
 URL:https://actinguk.com/guides/actor-calendar/2027-03-17.html#2027-03-17-2
  0
+END:VEVENT
+BEGIN:VEVENT
+UID:glasgow-short-film@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270322
+SUMMARY:Glasgow Short Film Festival
+DESCRIPTION:Glasgow’s specialist short-film festival runs alongside\, but
+  separately from\, the city’s main film festival. Pick a Scottish compet
+ ition shorts block once the programme is out\; follow the directors and pr
+ oducers whose work fits yours. Official information: https://glasgowshort.
+ org/submissions/
+URL:https://actinguk.com/guides/actor-calendar/2027-03-17.html#glasgow-shor
+ t-film
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-30-21@actinguk.com
@@ -343,6 +478,18 @@ URL:https://actinguk.com/guides/actor-calendar/2027-04-30.html#2027-04-30-2
  4
 END:VEVENT
 BEGIN:VEVENT
+UID:flatpack@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270510
+SUMMARY:Flatpack Festival\, Birmingham
+DESCRIPTION:An independent film festival with a short-film programme. Use t
+ he final programme to find local filmmakers and Q&As. The festival dates d
+ o not imply an open submissions window. Official information: https://flat
+ packfestival.org.uk/posts/flatpack-festival-2027-submissions-open
+URL:https://actinguk.com/guides/actor-calendar/2027-05-04.html#flatpack
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-05-07-25@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270507
@@ -386,6 +533,21 @@ URL:https://actinguk.com/guides/actor-calendar/2027-05-24.html#2027-05-24-2
  7
 END:VEVENT
 BEGIN:VEVENT
+UID:aesthetica-film-deadline@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Aesthetica standard film submission deadline
+DESCRIPTION:A deadline for rights-holders to enter a finished film\, not fo
+ r actors to apply to join one. The organiser lists a later\, higher-fee wi
+ ndow. If you produced the film\, check the submission terms and talk to yo
+ ur collaborators before paying. If you only performed in it\, ask the prod
+ ucer about their plans. Official information: https://www.asff.co.uk/submi
+ t/
+URL:https://actinguk.com/guides/actor-calendar/2027-05-31.html#aesthetica-f
+ ilm-deadline
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-06-09-28@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270609
@@ -400,6 +562,18 @@ URL:https://actinguk.com/guides/actor-calendar/2027-06-09.html#2027-06-09-2
  8
 END:VEVENT
 BEGIN:VEVENT
+UID:raindance@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270626
+SUMMARY:Raindance Film Festival
+DESCRIPTION:The London festival combines independent screenings\, industry 
+ panels and networking. When tickets go live\, choose a panel relevant to y
+ our next project and a screening where you can hear from its team. Officia
+ l information: https://raindance.org/festival/about/
+URL:https://actinguk.com/guides/actor-calendar/2027-06-16.html#raindance
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-06-24-29@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270624
@@ -412,6 +586,48 @@ DESCRIPTION:North Devon's Fringe TheatreFest runs from 24th to 27th June. S
  nt/page/home
 URL:https://actinguk.com/guides/actor-calendar/2027-06-24.html#2027-06-24-2
  9
+END:VEVENT
+BEGIN:VEVENT
+UID:fuse-festival@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270712
+SUMMARY:FUSE International\, Kingston
+DESCRIPTION:Creative Youth’s festival brings emerging and established liv
+ e-performance makers to Kingston upon Thames. Watch the May ticket release
+  and shortlist work in the form you make or want to learn. Official inform
+ ation: https://creativeyouthcharity.org/get-involved/take-part-at-fuse-int
+ ernational/
+URL:https://actinguk.com/guides/actor-calendar/2027-06-25.html#fuse-festiva
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:totnes-festival@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270719
+SUMMARY:Totnes Fringe\, Devon
+DESCRIPTION:A smaller-scale fringe bringing work into theatre spaces and ad
+ apted venues. Find out how a show like yours works in a non-traditional sp
+ ace before pitching a future run. Official information: https://totnesfrin
+ ge.uk/apply-for-2027
+URL:https://actinguk.com/guides/actor-calendar/2027-07-15.html#totnes-festi
+ val
+END:VEVENT
+BEGIN:VEVENT
+UID:national-eisteddfod@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270808
+SUMMARY:Maldwyn Meirionnydd National Eisteddfod
+DESCRIPTION:The Welsh-language cultural festival takes place in Glantwymyn\
+ , near Machynlleth. Follow the official programme and competition rules fo
+ r the strand you are interested in\; not every category has the same entry
+  requirements. Official information: https://en.powys.gov.uk/article/23005
+ /National-Eisteddfod-2026-Handover-ceremony-and-visit-from-the-First-Minis
+ ter?ccp=true
+URL:https://actinguk.com/guides/actor-calendar/2027-07-31.html#national-eis
+ teddfod
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-30@actinguk.com
@@ -440,5 +656,30 @@ DESCRIPTION:The organiser lists its Belfast dates as 24th to 27th September
   information: https://improvfestireland.com/
 URL:https://actinguk.com/guides/actor-calendar/2027-09-24.html#2027-09-24-3
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:encounters@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271004
+SUMMARY:Encounters Film Festival\, Bristol
+DESCRIPTION:An independent short-film festival with industry talks and oppo
+ rtunities to meet filmmakers. Look for the final talks schedule and watch 
+ local filmmakers’ work before introducing yourself. Official information
+ : https://www.encounters.film/submissions
+URL:https://actinguk.com/guides/actor-calendar/2027-09-29.html#encounters
+END:VEVENT
+BEGIN:VEVENT
+UID:aesthetica-festival@actinguk.com
+DTSTAMP:20261206T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271108
+SUMMARY:Aesthetica Short Film Festival\, York
+DESCRIPTION:The live festival takes place in York\, with independent short 
+ films across several genres. For an actor\, a specific shorts programme or
+  filmmaker Q&A is a better starting point than buying a pass blindly. Offi
+ cial information: https://www.asff.co.uk/submit/
+URL:https://actinguk.com/guides/actor-calendar/2027-11-03.html#aesthetica-f
+ estival
 END:VEVENT
 END:VCALENDAR

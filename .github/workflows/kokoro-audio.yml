@@ -112,7 +112,7 @@ jobs:
                   raise SystemExit(f'Unexpected public path: {rel}')
               if any(part.startswith('.') for part in rel.parts) and rel.as_posix() != '.nojekyll':
                   raise SystemExit(f'Hidden file in public artifact: {rel}')
-              if path.is_file() and rel.as_posix() not in {'.nojekyll', 'CNAME'} and path.suffix.lower() not in allowed:
+              if path.is_file() and rel.as_posix() not in {'.nojekyll', 'CNAME', 'guides/actor-calendar/calendar.ics'} and path.suffix.lower() not in allowed:
                   raise SystemExit(f'Unexpected file type in public artifact: {rel}')
               if path.is_file() and (path.name.lower() in {'package.json', 'package-lock.json', 'config.json', 'secrets.json', 'credentials.json'}):
                   raise SystemExit(f'Configuration file in public artifact: {rel}')

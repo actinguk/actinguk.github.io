@@ -1683,6 +1683,69 @@
       "subjectKey": "opportunity:barbican-theatre-open-lab-2027",
       "developmentKey": "applications-open",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/three-little-pigs-jacksons-lane-stuff-nonsense-2026.html",
+      "date": "2026-12-06",
+      "title": "Three little pigs turn building a house into a puppet show at Jacksons Lane",
+      "description": "Stuff and Nonsense brings music, puppetry and a wolf with a point to prove to Highgate from 8th to 13th December.",
+      "category": "Production preview",
+      "source": "https://www.jacksonslane.org.uk/events/the-three-little-pigs/",
+      "storyKey": "production:three-little-pigs-stuff-nonsense-jacksons-lane-2026/highgate-preview",
+      "subjectKey": "production:three-little-pigs-stuff-nonsense-jacksons-lane-2026",
+      "developmentKey": "highgate-preview",
+      "venue": "Jacksons Lane",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/self-and-other-fictions-anthology-camden-2026.html",
+      "date": "2026-12-06",
+      "title": "Camden’s Self and Other Fictions makes a night out of fragments",
+      "description": "A one-night anthology at Camden People’s Theatre sits between scenes and poems, with memory and otherness at its centre.",
+      "category": "Performance preview",
+      "source": "https://cptheatre.co.uk/Whats-On",
+      "storyKey": "production:self-and-other-fictions-camden-2026/camden-preview",
+      "subjectKey": "production:self-and-other-fictions-camden-2026",
+      "developmentKey": "camden-preview",
+      "venue": "Camden People’s Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/sami-abu-wardeh-hates-you-park90-2026.html",
+      "date": "2026-12-06",
+      "title": "Sami Abu Wardeh takes a combative new hour to Park90",
+      "description": "The comedian and clown returns to Finsbury Park with a stand-up show that asks what hate is for, and whether it can be funny.",
+      "category": "Comedy preview",
+      "source": "https://parktheatre.co.uk/events/sami-abu-wardeh-hates-you/",
+      "storyKey": "production:sami-abu-wardeh-hates-you-park90-2026/park90-preview",
+      "subjectKey": "production:sami-abu-wardeh-hates-you-park90-2026",
+      "developmentKey": "park90-preview",
+      "venue": "Park Theatre (Park90)",
+      "status": "published"
+    },
+    {
+      "url": "/news/bonnie-langford-mary-cassatt-little-dancer-west-end-2027.html",
+      "date": "2026-12-06",
+      "title": "Bonnie Langford joins Little Dancer as the painter Mary Cassatt",
+      "description": "The Haymarket musical also confirms how Tiler Peck and Ellie Young will share the run of the younger Marie.",
+      "category": "West End casting",
+      "source": "https://littledancer.co.uk/cast-creatives/",
+      "storyKey": "production:little-dancer-haymarket-2027/bonnie-langford-full-cast-december-2026",
+      "subjectKey": "production:little-dancer-haymarket-2027",
+      "developmentKey": "bonnie-langford-full-cast-december-2026",
+      "status": "published"
+    },
+    {
+      "url": "/news/david-suchet-murder-in-the-cathedral-apollo-transfer-2027.html",
+      "date": "2026-12-06",
+      "title": "David Suchet takes Murder in the Cathedral to the Apollo",
+      "description": "Tom Littler’s production of T.S. Eliot’s verse play transfers to the West End in March, with Suchet returning as Thomas Becket.",
+      "category": "West End transfer",
+      "source": "https://orangetreetheatre.co.uk/about/news/murder-in-the-cathedral-to-transfer-to-the-west-end/",
+      "storyKey": "production:murder-in-the-cathedral-suchet-orange-tree-2026/apollo-west-end-transfer-2027",
+      "subjectKey": "production:murder-in-the-cathedral-suchet-orange-tree-2026",
+      "developmentKey": "apollo-west-end-transfer-2027",
+      "status": "published"
     }
   ],
   "removed": [

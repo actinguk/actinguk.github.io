@@ -131,6 +131,9 @@ jobs:
           else
             python scripts/build_audio.py --site _site --cache .audio-cache
           fi
+      - name: Generate and validate the theatre and cinema diary MP3s
+        if: steps.mode.outputs.deploy == 'true'
+        run: python scripts/build_diary_audio.py --site _site --cache .audio-cache
       - name: Format visible dates and ordinals across the site
         run: |
           python scripts/editorial_dates.py --site _site
@@ -202,6 +205,15 @@ jobs:
                       with fetch(row['audio'], {'Range':'bytes=0-1023'}) as r:
                           assert r.status in (200,206) and len(r.read(1024)) > 0, row['audio']
                       print('VERIFIED', row['article'], row['duration_seconds'])
+                  with fetch('/assets/audio/diary-manifest.json?check=' + str(int(time.time()))) as r:
+                      diaries = json.load(r)
+                  assert {row['page'] for row in diaries} == {'/news/west-end/', '/news/cinema/'}
+                  for row in diaries:
+                      with fetch(row['page']) as r:
+                          assert row['audio'] in r.read().decode(), row['page']
+                      with fetch(row['audio'], {'Range':'bytes=0-1023'}) as r:
+                          assert r.status in (200,206) and len(r.read(1024)) > 0, row['page']
+                  print('Verified two live diary MP3s')
                   print('Verified', len(m['articles']), 'live audio articles; generation errors:', len(m['errors']))
                   break
               except Exception as e:

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640">
+  <defs>
+    <linearGradient id="room" x2=".9" y2="1"><stop stop-color="#101d2b"/><stop offset="1" stop-color="#174953"/></linearGradient>
+    <linearGradient id="light"><stop stop-color="#bde9d9" stop-opacity=".82"/><stop offset="1" stop-color="#8fc59c" stop-opacity=".16"/></linearGradient>
+    <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#d2e8c5"/><stop offset="1" stop-color="#6e9e87"/></linearGradient>
+    <pattern id="grain" width="43" height="41" patternUnits="userSpaceOnUse"><path d="M4 4h1m12 13h1m16 9h1m-23 6h1m27 7h1m-20-3h1" stroke="#d9fae7" stroke-opacity=".24"/><path d="M32 4h1M5 13h1m14 9h1m-19 15h1m21-1h1" stroke="#040e15" stroke-opacity=".7"/></pattern>
+  </defs>
+  <path fill="url(#room)" d="M0 0h960v640H0z"/>
+  <path d="M37 507 175 358h609l143 151v131H37Z" fill="#24434b"/>
+  <path d="M0 0 177 114h600L960 0M0 640l177-221h600l183 221M0 440l177-80m783 80-183-80" fill="none" stroke="#53767a" stroke-opacity=".58" stroke-width="4"/>
+  <path fill="#0e222c" d="M172 112h610v315H172z"/>
+  <path fill="url(#screen)" d="M196 136h562v266H196z"/>
+  <path d="M196 330q58-48 112-33t106-29q46-29 102-7t85-28 157-51v220H196Z" fill="#688e7a"/>
+  <path d="M196 355q85 3 124-27t106-6q74 39 114-19t218-19v118H196Z" fill="#345b57"/>
+  <circle cx="542" cy="201" r="27" fill="#f9d9a0"/>
+  <path d="m26 235 170-99v266L26 246Z" fill="url(#light)"/>
+  <path d="M0 228h31v25H0Z" fill="#e5f3c8"/>
+  <g fill="#162a35" stroke="#4b6266" stroke-width="3">
+   <path d="M157 552v-55q0-23 26-23h49q25 0 25 23v55Zm136 0v-55q0-23 25-23h49q25 0 25 23v55Zm136 0v-55q0-23 25-23h49q25 0 25 23v55Zm136 0v-55q0-23 25-23h49q25 0 25 23v55Zm136 0v-55q0-23 25-23h49q25 0 25 23v55Z"/>
+   <path d="M79 640v-63q0-26 28-26h62q29 0 29 26v63ZM250 640v-63q0-26 29-26h62q29 0 29 26v63ZM420 640v-63q0-26 29-26h62q29 0 29 26v63Zm170 0v-63q0-26 29-26h62q29 0 29 26v63Zm170 0v-63q0-26 29-26h62q29 0 29 26v63Z"/>
+  </g>
+  <path fill="url(#grain)" d="M0 0h960v640H0z"/>
+  <path fill="none" stroke="#9bc5b3" stroke-opacity=".42" d="M19 19h922v601H19z"/>
+</svg>

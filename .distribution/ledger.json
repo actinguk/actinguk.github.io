@@ -104,251 +104,17 @@
       "at": "2026-12-06T11:12:12.951Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "d39be9f3a04ec28db8ef7acc1c36cb16716816c75b859b964e3ad7ffa1f64655",
+      "hash": "4cebb2ede772ba7eb2e23c6b00093623fd24c14b9aee189b552519de19f1650a",
       "status": 204,
-      "at": "2026-12-05T11:16:06.009Z"
+      "at": "2026-12-06T12:07:25.888Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "1b62e6b52b79d5215f59c6de2057c6f7c9fcd43bf212488cd2d9d66beb6ba7c9",
+      "hash": "504b0f23ec3733517e88330476e6f9711fc85b2abaf9dab0cf05a00b8452c4b6",
       "status": 204,
-      "at": "2026-12-05T11:16:07.022Z"
+      "at": "2026-12-06T12:07:26.960Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-06T05:25:27.422Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/together-harold-pinter-repertory-2027.html"
-    },
-    {
-      "at": "2026-12-06T05:25:27.429Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/nosy-little-troll-omnibus-2026.html"
-    },
-    {
-      "at": "2026-12-06T05:25:27.429Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/they-weave-string-bread-roses-2026.html"
-    },
-    {
-      "at": "2026-12-06T05:25:27.432Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/evita-too-lowry-tour-2027.html"
-    },
-    {
-      "at": "2026-12-06T05:25:27.436Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/antarctican-white-bear-december-2026.html"
-    },
-    {
-      "at": "2026-12-06T05:26:13.005Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/funeral-sandwiches-theatre503-2026.html"
-    },
-    {
-      "at": "2026-12-06T05:26:13.008Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/six-outdoor-tour-tickets-2027.html"
-    },
-    {
-      "at": "2026-12-06T05:26:13.148Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/pelicot-trial-young-vic-livestream-2026.html"
-    },
-    {
-      "at": "2026-12-06T05:26:13.148Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/boline-inn-hope-theatre-2026.html"
-    },
-    {
-      "at": "2026-12-06T05:26:13.258Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/its-behind-who-pleasance-2026.html"
-    },
-    {
-      "at": "2026-12-06T05:26:13.260Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/mousetrap-southend-anniversary-tour-2026.html"
-    },
-    {
-      "at": "2026-12-06T05:26:13.260Z",
-      "service": "IndexNow",
-      "status": "queued",
-      "detail": 106
-    },
-    {
-      "at": "2026-12-06T06:17:09.572Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/michael-caine-screen-acting-december-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:17:09.658Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:17:09.772Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:17:09.772Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/dog-man-musical-uk-tour-cast-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:17:10.129Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/camp-as-christmas-purcell-room-december-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:17:10.238Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/side-by-side-sondheim-gatehouse-december-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:17:55.778Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/cinderella-theatre-royal-plymouth-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:17:55.780Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/northern-broadsides-crime-and-punishment-tour-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:17:55.999Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/the-woolgatherer-finborough-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:17:56.063Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/mat-jones-christmas-carol-cockpit-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:17:56.066Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/choir-of-man-marble-arch-return-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:17:56.252Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/an-ode-to-the-casting-director-sophie-fisher-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:18:41.706Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/before-i-go-to-sleep-tour-full-cast-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:18:41.720Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/equity-pact-screen-agreement-ballot-result-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:18:41.745Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/christmas-carol-clive-francis-tabard-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:18:41.816Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/little-match-girl-wiltons-arthur-pita-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:18:41.888Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/mother-russia-lauren-yee-hampstead-downstairs-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:18:41.953Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/little-shop-of-horrors-liverpool-jessie-elland-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:19:27.231Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/you-cant-find-love-london-cockpit-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:19:27.233Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/joy-musical-halfpenny-casting.html"
-    },
-    {
-      "at": "2026-12-06T06:19:27.325Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/shooters-alfred-enoch-royal-exchange-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:19:27.387Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/seagull-globe-cast-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:19:27.452Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/parfait-cockpit-december-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:19:27.454Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/sherlocks-last-tape-southwark-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:20:13.325Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/together-harold-pinter-repertory-2027.html"
-    },
-    {
-      "at": "2026-12-06T06:20:13.550Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/nosy-little-troll-omnibus-2026.html"
-    },
-    {
-      "at": "2026-12-06T06:20:13.738Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/evita-too-lowry-tour-2027.html"
-    },
     {
       "at": "2026-12-06T06:20:13.738Z",
       "service": "live",
@@ -1313,6 +1079,240 @@
       "at": "2026-12-06T11:13:43.855Z",
       "service": "WebSub",
       "status": "feed not live",
+      "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-06T12:03:36.078Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/sami-abu-wardeh-hates-you-park90-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:03:36.085Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/barbican-theatre-open-lab-2027-applications.html"
+    },
+    {
+      "at": "2026-12-06T12:03:36.086Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/three-little-pigs-jacksons-lane-stuff-nonsense-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:03:36.123Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/david-suchet-murder-in-the-cathedral-apollo-transfer-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:03:36.157Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/self-and-other-fictions-anthology-camden-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:03:36.245Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/bonnie-langford-mary-cassatt-little-dancer-west-end-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:04:21.621Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/michael-caine-screen-acting-december-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:04:21.692Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/camp-as-christmas-purcell-room-december-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:04:21.787Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/dog-man-musical-uk-tour-cast-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:04:21.788Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:04:21.813Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:04:21.930Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/side-by-side-sondheim-gatehouse-december-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:05:07.429Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/choir-of-man-marble-arch-return-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:05:07.454Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/an-ode-to-the-casting-director-sophie-fisher-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:05:07.463Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/northern-broadsides-crime-and-punishment-tour-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:05:07.501Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/mat-jones-christmas-carol-cockpit-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:05:07.553Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/the-woolgatherer-finborough-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:05:07.620Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/cinderella-theatre-royal-plymouth-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:05:52.912Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/little-match-girl-wiltons-arthur-pita-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:05:52.963Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/before-i-go-to-sleep-tour-full-cast-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:05:52.990Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/mother-russia-lauren-yee-hampstead-downstairs-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:05:53.036Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/christmas-carol-clive-francis-tabard-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:05:53.065Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/equity-pact-screen-agreement-ballot-result-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:05:53.085Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/little-shop-of-horrors-liverpool-jessie-elland-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:06:38.747Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/seagull-globe-cast-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:06:38.789Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/joy-musical-halfpenny-casting.html"
+    },
+    {
+      "at": "2026-12-06T12:06:38.920Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/shooters-alfred-enoch-royal-exchange-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:06:39.023Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/sherlocks-last-tape-southwark-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:06:39.039Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/parfait-cockpit-december-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:06:39.079Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/you-cant-find-love-london-cockpit-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:07:24.647Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/evita-too-lowry-tour-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:07:24.649Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/they-weave-string-bread-roses-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:07:24.658Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/nosy-little-troll-omnibus-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:07:24.700Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/london-fringe-theatre/antarctican-white-bear-december-2026.html"
+    },
+    {
+      "at": "2026-12-06T12:07:24.743Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/together-harold-pinter-repertory-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:07:24.809Z",
+      "service": "live",
+      "status": "unconfirmed",
+      "detail": "https://actinguk.com/news/four-dogs-and-a-bone-west-end-cast-2027.html"
+    },
+    {
+      "at": "2026-12-06T12:07:24.809Z",
+      "service": "IndexNow",
+      "status": "queued",
+      "detail": 112
+    },
+    {
+      "at": "2026-12-06T12:07:25.888Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-06T12:07:26.959Z",
+      "service": "WebSub",
+      "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]

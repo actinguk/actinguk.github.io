@@ -1671,6 +1671,18 @@
       "developmentKey": "purcell-room-december-preview",
       "venue": "Purcell Room, Southbank Centre",
       "status": "published"
+    },
+    {
+      "url": "/news/barbican-theatre-open-lab-2027-applications.html",
+      "date": "2026-12-06",
+      "title": "The Barbican opens its Pit Theatre to ideas that need room to grow",
+      "description": "Theatre Open Lab is taking proposals for a week of development, £2,500 towards collaborators and a year of support.",
+      "category": "Artist development",
+      "source": "https://www.barbican.org.uk/take-part/emerging-practising-artists/open-lab/2027-applications",
+      "storyKey": "opportunity:barbican-theatre-open-lab-2027/applications-open",
+      "subjectKey": "opportunity:barbican-theatre-open-lab-2027",
+      "developmentKey": "applications-open",
+      "status": "published"
     }
   ],
   "removed": [

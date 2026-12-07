@@ -48,3 +48,6 @@
  .call-sheet-more ul,.call-sheet-friday ul{grid-template-columns:minmax(0,1fr);gap:.5rem}
  .call-sheet-more li,.call-sheet-friday li{border-block-end:1px solid var(--line);padding-block-end:.45rem}
 }
+
+/* Keep Jane Krakowski’s face in the frame without altering the source photograph. */
+.call-sheet-image img[src$="/JaneKrakowski-byPhilipRomano3.jpg"]{aspect-ratio:4/3;object-position:50% 12%}

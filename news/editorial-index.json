@@ -2498,13 +2498,14 @@
       "developmentKey": "london-return",
       "storyKey": "production:choir-of-man-marble-arch-2026/london-return",
       "image": {
-        "src": "https://actinguk.com/news/choir-of-man-marble-arch-return-2026-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/choir-of-man-marble-arch-return-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Marble_Arch.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Marble_Arch.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 2646,
+        "height": 1833,
+        "alt": "Marble Arch, beside the site of the temporary theatre",
+        "credit": "Eluveitie · CC BY-SA 3.0 · location photo",
+        "kind": "contextual photograph"
       }
     },
     {
@@ -2596,13 +2597,14 @@
       "startDate": "2026-12-15",
       "endDate": "2026-12-16",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Southwark_Playhouse_-_geograph.org.uk_-_7930232.jpg/960px-Southwark_Playhouse_-_geograph.org.uk_-_7930232.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Southwark_Playhouse_-_geograph.org.uk_-_7930232.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 1280,
+        "alt": "Southwark Playhouse Elephant exterior",
+        "credit": "Alan Hughes · CC BY-SA 2.0 · archive venue photo",
+        "kind": "contextual photograph"
       }
     },
     {
@@ -2660,13 +2662,14 @@
       "storyKey": "production:notebook-judi-dench-2027/december-younger-pair-casting",
       "actorTakeaway": "When sharing a role, find one behavioural detail that can survive a change of age without asking every performer to imitate the same voice.",
       "image": {
-        "src": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Shaftesbury_Theatre%2C_London.jpg/1280px-Shaftesbury_Theatre%2C_London.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Shaftesbury_Theatre,_London.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960,
+        "alt": "The Shaftesbury Theatre on Shaftesbury Avenue",
+        "credit": "Simon Burchell · CC BY-SA 4.0 · archive venue photo",
+        "kind": "contextual photograph"
       }
     },
     {
@@ -2911,13 +2914,14 @@
       "startDate": "2026-12-08",
       "endDate": "2026-12-30",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/jack-studio-christmas-carol-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/jack-studio-christmas-carol-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Brockley_Jack%2C_Brockley%2C_London_c.1930.jpg/1280px-The_Brockley_Jack%2C_Brockley%2C_London_c.1930.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Brockley_Jack,_Brockley,_London_c.1930.jpg",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "width": 1280,
+        "height": 1032,
+        "alt": "The Brockley Jack public house circa 1930",
+        "credit": "G.N. Hardinge · Public domain · archive photograph, before the studio theatre opened",
+        "kind": "contextual photograph"
       }
     },
     {

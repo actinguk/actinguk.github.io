@@ -61,3 +61,17 @@
  .archive-desk img { min-height:70px; }
  .archive-desk span { padding-block:10px; }
 }
+
+/* Listing photos: no cropping or text overlays. */
+.watch-cover img { max-height:460px; object-fit:contain; }
+.watch-pick:has(.watch-pick-photo) { grid-template-columns:55px minmax(0,1fr) minmax(180px,30%); }
+.watch-pick-photo { margin:0; min-width:0; align-self:start; }
+.watch-pick-photo img { display:block; width:100%; height:auto; max-height:220px; object-fit:contain; }
+.watch-pick-photo figcaption { margin-top:6px; color:var(--muted); font-size:12px; line-height:1.4; overflow-wrap:anywhere; }
+.watch-diary figcaption a { text-decoration:underline; }
+@media (max-width:680px) {
+ .watch-pick:has(.watch-pick-photo) { grid-template-columns:29px minmax(0,1fr); }
+ .watch-pick-photo { grid-column:2; max-width:360px; }
+ .watch-pick-photo img { max-height:260px; object-position:left center; }
+ .watch-cover img { max-height:340px; }
+}

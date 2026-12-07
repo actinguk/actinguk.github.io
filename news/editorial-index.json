@@ -2851,6 +2851,29 @@
         "height": 2008,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/reallynice-seesaw-2027-paid-performer-open-call.html",
+      "date": "2026-12-07",
+      "title": "Reallynice opens paid physical-theatre casting for SeeSaw",
+      "description": "The freelance sensory-circus role pays £175 a day. Applications close at 10 p.m. UK time on 13th December, with workshop auditions in London.",
+      "category": "Casting opportunity",
+      "source": "https://www.thisisreallynice.org/about-4",
+      "subjectKey": "production:reallynice-seesaw-2027",
+      "developmentKey": "physical-theatre-performer-open-call",
+      "storyKey": "production:reallynice-seesaw-2027/physical-theatre-performer-open-call",
+      "deadline": "2026-12-13",
+      "applicationUrl": "https://www.thisisreallynice.org/about-4",
+      "actorTakeaway": "Use your introduction to show how you adapt timing, movement or interaction to the people in front of you.",
+      "image": {
+        "src": "https://actinguk.com/news/reallynice-seesaw-2027-paid-performer-open-call-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/reallynice-seesaw-2027-paid-performer-open-call.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

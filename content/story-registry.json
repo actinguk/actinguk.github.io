@@ -1746,6 +1746,18 @@
       "subjectKey": "production:murder-in-the-cathedral-suchet-orange-tree-2026",
       "developmentKey": "apollo-west-end-transfer-2027",
       "status": "published"
+    },
+    {
+      "url": "/news/reallynice-seesaw-2027-paid-performer-open-call.html",
+      "date": "2026-12-07",
+      "title": "Reallynice opens paid physical-theatre casting for SeeSaw",
+      "description": "The freelance sensory-circus role pays £175 a day. Applications close at 10 p.m. UK time on 13th December, with workshop auditions in London.",
+      "category": "Casting opportunity",
+      "source": "https://www.thisisreallynice.org/about-4",
+      "storyKey": "production:reallynice-seesaw-2027/physical-theatre-performer-open-call",
+      "subjectKey": "production:reallynice-seesaw-2027",
+      "developmentKey": "physical-theatre-performer-open-call",
+      "status": "published"
     }
   ],
   "removed": [

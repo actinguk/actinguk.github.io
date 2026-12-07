@@ -1758,6 +1758,18 @@
       "subjectKey": "production:reallynice-seesaw-2027",
       "developmentKey": "physical-theatre-performer-open-call",
       "status": "published"
+    },
+    {
+      "url": "/news/equity-personality-rights-briefing-december-2026.html",
+      "date": "2026-12-07",
+      "title": "Equity takes the digital replica debate beyond film and television",
+      "description": "A member briefing today explores proposed personality rights and a forthcoming government consultation.",
+      "category": "Industry rights",
+      "source": "https://www.equity.org.uk/get-involved/events/online-briefing-securing-new-rights-on-ai-digital-replicas",
+      "storyKey": "campaign:equity-personality-rights-2026/december-member-briefing",
+      "subjectKey": "campaign:equity-personality-rights-2026",
+      "developmentKey": "december-member-briefing",
+      "status": "published"
     }
   ],
   "removed": [

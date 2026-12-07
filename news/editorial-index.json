@@ -2874,6 +2874,27 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/equity-personality-rights-briefing-december-2026.html",
+      "date": "2026-12-07",
+      "title": "Equity takes the digital replica debate beyond film and television",
+      "description": "A member briefing today explores proposed personality rights and a forthcoming government consultation.",
+      "category": "Industry rights",
+      "source": "https://www.equity.org.uk/get-involved/events/online-briefing-securing-new-rights-on-ai-digital-replicas",
+      "subjectKey": "campaign:equity-personality-rights-2026",
+      "developmentKey": "december-member-briefing",
+      "storyKey": "campaign:equity-personality-rights-2026/december-member-briefing",
+      "actorTakeaway": "Distinguish the protections in your particular contract from the wider legal rights Equity is campaigning to establish.",
+      "image": {
+        "src": "https://actinguk.com/news/equity-personality-rights-briefing-december-2026-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/equity-personality-rights-briefing-december-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

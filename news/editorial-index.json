@@ -186,7 +186,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "event:bectu-urges-stronger-action-on-ciisa-standards-amid-russell-brand-sentencing-and-david-walliams-alle",
       "developmentKey": "announcement",
-      "storyKey": "event:bectu-urges-stronger-action-on-ciisa-standards-amid-russell-brand-sentencing-and-david-walliams-alle/announcement"
+      "storyKey": "event:bectu-urges-stronger-action-on-ciisa-standards-amid-russell-brand-sentencing-and-david-walliams-alle/announcement",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Film_crew_preparing_to_shoot_a_scene_in_a_car%2C_King%27s_Cross_Road%2C_London_-_geograph.org.uk_-_4579506.jpg",
+        "alt": "A film crew setting up on King’s Cross Road, unrelated to the story’s reported cases",
+        "source": "https://commons.wikimedia.org/wiki/File:Film_crew_preparing_to_shoot_a_scene_in_a_car%2C_King%27s_Cross_Road%2C_London_-_geograph.org.uk_-_4579506.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "credit": "Robin Stott · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The Old Vic opens a new chapter with Rupert Goold’s first season",
@@ -286,7 +296,17 @@
       "startDate": "2026-11-11",
       "subjectKey": "production:relative-motion:2026-11-11",
       "developmentKey": "preview",
-      "storyKey": "production:relative-motion:2026-11-11/preview"
+      "storyKey": "production:relative-motion:2026-11-11/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg/960px-Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 641,
+        "alt": "Southwark Playhouse Borough on Newington Causeway",
+        "credit": "N Chadwick · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Lover Girl: Temi Wilkey takes the solo show into stranger territory",
@@ -354,7 +374,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:lear:2026-11-17",
       "developmentKey": "preview",
-      "storyKey": "production:lear:2026-11-17/preview"
+      "storyKey": "production:lear:2026-11-17/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/McKellenRichmnd040219-7_%2846275369454%29_%28cropped%29.jpg/960px-McKellenRichmnd040219-7_%2846275369454%29_%28cropped%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:McKellenRichmnd040219-7_(46275369454)_(cropped).jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 960,
+        "height": 942,
+        "alt": "Ian McKellen at Richmond Theatre in 2019, not the Yard production",
+        "credit": "Raph_PH · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The National Theatre takes its name seriously",
@@ -376,7 +406,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "event:school-tours-workshops-and-10-tickets-to-open-up-the-magic-of-theatre-to-100000-young-people",
       "developmentKey": "announcement",
-      "storyKey": "event:school-tours-workshops-and-10-tickets-to-open-up-the-magic-of-theatre-to-100000-young-people/announcement"
+      "storyKey": "event:school-tours-workshops-and-10-tickets-to-open-up-the-magic-of-theatre-to-100000-young-people/announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Royal_National_Theater.jpg/500px-Royal_National_Theater.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_National_Theater.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 500,
+        "height": 667,
+        "alt": "The National Theatre exterior on London’s South Bank",
+        "credit": "Mattsjc · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Edinburgh Fringe raises the price of taking a chance",
@@ -402,7 +442,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "event:fringe-show-registration-updates-and-changes-ahead-of-fringe-2027",
       "developmentKey": "announcement",
-      "storyKey": "event:fringe-show-registration-updates-and-changes-ahead-of-fringe-2027/announcement"
+      "storyKey": "event:fringe-show-registration-updates-and-changes-ahead-of-fringe-2027/announcement",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/CUT_crew_in_2026.jpg/960px-CUT_crew_in_2026.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CUT_crew_in_2026.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 640,
+        "alt": "The CUT company promoting its show on the streets of Edinburgh during the 2026 Fringe",
+        "credit": "Mateusz Malta · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The Yard makes room for Sondheim",
@@ -431,7 +481,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "event:company",
       "developmentKey": "announcement",
-      "storyKey": "event:company/announcement"
+      "storyKey": "event:company/announcement",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/The_Yard_Theatre.jpg/1280px-The_Yard_Theatre.jpg",
+        "alt": "The Yard Theatre in Hackney Wick before the redevelopment",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Yard_Theatre.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Maurizio Martorana / AlexandraHC · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Attention: the art of listening when the script can change",
@@ -452,7 +512,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:attention:2026-11-19",
       "developmentKey": "preview",
-      "storyKey": "production:attention:2026-11-19/preview"
+      "storyKey": "production:attention:2026-11-19/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bush_Theatre_-_geograph.org.uk_-_8247390.jpg/960px-Bush_Theatre_-_geograph.org.uk_-_8247390.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bush_Theatre_-_geograph.org.uk_-_8247390.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 641,
+        "alt": "The Bush Theatre in Shepherd’s Bush",
+        "credit": "N Chadwick · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Doublespeak: the classics have a few things to say about spin",
@@ -473,7 +543,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:127590:2026-11-18",
       "developmentKey": "preview",
-      "storyKey": "production:127590:2026-11-18/preview"
+      "storyKey": "production:127590:2026-11-18/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Camberwell%2C_The_Union_Tavern%2C_146_Camberwell_New_Road%2C_SE5_-_geograph.org.uk_-_1484258.jpg",
+        "alt": "The Golden Goose Theatre’s Camberwell building when it was the Union Tavern",
+        "source": "https://commons.wikimedia.org/wiki/File:Camberwell%2C_The_Union_Tavern%2C_146_Camberwell_New_Road%2C_SE5_-_geograph.org.uk_-_1484258.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 483,
+        "credit": "Nigel Cox · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The Café: a little shelter in a city that rarely sits still",
@@ -494,7 +574,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:events:2026-11-17",
       "developmentKey": "preview",
-      "storyKey": "production:events:2026-11-17/preview"
+      "storyKey": "production:events:2026-11-17/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Oxford_Arms_-_265_Camden_High_Street%2C_Camden_Town.jpg/960px-The_Oxford_Arms_-_265_Camden_High_Street%2C_Camden_Town.jpg",
+        "alt": "The Oxford Arms on Camden High Street, home of the upstairs Etcetera Theatre",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Oxford_Arms_-_265_Camden_High_Street%2C_Camden_Town.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 1280,
+        "credit": "ell brown · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Cranford: the quiet art of making a room laugh",
@@ -523,7 +613,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:cranford:2026-11-03",
       "developmentKey": "preview",
-      "storyKey": "production:cranford:2026-11-03/preview"
+      "storyKey": "production:cranford:2026-11-03/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Orange_Tree_theatre%2C_Richmond_2024-01-29.jpg/1280px-Orange_Tree_theatre%2C_Richmond_2024-01-29.jpg",
+        "alt": "Orange Tree Theatre in Richmond in 2024",
+        "source": "https://commons.wikimedia.org/wiki/File:Orange_Tree_theatre%2C_Richmond_2024-01-29.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Matt Brown · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Wits End: a funeral with rather too much unfinished business",
@@ -552,7 +652,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:2402801:2026-11-09",
       "developmentKey": "preview",
-      "storyKey": "production:2402801:2026-11-09/preview"
+      "storyKey": "production:2402801:2026-11-09/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Horseshoe%2C_Hampstead%2C_NW3_%282505751493%29.jpg",
+        "alt": "The Horseshoe pub in Hampstead, photographed before Circle & Star Theatre opened upstairs",
+        "source": "https://commons.wikimedia.org/wiki/File:Horseshoe%2C_Hampstead%2C_NW3_%282505751493%29.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 1280,
+        "credit": "Ewan Munro · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Roleplay: when the personal brand becomes the part",
@@ -581,7 +691,18 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:roleplay:2026-10-22",
       "developmentKey": "preview",
-      "storyKey": "production:roleplay:2026-10-22/preview"
+      "storyKey": "production:roleplay:2026-10-22/preview",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Soho_Theatre_at_night_in_2006.jpg/1280px-Soho_Theatre_at_night_in_2006.jpg",
+        "alt": "Soho Theatre in Dean Street at night, photographed in 2006",
+        "credit": "Mark Kobayashi-Hillary · archive venue photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:Soho_Theatre_at_night_in_2006.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1280,
+        "height": 960,
+        "kind": "contextual photograph",
+        "label": "CC BY 2.0"
+      }
     },
     {
       "title": "Rambert takes It’s a Sin back to the dancefloor",
@@ -603,7 +724,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "event:its-a-sin",
       "developmentKey": "announcement",
-      "storyKey": "event:its-a-sin/announcement"
+      "storyKey": "event:its-a-sin/announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Factory-international-mcr.jpg/960px-Factory-international-mcr.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Factory-international-mcr.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 594,
+        "alt": "Factory International’s Aviva Studios in Manchester, the announced premiere venue",
+        "credit": "Alex Mannion-Jones · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Hamnet leaves Stratford for its first UK tour",
@@ -625,7 +756,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "event:hamnet-heads-on-first-uk-tour",
       "developmentKey": "announcement",
-      "storyKey": "event:hamnet-heads-on-first-uk-tour/announcement"
+      "storyKey": "event:hamnet-heads-on-first-uk-tour/announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Royal_Shakespeare_Theatre%2C_Stratford-Upon-Avon%2C_February_2022.jpg/960px-Royal_Shakespeare_Theatre%2C_Stratford-Upon-Avon%2C_February_2022.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_Shakespeare_Theatre%2C_Stratford-Upon-Avon%2C_February_2022.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 720,
+        "alt": "The Royal Shakespeare Theatre in Stratford-upon-Avon in 2022",
+        "credit": "No Swan So Fine · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Matt Henry takes the classroom in To Sir, With Love",
@@ -647,7 +788,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "event:to-sir-with-love",
       "developmentKey": "announcement",
-      "storyKey": "event:to-sir-with-love/announcement"
+      "storyKey": "event:to-sir-with-love/announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Leeds_-_Grand_Theater.jpg/500px-Leeds_-_Grand_Theater.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Leeds_-_Grand_Theater.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 500,
+        "height": 750,
+        "alt": "Leeds Grand Theatre, the first venue on the announced To Sir, With Love tour",
+        "credit": "Benjamin Smith · CC BY-SA 4.0 · archive venue photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Equity's AI deal gives performers a vote on their digital doubles",
@@ -665,7 +816,17 @@
       "imageStatus": "Text-only: direct image response could not be verified",
       "subjectKey": "agreement:equity-pact-screen-2026",
       "developmentKey": "ballot-opening",
-      "storyKey": "agreement:equity-pact-screen-2026/ballot-opening"
+      "storyKey": "agreement:equity-pact-screen-2026/ballot-opening",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Performers_during_optical_performance_capture_session_at_Apple_Arts_Studios_Hyderabad_India_2026.png/1280px-Performers_during_optical_performance_capture_session_at_Apple_Arts_Studios_Hyderabad_India_2026.png",
+        "alt": "Optical performance capture at Apple Arts Studios in Hyderabad, not an Equity or Pact event",
+        "source": "https://commons.wikimedia.org/wiki/File:Performers_during_optical_performance_capture_session_at_Apple_Arts_Studios_Hyderabad_India_2026.png",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 687,
+        "credit": "Applearts123 · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Sirocco: the Noël Coward play that refused to behave",
@@ -725,7 +886,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:the-master-builder:2026-10-16",
       "developmentKey": "preview",
-      "storyKey": "production:the-master-builder:2026-10-16/preview"
+      "storyKey": "production:the-master-builder:2026-10-16/preview",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Arcola_Theatre_auditorium%2C_Dalston_%2833788145784%29.jpg/960px-Arcola_Theatre_auditorium%2C_Dalston_%2833788145784%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Arcola_Theatre_auditorium%2C_Dalston_(33788145784).jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 540,
+        "alt": "The Arcola auditorium before a 2017 performance of Richard III, not The Master Builder",
+        "credit": "Luke McKernan · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The BFI backs a more thoughtful approach to screen technology",
@@ -765,7 +936,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:self-tape-framing-audition-choices",
       "developmentKey": "essay",
-      "storyKey": "event:self-tape-framing-audition-choices/essay"
+      "storyKey": "event:self-tape-framing-audition-choices/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Film_production.jpg/1280px-Film_production.jpg",
+        "alt": "An actor performs for a camera during film production",
+        "source": "https://commons.wikimedia.org/wiki/File:Film_production.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Yemi festus · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Before signing away a performance, read the digital clauses",
@@ -778,7 +959,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:understanding-acting-contract-digital-likeness",
       "developmentKey": "essay",
-      "storyKey": "event:understanding-acting-contract-digital-likeness/essay"
+      "storyKey": "event:understanding-acting-contract-digital-likeness/essay",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg",
+        "alt": "Pen and paperwork in a photograph of contract documents",
+        "source": "https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Blogtrepreneur · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "On a small stage, there is nowhere for an actor to hide",
@@ -791,7 +982,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-rehearsal-room-small-stage:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-rehearsal-room-small-stage:2026/essay"
+      "storyKey": "production:fringe-rehearsal-room-small-stage:2026/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/The_Tank_-_56_Seat_Theater.jpg/1280px-The_Tank_-_56_Seat_Theater.jpg",
+        "alt": "The Tank’s 56-seat black box theatre with the stage lights on",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Tank_-_56_Seat_Theater.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Anthony Sertel Dean · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "New writing needs an audience, not a verdict",
@@ -804,7 +1005,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:new-writing-fringe-first-audience:2026",
       "developmentKey": "essay",
-      "storyKey": "production:new-writing-fringe-first-audience:2026/essay"
+      "storyKey": "production:new-writing-fringe-first-audience:2026/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Naya_Rivera_reading_a_script_on_stage%2C_2012.jpg/960px-Naya_Rivera_reading_a_script_on_stage%2C_2012.jpg",
+        "alt": "Naya Rivera with a script at the Young Storytellers Foundation’s Big Show in 2012",
+        "source": "https://commons.wikimedia.org/wiki/File:Naya_Rivera_reading_a_script_on_stage%2C_2012.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 1440,
+        "credit": "Ana Rivas · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The quiet virtuosity of stepping into someone else's part",
@@ -817,7 +1028,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-understudy-replacement-craft:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-understudy-replacement-craft:2026/essay"
+      "storyKey": "production:fringe-understudy-replacement-craft:2026/essay",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Backstage_at_Kinky_Boots.jpg",
+        "alt": "Backstage dressing room at the Royal Alexandra Theatre during Kinky Boots",
+        "source": "https://commons.wikimedia.org/wiki/File:Backstage_at_Kinky_Boots.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 684,
+        "height": 786,
+        "credit": "Jekall · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The casting brief is telling you more than the character's age",
@@ -830,7 +1051,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:casting-brief-what-actors-should-read-first",
       "developmentKey": "essay",
-      "storyKey": "event:casting-brief-what-actors-should-read-first/essay"
+      "storyKey": "event:casting-brief-what-actors-should-read-first/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Movie_cast_on_set.jpg/1280px-Movie_cast_on_set.jpg",
+        "alt": "Cast members at work on a film set",
+        "source": "https://commons.wikimedia.org/wiki/File:Movie_cast_on_set.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Yemi festus · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "What a showreel can prove in its first minute",
@@ -843,7 +1074,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:actor-showreel-what-one-minute-can-do",
       "developmentKey": "essay",
-      "storyKey": "event:actor-showreel-what-one-minute-can-do/essay"
+      "storyKey": "event:actor-showreel-what-one-minute-can-do/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Film_editing_workstation.jpg/1280px-Film_editing_workstation.jpg",
+        "alt": "Film editing workstation with footage and timeline visible",
+        "source": "https://commons.wikimedia.org/wiki/File:Film_editing_workstation.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1280,
+        "height": 854,
+        "credit": "Marcel Oosterwijk · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The rehearsal room rewards a better question",
@@ -856,7 +1097,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:rehearsal-etiquette-questions-worth-asking",
       "developmentKey": "essay",
-      "storyKey": "event:rehearsal-etiquette-questions-worth-asking/essay"
+      "storyKey": "event:rehearsal-etiquette-questions-worth-asking/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Director_and_actor.jpg/1280px-Director_and_actor.jpg",
+        "alt": "A director and actor discussing scenes",
+        "source": "https://commons.wikimedia.org/wiki/File:Director_and_actor.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Radha lamichane · CC0 1.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "When the lights go down, the smallest theatre grows larger",
@@ -869,7 +1120,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-lighting-when-darkness-does-the-work:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-lighting-when-darkness-does-the-work:2026/essay"
+      "storyKey": "production:fringe-lighting-when-darkness-does-the-work:2026/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ghost_Light_on_Stage.JPG/1280px-Ghost_Light_on_Stage.JPG",
+        "alt": "A ghost light burning on a dark empty theatre stage",
+        "source": "https://commons.wikimedia.org/wiki/File:Ghost_Light_on_Stage.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1280,
+        "height": 851,
+        "credit": "Ellwood jon · CC BY-SA 3.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The pause before the laugh belongs to the actor",
@@ -882,7 +1143,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-comedy-timing-silence:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-comedy-timing-silence:2026/essay"
+      "storyKey": "production:fringe-comedy-timing-silence:2026/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Standup_comedy.jpg/960px-Standup_comedy.jpg",
+        "alt": "A stand-up comic performing at a live event",
+        "source": "https://commons.wikimedia.org/wiki/File:Standup_comedy.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 1707,
+        "credit": "Theo Winter · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "One chair, several worlds: the intelligence of a small set",
@@ -895,7 +1166,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-set-design-one-object:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-set-design-one-object:2026/essay"
+      "storyKey": "production:fringe-set-design-one-object:2026/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Mulberry_stage_set.jpg/1280px-Mulberry_stage_set.jpg",
+        "alt": "Tim Key’s Mulberry stage set at Colchester Arts Centre in 2023",
+        "source": "https://commons.wikimedia.org/wiki/File:Mulberry_stage_set.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 1280,
+        "height": 733,
+        "credit": "Louise Meek · CC0 1.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The recall is not a second first audition",
@@ -908,7 +1189,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:audition-recall-how-to-build-on-first-tape",
       "developmentKey": "essay",
-      "storyKey": "event:audition-recall-how-to-build-on-first-tape/essay"
+      "storyKey": "event:audition-recall-how-to-build-on-first-tape/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Theatre_Workshop.jpg/1280px-Theatre_Workshop.jpg",
+        "alt": "Performers at a Five Senses acting workshop",
+        "source": "https://commons.wikimedia.org/wiki/File:Theatre_Workshop.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 851,
+        "credit": "Harshi.pasha · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "An acting CV should make the work easy to find",
@@ -921,7 +1212,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:acting-cv-credits-clarity-over-padding",
       "developmentKey": "essay",
-      "storyKey": "event:acting-cv-credits-clarity-over-padding/essay"
+      "storyKey": "event:acting-cv-credits-clarity-over-padding/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cameron_Headshot_Theatrical.jpg/1280px-Cameron_Headshot_Theatrical.jpg",
+        "alt": "Theatrical headshot of actor Cameron Scott",
+        "source": "https://commons.wikimedia.org/wiki/File:Cameron_Headshot_Theatrical.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "KingdomKome · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The microphone is not a substitute for listening",
@@ -934,7 +1235,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:voice-acting-microphone-distance-performance",
       "developmentKey": "essay",
-      "storyKey": "event:voice-acting-microphone-distance-performance/essay"
+      "storyKey": "event:voice-acting-microphone-distance-performance/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/EV_RE20_voiceover_booth.jpg/1280px-EV_RE20_voiceover_booth.jpg",
+        "alt": "An Electro-Voice RE20 microphone in a voice-over booth",
+        "source": "https://commons.wikimedia.org/wiki/File:EV_RE20_voiceover_booth.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 622,
+        "credit": "Binksternet · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The quiet authority of the fringe stage manager",
@@ -947,7 +1258,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-stage-management-invisible-craft:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-stage-management-invisible-craft:2026/essay"
+      "storyKey": "production:fringe-stage-management-invisible-craft:2026/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Stage_Managers_Desk.jpg/1280px-Stage_Managers_Desk.jpg",
+        "alt": "The stage manager’s prompt corner at Sydney’s City Recital Hall",
+        "source": "https://commons.wikimedia.org/wiki/File:Stage_Managers_Desk.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 1280,
+        "height": 720,
+        "credit": "Aebion · CC0 1.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The interval is a dramatic decision, not a courtesy",
@@ -960,7 +1281,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-theatre-interval-or-no-interval:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-theatre-interval-or-no-interval:2026/essay"
+      "storyKey": "production:fringe-theatre-interval-or-no-interval:2026/essay",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Inside_the_Cambridge_Theatre%2C_during_the_interval_for_Matilda_-_geograph.org.uk_-_4142061.jpg",
+        "alt": "The Cambridge Theatre auditorium during an interval of Matilda",
+        "source": "https://commons.wikimedia.org/wiki/File:Inside_the_Cambridge_Theatre%2C_during_the_interval_for_Matilda_-_geograph.org.uk_-_4142061.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 360,
+        "credit": "Jeremy Bolwell · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "A prop can remember what a character cannot say",
@@ -973,7 +1304,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-theatre-props-objects-with-memory:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-theatre-props-objects-with-memory:2026/essay"
+      "storyKey": "production:fringe-theatre-props-objects-with-memory:2026/essay",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Theatrical_props_from_%22Oliver%22.jpg/1280px-Theatrical_props_from_%22Oliver%22.jpg",
+        "alt": "Artificial food on the prop table for Oliver! at Sacramento Music Circus",
+        "source": "https://commons.wikimedia.org/wiki/File:Theatrical_props_from_%22Oliver%22.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Amadscientist · CC BY-SA 3.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The reader is part of the audition, even when unseen",
@@ -986,7 +1327,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:self-tape-reader-performance-partner",
       "developmentKey": "essay",
-      "storyKey": "event:self-tape-reader-performance-partner/essay"
+      "storyKey": "event:self-tape-reader-performance-partner/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Reitman_Read_03_%289766453165%29.jpg/960px-Reitman_Read_03_%289766453165%29.jpg",
+        "alt": "Jason Sudeikis and Olivia Wilde at the Boogie Nights live read at TIFF in 2013",
+        "source": "https://commons.wikimedia.org/wiki/File:Reitman_Read_03_%289766453165%29.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 1341,
+        "credit": "GabboT · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "An agent meeting is a conversation, not a coronation",
@@ -999,7 +1350,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:acting-agent-meeting-questions",
       "developmentKey": "essay",
-      "storyKey": "event:acting-agent-meeting-questions/essay"
+      "storyKey": "event:acting-agent-meeting-questions/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Two_people_sit_across_a_cafe_table_and_talk_beside_a_window_in_the_evening.jpg/960px-Two_people_sit_across_a_cafe_table_and_talk_beside_a_window_in_the_evening.jpg",
+        "alt": "Two people in conversation across a café table",
+        "source": "https://commons.wikimedia.org/wiki/File:Two_people_sit_across_a_cafe_table_and_talk_beside_a_window_in_the_evening.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 960,
+        "height": 1440,
+        "credit": "Shixart1985 · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "A synthetic voice still raises a human question",
@@ -1012,7 +1373,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "event:ai-voice-consent-actors-contracts",
       "developmentKey": "essay",
-      "storyKey": "event:ai-voice-consent-actors-contracts/essay"
+      "storyKey": "event:ai-voice-consent-actors-contracts/essay",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Behnoush-farhoudi-studio-padan-20180618.jpg/1280px-Behnoush-farhoudi-studio-padan-20180618.jpg",
+        "alt": "Voice actor Behnoush Farhodi at Padan Recording Studio in 2018, not an AI session",
+        "source": "https://commons.wikimedia.org/wiki/File:Behnoush-farhoudi-studio-padan-20180618.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Padan Art Group · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "In a fringe theatre, the audience is part of the weather",
@@ -1025,7 +1396,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-theatre-audience-proximity:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-theatre-audience-proximity:2026/essay"
+      "storyKey": "production:fringe-theatre-audience-proximity:2026/essay",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Set_for_The_Unexpected_Guest_at_Theatre_in_the_Round.jpg/1280px-Set_for_The_Unexpected_Guest_at_Theatre_in_the_Round.jpg",
+        "alt": "Seating surrounds the set of The Unexpected Guest at Theatre in the Round",
+        "source": "https://commons.wikimedia.org/wiki/File:Set_for_The_Unexpected_Guest_at_Theatre_in_the_Round.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Aaron Mark Thuen · CC BY 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The fringe rehearsal clock is always running",
@@ -1038,7 +1419,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-rehearsal-budget-time:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-rehearsal-budget-time:2026/essay"
+      "storyKey": "production:fringe-rehearsal-budget-time:2026/essay",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Artists_rehearsal.jpg/1280px-Artists_rehearsal.jpg",
+        "alt": "Actors and a musician rehearse a theatre project at MakeSpace",
+        "source": "https://commons.wikimedia.org/wiki/File:Artists_rehearsal.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Andy Kusama · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The sound of a small stage includes silence",
@@ -1051,7 +1442,17 @@
       "audioStatus": "Narration pending",
       "subjectKey": "production:fringe-sound-design-silence:2026",
       "developmentKey": "essay",
-      "storyKey": "production:fringe-sound-design-silence:2026/essay"
+      "storyKey": "production:fringe-sound-design-silence:2026/essay",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/A_control_room_or_tech_booth_for_lighting_and_sound_in_a_theatre.jpg/1280px-A_control_room_or_tech_booth_for_lighting_and_sound_in_a_theatre.jpg",
+        "alt": "A theatre’s lighting and sound control booth",
+        "source": "https://commons.wikimedia.org/wiki/File:A_control_room_or_tech_booth_for_lighting_and_sound_in_a_theatre.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Harrison Keely · CC BY 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Elsinore leads the 2026 British Independent Film Awards nominations",
@@ -1063,7 +1464,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "film:elsinore-2026",
       "developmentKey": "bifa-nominations",
-      "storyKey": "film:elsinore-2026/bifa-nominations"
+      "storyKey": "film:elsinore-2026/bifa-nominations",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Andrew_Scott_at_the_2026_Toronto_International_Film_Festival.jpg/1280px-Andrew_Scott_at_the_2026_Toronto_International_Film_Festival.jpg",
+        "alt": "Elsinore lead actor Andrew Scott at TIFF 2026, not the BIFAs",
+        "source": "https://commons.wikimedia.org/wiki/File:Andrew_Scott_at_the_2026_Toronto_International_Film_Festival.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Patrick Sue-Chan · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The Sorcerer’s Apprentice prepares for its Manchester stage premiere",
@@ -1075,7 +1486,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "event:the-sorcerers-apprentice-musical-announces-complete-casting-1732430",
       "developmentKey": "announcement",
-      "storyKey": "event:the-sorcerers-apprentice-musical-announces-complete-casting-1732430/announcement"
+      "storyKey": "event:the-sorcerers-apprentice-musical-announces-complete-casting-1732430/announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/HOME%2C_Tony_Wilson_Place_-_geograph.org.uk_-_7187159.jpg/960px-HOME%2C_Tony_Wilson_Place_-_geograph.org.uk_-_7187159.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:HOME%2C_Tony_Wilson_Place_-_geograph.org.uk_-_7187159.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 720,
+        "alt": "HOME arts centre at Tony Wilson Place in Manchester",
+        "credit": "David Dixon · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Elsinore begins its US cinema release ahead of January’s UK opening",
@@ -1087,7 +1508,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "film:elsinore-2026",
       "developmentKey": "cinema-release",
-      "storyKey": "film:elsinore-2026/cinema-release"
+      "storyKey": "film:elsinore-2026/cinema-release",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Billie_Piper_at_the_2026_Toronto_International_Film_Festival._3.jpg/1280px-Billie_Piper_at_the_2026_Toronto_International_Film_Festival._3.jpg",
+        "alt": "Elsinore cast member Billie Piper at TIFF 2026, not a film still",
+        "source": "https://commons.wikimedia.org/wiki/File:Billie_Piper_at_the_2026_Toronto_International_Film_Festival._3.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Patrick Sue-Chan · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The Human Voice at the Cockpit puts Elliot Pritchard on the line",
@@ -1102,7 +1533,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:2896:2026-11-24",
       "developmentKey": "preview",
-      "storyKey": "production:2896:2026-11-24/preview"
+      "storyKey": "production:2896:2026-11-24/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Cockpit_Theatre%2C_Samford_Street_NW8_-_geograph.org.uk_-_3280263.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Cockpit_Theatre,_Samford_Street_NW8_-_geograph.org.uk_-_3280263.jpg",
+        "credit": "Robin Sones · CC BY-SA 2.0 · contextual photograph",
+        "alt": "The Cockpit Theatre in Marylebone",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Fly, You Fools! brings a miniature Middle-earth to Southwark Playhouse",
@@ -1117,7 +1558,17 @@
       "imageStatus": "No cleared image used",
       "subjectKey": "production:fly-you-fools:2026-11-25",
       "developmentKey": "preview",
-      "storyKey": "production:fly-you-fools:2026-11-25/preview"
+      "storyKey": "production:fly-you-fools:2026-11-25/preview",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg/960px-Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 641,
+        "alt": "Southwark Playhouse Borough on Newington Causeway",
+        "credit": "N Chadwick · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "The History Boys launches an open search for eight West End pupils",
@@ -1328,7 +1779,17 @@
       "subjectKey": "awards:whatsonstage-2027",
       "developmentKey": "nomination-close",
       "storyKey": "awards:whatsonstage-2027/nomination-close",
-      "imageStatus": "No cleared image used"
+      "imageStatus": "No cleared image used",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Jenna_Russell_at_the_WhatsOnStage_Awards_2015.jpg/500px-Jenna_Russell_at_the_WhatsOnStage_Awards_2015.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Jenna_Russell_at_the_WhatsOnStage_Awards_2015.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 500,
+        "height": 661,
+        "alt": "Jenna Russell at the 2015 WhatsOnStage Awards, an archive image",
+        "credit": "Ibsan73 · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Joel Montague turns green as Leeds Playhouse stages a new Grinch",
@@ -1353,7 +1814,17 @@
       "venue": "Leeds Playhouse",
       "startDate": "2026-11-19",
       "endDate": "2027-01-16",
-      "imageStatus": "No cleared image used"
+      "imageStatus": "No cleared image used",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Leeds_Playhouse._Photography_by_Anthony_Robling_%2810%29.jpg/960px-Leeds_Playhouse._Photography_by_Anthony_Robling_%2810%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Leeds_Playhouse._Photography_by_Anthony_Robling_(10).jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 641,
+        "alt": "Leeds Playhouse exterior at night",
+        "credit": "Anthony Robling · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Edinburgh’s Traverse announces a spring season built around new writing",
@@ -1376,7 +1847,17 @@
       "developmentKey": "programme-announcement",
       "storyKey": "season:traverse-spring-2027/programme-announcement",
       "venue": "Traverse Theatre",
-      "imageStatus": "No cleared image used"
+      "imageStatus": "No cleared image used",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Traverse_Theatre%2C_Edinburgh.JPG/500px-Traverse_Theatre%2C_Edinburgh.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Traverse_Theatre%2C_Edinburgh.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 500,
+        "height": 667,
+        "alt": "The Traverse Theatre in Edinburgh",
+        "credit": "Kim Traynor · CC BY-SA 3.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Pink Rabbit transfers to Soho Theatre after its Edinburgh debut",
@@ -1397,7 +1878,18 @@
       "venue": "Soho Theatre",
       "startDate": "2026-11-24",
       "endDate": "2026-12-12",
-      "imageStatus": "No cleared image used"
+      "imageStatus": "No cleared image used",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Soho_Theatre.jpg/960px-Soho_Theatre.jpg",
+        "alt": "Soho Theatre at 21 Dean Street, London, photographed in 2012",
+        "credit": "Ewan Munro · archive venue photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:Soho_Theatre.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 1280,
+        "kind": "contextual photograph",
+        "label": "CC BY-SA 2.0"
+      }
     },
     {
       "title": "Majenin brings a Palestinian romantic comedy to Theatre503",
@@ -1422,7 +1914,17 @@
       "venue": "Theatre503",
       "startDate": "2026-11-23",
       "endDate": "2026-11-28",
-      "imageStatus": "No cleared image used"
+      "imageStatus": "No cleared image used",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Latchmere_Theatre_pub%2C_Battersea._-_geograph.org.uk_-_29529.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Latchmere_Theatre_pub,_Battersea._-_geograph.org.uk_-_29529.jpg",
+        "credit": "Noel Foster · CC BY-SA 2.0 · contextual photograph",
+        "alt": "The Latchmere pub in Battersea, home to Theatre503 upstairs",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "After Today revisits Bill Grundy at the Hope Theatre",
@@ -1443,7 +1945,17 @@
       "venue": "The Hope Theatre",
       "startDate": "2026-11-24",
       "endDate": "2026-12-05",
-      "imageStatus": "No cleared image used"
+      "imageStatus": "No cleared image used",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Hope_%26_Anchor_pub_Upper_Street%2C_Islington.jpg/1280px-Hope_%26_Anchor_pub_Upper_Street%2C_Islington.jpg",
+        "alt": "The Hope & Anchor in Islington, home of the upstairs Hope Theatre",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor_pub_Upper_Street%2C_Islington.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 951,
+        "credit": "Philafrenzy · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Samantha Morton to receive the BFI Fellowship",
@@ -1837,7 +2349,17 @@
       "source": "https://www.equity.org.uk/news/2026/new-equity-itc-agreement-announced",
       "subjectKey": "agreement:equity-itc-2027-2030",
       "developmentKey": "minimum-rates-agreed",
-      "storyKey": "agreement:equity-itc-2027-2030/minimum-rates-agreed"
+      "storyKey": "agreement:equity-itc-2027-2030/minimum-rates-agreed",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Guild_House%2C_18_Tower_Street%2C_Seven_Dials%2C_Covent_Garden%2C_December_2022.jpg/960px-Guild_House%2C_18_Tower_Street%2C_Seven_Dials%2C_Covent_Garden%2C_December_2022.jpg",
+        "alt": "Guild House, Equity’s headquarters, in 2022",
+        "source": "https://commons.wikimedia.org/wiki/File:Guild_House%2C_18_Tower_Street%2C_Seven_Dials%2C_Covent_Garden%2C_December_2022.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 1280,
+        "credit": "No Swan So Fine · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/miss-saigon-west-end-principal-cast-2027.html",
@@ -1895,7 +2417,17 @@
       "storyKey": "production:nero-southwark-elephant-2026/current-run",
       "venue": "Southwark Playhouse Elephant",
       "startDate": "2026-11-02",
-      "endDate": "2026-12-05"
+      "endDate": "2026-12-05",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Andrew_Barth_Feldman_2023.png",
+        "alt": "Andrew Barth Feldman in a Broadway Podcast Network interview in 2023",
+        "source": "https://commons.wikimedia.org/wiki/File:Andrew_Barth_Feldman_2023.png",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "width": 392,
+        "height": 546,
+        "credit": "Broadway Podcast Network · CC BY 3.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/revolver-emily-woof-soho-theatre-2026.html",
@@ -1934,7 +2466,17 @@
       "storyKey": "production:private-jones-southwark-elephant-2026/london-preview",
       "venue": "Southwark Playhouse Elephant",
       "startDate": "2026-12-14",
-      "endDate": "2027-01-30"
+      "endDate": "2027-01-30",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Rose_Ayling-Ellis_at_BAFTAs_2026.jpg/960px-Rose_Ayling-Ellis_at_BAFTAs_2026.jpg",
+        "alt": "Rose Ayling-Ellis at the 2026 TV BAFTAs, not the stage production",
+        "source": "https://commons.wikimedia.org/wiki/File:Rose_Ayling-Ellis_at_BAFTAs_2026.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 1440,
+        "credit": "JaceMerlyn · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Curve’s Charlie and the Chocolate Factory puts ensemble craft in the spotlight",
@@ -1945,7 +2487,17 @@
       "source": "https://www.whatsonstage.com/news/curves-charlie-and-the-chocolate-factory-musical-revival-releases-first-look-photos_1738424/",
       "subjectKey": "production:charlie-curve-2026",
       "developmentKey": "first-look",
-      "storyKey": "production:charlie-curve-2026/first-look"
+      "storyKey": "production:charlie-curve-2026/first-look",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Curve%2C_Leicester_-_5_September_2026.jpg/1280px-Curve%2C_Leicester_-_5_September_2026.jpg",
+        "alt": "Curve theatre in Leicester in September 2026",
+        "source": "https://commons.wikimedia.org/wiki/File:Curve%2C_Leicester_-_5_September_2026.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 1280,
+        "height": 1246,
+        "credit": "Aethonatic · CC0 1.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Yana Perrault completes The Greatest Showman’s principal cast",
@@ -1956,7 +2508,17 @@
       "source": "https://www.whatsonstage.com/news/the-greatest-showman-announces-further-casting-and-unveils-new-portraits_1738375/",
       "subjectKey": "production:greatest-showman-drury-lane-2027",
       "developmentKey": "principal-cast",
-      "storyKey": "production:greatest-showman-drury-lane-2027/principal-cast"
+      "storyKey": "production:greatest-showman-drury-lane-2027/principal-cast",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Theatre_Royal_Drury_Lane.jpg/960px-Theatre_Royal_Drury_Lane.jpg",
+        "alt": "Theatre Royal Drury Lane entrance",
+        "source": "https://commons.wikimedia.org/wiki/File:Theatre_Royal_Drury_Lane.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 1440,
+        "credit": "MrsEllacott · CC BY-SA 3.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Orange Tree brings together a Shakespeare repertory company",
@@ -1967,7 +2529,17 @@
       "source": "https://www.whatsonstage.com/news/cast-joining-roger-allam-and-freddie-fox-in-rep-productions-of-king-lear-and-richard-ii-confirmed_1738415/",
       "subjectKey": "production:orange-tree-shakespeare-rep-2027",
       "developmentKey": "full-cast",
-      "storyKey": "production:orange-tree-shakespeare-rep-2027/full-cast"
+      "storyKey": "production:orange-tree-shakespeare-rep-2027/full-cast",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Orange_Tree_theatre%2C_Richmond_2024-01-29.jpg/1280px-Orange_Tree_theatre%2C_Richmond_2024-01-29.jpg",
+        "alt": "Orange Tree Theatre in Richmond in 2024",
+        "source": "https://commons.wikimedia.org/wiki/File:Orange_Tree_theatre%2C_Richmond_2024-01-29.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Matt Brown · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Fourteen Again brings Victoria Wood’s songs to the Menier",
@@ -1981,7 +2553,17 @@
       "storyKey": "production:fourteen-again-menier-2026/london-transfer",
       "venue": "Menier Chocolate Factory",
       "startDate": "2026-11-21",
-      "endDate": "2027-02-27"
+      "endDate": "2027-02-27",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Menier_Chocolate_Factory_2.jpg/960px-Menier_Chocolate_Factory_2.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Menier_Chocolate_Factory_2.jpg",
+        "credit": "Jwslubbock · CC BY-SA 4.0 · contextual photograph",
+        "alt": "The Menier Chocolate Factory theatre in Southwark",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 640,
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Global Majority turns a job interview into a struggle for power",
@@ -1994,7 +2576,17 @@
       "developmentKey": "london-run",
       "storyKey": "production:global-majority-bush-2026/london-run",
       "venue": "Bush Theatre",
-      "endDate": "2027-01-16"
+      "endDate": "2027-01-16",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bush_Theatre_7_Uxbridge_Road_London_W12_8LJ.jpg/960px-Bush_Theatre_7_Uxbridge_Road_London_W12_8LJ.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bush_Theatre_7_Uxbridge_Road_London_W12_8LJ.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 720,
+        "alt": "The Bush Theatre’s Uxbridge Road entrance",
+        "credit": "Spudgun67 · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "title": "Elysium travels from Plymouth to the White Bear",
@@ -2008,7 +2600,17 @@
       "storyKey": "production:elysium-white-bear-2026/london-premiere",
       "venue": "White Bear Theatre",
       "startDate": "2026-12-14",
-      "endDate": "2026-12-23"
+      "endDate": "2026-12-23",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/White_Bear_theatre%2C_Kennington_2014-12-28.jpg/1280px-White_Bear_theatre%2C_Kennington_2014-12-28.jpg",
+        "alt": "The White Bear Theatre at its Kennington pub in 2014",
+        "source": "https://commons.wikimedia.org/wiki/File:White_Bear_theatre%2C_Kennington_2014-12-28.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1280,
+        "height": 1152,
+        "credit": "grassrootsgroundswell · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/catherine-tate-oh-mary-west-end-return-2027.html",
@@ -2019,7 +2621,17 @@
       "source": "https://www.whatsonstage.com/news/catherine-tate-to-return-to-oh-mary-in-the-west-end_1738313/",
       "subjectKey": "production:oh-mary-trafalgar-2025",
       "developmentKey": "catherine-tate-return-2027",
-      "storyKey": "production:oh-mary-trafalgar-2025/catherine-tate-return-2027"
+      "storyKey": "production:oh-mary-trafalgar-2025/catherine-tate-return-2027",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Catherine_Tate_%2848601870976%29.jpg/960px-Catherine_Tate_%2848601870976%29.jpg",
+        "alt": "Catherine Tate at GalaxyCon Raleigh in 2019",
+        "source": "https://commons.wikimedia.org/wiki/File:Catherine_Tate_%2848601870976%29.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 960,
+        "height": 1287,
+        "credit": "Super Festivals · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/notebook-robert-lindsay-tonya-pinkins-west-end-2027.html",
@@ -2030,7 +2642,17 @@
       "source": "https://www.whatsonstage.com/news/the-notebook-announces-initial-west-end-casting_1738255/",
       "subjectKey": "production:notebook-judi-dench-2027",
       "developmentKey": "initial-casting",
-      "storyKey": "production:notebook-judi-dench-2027/initial-casting"
+      "storyKey": "production:notebook-judi-dench-2027/initial-casting",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TonyaPinkins-byPhilipRomano.jpg/960px-TonyaPinkins-byPhilipRomano.jpg",
+        "alt": "Tonya Pinkins at the first anniversary of Hell’s Kitchen on Broadway in 2025",
+        "source": "https://commons.wikimedia.org/wiki/File:TonyaPinkins-byPhilipRomano.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 960,
+        "height": 1443,
+        "credit": "PhilipRomanoPhoto · CC BY 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/rsc-three-musketeers-told-by-an-idiot-opening-2026.html",
@@ -2041,7 +2663,17 @@
       "source": "https://www.rsc.org.uk/press/releases/full-cast-announced-for-rsc-and-told-by-an-idiot-s-the-three-musketeers",
       "subjectKey": "production:rsc-three-musketeers-2026",
       "developmentKey": "opening",
-      "storyKey": "production:rsc-three-musketeers-2026/opening"
+      "storyKey": "production:rsc-three-musketeers-2026/opening",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Royal_Shakespeare_Theatre%2C_Stratford-upon-Avon_-_geograph.org.uk_-_8391307.jpg",
+        "alt": "Royal Shakespeare Theatre in Stratford-upon-Avon in 2026",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_Shakespeare_Theatre%2C_Stratford-upon-Avon_-_geograph.org.uk_-_8391307.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1024,
+        "height": 683,
+        "credit": "Rod Grealish / Geograph · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/to-do-lists-theatre503-amy-lever-2026.html",
@@ -2055,7 +2687,17 @@
       "storyKey": "production:to-do-lists-theatre503-2026/london-preview",
       "venue": "Theatre503",
       "startDate": "2026-11-30",
-      "endDate": "2026-12-02"
+      "endDate": "2026-12-02",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Latchmere%2C_Battersea%2C_SW11_%282412139340%29.jpg",
+        "alt": "The Latchmere pub in Battersea, where Theatre503 is based upstairs",
+        "source": "https://commons.wikimedia.org/wiki/File:Latchmere%2C_Battersea%2C_SW11_%282412139340%29.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Ewan Munro · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/mortal-sin-theatre503-benjamin-reilly-2026.html",
@@ -2069,7 +2711,17 @@
       "storyKey": "production:mortal-sin-theatre503-2026/london-preview",
       "venue": "Theatre503",
       "startDate": "2026-12-07",
-      "endDate": "2026-12-12"
+      "endDate": "2026-12-12",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Latchmere_Theatre_pub%2C_Battersea._-_geograph.org.uk_-_29529.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Latchmere_Theatre_pub,_Battersea._-_geograph.org.uk_-_29529.jpg",
+        "credit": "Noel Foster · CC BY-SA 2.0 · contextual photograph",
+        "alt": "The Latchmere pub in Battersea, home to Theatre503 upstairs",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/treasure-island-tabard-louise-haddington-2026.html",
@@ -2083,7 +2735,17 @@
       "storyKey": "production:treasure-island-tabard-2026/christmas-preview",
       "venue": "Tabard Theatre",
       "startDate": "2026-12-04",
-      "endDate": "2027-01-02"
+      "endDate": "2027-01-02",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Tabard%2C_Chiswick%2C_W4.jpg/1280px-Tabard%2C_Chiswick%2C_W4.jpg",
+        "alt": "The Tabard pub and theatre on Bath Road in Chiswick",
+        "source": "https://commons.wikimedia.org/wiki/File:Tabard%2C_Chiswick%2C_W4.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1280,
+        "height": 854,
+        "credit": "Ewan-M · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/funeral-sandwiches-theatre503-2026.html",
@@ -2097,7 +2759,17 @@
       "storyKey": "production:funeral-sandwiches-theatre503-2026/london-preview",
       "venue": "Theatre503",
       "startDate": "2026-12-03",
-      "endDate": "2026-12-05"
+      "endDate": "2026-12-05",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Latchmere%2C_Battersea%2C_SW11_%282412139340%29.jpg",
+        "alt": "The Latchmere pub in Battersea, where Theatre503 is based upstairs",
+        "source": "https://commons.wikimedia.org/wiki/File:Latchmere%2C_Battersea%2C_SW11_%282412139340%29.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Ewan Munro · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/boline-inn-hope-theatre-2026.html",
@@ -2111,7 +2783,17 @@
       "storyKey": "production:boline-inn-hope-2026/london-debut",
       "venue": "The Hope Theatre",
       "startDate": "2026-12-02",
-      "endDate": "2026-12-13"
+      "endDate": "2026-12-13",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Hope_%5E_Anchor%2C_Islington_-_geograph.org.uk_-_4386757.jpg/960px-Hope_%5E_Anchor%2C_Islington_-_geograph.org.uk_-_4386757.jpg",
+        "alt": "The Hope & Anchor, home of the Hope Theatre upstairs",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%5E_Anchor%2C_Islington_-_geograph.org.uk_-_4386757.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 1280,
+        "credit": "Chris Whippet · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/its-behind-who-pleasance-2026.html",
@@ -2125,7 +2807,17 @@
       "storyKey": "production:its-behind-who-pleasance-2026/london-preview",
       "venue": "Pleasance Theatre",
       "startDate": "2026-12-09",
-      "endDate": "2026-12-19"
+      "endDate": "2026-12-19",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Shillibeer%27s%2C_Lower_Holloway%2C_N7.jpg/1280px-Shillibeer%27s%2C_Lower_Holloway%2C_N7.jpg",
+        "alt": "The former Shillibeer’s bar attached to the Pleasance in Lower Holloway in 2013",
+        "source": "https://commons.wikimedia.org/wiki/File:Shillibeer%27s%2C_Lower_Holloway%2C_N7.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1280,
+        "height": 854,
+        "credit": "Ewan-M · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/pelicot-trial-young-vic-livestream-2026.html",
@@ -2136,7 +2828,17 @@
       "source": "https://www.youngvic.org/whats-on/the-pelicot-trial/",
       "subjectKey": "production:pelicot-trial-county-hall-2026",
       "developmentKey": "uk-premiere-livestream",
-      "storyKey": "production:pelicot-trial-county-hall-2026/uk-premiere-livestream"
+      "storyKey": "production:pelicot-trial-county-hall-2026/uk-premiere-livestream",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Young_Vic_Theatre%2C_Southwark.jpg/960px-Young_Vic_Theatre%2C_Southwark.jpg",
+        "alt": "The Young Vic theatre on The Cut in 2012",
+        "source": "https://commons.wikimedia.org/wiki/File:Young_Vic_Theatre%2C_Southwark.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 1280,
+        "credit": "Jakebrook · CC BY-SA 3.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/mousetrap-southend-anniversary-tour-2026.html",
@@ -2147,7 +2849,17 @@
       "source": "https://www.whatsonstage.com/tours/the-mousetrap-75th-anniversary-tour/",
       "subjectKey": "production:mousetrap-75-anniversary-tour",
       "developmentKey": "southend-engagement-2026",
-      "storyKey": "production:mousetrap-75-anniversary-tour/southend-engagement-2026"
+      "storyKey": "production:mousetrap-75-anniversary-tour/southend-engagement-2026",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cliffs_Pavilion_-_geograph.org.uk_-_12321.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cliffs_Pavilion_-_geograph.org.uk_-_12321.jpg",
+        "credit": "Steven Muster · CC BY-SA 2.0 · contextual photograph",
+        "alt": "Cliffs Pavilion in Westcliff-on-Sea, the Southend tour venue",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/six-outdoor-tour-tickets-2027.html",
@@ -2158,7 +2870,17 @@
       "source": "https://www.whatsonstage.com/news/six-to-embark-on-first-ever-outdoor-tour_1737749/",
       "subjectKey": "production:six-outdoor-tour-2027",
       "developmentKey": "ticket-launch-november-2026",
-      "storyKey": "production:six-outdoor-tour-2027/ticket-launch-november-2026"
+      "storyKey": "production:six-outdoor-tour-2027/ticket-launch-november-2026",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/SIX_The_Musical_-_Vaudeville_Theatre_2025-08-21.jpg/1280px-SIX_The_Musical_-_Vaudeville_Theatre_2025-08-21.jpg",
+        "alt": "SIX signage at the Vaudeville Theatre in 2025, not the outdoor tour",
+        "source": "https://commons.wikimedia.org/wiki/File:SIX_The_Musical_-_Vaudeville_Theatre_2025-08-21.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "k7hpn · CC BY 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/together-harold-pinter-repertory-2027.html",
@@ -2169,7 +2891,17 @@
       "source": "https://theatreweekly.com/hugh-jackman-returns-to-london-stage-as-together-launches-harold-pinter-theatre-season/",
       "subjectKey": "company:together-london-2027",
       "developmentKey": "repertory-season-announcement",
-      "storyKey": "company:together-london-2027/repertory-season-announcement"
+      "storyKey": "company:together-london-2027/repertory-season-announcement",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Hugh_Jackman_Is_This_Thing_On-69.jpg/1280px-Hugh_Jackman_Is_This_Thing_On-69.jpg",
+        "alt": "Hugh Jackman at the 2025 New York Film Festival, not the West End production",
+        "source": "https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-69.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Bryan Berlin · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/evita-too-lowry-tour-2027.html",
@@ -2180,7 +2912,17 @@
       "source": "https://northernartsreview.co.uk/central-north/multi-award-winning-sht-theatre-to-launch-first-uk-and-international-tour-of-evita-too-at-lowry-in-january-2027/",
       "subjectKey": "production:evita-too",
       "developmentKey": "international-tour-announcement-2026",
-      "storyKey": "production:evita-too/international-tour-announcement-2026"
+      "storyKey": "production:evita-too/international-tour-announcement-2026",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/The_Lowry_Theatre_Salford_-_geograph.org.uk_-_1887393.jpg/1280px-The_Lowry_Theatre_Salford_-_geograph.org.uk_-_1887393.jpg",
+        "alt": "The Lowry theatre in Salford",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Lowry_Theatre_Salford_-_geograph.org.uk_-_1887393.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Anthony Parkes / Geograph · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/four-dogs-and-a-bone-west-end-cast-2027.html",
@@ -2191,7 +2933,17 @@
       "source": "https://www.londontheatre.co.uk/theatre-news/news/aimee-lou-wood-archie-madekwe-leslie-bibb-and-jonny-lee-miller-to-star-in-four-dogs-and-a-bone",
       "subjectKey": "production:four-dogs-and-a-bone-west-end-2027",
       "developmentKey": "cast-announcement",
-      "storyKey": "production:four-dogs-and-a-bone-west-end-2027/cast-announcement"
+      "storyKey": "production:four-dogs-and-a-bone-west-end-2027/cast-announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Aimee_Lou_Wood_TIFF_2026_02.jpg/960px-Aimee_Lou_Wood_TIFF_2026_02.jpg",
+        "alt": "Aimee Lou Wood at the premiere of The idiot(s) at TIFF 2026",
+        "source": "https://commons.wikimedia.org/wiki/File:Aimee_Lou_Wood_TIFF_2026_02.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 1438,
+        "credit": "Marlene Landu · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/antarctican-white-bear-december-2026.html",
@@ -2205,7 +2957,17 @@
       "storyKey": "production:antarctican-white-bear-2026/december-run",
       "venue": "White Bear Theatre",
       "startDate": "2026-12-01",
-      "endDate": "2026-12-12"
+      "endDate": "2026-12-12",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/White_Bear_theatre%2C_Kennington_2014-12-28.jpg/1280px-White_Bear_theatre%2C_Kennington_2014-12-28.jpg",
+        "alt": "The White Bear Theatre at its Kennington pub in 2014",
+        "source": "https://commons.wikimedia.org/wiki/File:White_Bear_theatre%2C_Kennington_2014-12-28.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1280,
+        "height": 1152,
+        "credit": "grassrootsgroundswell · CC BY 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/they-weave-string-bread-roses-2026.html",
@@ -2219,7 +2981,17 @@
       "storyKey": "production:they-weave-string-2026/clapham-run",
       "venue": "The Bread and Roses Theatre",
       "startDate": "2026-12-01",
-      "endDate": "2026-12-05"
+      "endDate": "2026-12-05",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bread_and_Roses%2C_Clapham%2C_SW4_%283756980387%29.jpg/1280px-Bread_and_Roses%2C_Clapham%2C_SW4_%283756980387%29.jpg",
+        "alt": "The Bread & Roses pub in Clapham, where the theatre is based upstairs",
+        "source": "https://commons.wikimedia.org/wiki/File:Bread_and_Roses%2C_Clapham%2C_SW4_%283756980387%29.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Ewan Munro · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/nosy-little-troll-omnibus-2026.html",
@@ -2233,7 +3005,17 @@
       "storyKey": "production:nosy-little-troll-omnibus-2026/winter-run",
       "venue": "Omnibus Theatre",
       "startDate": "2026-12-03",
-      "endDate": "2026-12-13"
+      "endDate": "2026-12-13",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Clapham_Library_-_geograph.org.uk_-_1402404.jpg",
+        "alt": "Clapham’s former library, before it became Omnibus Theatre",
+        "source": "https://commons.wikimedia.org/wiki/File:Clapham_Library_-_geograph.org.uk_-_1402404.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "credit": "Mike Faherty · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/shooters-alfred-enoch-royal-exchange-2027.html",
@@ -2244,7 +3026,17 @@
       "source": "https://www.royalexchange.co.uk/event/shooters/",
       "subjectKey": "production:shooters-royal-exchange-2027",
       "developmentKey": "lead-casting-announcement",
-      "storyKey": "production:shooters-royal-exchange-2027/lead-casting-announcement"
+      "storyKey": "production:shooters-royal-exchange-2027/lead-casting-announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Stuttgart_2023_-Comic_Con_Germany-_Alfred_Enoch-_by-RaBoe_002.jpg/1280px-Stuttgart_2023_-Comic_Con_Germany-_Alfred_Enoch-_by-RaBoe_002.jpg",
+        "alt": "Alfred Enoch at Comic Con Germany in 2023",
+        "source": "https://commons.wikimedia.org/wiki/File:Stuttgart_2023_-Comic_Con_Germany-_Alfred_Enoch-_by-RaBoe_002.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1280,
+        "height": 853,
+        "credit": "Raboe001 · CC BY-SA 3.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/seagull-globe-cast-2027.html",
@@ -2255,7 +3047,17 @@
       "source": "https://www.shakespearesglobe.com/whats-on/the-seagull/",
       "subjectKey": "production:seagull-globe-2027",
       "developmentKey": "cast-announcement",
-      "storyKey": "production:seagull-globe-2027/cast-announcement"
+      "storyKey": "production:seagull-globe-2027/cast-announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Shakespeare%27s_Globe-London.jpg/1280px-Shakespeare%27s_Globe-London.jpg",
+        "alt": "The audience inside Shakespeare’s Globe before a 2009 performance of Troilus and Cressida",
+        "source": "https://commons.wikimedia.org/wiki/File:Shakespeare%27s_Globe-London.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 1280,
+        "height": 960,
+        "credit": "Yair Haklai · CC BY-SA 3.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/joy-musical-halfpenny-casting.html",
@@ -2266,7 +3068,17 @@
       "source": "https://www.whatsonstage.com/news/cast-for-joy-musicals-uk-premiere-announced_1738737/",
       "subjectKey": "production:joy-southwark-2027",
       "developmentKey": "cast-announcement",
-      "storyKey": "production:joy-southwark-2027/cast-announcement"
+      "storyKey": "production:joy-southwark-2027/cast-announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Southwark_Playhouse_-_geograph.org.uk_-_7930232.jpg/960px-Southwark_Playhouse_-_geograph.org.uk_-_7930232.jpg",
+        "alt": "Southwark Playhouse Elephant exterior",
+        "source": "https://commons.wikimedia.org/wiki/File:Southwark_Playhouse_-_geograph.org.uk_-_7930232.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 1280,
+        "credit": "Alan Hughes · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/sherlocks-last-tape-southwark-2026.html",
@@ -2280,7 +3092,17 @@
       "storyKey": "production:sherlocks-last-tape-southwark-2026/winter-run",
       "venue": "Southwark Playhouse Borough",
       "startDate": "2026-12-10",
-      "endDate": "2027-01-09"
+      "endDate": "2027-01-09",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg/960px-Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 641,
+        "alt": "Southwark Playhouse Borough on Newington Causeway",
+        "credit": "N Chadwick · CC BY-SA 2.0 · contextual photograph",
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/parfait-cockpit-december-2026.html",
@@ -2294,7 +3116,17 @@
       "storyKey": "production:parfait-cockpit-2026/december-run",
       "venue": "The Cockpit",
       "startDate": "2026-12-14",
-      "endDate": "2026-12-16"
+      "endDate": "2026-12-16",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Cockpit_Theatre%2C_Samford_Street_NW8_-_geograph.org.uk_-_3280263.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Cockpit_Theatre,_Samford_Street_NW8_-_geograph.org.uk_-_3280263.jpg",
+        "credit": "Robin Sones · CC BY-SA 2.0 · contextual photograph",
+        "alt": "The Cockpit Theatre in Marylebone",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/london-fringe-theatre/you-cant-find-love-london-cockpit-2026.html",
@@ -2308,7 +3140,17 @@
       "storyKey": "production:you-cant-find-love-in-london-2026/december-return",
       "venue": "The Cockpit",
       "startDate": "2026-12-09",
-      "endDate": "2026-12-10"
+      "endDate": "2026-12-10",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Cockpit_Theatre%2C_Samford_Street_NW8_-_geograph.org.uk_-_3280263.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Cockpit_Theatre,_Samford_Street_NW8_-_geograph.org.uk_-_3280263.jpg",
+        "credit": "Robin Sones · CC BY-SA 2.0 · contextual photograph",
+        "alt": "The Cockpit Theatre in Marylebone",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
     },
     {
       "url": "/news/equity-pact-screen-agreement-ballot-result-2026.html",
@@ -2321,13 +3163,13 @@
       "developmentKey": "ballot-result",
       "storyKey": "agreement:equity-pact-screen-2026/ballot-result",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Clapperboardinuse.jpg",
-        "alt": "Clapperboard on the set of the London short film The Flies; archive image, not linked to the agreement",
-        "credit": "Girolamo Savonarola · CC BY-SA 3.0 · contextual photograph",
-        "source": "https://commons.wikimedia.org/wiki/File:Clapperboardinuse.jpg",
-        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "width": 1419,
-        "height": 1194,
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Performers_during_optical_performance_capture_session_at_Apple_Arts_Studios_Hyderabad_India_2026.png/1280px-Performers_during_optical_performance_capture_session_at_Apple_Arts_Studios_Hyderabad_India_2026.png",
+        "alt": "Optical performance capture at Apple Arts Studios in Hyderabad, not an Equity or Pact event",
+        "source": "https://commons.wikimedia.org/wiki/File:Performers_during_optical_performance_capture_session_at_Apple_Arts_Studios_Hyderabad_India_2026.png",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 687,
+        "credit": "Applearts123 · CC BY-SA 4.0 · contextual photograph",
         "kind": "contextual photograph"
       }
     },
@@ -2869,13 +3711,14 @@
       "applicationUrl": "https://www.thisisreallynice.org/about-4",
       "actorTakeaway": "Use your introduction to show how you adapt timing, movement or interaction to the people in front of you.",
       "image": {
-        "src": "https://actinguk.com/news/reallynice-seesaw-2027-paid-performer-open-call-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/reallynice-seesaw-2027-paid-performer-open-call.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Oficina_de_Circo_Cia_de_Teatro_Katarriso_2019.jpg/1280px-Oficina_de_Circo_Cia_de_Teatro_Katarriso_2019.jpg",
+        "alt": "A 2019 community circus workshop by Cia de Teatro Katarriso, not SeeSaw",
+        "source": "https://commons.wikimedia.org/wiki/File:Oficina_de_Circo_Cia_de_Teatro_Katarriso_2019.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 854,
+        "credit": "ArtistaGV · CC BY-SA 4.0 · contextual photograph",
+        "kind": "contextual photograph"
       }
     },
     {

@@ -1783,6 +1783,44 @@
       "developmentKey": "uk-premiere",
       "venue": "Jack Studio Theatre",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/spencer-jones-dogs-soho-december-2026.html",
+      "date": "2026-12-07",
+      "title": "Spencer Jones brings Dogs to Soho for a run of visual comedy",
+      "description": "The comedian returns from Edinburgh with an hour of new characters, songs and visual gags at Dean Street from 7th to 23rd December.",
+      "category": "Production preview",
+      "source": "https://sohotheatre.com/events/spencer-jones-dogs/",
+      "storyKey": "production:spencer-jones-dogs-soho-2026/december-dean-street-run",
+      "subjectKey": "production:spencer-jones-dogs-soho-2026",
+      "developmentKey": "december-dean-street-run",
+      "venue": "Soho Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/throbbin-hood-union-theatre-december-2026.html",
+      "date": "2026-12-07",
+      "title": "The Union Theatre sends Robin Hood into adults-only panto",
+      "description": "Joshua Coley and director Michael Neri take the outlaw story into bawdy Christmas parody in Southwark, running until 9th January.",
+      "category": "Production preview",
+      "source": "https://uniontheatre.biz/show/throbbin-hood-his-messy-men/",
+      "storyKey": "production:throbbin-hood-union-2026/southwark-winter-run",
+      "subjectKey": "production:throbbin-hood-union-2026",
+      "developmentKey": "southwark-winter-run",
+      "venue": "Union Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/news/jane-krakowski-oh-mary-trafalgar-december-2026.html",
+      "date": "2026-12-07",
+      "title": "Jane Krakowski starts her London run as Mary Todd Lincoln",
+      "description": "The actor reprises her Broadway role in Cole Escola’s Oh, Mary! at the Trafalgar Theatre from 7th of December to 16th January.",
+      "category": "West End casting",
+      "source": "https://trafalgartheatre.com/shows/oh-mary/",
+      "storyKey": "production:oh-mary-trafalgar-2025/jane-krakowski-london-first-performance",
+      "subjectKey": "production:oh-mary-trafalgar-2025",
+      "developmentKey": "jane-krakowski-london-first-performance",
+      "status": "published"
     }
   ],
   "removed": [

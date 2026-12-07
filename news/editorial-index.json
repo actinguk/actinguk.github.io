@@ -2895,6 +2895,29 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/jack-studio-christmas-carol-2026.html",
+      "date": "2026-12-07",
+      "title": "A Canadian Christmas Carol finds a new home in Brockley",
+      "description": "The Jack Studio presents the UK premiere of Geoffrey Simon Brown’s Dickens adaptation from 8th to 30th December.",
+      "category": "Production preview",
+      "source": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
+      "subjectKey": "production:christmas-carol-jack-studio-2026",
+      "developmentKey": "uk-premiere",
+      "storyKey": "production:christmas-carol-jack-studio-2026/uk-premiere",
+      "venue": "Jack Studio Theatre",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-30",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/jack-studio-christmas-carol-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/jack-studio-christmas-carol-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

@@ -1770,6 +1770,19 @@
       "subjectKey": "campaign:equity-personality-rights-2026",
       "developmentKey": "december-member-briefing",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/jack-studio-christmas-carol-2026.html",
+      "date": "2026-12-07",
+      "title": "A Canadian Christmas Carol finds a new home in Brockley",
+      "description": "The Jack Studio presents the UK premiere of Geoffrey Simon Brown’s Dickens adaptation from 8th to 30th December.",
+      "category": "Production preview",
+      "source": "https://brockleyjack.co.uk/jackstudio-entry/a-christmas-carol-js/",
+      "storyKey": "production:christmas-carol-jack-studio-2026/uk-premiere",
+      "subjectKey": "production:christmas-carol-jack-studio-2026",
+      "developmentKey": "uk-premiere",
+      "venue": "Jack Studio Theatre",
+      "status": "published"
     }
   ],
   "removed": [

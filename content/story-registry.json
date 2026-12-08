@@ -1821,6 +1821,18 @@
       "subjectKey": "production:oh-mary-trafalgar-2025",
       "developmentKey": "jane-krakowski-london-first-performance",
       "status": "published"
+    },
+    {
+      "url": "/news/tair-rafiq-syd-hedgehog-performer-open-call-2027.html",
+      "date": "2026-12-08",
+      "title": "Two paid performers sought for a Rotherham schools tour",
+      "description": "Tair Rafiq is casting The Ballad of Syd the Hedgehog. The ten-date tour pays at least £3,585 per performer, with applications due by noon on 4th January.",
+      "category": "Casting opportunity",
+      "source": "https://tairrafiq.wixsite.com/terrificwriter/post/open-casting-call",
+      "storyKey": "production:tair-rafiq-ballad-of-syd-the-hedgehog/rotherham-schools-tour-performer-open-call-november-2026",
+      "subjectKey": "production:tair-rafiq-ballad-of-syd-the-hedgehog",
+      "developmentKey": "rotherham-schools-tour-performer-open-call-november-2026",
+      "status": "published"
     }
   ],
   "removed": [

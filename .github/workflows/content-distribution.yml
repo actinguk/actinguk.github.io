@@ -42,7 +42,7 @@ jobs:
           if ! git ls-remote --exit-code --heads origin newsroom-inbox >/dev/null; then exit 0; fi
           git fetch --no-tags origin refs/heads/newsroom-inbox:refs/remotes/origin/newsroom-inbox
           if ! git ls-tree -r --name-only origin/newsroom-inbox -- "inbox/$day/" | grep -q '\.json$'; then exit 0; fi
-          if node -e 'const a=require("./news/editorial-index.json").articles; const d=process.argv[1]; const n=s=>a.filter(x=>x.date===d&&x.url.startsWith("/"+s+"/")).length; process.exit(n("news")===3&&n("london-fringe-theatre")===3?0:1)' "$day"; then exit 0; fi
+          if node -e 'const a=require("./news/editorial-index.json").articles; const d=process.argv[1]; const n=s=>a.filter(x=>x.date===d&&x.url.startsWith("/"+s+"/")).length; const quota=require("./scripts/editorial-quota.json"); process.exit(Object.entries(quota).every(([s,target])=>n(s)===target)?0:1)' "$day"; then exit 0; fi
           if [ "$(gh run list --workflow newsroom-publisher.yml --limit 5 --json status --jq '[.[] | select(.status != "completed")] | length')" = 0 ]; then
             gh workflow run newsroom-publisher.yml --ref main
           fi
@@ -126,9 +126,13 @@ jobs:
                       break
               else:
                   errors.append('Unexpected category: ' + url)
-          summary = f"{today}: industry {counts['/news/']}/3, fringe {counts['/london-fringe-theatre/']}/3"
+          quota = json.loads(Path('scripts/editorial-quota.json').read_text(encoding='utf-8'))
+          targets = {f'/{section}/': target for section, target in quota.items()}
+          if targets.keys() != counts.keys() or any(type(n) is not int or n < 1 for n in targets.values()):
+              sys.exit('Invalid editorial quota configuration')
+          summary = f"{today}: industry {counts['/news/']}/{targets['/news/']}, fringe {counts['/london-fringe-theatre/']}/{targets['/london-fringe-theatre/']}"
           print(summary)
-          if any(n != 3 for n in counts.values()):
+          if any(n != targets[section] for section, n in counts.items()):
               errors.append('Daily quota not met exactly: ' + summary)
           if errors:
               for e in errors:

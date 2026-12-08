@@ -7,6 +7,8 @@ import {renderHomeEdition} from './render-home-edition.mjs';
 import {archiveCard} from './archive-card.mjs';
 const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()),base='https://actinguk.com',sections=['news','london-fringe-theatre'];
 const read=p=>fs.readFileSync(p,'utf8'),write=(p,s)=>fs.writeFileSync(p,s),json=p=>JSON.parse(read(p)),save=(p,x)=>write(p,JSON.stringify(x,null,2)+'\n');
+const quota=json('scripts/editorial-quota.json');
+if(sections.some(s=>!Number.isInteger(quota[s])||quota[s]<1))throw Error('Invalid editorial quota');
 const e=x=>String(x??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const url=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!u.username&&!u.password}catch{return false}};
 function originalIllustration(r,section){
@@ -57,12 +59,12 @@ function insert(s,marker,add){if(s.split(marker).length!==2)throw Error('Expecte
 const inbox=process.argv[2];if(!inbox)throw Error('Usage: node scripts/publish-inbox.mjs <inbox-directory>');
 const index=json('news/editorial-index.json'),registry=json('content/story-registry.json');const baseline=validate(index,registry);if(baseline.length)throw Error('Existing editorial state invalid: '+baseline.join('; '));
 const counts=Object.fromEntries(sections.map(s=>[s,index.articles.filter(a=>a.date===day&&a.url.startsWith('/'+s+'/')).length]));
-if(Object.values(counts).some(n=>n>3))throw Error('Existing quota exceeded; refusing additional writes');
-if(Object.values(counts).every(n=>n===3)){console.log('Quota already complete',counts);process.exit(0)}
+if(sections.some(s=>counts[s]>quota[s]))throw Error('Existing quota exceeded; refusing additional writes');
+if(sections.every(s=>counts[s]===quota[s])){console.log('Quota already complete',counts);process.exit(0)}
 const directory=path.join(inbox,day);if(!fs.existsSync(directory)){console.log('No editorial input for',day,counts);process.exit(0)}
 const accepted=[];for(const name of fs.readdirSync(directory).filter(n=>/^[a-z0-9-]+\.json$/.test(n)).sort()){
  let batch;try{const p=path.join(directory,name);if(fs.lstatSync(p).isSymbolicLink()||fs.statSync(p).size>128000)throw Error('Invalid submission file');batch=json(p);if(!Array.isArray(batch)||batch.length>12)throw Error('Expected array of at most 12 articles')}catch(err){console.error('REJECT',name,err.message);continue}
- for(const draft of batch){try{const a=candidate(draft);if(counts[a.section]>=3)continue;if(index.articles.some(r=>r.url===a.r.url)){console.log('Already published',a.r.url);continue}
+ for(const draft of batch){try{const a=candidate(draft);if(counts[a.section]>=quota[a.section])continue;if(index.articles.some(r=>r.url===a.r.url)){console.log('Already published',a.r.url);continue}
  if(fs.existsSync(a.r.url.slice(1)))throw Error('Article path already exists');const problems=validate(index,registry,{preflight:true,candidates:[...accepted.map(x=>x.r),a.r]});if(problems.length)throw Error(problems.join('; '));accepted.push(a);counts[a.section]++;
  }catch(err){console.error('REJECT',name,err.message)}}
 }

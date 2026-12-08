@@ -3861,6 +3861,53 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/bifa-2026-clio-barnard-casting-wins.html",
+      "date": "2026-12-08",
+      "title": "Clio Barnard’s I See Buildings Fall like Lightning wins five BIFAs",
+      "description": "Barnard’s film won best British independent film and director, with casting, editing and music supervision also recognised.",
+      "category": "Screen awards",
+      "source": "https://www.bfi.org.uk/news/i-see-buildings-fall-like-lightning-among-bfi-backed-winners-british-independent-film-awards-2026",
+      "subjectKey": "awards:bifa-2026",
+      "developmentKey": "clio-barnard-feature-wins-and-casting",
+      "storyKey": "awards:bifa-2026/clio-barnard-feature-wins-and-casting",
+      "actorTakeaway": "When following an independent film, note who cast it as well as who directed it: those credits tell different parts of the story.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Clio_Barnard.jpg",
+        "alt": "Archive portrait of director Clio Barnard at a 2012 screening of The Arbor",
+        "credit": "Archive photograph: Karloz Byrnison / Festival Ambulante",
+        "source": "https://commons.wikimedia.org/wiki/File:Clio_Barnard.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1320,
+        "height": 1980,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/sapphires-caromoon-hope-theatre-2026.html",
+      "date": "2026-12-08",
+      "title": "Five playwrights share one love story in Sapphires",
+      "description": "Caromoon Productions brings six short plays, two actors and a single relationship to Islington’s Hope Theatre.",
+      "category": "New writing",
+      "source": "https://www.thehopetheatre.com/sapphires",
+      "subjectKey": "production:sapphires-hope-theatre-2026",
+      "developmentKey": "london-run-preview",
+      "storyKey": "production:sapphires-hope-theatre-2026/london-run-preview",
+      "venue": "The Hope Theatre",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-17",
+      "fringePickNote": "The same two performers carry one relationship across six scripts, a useful way to watch how rhythm changes from writer to writer.",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hope_%26_Anchor_pub%2C_Upper_Street%2C_Islington.jpg/1280px-Hope_%26_Anchor_pub%2C_Upper_Street%2C_Islington.jpg",
+        "alt": "The Hope & Anchor on Upper Street, home of the Hope Theatre",
+        "credit": "Venue photograph: Philafrenzy",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor_pub,_Upper_Street,_Islington.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

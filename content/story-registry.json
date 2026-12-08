@@ -1833,6 +1833,31 @@
       "subjectKey": "production:tair-rafiq-ballad-of-syd-the-hedgehog",
       "developmentKey": "rotherham-schools-tour-performer-open-call-november-2026",
       "status": "published"
+    },
+    {
+      "url": "/news/bifa-2026-clio-barnard-casting-wins.html",
+      "date": "2026-12-08",
+      "title": "Clio Barnard’s I See Buildings Fall like Lightning wins five BIFAs",
+      "description": "Barnard’s film won best British independent film and director, with casting, editing and music supervision also recognised.",
+      "category": "Screen awards",
+      "source": "https://www.bfi.org.uk/news/i-see-buildings-fall-like-lightning-among-bfi-backed-winners-british-independent-film-awards-2026",
+      "storyKey": "awards:bifa-2026/clio-barnard-feature-wins-and-casting",
+      "subjectKey": "awards:bifa-2026",
+      "developmentKey": "clio-barnard-feature-wins-and-casting",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/sapphires-caromoon-hope-theatre-2026.html",
+      "date": "2026-12-08",
+      "title": "Five playwrights share one love story in Sapphires",
+      "description": "Caromoon Productions brings six short plays, two actors and a single relationship to Islington’s Hope Theatre.",
+      "category": "New writing",
+      "source": "https://www.thehopetheatre.com/sapphires",
+      "storyKey": "production:sapphires-hope-theatre-2026/london-run-preview",
+      "subjectKey": "production:sapphires-hope-theatre-2026",
+      "developmentKey": "london-run-preview",
+      "venue": "The Hope Theatre",
+      "status": "published"
     }
   ],
   "removed": [

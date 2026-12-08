@@ -1858,6 +1858,44 @@
       "developmentKey": "london-run-preview",
       "venue": "The Hope Theatre",
       "status": "published"
+    },
+    {
+      "url": "/news/future-takes-bfi-film4-five-shorts-2026.html",
+      "date": "2026-12-08",
+      "title": "Five BFI and Film4 shorts to watch before casting news appears",
+      "description": "Future Takes backs five new short films with up to £90,000 each. Here are the titles to follow, and what the announcement doesn’t tell actors.",
+      "category": "Film production",
+      "source": "https://www.bfi.org.uk/news/bfi-film4-announce-five-projects-selected-second-round-future-takes",
+      "storyKey": "funding:bfi-film4-future-takes-2026/second-cohort-2026-production-slate",
+      "subjectKey": "funding:bfi-film4-future-takes-2026",
+      "developmentKey": "second-cohort-2026-production-slate",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/yankl-and-the-beanstalk-pleasance-2026.html",
+      "date": "2026-12-08",
+      "title": "Yankl and the Beanstalk moves panto to Brick Lane",
+      "description": "The returning queer Jewish pantomime makes a pickle worker its hero, with the last four dates at Pleasance London from 9th December.",
+      "category": "Festive fringe",
+      "source": "https://www.pleasance.co.uk/event/yankl-and-beanstalk",
+      "storyKey": "production:yankl-and-the-beanstalk-pleasance-2026/december-return-preview",
+      "subjectKey": "production:yankl-and-the-beanstalk-pleasance-2026",
+      "developmentKey": "december-return-preview",
+      "venue": "Pleasance London",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/adey-bethlehem-wolday-myers-pleasance-2026.html",
+      "date": "2026-12-08",
+      "title": "ADEY puts self-tapes and spoken word side by side",
+      "description": "North London writer-performer Bethlehem Wolday-Myers brings her show about acting, an Eritrean family and finding a voice to the Pleasance studio.",
+      "category": "New writing",
+      "source": "https://www.pleasance.co.uk/event/adey",
+      "storyKey": "production:adey-pleasance-bridges-2026/london-bridges-preview",
+      "subjectKey": "production:adey-pleasance-bridges-2026",
+      "developmentKey": "london-bridges-preview",
+      "venue": "Pleasance London Studio",
+      "status": "published"
     }
   ],
   "removed": [

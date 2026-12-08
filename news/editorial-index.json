@@ -3908,6 +3908,78 @@
         "height": 960,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/future-takes-bfi-film4-five-shorts-2026.html",
+      "date": "2026-12-08",
+      "title": "Five BFI and Film4 shorts to watch before casting news appears",
+      "description": "Future Takes backs five new short films with up to £90,000 each. Here are the titles to follow, and what the announcement doesn’t tell actors.",
+      "category": "Film production",
+      "source": "https://www.bfi.org.uk/news/bfi-film4-announce-five-projects-selected-second-round-future-takes",
+      "subjectKey": "funding:bfi-film4-future-takes-2026",
+      "developmentKey": "second-cohort-2026-production-slate",
+      "storyKey": "funding:bfi-film4-future-takes-2026/second-cohort-2026-production-slate",
+      "actorTakeaway": "Follow the named teams for updates, but wait for a verified casting brief before sending materials.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/BFI_Southbank_2025-08-21.jpg",
+        "alt": "BFI Southbank entrance on Belvedere Road, London, in 2025",
+        "credit": "Archive photograph of BFI Southbank: Ewan Munro",
+        "source": "https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3753,
+        "height": 2118,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/yankl-and-the-beanstalk-pleasance-2026.html",
+      "date": "2026-12-08",
+      "title": "Yankl and the Beanstalk moves panto to Brick Lane",
+      "description": "The returning queer Jewish pantomime makes a pickle worker its hero, with the last four dates at Pleasance London from 9th December.",
+      "category": "Festive fringe",
+      "source": "https://www.pleasance.co.uk/event/yankl-and-beanstalk",
+      "subjectKey": "production:yankl-and-the-beanstalk-pleasance-2026",
+      "developmentKey": "december-return-preview",
+      "storyKey": "production:yankl-and-the-beanstalk-pleasance-2026/december-return-preview",
+      "venue": "Pleasance London",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-12",
+      "fringePickNote": "A familiar fairytale starts in a pickle workshop and turns the climb to the giant into a journey from Brick Lane to Mayfair.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Beigel_Bake_Brick_lane_street.jpg",
+        "alt": "Beigel Bake and neighbouring shopfronts on Brick Lane, the fictional panto’s starting point",
+        "credit": "Context photograph of Brick Lane, not the production: Nizzan Cohen",
+        "source": "https://commons.wikimedia.org/wiki/File:Beigel_Bake_Brick_lane_street.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 4032,
+        "height": 3024,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/adey-bethlehem-wolday-myers-pleasance-2026.html",
+      "date": "2026-12-08",
+      "title": "ADEY puts self-tapes and spoken word side by side",
+      "description": "North London writer-performer Bethlehem Wolday-Myers brings her show about acting, an Eritrean family and finding a voice to the Pleasance studio.",
+      "category": "New writing",
+      "source": "https://www.pleasance.co.uk/event/adey",
+      "subjectKey": "production:adey-pleasance-bridges-2026",
+      "developmentKey": "london-bridges-preview",
+      "storyKey": "production:adey-pleasance-bridges-2026/london-bridges-preview",
+      "venue": "Pleasance London Studio",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-11",
+      "fringePickNote": "The show traces a route from a one-week scratch project at London Bubble to a Pleasance studio run.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/North_Road%2C_London_N7_-_geograph.org.uk_-_2400733.jpg",
+        "alt": "An archive street view of North Road in Islington, where Pleasance London is based",
+        "credit": "Context photograph of North Road, not the production: John Salmon / Geograph",
+        "source": "https://commons.wikimedia.org/wiki/File:North_Road,_London_N7_-_geograph.org.uk_-_2400733.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1000,
+        "height": 481,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

@@ -12,6 +12,7 @@
       ["Training", "/training/"],
       ["Agents", "/agents/"],
       ["Casting", "/casting/"],
+      ["Jobs", "/casting-opportunities/"],
       ["Coaches", "/coaches.html"],
       ["Guides", "/guides/"],
       ["Journal", "/journal.html"],
@@ -53,7 +54,8 @@
     const section = [
       [/^\/(?:resources\/)?training(?:\/|\.html$|$)/, "Training"],
       [/^\/(?:resources\/)?agents(?:\/|\.html$|$)/, "Agents"],
-      [/^\/(?:resources\/)?casting(?:\/|-opportunities(?:\/|$)|\.html$|$)/, "Casting"],
+      [/^\/casting-opportunities(?:\/|$)/, "Jobs"],
+      [/^\/(?:resources\/)?casting(?:\/|\.html$|$)/, "Casting"],
       [/^\/(?:resources\/)?coaches(?:\/|\.html$|$)/, "Coaches"],
       [/^\/guides\/actor-calendar(?:\/|$)/, "Calendar"],
       [/^\/(?:guides|headshots)(?:\/|\.html$|$)/, "Guides"],

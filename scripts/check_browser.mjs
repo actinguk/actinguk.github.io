@@ -68,7 +68,7 @@ for(const width of [1440,390]){
       underline:current?getComputedStyle(current).textDecorationLine:null,underlineColor:current?getComputedStyle(current).textDecorationColor:null,allNavy:[...nav.querySelectorAll('a')].every(a=>getComputedStyle(a).color==='rgb(25, 53, 72)')};
   });
   const expectedSection=path.startsWith('/resources/training/')||path==='/training/'?'Training':
-    path.startsWith('/agents/')?'Agents':path.startsWith('/casting')?'Casting':
+    path.startsWith('/agents/')?'Agents':path.startsWith('/casting-opportunities')?'Jobs':path.startsWith('/casting')?'Casting':
     path.startsWith('/coaches')?'Coaches':path.startsWith('/guides/actor-calendar/')?'Calendar':path.startsWith('/guides/')||path.startsWith('/headshots/')?'Guides':
     path.startsWith('/journal')?'Journal':path.startsWith('/news/')?'News':
     path.startsWith('/london-fringe-theatre/')?'London Fringe':null;
@@ -108,6 +108,12 @@ for(const width of [1440,390]){
  await nav.getByRole('link',{name:'Calendar',exact:true}).click();
  await page.waitForURL('**/guides/actor-calendar/');
  await page.waitForFunction(()=>document.querySelector('#acting-uk-header a[aria-current]')?.textContent==='Calendar');
+ await page.goto(base+'/news/',{waitUntil:'domcontentloaded'});
+ const jobsHeader=page.locator('#acting-uk-header');
+ if(width===390) await jobsHeader.getByRole('button',{name:/open navigation/i}).click();
+ await jobsHeader.getByRole('link',{name:'Jobs',exact:true}).click();
+ await page.waitForURL('**/casting-opportunities/');
+ await page.waitForFunction(()=>document.querySelector('#acting-uk-header a[aria-current="page"]')?.textContent==='Jobs');
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  await page.locator('#search').fill('RADA');
  if(!(await page.locator('#entries').innerText()).includes('RADA'))errors.push('Directory search failed');

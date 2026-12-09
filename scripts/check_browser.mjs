@@ -115,6 +115,10 @@ for(const width of [1440,390]){
  await page.waitForURL('**/casting-opportunities/');
  await page.waitForFunction(()=>document.querySelector('#acting-uk-header a[aria-current="page"]')?.textContent==='Jobs');
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+ const disclosure=page.locator('#directory-search');
+ if(await disclosure.getAttribute('open')!==null)errors.push('Homepage directory expanded by default '+width);
+ await disclosure.locator('summary').click();
+ if(await disclosure.getAttribute('open')===null)errors.push('Directory disclosure did not open '+width);
  await page.locator('#search').fill('RADA');
  if(!(await page.locator('#entries').innerText()).includes('RADA'))errors.push('Directory search failed');
  const count=await page.locator('#entries .entry').count();
@@ -123,7 +127,16 @@ for(const width of [1440,390]){
  await page.getByRole('button',{name:'Show more',exact:true}).click();
  if(!(await page.locator('#entries .entry').count()>initial)||count<1)errors.push('Directory pagination failed '+width);
  if(await page.locator('#plan,#clearData,#guideGrid .guide-art').count())errors.push('Removed homepage elements remain '+width);
- if(await page.locator('#guideGrid .guide').count()!==8)errors.push('Missing text-only guide cards '+width);
+ if(await page.locator('#guideGrid .guide').count()!==7)errors.push('Unexpected text-only guide count '+width);
+ await page.goto(base+'/#directory',{waitUntil:'domcontentloaded'});
+ if(await page.locator('#directory-search').getAttribute('open')===null)errors.push('Legacy directory deep link did not open search '+width);
+ await page.goto(base+'/journal.html',{waitUntil:'domcontentloaded'});
+ if(await page.locator('main svg, main .cta').count())errors.push('Decorative Journal graphics or CTA remain '+width);
+ if(await page.locator('#questionsList .qa').count()!==24)errors.push('Journal entries missing '+width);
+ await page.locator('#filters button[data-filter="Headshots"]').click();
+ if(!(await page.locator('#result').innerText()).startsWith('2 of 24'))errors.push('Journal topic filter failed '+width);
+ await page.locator('#clear').click();
+ if(!(await page.locator('#result').innerText()).startsWith('24 of 24'))errors.push('Journal topic filter reset failed '+width);
  await page.close();
 }
 await browser.close();

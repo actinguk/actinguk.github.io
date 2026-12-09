@@ -183,6 +183,8 @@ const guidePaths=["guides/how-to-become-an-actor-in-the-uk.html","guides/choosin
 function openGuide(i){const g=guides[i];$("articleBody").innerHTML='<span class="eyebrow">'+esc(g[1])+' / '+esc(g[0])+'</span><h2 id="articleTitle">'+esc(g[2])+'</h2><p>'+esc(g[3])+'</p><ol>'+g[4].map(x=>'<li>'+esc(x)+'</li>').join("")+'</ol><p>Further reading: consult the source named in the full guide.</p>';$("article").showModal()}
 $("guideGrid").onclick=e=>{const b=e.target.closest("[data-open]");if(b)openGuide(+b.dataset.open)};document.querySelectorAll("[data-guide]").forEach(a=>a.onclick=e=>{e.preventDefault();location.href=guidePaths[+a.dataset.guide]});$("closeArticle").onclick=()=>$("article").close();
 
-// Publisher links and initialization.
-$("newsGrid").innerHTML=data.filter(d=>d[0]==="News").map(d=>'<a class="news-card" href="'+esc(resourcePath(d))+'"><span class="eyebrow">'+esc(d[3])+'</span><h3>'+esc(d[1])+'</h3><p>'+esc(d[5])+'</p><span class="out">Read publisher guide</span></a>').join("");
+// Keep old direct links to the interactive homepage directory usable.
+function openLinkedDirectory(){if(location.hash==="#directory")$("directory-search").open=true}
+window.addEventListener("hashchange",openLinkedDirectory);
+openLinkedDirectory();
 render();

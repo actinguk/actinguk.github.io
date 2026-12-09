@@ -3980,6 +3980,92 @@
         "height": 481,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/rsc-bear-and-the-piano-wordless-premiere.html",
+      "date": "2026-12-09",
+      "title": "The RSC’s piano-playing bear makes its stage debut without a word",
+      "description": "Toby Olié and Tom Brady adapt David Litchfield’s picture book for the RSC and Regent’s Park Open Air Theatre.",
+      "category": "Theatre production",
+      "source": "https://www.rsc.org.uk/the-bear-and-the-piano",
+      "subjectKey": "production:rsc-bear-and-the-piano-2026",
+      "developmentKey": "first-stage-run",
+      "storyKey": "production:rsc-bear-and-the-piano-2026/first-stage-run",
+      "image": {
+        "src": "https://actinguk.com/news/rsc-bear-and-the-piano-wordless-premiere-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/rsc-bear-and-the-piano-wordless-premiere.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/news/making-noise-evelyn-glennie-film-manchester.html",
+      "date": "2026-12-09",
+      "title": "Making Noise puts a percussionist’s point of view at the centre of a film",
+      "description": "Morfydd Clark plays Dame Evelyn Glennie in Hope Dickson Leach’s feature, now in production in Manchester.",
+      "category": "Film production",
+      "source": "https://www.eon.co.uk/making-noise/",
+      "subjectKey": "production:making-noise-evelyn-glennie",
+      "developmentKey": "principal-photography",
+      "storyKey": "production:making-noise-evelyn-glennie/principal-photography",
+      "image": {
+        "src": "https://actinguk.com/news/making-noise-evelyn-glennie-film-manchester-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/making-noise-evelyn-glennie-film-manchester.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/megasquirt-fully-loaded-soho-walthamstow.html",
+      "date": "2026-12-09",
+      "title": "Megasquirt bring their hyperpop double act to Soho Theatre",
+      "description": "Ashley Blair and Drew Reilly take their Edinburgh Fringe show into Soho Theatre’s December programme.",
+      "category": "Comedy and cabaret",
+      "source": "https://sohotheatre.com/events/megasquirt-fully-loaded/",
+      "subjectKey": "production:megasquirt-fully-loaded",
+      "developmentKey": "soho-december-run",
+      "storyKey": "production:megasquirt-fully-loaded/soho-december-run",
+      "venue": "Soho Theatre",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-23",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/megasquirt-fully-loaded-soho-walthamstow-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/megasquirt-fully-loaded-soho-walthamstow.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/dick-whittington-adults-only-guest-nights-kings-head.html",
+      "date": "2026-12-09",
+      "title": "Guest singers change the shape of King’s Head’s adults-only Dick Whittington",
+      "description": "Lauren Samuels is billed for 11th December, with other guest turns scheduled through 2nd January.",
+      "category": "Festive fringe",
+      "source": "https://www.kingsheadtheatre.com/guest-stars-announced-for-dick-whittington-adults-only-dqr9",
+      "subjectKey": "production:dick-whittington-kings-head-2026",
+      "developmentKey": "adult-run-guest-schedule",
+      "storyKey": "production:dick-whittington-kings-head-2026/adult-run-guest-schedule",
+      "venue": "King’s Head Theatre",
+      "startDate": "2026-12-03",
+      "endDate": "2027-01-02",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/dick-whittington-adults-only-guest-nights-kings-head-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/dick-whittington-adults-only-guest-nights-kings-head.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

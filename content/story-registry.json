@@ -1896,6 +1896,56 @@
       "developmentKey": "london-bridges-preview",
       "venue": "Pleasance London Studio",
       "status": "published"
+    },
+    {
+      "url": "/news/rsc-bear-and-the-piano-wordless-premiere.html",
+      "date": "2026-12-09",
+      "title": "The RSC’s piano-playing bear makes its stage debut without a word",
+      "description": "Toby Olié and Tom Brady adapt David Litchfield’s picture book for the RSC and Regent’s Park Open Air Theatre.",
+      "category": "Theatre production",
+      "source": "https://www.rsc.org.uk/the-bear-and-the-piano",
+      "storyKey": "production:rsc-bear-and-the-piano-2026/first-stage-run",
+      "subjectKey": "production:rsc-bear-and-the-piano-2026",
+      "developmentKey": "first-stage-run",
+      "status": "published"
+    },
+    {
+      "url": "/news/making-noise-evelyn-glennie-film-manchester.html",
+      "date": "2026-12-09",
+      "title": "Making Noise puts a percussionist’s point of view at the centre of a film",
+      "description": "Morfydd Clark plays Dame Evelyn Glennie in Hope Dickson Leach’s feature, now in production in Manchester.",
+      "category": "Film production",
+      "source": "https://www.eon.co.uk/making-noise/",
+      "storyKey": "production:making-noise-evelyn-glennie/principal-photography",
+      "subjectKey": "production:making-noise-evelyn-glennie",
+      "developmentKey": "principal-photography",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/megasquirt-fully-loaded-soho-walthamstow.html",
+      "date": "2026-12-09",
+      "title": "Megasquirt bring their hyperpop double act to Soho Theatre",
+      "description": "Ashley Blair and Drew Reilly take their Edinburgh Fringe show into Soho Theatre’s December programme.",
+      "category": "Comedy and cabaret",
+      "source": "https://sohotheatre.com/events/megasquirt-fully-loaded/",
+      "storyKey": "production:megasquirt-fully-loaded/soho-december-run",
+      "subjectKey": "production:megasquirt-fully-loaded",
+      "developmentKey": "soho-december-run",
+      "venue": "Soho Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/dick-whittington-adults-only-guest-nights-kings-head.html",
+      "date": "2026-12-09",
+      "title": "Guest singers change the shape of King’s Head’s adults-only Dick Whittington",
+      "description": "Lauren Samuels is billed for 11th December, with other guest turns scheduled through 2nd January.",
+      "category": "Festive fringe",
+      "source": "https://www.kingsheadtheatre.com/guest-stars-announced-for-dick-whittington-adults-only-dqr9",
+      "storyKey": "production:dick-whittington-kings-head-2026/adult-run-guest-schedule",
+      "subjectKey": "production:dick-whittington-kings-head-2026",
+      "developmentKey": "adult-run-guest-schedule",
+      "venue": "King’s Head Theatre",
+      "status": "published"
     }
   ],
   "removed": [

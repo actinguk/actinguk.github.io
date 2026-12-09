@@ -64,10 +64,12 @@ button{padding:10px 16px;border:0;background:#26312b;color:white;cursor:pointer}
 .panel{padding:24px;margin-bottom:16px;min-width:0}.heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.heading a{color:#406154;font-size:.8rem}.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 table{width:100%;border-collapse:collapse;text-align:left;font-size:.83rem}th,td{padding:9px 4px;border-bottom:1px solid #edf0ed;overflow-wrap:anywhere}
 th{color:#64716b;font-size:.75rem;font-weight:600}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}td:first-child{max-width:280px}tr:last-child td{border:0}.table-scroll{overflow-x:auto}
-.trend{min-height:182px}.trend svg{display:block;width:100%;height:auto;overflow:visible}
+.trend{min-height:182px;position:relative}.trend svg{display:block;width:100%;height:auto;overflow:visible}
 .chart-grid{stroke:#e5e9e4;stroke-width:1;vector-effect:non-scaling-stroke}
 .chart-axis{stroke:#aab4ad;stroke-width:1;vector-effect:non-scaling-stroke}
-.chart-bar{fill:#789489}.chart-visitors .chart-bar{fill:#6f82a0}.chart-headshots .chart-bar{fill:#a76d4d}.chart-audio .chart-bar{fill:#8472a2}.chart-bar:hover,.chart-bar:focus{fill:#9b683b;outline:none}
+.chart-bar{fill:#789489}.chart-visitors .chart-bar{fill:#6f82a0}.chart-headshots .chart-bar{fill:#a76d4d}.chart-audio .chart-bar{fill:#8472a2}.chart-bar:hover,.chart-bar:focus,.chart-bar[data-highlighted]{fill:#9b683b;outline:none}
+.chart-detail{position:absolute;box-sizing:border-box;z-index:2;display:grid;gap:3px;max-width:100%;padding:8px 11px;color:#fff;background:#26352e;border-radius:5px;box-shadow:0 3px 10px #26352e25;line-height:1.3;font-size:.82rem;pointer-events:none;transform:translateY(-100%)}
+.chart-detail[hidden]{display:none}
 .chart-label{fill:#4d5e56;font:15px Arial,sans-serif}.chart-count{fill:#26312b;font:700 16px Arial,sans-serif}
 .chart-caption{margin:8px 0 0;color:#66706f;font-size:.82rem}
 .country-map{margin-top:16px;border:1px solid #e2e9e5;border-radius:8px;overflow:hidden;background:#eef3f0}
@@ -100,7 +102,7 @@ function table(name,items,columns) {
   if(!items.length){const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=columns.length;td.textContent="No data yet";tr.append(td);target.append(tr);return;}
   for(const item of items){const tr=document.createElement("tr");for(const fn of columns){const td=document.createElement("td");td.textContent=fn(item);tr.append(td);}target.append(tr);}
 }
-function trend(data,targetId,series,metric,singular,plural) {
+function trend(data,targetId,series,metric,singular,plural,comparison) {
   const target=id(targetId);target.replaceChildren();
   const unit=data.granularity;
   if(unit==="hour"&&!data.hourly.available){
@@ -125,6 +127,9 @@ function trend(data,targetId,series,metric,singular,plural) {
     if(unit==="month")return month+" "+full.slice(0,4);
     return Number(full.slice(8,10))+" "+month+(includeYear?" "+full.slice(0,4):"");
   };
+  const dualMetric=metric==="views";
+  const visitorByBucket=Array.isArray(comparison)?new Map(comparison.map(row=>[offset(row.label),row.value])):null;
+  const visitorLabel=unit==="hour"||unit==="day"?"Estimated visitors":"Estimated visitor-days";
   const points=timed.map(r=>({i:offset(r.label),value:Number(r.value)})).filter(r=>Number.isFinite(r.i)).sort((a,b)=>a.i-b.i);
   if(!points.length&&unit!=="hour"){target.textContent="No "+plural+" recorded in this period.";return;}
   const first=unit==="hour"?0:data.all?points[0].i:offset(data.start);const last=unit==="hour"?23:offset(data.end);
@@ -147,15 +152,45 @@ function trend(data,targetId,series,metric,singular,plural) {
   };
   const viewLabel=value=>fmt(value)+" "+(value===1?singular:plural);
   const summary=points.length===1?shortDate(points[0].i,true)+": "+viewLabel(points[0].value):fmt(points.length)+" "+unit+" buckets with recorded "+plural;
-  const svg=add("svg",{viewBox:"0 0 "+width+" "+height,role:"img",class:"chart-"+metric,"aria-label":plural+" over time. "+summary});
+  const svg=add("svg",{viewBox:"0 0 "+width+" "+height,role:dualMetric?"group":"img",class:"chart-"+metric,"aria-label":plural+" over time. "+summary});
   for(let value=0;value<=high;value+=tick){
     add("line",{x1:left,y1:y(value),x2:width-right,y2:y(value),class:value===0?"chart-axis":"chart-grid"},undefined,svg);
     add("text",{x:left-11,y:y(value)+5,"text-anchor":"end",class:"chart-label"},fmt(value),svg);
   }
   const bw=Math.min(38,Math.max(1,0.66*plot/slots));
+  let detail,detailDate,detailViews,detailVisitors,active,hovered,focused;
+  if(dualMetric){
+    detail=document.createElement("div");detail.className="chart-detail";detail.hidden=true;detail.setAttribute("aria-hidden","true");
+    detailDate=document.createElement("strong");detailViews=document.createElement("span");detailVisitors=document.createElement("span");
+    detail.append(detailDate,detailViews,detailVisitors);
+  }
+  const refreshDetail=(entry)=>{
+    if(active && active!==entry)active.bar.removeAttribute("data-highlighted");
+    active=entry;
+    detail.hidden=!entry;
+    if(!entry)return;
+    entry.bar.setAttribute("data-highlighted","");
+    detailDate.textContent=entry.date;
+    detailViews.textContent="Page views: "+fmt(entry.views);
+    detailVisitors.textContent=visitorLabel+": "+entry.visitors;
+    const box=target.getBoundingClientRect(),barBox=entry.bar.getBoundingClientRect();
+    const room=Math.max(0,box.width-detail.offsetWidth);
+    const ideal=barBox.left-box.left+(barBox.width-detail.offsetWidth)/2;
+    detail.style.left=Math.max(0,Math.min(room,ideal))+"px";
+    detail.style.top=(barBox.top-box.top-8)+"px";
+  };
   for(const p of points){
     const bar=add("rect",{x:number(x(p.i)-bw/2),y:number(y(p.value)),width:number(bw),height:number(base-y(p.value)),rx:2,class:"chart-bar",tabindex:0},undefined,svg);
-    add("title",{},shortDate(p.i,true)+": "+viewLabel(p.value),bar);
+    if(dualMetric){
+      const entry={bar,date:shortDate(p.i,true),views:p.value,visitors:visitorByBucket?fmt(visitorByBucket.get(p.i)):"Not available"};
+      bar.setAttribute("aria-label",entry.date+": "+fmt(entry.views)+" page views; "+visitorLabel.toLowerCase()+": "+entry.visitors);
+      bar.addEventListener("pointerenter",e=>{if(e.pointerType!=="touch"){hovered=entry;refreshDetail(entry);}});
+      bar.addEventListener("pointerleave",()=>{if(hovered===entry){hovered=null;refreshDetail(focused);}});
+      bar.addEventListener("focus",()=>{focused=entry;refreshDetail(hovered||entry);});
+      bar.addEventListener("blur",()=>{if(focused===entry){focused=null;refreshDetail(hovered);}});
+      bar.addEventListener("click",()=>refreshDetail(entry));
+      bar.addEventListener("keydown",e=>{if(e.key==="Escape"){hovered=null;refreshDetail(null);}});
+    }else add("title",{},shortDate(p.i,true)+": "+viewLabel(p.value),bar);
     if(points.length===1||slots<=8)add("text",{x:number(x(p.i)),y:number(y(p.value)-7),"text-anchor":"middle",class:"chart-count"},fmt(p.value),svg);
   }
   const ticks=Math.min(5,slots),crossYear=unit==="day"&&new Date(first*millis).getUTCFullYear()!==new Date(last*millis).getUTCFullYear();
@@ -168,6 +203,7 @@ function trend(data,targetId,series,metric,singular,plural) {
   target.append(svg);
   const caption=document.createElement("p");caption.className="chart-caption";caption.textContent=summary+(unit==="hour"?". Times are UTC.":". Blank stretches have no recorded "+plural+".");
   target.append(caption);
+  if(detail)target.append(detail);
 }
 let mapData=null;
 const regionName=typeof Intl.DisplayNames==="function"?new Intl.DisplayNames(["en-GB"],{type:"region",fallback:"code"}):null;
@@ -255,7 +291,7 @@ async function load(){
    id("headshots").textContent=fmt(find("headshot_click"));id("audio").textContent=fmt(find("audio_play"));
    const trends=(hourly?hourly.series:data.trends)||{};
    const view=hourly?{...data,granularity:"hour"}:data;
-   trend(view,"trend",trends.views||data.daily||[],"views","pageview","pageviews");
+   trend(view,"trend",trends.views||data.daily||[],"views","pageview","pageviews",trends.visitors);
    trend(view,"trend-visitors",trends.visitors||[],"visitors",hourly?"estimated visitor":"estimated visitor-day",hourly?"estimated visitors":"estimated visitor-days");
    trend(view,"trend-headshots",trends.headshots||[],"headshots","headshot click","headshot clicks");
    trend(view,"trend-audio",trends.audio||[],"audio","audio play","audio plays");

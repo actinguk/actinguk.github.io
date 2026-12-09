@@ -41,7 +41,10 @@ async function chartTest(data){
   const elements=new Map();
   function el(kind){return {kind,attrs:{},children:[],listeners:{},value:"",textContent:"",style:{},
     addEventListener(name,fn){this.listeners[name]=fn;},setAttribute(name,value){this.attrs[name]=value;},
-    replaceChildren(...items){this.children=items;},append(...items){this.children.push(...items);} };}
+    replaceChildren(...items){this.children=items;},append(...items){this.children.push(...items);},
+    removeAttribute(name){delete this.attrs[name];},
+    getBoundingClientRect(){return this.kind==="rect"?{left:Number(this.attrs.x),top:Number(this.attrs.y),width:Number(this.attrs.width)}:{left:0,top:0,width:800};},
+    offsetWidth:170 };}
   const get=id=>{if(!elements.has(id))elements.set(id,el(id));return elements.get(id);};
   get("period").value="30";
   const obj={overview:{views:1,visitor_days:1},actions:[],pages:[],referrers:[],countries:[],devices:[],browsers:[],systems:[],channels:[],engines:[],terms:[],...data};
@@ -57,7 +60,7 @@ test("a lone nonzero day occupies one narrow, dated bar within the whole selecte
   assert.equal(bars.length,1);
   assert.ok(Number(bars[0].attrs.width)<22);
   assert.ok(Number(bars[0].attrs.x)>730);
-  assert.equal(bars[0].children[0].textContent,"4 Dec 2026: 1 pageview");
+  assert.match(bars[0].attrs["aria-label"],/^4 Dec 2026: 1 page views;/);
   assert.ok(svg.children.some(n=>n.textContent==="5 Nov"));
   assert.ok(svg.children.some(n=>n.textContent==="4 Dec"));
   assert.ok(svg.children.some(n=>n.attrs.class==="chart-count"&&n.textContent==="1"));
@@ -121,4 +124,38 @@ test("one-day view shows UTC hourly counts and labels older archive data unavail
   const unavailable=await chartTest({...range,hourly:{available:false}});
   assert.match(unavailable.reportElements.get("trend-visitors").textContent,/wasn’t saved/);
   assert.equal(unavailable.reportElements.get("hour-table").hidden,true);
+});
+
+test("day column hover and focus show that bucket's page views and estimated visitors without clicking",async()=>{
+  const day1="2026-12-01", day2="2026-12-04";
+  const trends={views:[{label:day1,value:40},{label:day2,value:23}],
+    visitors:[{label:day1,value:8},{label:day2,value:5}]};
+  const {children:[svg,,tip]}=await chartTest({start:day1,end:day2,granularity:"day",trends});
+  const [first,second]=svg.children.filter(el=>el.kind==="rect");
+  assert.equal(tip.hidden,true);
+  first.listeners.pointerenter({pointerType:"mouse"});
+  assert.equal(tip.hidden,false);
+  assert.deepEqual(tip.children.map(el=>el.textContent),["1 Dec 2026","Page views: 40","Estimated visitors: 8"]);
+  assert.ok(Number.parseFloat(tip.style.top)<Number(first.attrs.y));
+  first.listeners.pointerleave();
+  assert.equal(tip.hidden,true);
+  second.listeners.focus();
+  assert.deepEqual(tip.children.map(el=>el.textContent),["4 Dec 2026","Page views: 23","Estimated visitors: 5"]);
+  second.listeners.keydown({key:"Escape"});
+  assert.equal(tip.hidden,true);
+  second.listeners.blur();
+  second.listeners.pointerenter({pointerType:"touch"});
+  assert.equal(tip.hidden,true);
+  second.listeners.click();
+  assert.equal(tip.hidden,false);
+  assert.equal(tip.children[2].textContent,"Estimated visitors: 5");
+});
+test("hover labels grouped visitor-days and does not substitute overall estimates for missing series",async()=>{
+  const {children:[svg,,tip]}=await chartTest({start:"2026-08-01",end:"2026-12-04",granularity:"month",
+    trends:{views:[{label:"2026-12",value:23}],visitors:[{label:"2026-12",value:5}]}});
+  svg.children.find(el=>el.kind==="rect").listeners.pointerenter({pointerType:"mouse"});
+  assert.deepEqual(tip.children.map(el=>el.textContent),["Dec 2026","Page views: 23","Estimated visitor-days: 5"]);
+  const {children:[missingSvg,,missingTip]}=await chartTest({start:"2026-12-01",end:"2026-12-02",granularity:"day",daily:[{label:"2026-12-01",value:23}]});
+  missingSvg.children.find(el=>el.kind==="rect").listeners.focus();
+  assert.equal(missingTip.children[2].textContent,"Estimated visitors: Not available");
 });

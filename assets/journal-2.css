@@ -22,3 +22,19 @@
 
 /* Use the editorial neutral rather than the mobile browser default blue. */
 button{color:#193548}
+
+/* Journal index only: quiet typography, compact topic filters and text-led links. */
+.journal-index .journal-masthead{padding:clamp(30px,5vw,66px) 0 17px}
+.journal-index .journal-masthead h1{font:400 clamp(37px,7vw,74px)/1.03 Georgia,serif;letter-spacing:-.055em;margin:0 0 12px}
+.journal-index .journal-masthead p{margin:0;color:var(--muted)}
+.journal-index .journal-picks{display:flex;flex-wrap:wrap;gap:8px 20px;border-bottom:1px solid var(--line);padding:0 0 21px}
+.journal-index .journal-picks a{font-weight:700;font-size:14px;text-underline-offset:3px}
+.journal-index .section{padding:25px 0}
+.journal-index .section h2.title{font-size:clamp(24px,4vw,35px);margin:0 0 14px;letter-spacing:-.035em}
+.journal-index .controls{margin:0 0 12px;gap:3px 12px}
+.journal-index .controls button,.journal-index .searchrow button{border:0;border-radius:0;background:transparent;color:var(--ink);padding:8px 2px;font-weight:600}
+.journal-index .controls button[aria-pressed="true"],.journal-index .controls button:hover,.journal-index .searchrow button:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.journal-index .qa .qa-link{display:block;padding:12px 3px}
+.journal-index .qa .question h2{font-size:clamp(18px,3vw,23px);margin:3px 0;letter-spacing:-.025em}
+.journal-index .qa .qa-link:hover h2,.journal-index .qa .qa-link:focus-visible h2{text-decoration:underline;text-underline-offset:3px}
+.journal-index .qa .dek{font-size:14px}

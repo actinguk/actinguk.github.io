@@ -1946,6 +1946,81 @@
       "developmentKey": "adult-run-guest-schedule",
       "venue": "King’s Head Theatre",
       "status": "published"
+    },
+    {
+      "url": "/news/august-osage-county-full-cast-west-end-2027.html",
+      "date": "2026-12-09",
+      "title": "August: Osage County fills out its Weston family for the West End",
+      "description": "Katie Brayben, Lisa McGrillis and Jamie Parker are among the company joining Lesley Manville and Anna Maxwell Martin.",
+      "category": "West End casting",
+      "source": "https://augustosagecountyplay.com/cast-creative/",
+      "storyKey": "production:august-osage-county-west-end-2027/full-company",
+      "subjectKey": "production:august-osage-county-west-end-2027",
+      "developmentKey": "full-company",
+      "status": "published"
+    },
+    {
+      "url": "/news/rsc-phil-dunster-bolingbroke-richard-ii-2027.html",
+      "date": "2026-12-09",
+      "title": "Phil Dunster joins Elizabeth Debicki in the RSC’s Richard II",
+      "description": "Dunster plays Henry Bolingbroke opposite Debicki’s king in Daniel Raggett’s production at Stratford-upon-Avon.",
+      "category": "Theatre casting",
+      "source": "https://www.rsc.org.uk/richard-ii/",
+      "storyKey": "production:rsc-richard-ii-2027/bolingbroke-casting",
+      "subjectKey": "production:rsc-richard-ii-2027",
+      "developmentKey": "bolingbroke-casting",
+      "status": "published"
+    },
+    {
+      "url": "/news/disney-princess-concert-first-uk-ireland-tour-cast.html",
+      "date": "2026-12-09",
+      "title": "Disney Princess concert names performers for its first UK and Ireland tour",
+      "description": "The production brings musical theatre singers to concert halls, with five Easter performances at London’s Royal Festival Hall.",
+      "category": "Musical theatre",
+      "source": "https://www.cuffeandtaylor.com/all-events/disney-princess-the-concert-tickets-ae1440607",
+      "storyKey": "production:disney-princess-concert-uk-ireland-2027/initial-performer-lineup",
+      "subjectKey": "production:disney-princess-concert-uk-ireland-2027",
+      "developmentKey": "initial-performer-lineup",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/max-olesker-making-the-cut-soho-december-2026.html",
+      "date": "2026-12-09",
+      "title": "Max Olesker turns his memoir into a solo stage show",
+      "description": "Making the Cut begins at Soho Theatre on 14th December, with dates continuing into January.",
+      "category": "Solo theatre",
+      "source": "https://sohotheatre.com/events/max-olesker-making-the-cut/",
+      "storyKey": "production:max-olesker-making-the-cut-soho-2026/london-run",
+      "subjectKey": "production:max-olesker-making-the-cut-soho-2026",
+      "developmentKey": "london-run",
+      "venue": "Soho Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/cockpit-theatre-in-the-pound-december-scratch-night.html",
+      "date": "2026-12-09",
+      "title": "The Cockpit gives unfinished work a room to try things out",
+      "description": "Theatre in the Pound returns to Marylebone on 21st December, with its next submission window due to open in January.",
+      "category": "Scratch night",
+      "source": "https://www.thecockpit.org.uk/show/theatre_in_the_pound_december_0",
+      "storyKey": "event:cockpit-theatre-in-the-pound-december-2026/december-scratch-night",
+      "subjectKey": "event:cockpit-theatre-in-the-pound-december-2026",
+      "developmentKey": "december-scratch-night",
+      "venue": "The Cockpit",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/ding-dong-merrily-diane-walthamstow-december-2026.html",
+      "date": "2026-12-09",
+      "title": "Diane Chorley brings The Buffet back to Walthamstow",
+      "description": "Ding Dong Merrily Diane returns to Soho Theatre Walthamstow for one night on 11th December.",
+      "category": "Cabaret",
+      "source": "https://sohotheatre.com/events/ding-dong-merrily-diane-2/",
+      "storyKey": "production:ding-dong-merrily-diane-2026/walthamstow-return",
+      "subjectKey": "production:ding-dong-merrily-diane-2026",
+      "developmentKey": "walthamstow-return",
+      "venue": "Soho Theatre Walthamstow",
+      "status": "published"
     }
   ],
   "removed": [

@@ -11,6 +11,8 @@ import subprocess
 from inventory import ORIGIN, inventory
 from article_locale import render as render_article
 from language_navigation import localized_destination, localize_anchors, avail_page
+from static_locale import render as render_static
+from jobs_locale import render as render_jobs
 
 HERE = Path(__file__).resolve().parent
 LOCALES = json.loads((HERE / "locales.json").read_text())
@@ -75,9 +77,10 @@ def about_page(source, locale):
             out=out.replace(f'aria-label="{en}"',f'aria-label="{tr}"')
     return re.sub(r'<script type="application/ld\+json">.*?</script>','',out,flags=re.S)
 
-def alternate(routes, route):
+def alternate(routes, route, availability=None):
     if route not in routes: return ""
-    versions = [("x-default",route),*((v["lang"],translated_path(k,route)) for k,v in LANGUAGE.items())]
+    ready=set(LANGUAGE) if availability is None else {"en", *availability.get(route,())}
+    versions = [("x-default",route),*((v["lang"],translated_path(k,route)) for k,v in LANGUAGE.items() if k in ready)]
     return "".join(f'<link rel="alternate" hreflang="{lang}" href="{ORIGIN}{path}">' for lang,path in versions)
 
 def chip(route, locale, routes, canonical=None):
@@ -96,7 +99,7 @@ def chip(route, locale, routes, canonical=None):
     m=LANGUAGE[locale]
     return '<details class="language-chip"><summary aria-label="'+escape(m["language"]+": "+m["label"])+'">'+'<span class="language-chip-label">'+CODES[locale]+'</span><span aria-hidden="true"> ▾</span></summary><ul>'+note+''.join(rows)+'</ul></details>'
 
-def add_control(source, route, locale, routes, canonical=None, is_notice=False):
+def add_control(source, route, locale, routes, canonical=None, is_notice=False, availability=None):
     if 'class="language-chip"' in source: raise ValueError(f"{route}: language control already present")
     control=chip(route,locale,routes,canonical)
     if locale!="en":
@@ -123,7 +126,7 @@ def add_control(source, route, locale, routes, canonical=None, is_notice=False):
         if mark<0: mark=head[0].lower().rfind("</header>")
         out=source[:head.start()+mark]+control+source[head.start()+mark:]
     if "</head>" not in out: raise ValueError(f"{route}: no closing head")
-    return out.replace("</head>",CSS+JS+("" if is_notice else alternate(routes,route))+"</head>",1)
+    return out.replace("</head>",CSS+JS+("" if is_notice else alternate(routes,route,availability))+"</head>",1)
 
 def prepare_locale(raw, route, locale, source, prebuilt=None):
     if prebuilt is not None:
@@ -166,38 +169,65 @@ def apply(site, source):
             routes.add(route)
         except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
             print(f"Translation held: {pack_file.name}: {err}",flush=True)
+    # Ready locales are tracked per original route. An unreviewed or stale pack
+    # never gets hreflang, an indexable page, or counted as a finished translation.
+    availability={route:set(LOCALES) for route in routes}
+    for folder, kind in (("static-reviewed","static"),("jobs-reviewed","jobs")):
+        for file in sorted((HERE/folder).glob("*.json")):
+            try:
+                if file.is_symlink() or file.stat().st_size>500000:
+                    raise ValueError("unexpected translation pack file")
+                pack=json.loads(file.read_text(encoding="utf-8"))
+                route,locale=pack["route"],pack["locale"]
+                if route not in rows or locale not in LOCALES or locale in availability.get(route,set()) or pack.get("reviewed") is not True:
+                    raise ValueError("unreviewed, duplicate or noncanonical route")
+                raw=(source/rows[route]).read_text(encoding="utf-8")
+                scripts=re.findall(r'<script\b([^>]*)>',raw,re.I)
+                if any(not (re.search(r'\btype="application/ld\+json"',m) or re.search(r'\bsrc="/assets/analytics\.js"',m)) for m in scripts):
+                    raise ValueError("dynamic markup requires a dedicated localization adapter")
+                if kind=="jobs":
+                    ready=render_jobs(raw,pack)
+                else:
+                    ready=render_static(raw,pack,LOCALES[locale]["lang"])
+                ready=re.sub(r'<script\b[^>]*>[\s\S]*?</script>','',ready)
+                article_pages.setdefault(route,{})[locale]=ready
+                availability.setdefault(route,set()).add(locale)
+                routes.add(route)
+            except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
+                print(f"Translation held: {file.name}: {err}",flush=True)
     updates={}
     for route, file in rows.items():
         p=site/file
-        updates[p]=add_control(p.read_text(encoding="utf-8"),route,"en",routes,set(rows))
+        updates[p]=add_control(p.read_text(encoding="utf-8"),route,"en",routes,set(rows),availability=availability)
     names={k:{} for k in LOCALES}
     for route in sorted(routes):
         file=rows[route]
         raw=(source/file).read_text(encoding="utf-8")
-        for locale in LOCALES:
+        for locale in sorted(availability[route]):
             path=site/locale/file
             ready=article_pages.get(route,{}).get(locale)
             page=prepare_locale(raw,route,locale,source,prebuilt=ready)
             title=re.search(r"<h1>([^<]+)</h1>",page,re.S)
             names[locale][route]=unescape(title[1]) if title else route
             page=localize_anchors(page,route,locale,set(rows))
-            updates[path]=add_control(page,route,locale,routes,set(rows))
+            updates[path]=add_control(page,route,locale,routes,set(rows),availability=availability)
     for locale, info in LOCALES.items():
-        index=avail_page(locale,info["lang"],routes,names[locale])
+        ready_routes=set(names[locale])
+        index=avail_page(locale,info["lang"],ready_routes,names[locale])
         updates[site/locale/"index.html"]=add_control(index,"/",locale,routes,set(rows),is_notice=True)
-        missing=avail_page(locale,info["lang"],routes,names[locale],unavailable=True)
+        missing=avail_page(locale,info["lang"],ready_routes,names[locale],unavailable=True)
         updates[site/locale/"available/index.html"]=add_control(missing,"/available/",locale,routes,set(rows),is_notice=True)
         for route,file in rows.items():
-            if route=="/" or route in routes:
+            if route=="/" or route in ready_routes:
                 continue
-            page=avail_page(locale,info["lang"],routes,names[locale],unavailable=True,original=route)
+            page=avail_page(locale,info["lang"],ready_routes,names[locale],unavailable=True,original=route)
             updates[site/locale/file]=add_control(page,route,locale,routes,set(rows),is_notice=True)
     for path,html in updates.items():
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(html,encoding="utf-8")
     for name in ("language-chip.css","language-chip.js"):
         shutil.copyfile(HERE/name,site/"assets"/name)
-    print(f"Added language control to {len(rows)} English pages; published {len(routes)*len(LOCALES)} approved translations.")
+    print(f"Added language control to {len(rows)} English pages; published {sum(len(v) for v in availability.values())} approved translations.")
     return routes
 
 if __name__=="__main__":

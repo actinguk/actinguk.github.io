@@ -9,6 +9,7 @@ import shutil
 import subprocess
 
 from inventory import ORIGIN, inventory
+from article_locale import render as render_article
 
 HERE = Path(__file__).resolve().parent
 LOCALES = json.loads((HERE / "locales.json").read_text())
@@ -105,8 +106,10 @@ def add_control(source, route, locale, routes):
     if "</head>" not in out: raise ValueError(f"{route}: no closing head")
     return out.replace("</head>",CSS+JS+alternate(routes,route)+"</head>",1)
 
-def prepare_locale(raw, route, locale, source):
-    if route=="/about/":
+def prepare_locale(raw, route, locale, source, prebuilt=None):
+    if prebuilt is not None:
+        html=prebuilt
+    elif route=="/about/":
         html=about_page(raw,locale)
     else:
         html=subprocess.check_output(["node",str(HERE/"render-briefing.mjs"),str(source/PATHS[route]),locale],text=True)
@@ -130,15 +133,32 @@ def apply(site, source):
             routes.add(route)
         else:
             print(f"Not publishing stale or unavailable translation: {route}",flush=True)
+    article_pages={}
+    for pack_file in sorted((HERE/"reviewed").glob("*.json")):
+        try:
+            if pack_file.is_symlink() or pack_file.stat().st_size>500000:
+                raise ValueError("unexpected translation pack file")
+            pack=json.loads(pack_file.read_text(encoding="utf-8"))
+            route=pack["route"]
+            if route not in rows or route in routes:
+                raise ValueError("noncanonical or duplicate route")
+            raw=(source/rows[route]).read_text(encoding="utf-8")
+            ready={locale:render_article(raw,route,pack,locale) for locale in LOCALES}
+            article_pages[route]=ready
+            routes.add(route)
+        except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
+            print(f"Translation held: {pack_file.name}: {err}",flush=True)
     updates={}
     for route, file in rows.items():
         p=site/file
         updates[p]=add_control(p.read_text(encoding="utf-8"),route,"en",routes)
     for route in sorted(routes):
-        raw=(source/PATHS[route]).read_text(encoding="utf-8")
+        file=rows[route]
+        raw=(source/file).read_text(encoding="utf-8")
         for locale in LOCALES:
-            path=site/locale/PATHS[route]
-            updates[path]=add_control(prepare_locale(raw,route,locale,source),route,locale,routes)
+            path=site/locale/file
+            ready=article_pages.get(route,{}).get(locale)
+            updates[path]=add_control(prepare_locale(raw,route,locale,source,prebuilt=ready),route,locale,routes)
     for path,html in updates.items():
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(html,encoding="utf-8")

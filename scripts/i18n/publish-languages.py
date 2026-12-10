@@ -30,8 +30,8 @@ FALLBACK = {"en":"This page is in English. See what’s available in another lan
     "ja":"このページは選択した言語ではまだ公開されていません。",
     "it":"Questa pagina non è ancora disponibile nella lingua scelta."}
 HEADER = re.compile(r'<header\b[^>]*>.*?</header>',re.I|re.S)
-CSS = '<link rel="stylesheet" href="/assets/language-chip.css">'
-JS = '<script src="/assets/language-chip.js" defer></script>'
+CSS = '<link rel="stylesheet" href="/assets/language-chip.css?v=masthead-1">'
+JS = '<script src="/assets/language-chip.js?v=masthead-1" defer></script>'
 ABOUT_EN = (
     "Acting UK brings together practical career guidance, training, casting and representation resources for actors at different stages. The directory is selective and is not an official accreditation or ranking.",
     "Our articles are editorial resources, not advice from a casting director, lawyer or immigration adviser unless explicitly attributed to a qualified contributor.",

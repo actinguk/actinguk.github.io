@@ -74,6 +74,8 @@
         '<button type="button" class="auk-toggle" aria-label="Open navigation" aria-controls="acting-uk-menu-links" aria-expanded="false">☰</button>' +
         '<nav class="auk-links" id="acting-uk-menu-links" aria-label="Main navigation">' + anchors + '</nav>' +
       '</div>';
+    const languageControl = existing.querySelector(".language-chip");
+    if (languageControl) masthead.querySelector(".auk-masthead").appendChild(languageControl);
     existing.replaceWith(masthead);
 
     const menu = masthead.querySelector(".auk-links");

@@ -11,3 +11,9 @@ header .language-chip .language-chip-note{padding:.5rem .55rem;font-size:.75rem;
 header .language-chip:has(.language-chip-note) ul{width:12rem;box-sizing:border-box}
 .language-chip-standalone{display:flex;justify-content:flex-end;padding:.35rem 1rem}
 .language-chip-standalone summary{cursor:pointer}
+/* Keep the approved control when the existing shared masthead replaces the source header. */
+@media(max-width:1060px){
+  #acting-uk-header .language-chip{order:1;margin-inline-start:auto}
+  #acting-uk-header .auk-toggle{order:2}
+}
+#acting-uk-header .language-chip summary:focus-visible{outline:3px solid #879a20;outline-offset:3px}

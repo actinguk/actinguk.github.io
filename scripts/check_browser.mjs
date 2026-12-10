@@ -18,6 +18,16 @@ for(const width of [1440,390]){
   if(!info.h1||!info.css.length||info.bg==='rgba(0, 0, 0, 0)'||(path.includes('/resources/')&&info.layout!=='grid'))errors.push('Unstyled page '+path+' '+width);
   if(info.scroll>info.width+5)errors.push('Horizontal overflow '+path+' '+width);
   if(path==='/'){
+   const languagePicker=page.locator('#acting-uk-header .language-chip > summary');
+   if(!(await languagePicker.isVisible())) errors.push('Live language picker missing from the shared masthead at '+width+'px');
+   else {
+    await languagePicker.click();
+    const french=page.locator('#acting-uk-header .language-chip a[lang="fr"]');
+    if(!(await french.isVisible())) errors.push('Language menu did not open at '+width+'px');
+    else if(!/^\/fr\//.test(await french.getAttribute('href')||'')) errors.push('Missing published French destination');
+    await languagePicker.press('Escape');
+   }
+
    const cover=page.locator('.call-sheet');
    const edition=cover.locator('.call-sheet-edition time');
    const leadAccent=await cover.locator('.call-sheet-lead').evaluate(el=>({color:getComputedStyle(el).borderLeftColor,width:getComputedStyle(el).borderLeftWidth,dot:getComputedStyle(document.querySelector('.call-sheet-intro h1 span')).color}));

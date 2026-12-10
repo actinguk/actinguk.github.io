@@ -30,6 +30,12 @@ export const DASHBOARD = `<!doctype html>
 <section class="panel trend-panel"><h2>Headshot website clicks over time</h2><p class="muted">Clicks from Acting UK to kirill.co.uk.</p><div id="trend-headshots" class="trend"></div></section>
 <section class="panel trend-panel"><h2>Audio plays over time</h2><p class="muted">Article narration playback starts.</p><div id="trend-audio" class="trend"></div></section>
 </div>
+<section class="panel" aria-labelledby="headshot-funnel-title">
+<h2 id="headshot-funnel-title">Acting Headshots London</h2>
+<p class="muted">Guide views, gallery impressions and clicks to kirill.co.uk. These are page visits, not unique people.</p>
+<table><thead><tr><th scope="col">Step</th><th scope="col">Selected period</th></tr></thead><tbody id="headshot-funnel-rows"></tbody></table>
+<p class="muted" id="headshot-funnel-note"></p>
+</section>
 <section class="panel map-panel">
 <div class="heading"><h2>Where visits came from</h2><label for="map-metric">Map shows <select id="map-metric"><option value="visitors">Estimated visitor-days</option><option value="views">Pageviews</option></select></label></div>
 <p class="muted">Dots are placed at country markers, not at visitor locations. Busy countries are grouped and show their exact count.</p>
@@ -295,12 +301,28 @@ async function load(){
    trend(view,"trend-visitors",trends.visitors||[],"visitors",hourly?"estimated visitor":"estimated visitor-day",hourly?"estimated visitors":"estimated visitor-days");
    trend(view,"trend-headshots",trends.headshots||[],"headshots","headshot click","headshot clicks");
    trend(view,"trend-audio",trends.audio||[],"audio","audio play","audio plays");
+   const funnel=data.headshotFunnel;
+   const hasFunnel=!!funnel&&[funnel.trackedViews,funnel.galleryViews,funnel.photoClicks,funnel.priceClicks,funnel.portfolioClicks].some(x=>x>0);
+   const observed=key=>hasFunnel?fmt(funnel[key]):"—";
+   const funnelRows=[
+     ["English guide page views (includes earlier views)",funnel?fmt(funnel.pageViews):"—"],
+     ["Guide opens with gallery tracking",observed("trackedViews")],
+     ["Visits that saw a gallery photo",observed("galleryViews")],
+     ["Visits with a photo click",observed("photoClicks")],
+     ["Photo click-through rate",hasFunnel&&funnel.photoCTR!=null?new Intl.NumberFormat("en-GB",{style:"percent",maximumFractionDigits:2}).format(funnel.photoCTR):"—"],
+     ["Visits with a prices click",observed("priceClicks")],
+     ["Visits with a full portfolio click",observed("portfolioClicks")]
+   ];
+   table("headshot-funnel-rows",funnelRows,[x=>x[0],x=>x[1]]);
+   id("headshot-funnel-note").textContent=hasFunnel?
+     "Photo rate = visits with a photo click ÷ visits that saw a photo. Detailed counters start when gallery tracking was added. Legacy page views are shown separately.":
+     "No detailed activity recorded in this period. Earlier page views cannot tell us whether the photos were seen or clicked.";
    mapData=data;renderMap(data);
    table("pages",data.pages,[x=>x.label,x=>fmt(x.value)]);
    table("referrers",data.referrers,[x=>x.label,x=>fmt(x.value)]);
    table("countries",data.countries,[x=>x.label,x=>fmt(x.value)]);
    table("devices",data.devices,[x=>x.label,x=>fmt(x.value)]);
-   table("actions",data.actions,[x=>x.label.replaceAll("_"," "),x=>fmt(x.value)]);
+   table("actions",data.actions.filter(x=>!/^headshot_(?:guide_view|gallery_view|gallery_click|price_click|portfolio_click)$/.test(x.label)),[x=>x.label.replaceAll("_"," "),x=>fmt(x.value)]);
    for(const key of ["browsers","systems","channels","engines"])table(key,data[key],[x=>x.label,x=>fmt(x.value)]);
    table("keywords",data.terms,[x=>x.label,x=>fmt(x.clicks),x=>fmt(x.impressions),x=>(Number(x.ctr)*100).toFixed(1)+"%",x=>Number(x.position).toFixed(1)]);
    lastLoaded=Date.now();status.textContent="Updated "+new Date(lastLoaded).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",second:"2-digit"})+". Google search queries are reported separately.";

@@ -159,3 +159,16 @@ test("hover labels grouped visitor-days and does not substitute overall estimate
   missingSvg.children.find(el=>el.kind==="rect").listeners.focus();
   assert.equal(missingTip.children[2].textContent,"Estimated visitors: Not available");
 });
+
+test("guide impression and photo-click conversion uses only newly measured interactions",async()=>{
+  const counters={pageViews:70,trackedViews:6,galleryViews:2,photoClicks:1,priceClicks:1,portfolioClicks:1,photoCTR:.5};
+  const range={start:"2026-12-01",end:"2026-12-04",granularity:"day",daily:[]};
+  const probe=async headshotFunnel=>(await chartTest({...range,headshotFunnel})).reportElements.get("headshot-funnel-rows").children.map(row=>row.children.map(td=>td.textContent));
+  const rows=Object.fromEntries(await probe(counters));
+  assert.equal(rows["English guide page views (includes earlier views)"],"70");
+  assert.equal(rows["Visits that saw a gallery photo"],"2");
+  assert.equal(rows["Photo click-through rate"],"50%");
+  const old=Object.fromEntries(await probe({pageViews:70,trackedViews:0,galleryViews:0,photoClicks:0,priceClicks:0,portfolioClicks:0,photoCTR:null}));
+  assert.equal(old["Guide opens with gallery tracking"],"—");
+  assert.equal(old["Photo click-through rate"],"—");
+});

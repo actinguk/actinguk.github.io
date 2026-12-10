@@ -50,6 +50,18 @@ test("beacon enforces expected origin, path and body and stores no raw IP",async
   assert.equal(stored.params[5],"Mobile");
   assert.ok(!JSON.stringify(stored).includes("198.51.100.4"));
 });
+test("funnel accepts only exact guide paths without storing click details",async()=>{
+  const send=(type,path)=>worker.fetch(request("/collect",{method:"POST",headers:{Origin:"https://actinguk.com","Content-Type":"text/plain"},body:JSON.stringify({type,path,detail:"must not store"})}),env);
+  for(const type of ["headshot_guide_view","headshot_gallery_view","headshot_gallery_click","headshot_price_click","headshot_portfolio_click"]){
+    const before=sqlCalls.length;
+    assert.equal((await send(type,"/journal/acting-headshots-london.html/extra")).status,400);
+    assert.equal((await send(type,"/news/test.html")).status,400);
+    assert.equal(sqlCalls.length,before);
+    assert.equal((await send(type,"/uk/journal/acting-headshots-london.html")).status,204);
+    assert.equal(sqlCalls.at(-1).params[1],type);
+    assert.equal(sqlCalls.at(-1).params[7],"");
+  }
+});
 test("login grants an expiring signed session and logout clears it",async()=>{
   const form=new URLSearchParams({password:env.ADMIN_PASSWORD});
   const reply=await worker.fetch(request("/login",{method:"POST",headers:{Origin:url,"Content-Type":"application/x-www-form-urlencoded"},body:form}),env);
@@ -90,12 +102,17 @@ test("archives older days without losing views or doubling the live total",async
   sql.exec("INSERT INTO au_daily_stats VALUES ('2015-02-02','summary','views',9)");
   const track=sql.prepare("INSERT INTO au_events (day,kind,path,referrer,country,device,daily_visitor,detail) VALUES ('2015-02-03',?,'/news/test.html','Internal','GB','Desktop','old-hash','')");
   track.run("audio_play");track.run("audio_play");track.run("headshot_click");
+  const guide="/journal/acting-headshots-london.html";
+  const funnelTrack=sql.prepare("INSERT INTO au_events (day,kind,path,referrer,country,device,daily_visitor,detail,at) VALUES ('2015-02-03',?,?,'Internal','GB','Desktop','old-hash','','2015-02-03T08:10:00Z')");
+  sql.prepare("INSERT INTO au_daily_stats VALUES ('2015-02-02','pages',?,6)").run(guide);
+  for (const kind of ["pageview","headshot_guide_view","headshot_guide_view","headshot_gallery_view","headshot_gallery_view","headshot_gallery_click","headshot_price_click","headshot_portfolio_click"]) funnelTrack.run(kind,guide);
   const form=new URLSearchParams({password:env.ADMIN_PASSWORD});
   const login=await worker.fetch(request("/login",{method:"POST",headers:{Origin:url},body:form}),live);
   const cookie=login.headers.get("Set-Cookie").split(";")[0];
   const call=async q=>worker.fetch(request("/api/stats?"+q,{headers:{Cookie:cookie}}),live);
   const before=await (await call("start=2010-01-01&end=2025-12-31")).json();
-  assert.equal(before.overview.views,12);
+  assert.equal(before.overview.views,13);
+  assert.deepEqual(before.headshotFunnel,{pageViews:7,trackedViews:2,galleryViews:2,photoClicks:1,priceClicks:1,portfolioClicks:1,photoCTR:0.5});
   assert.equal(before.overview.visitor_days,1);
   assert.deepEqual(before.engines,[{label:"Bing",value:3}]);
   assert.deepEqual(before.trends.visitors,[{label:"2015",value:1}]);
@@ -105,23 +122,26 @@ test("archives older days without losing views or doubling the live total",async
   const singleDay="start=2015-02-03&end=2015-02-03";
   const hours=(await (await call(singleDay)).json()).hourly;
   assert.equal(hours.available,true);
-  assert.deepEqual(hours.series.views,[{label:"08",value:2},{label:"19",value:1}]);
+  assert.deepEqual(hours.series.views,[{label:"08",value:3},{label:"19",value:1}]);
   assert.deepEqual(hours.series.visitors,[{label:"08",value:1},{label:"19",value:1}]);
   let arch;
   await worker.scheduled({},live,{waitUntil(p){arch=p;}});
   await arch;
   assert.equal(sql.prepare("SELECT COUNT(*) AS n FROM au_events").get().n,0);
-  assert.equal(sql.prepare("SELECT SUM(total) AS n FROM au_daily_stats WHERE metric='summary' AND label='views'").get().n,12);
+  assert.equal(sql.prepare("SELECT SUM(total) AS n FROM au_daily_stats WHERE metric='summary' AND label='views'").get().n,13);
   assert.ok(!JSON.stringify(sql.prepare("SELECT * FROM au_daily_stats").all()).includes("old-hash"));
   const after=await (await call("start=2010-01-01&end=2025-12-31")).json();
   assert.deepEqual(after,before);
   const all=await (await call("period=all")).json();
-  assert.equal(all.overview.views,12);
+  assert.equal(all.overview.views,13);
+  assert.deepEqual(all.headshotFunnel,before.headshotFunnel);
   const hourlyAfter=await (await call(singleDay)).json();
   assert.deepEqual(hourlyAfter.hourly,hours);
   assert.equal(hourlyAfter.overview.visitor_days,1);
   const old=await (await call("start=2015-02-02&end=2015-02-02")).json();
   assert.equal(old.overview.views,9);
+  assert.equal(old.headshotFunnel.pageViews,6);
+  assert.equal(old.headshotFunnel.photoCTR,null);
   assert.equal(old.hourly.available,false);
   const today=await (await call("days=1")).json();
   assert.equal(today.days,1);

@@ -141,7 +141,7 @@
 /* Acting UK analytics: no cookies or persistent IDs. Public tracking only. */
 (() => {
   "use strict";
-  if (navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
+  if (navigator.webdriver === true || navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
   if (location.pathname.startsWith("/statistics/")) return;
   if (document.querySelector('meta[http-equiv="refresh"]')) return;
   const endpoint = "https://actinguk-analytics.actinguk.workers.dev/collect";
@@ -173,6 +173,61 @@
       if (host === "kirill.co.uk" || host === "www.kirill.co.uk") send("headshot_click");
     } catch { /* Ignore invalid URLs */ }
   }, true);
+  // Count this guide only; never count placeholders, the home feature, or unrelated links.
+  const guidePath = /^(?:\/(?:de|fr|es|ko|zh-cn|ja|it|uk))?\/journal\/acting-headshots-london\.html$/;
+  const galleryLinks = guidePath.test(path)
+    ? Array.from(document.querySelectorAll(".portfolio-preview .portfolio-grid a[href]"))
+        .filter(link => link.querySelector("img") && /^(?:www\.)?kirill\.co\.uk$/.test(link.hostname))
+    : [];
+  if (galleryLinks.length) {
+    send("headshot_guide_view");
+    let shown = false;
+    let photoClicked = false;
+    let observer;
+    const showGallery = () => {
+      if (shown) return;
+      shown = true;
+      send("headshot_gallery_view");
+      observer?.disconnect();
+    };
+    if ("IntersectionObserver" in window) {
+      observer = new IntersectionObserver(entries => {
+        if (document.visibilityState === "visible" && entries.some(e => e.isIntersecting && e.intersectionRatio >= 0.5)) showGallery();
+      }, { threshold: 0.5 });
+      const images = galleryLinks.map(link => link.querySelector("img"));
+      for (const image of images) observer.observe(image);
+      // A prerendered/hidden tab doesn't count an impression until visited.
+      if (document.visibilityState !== "visible") document.addEventListener("visibilitychange", function startVisibleGallery() {
+        if (document.visibilityState !== "visible") return;
+        document.removeEventListener("visibilitychange", startVisibleGallery);
+        if (!shown) for (const image of images) {
+          observer.unobserve(image);
+          observer.observe(image);
+        }
+      });
+    }
+    const selected = new Set();
+    const trackGuideAction = event => {
+      if (!event.isTrusted || (event.type === "auxclick" && event.button !== 1)) return;
+      const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+      if (!link || !/^(?:www\.)?kirill\.co\.uk$/.test(link.hostname)) return;
+      if (galleryLinks.includes(link)) {
+        if (photoClicked) return;
+        // A genuine activation is itself evidence of exposure, including keyboard activation.
+        showGallery();
+        photoClicked = true;
+        send("headshot_gallery_click");
+        return;
+      }
+      const type = link.dataset.headshotLink;
+      if (!["prices", "portfolio"].includes(type) || selected.has(type)) return;
+      selected.add(type);
+      send(type === "prices" ? "headshot_price_click" : "headshot_portfolio_click");
+    };
+    document.addEventListener("click", trackGuideAction, true);
+    document.addEventListener("auxclick", trackGuideAction, true);
+  }
+
   // Count completed directory searches without sending the text people entered.
   const search = document.querySelector("input#search");
   if (search) search.addEventListener("change", () => {

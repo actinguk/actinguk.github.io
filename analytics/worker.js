@@ -2,6 +2,9 @@ import { DASHBOARD, LOGIN, STYLES, CLIENT } from "./dashboard.js";
 
 // Acting UK analytics: no third-party tracker, persistent visitor ID or advertising.
 const ALLOWED = new Set(["https://actinguk.com","https://www.actinguk.com","https://actinguk.github.io"]);
+const HEADSHOT_GUIDE = "/journal/acting-headshots-london.html";
+const HEADSHOT_GUIDE_PATH = /^(?:\/(?:de|fr|es|ko|zh-cn|ja|it|uk))?\/journal\/acting-headshots-london\.html$/;
+const HEADSHOT_EVENTS = ["headshot_guide_view","headshot_gallery_view","headshot_gallery_click","headshot_price_click","headshot_portfolio_click"];
 const MAX_CSV = 200000;
 const DAY_MS = 86400000;
 const SESSION_MS = 12 * 60 * 60 * 1000;
@@ -171,8 +174,9 @@ async function collect(request, env) {
   if(!payload || Array.isArray(payload) || typeof payload!=="object") return respond("",400,"text/plain");
   const type = payload.type;
   const path = payload.path;
-  if (!["pageview","audio_play","headshot_click","site_search"].includes(type)) return respond("", 400, "text/plain");
+  if (!["pageview","audio_play","headshot_click","site_search",...HEADSHOT_EVENTS].includes(type)) return respond("", 400, "text/plain");
   if (typeof path !== "string" || !path.startsWith("/") || path.startsWith("//") || path.length > 240 || /[\r\n<>]/.test(path)) return respond("", 400, "text/plain");
+  if (HEADSHOT_EVENTS.includes(type) && !HEADSHOT_GUIDE_PATH.test(path)) return respond("",400,"text/plain");
   if (path.startsWith("/statistics/")) return respond("", 204, "text/plain", {"Access-Control-Allow-Origin":origin,"Vary":"Origin"});
   const now = new Date();
   if(!await allowAttempt(env,await ipKey(request,env,"collect:"+now.toISOString().slice(0,10)),now.getTime(),60000,120))
@@ -274,6 +278,8 @@ async function stats(env,range) {
     reports.push(...hourlyNames.map(k=>report(HOURLY[k],"label","")));
     reports.push(env.DB.prepare("SELECT EXISTS(SELECT 1 FROM au_events WHERE day=?) AS live").bind(start));
   }
+  // Historical English opens are available from the existing page rollup.
+  reports.push(env.DB.prepare("SELECT SUM(total) AS value FROM (SELECT COUNT(*) AS total FROM au_events WHERE kind='pageview' AND path=? AND day BETWEEN ? AND ? UNION ALL SELECT SUM(total) AS total FROM au_daily_stats WHERE metric='pages' AND label=? AND day BETWEEN ? AND ?)").bind(HEADSHOT_GUIDE,start,end,HEADSHOT_GUIDE,start,end));
   const rows=await env.DB.batch(reports);
   const by=Object.fromEntries(names.map((name,i)=>[name,rows[i].results]));
   const trends=Object.fromEntries(["views","visitors","headshots","audio"].map((key,i)=>[key,rows[names.length+i].results]));
@@ -286,7 +292,11 @@ async function stats(env,range) {
     const available=inProgress||hourlyNames.some(k=>series[k].length)||!!rows[hourlyOffset+hourlyNames.length].results[0]?.live;
     hourly={available,inProgress,throughHour:inProgress?now.getUTCHours():23,series};
   }
-  return {start,end,since:start,all,granularity,hourly,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:trends.views,trends,pages:by.pages,referrers:by.referrers,countries:by.countries,country_visitors:by.country_visitors,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+trendMetrics.length].results,days:Math.floor(period/DAY_MS)+1};
+  const actionCount=key=>Number(by.actions.find(row=>row.label===key)?.value||0);
+  const galleryViews=actionCount("headshot_gallery_view");
+  const photoClicks=actionCount("headshot_gallery_click");
+  const headshotFunnel={pageViews:Number(rows.at(-1).results[0]?.value||0),trackedViews:actionCount("headshot_guide_view"),galleryViews,photoClicks,priceClicks:actionCount("headshot_price_click"),portfolioClicks:actionCount("headshot_portfolio_click"),photoCTR:galleryViews>0&&photoClicks<=galleryViews?photoClicks/galleryViews:null};
+  return {start,end,since:start,all,granularity,hourly,headshotFunnel,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:trends.views,trends,pages:by.pages,referrers:by.referrers,countries:by.countries,country_visitors:by.country_visitors,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+trendMetrics.length].results,days:Math.floor(period/DAY_MS)+1};
 }
 async function archive(env) {
   // 03:11 UTC: archive completed days. Commit counters and erase raw rows

@@ -26,7 +26,7 @@ class Rollout(unittest.TestCase):
         for locale in mod.LANGUAGE:
             out=mod.add_control(base,route,locale,{route})
             self.assertIn(f'href="/fr{route}"',out)
-            self.assertEqual(out.count('hreflang='),9)
+            self.assertEqual(out.count('hreflang='),len(mod.LANGUAGE)+1)
             self.assertNotIn('language-chip-note',out)
 
     def test_build_rejects_stale_translated_source(self):

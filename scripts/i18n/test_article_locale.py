@@ -10,7 +10,7 @@ class ArticleTest(unittest.TestCase):
         self.pack=json.loads((Path(__file__).parent/'reviewed/glasgow-film-festival-2027-salvation-fight-me-galas.json').read_text())
         self.route=self.pack['route']
         self.source=(Path(os.environ.get("I18N_SOURCE",Path(__file__).resolve().parents[2]))/self.route[1:]).read_text()
-    def test_seven_preserve_exact_links(self):
+    def test_all_locales_preserve_exact_links(self):
         before=extract(self.source,self.route)
         for locale in LOCALES:
             result=render(self.source,self.route,self.pack,locale)
@@ -24,7 +24,7 @@ class ArticleTest(unittest.TestCase):
             render(self.source+"\n",self.route,self.pack,"de")
     def test_missing_locale_or_paragraph_fails_closed(self):
         bad=deepcopy(self.pack);del bad['translations']['ko']
-        with self.assertRaisesRegex(ValueError,"seven"):
+        with self.assertRaisesRegex(ValueError,"configured language"):
             render(self.source,self.route,bad,"de")
         bad=deepcopy(self.pack);bad['translations']['de']['paragraphs'].pop()
         with self.assertRaisesRegex(ValueError,"paragraph"):

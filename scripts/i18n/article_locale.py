@@ -7,7 +7,7 @@ import json, re
 from pathlib import Path
 
 ROUTE=re.compile(r"/(?:news|london-fringe-theatre)/[a-z0-9][a-z0-9-]*\.html\Z")
-LOCALES=("de","fr","es","ko","zh-cn","ja","it")
+LOCALES=("de","fr","es","ko","zh-cn","ja","it","uk")
 ORIGIN="https://actinguk.com"
 LANGS={"zh-cn":"zh-CN",**{k:k for k in LOCALES if k!="zh-cn"}}
 CONTENT=re.compile(r'(<div class="content">)((?:\s*<p>[^<]+</p>)+)(?=\s*<(?:aside class="actor-takeaway"|div class="sources"))',re.S)
@@ -20,6 +20,7 @@ FIELDS={
 "zh-cn":("跳转到正文","主导航","当前位置","首页","行业动态","伦敦独立戏剧","专栏","Acting UK 编辑部","图片来源","许可证","来源及相关资料","主要来源","更多资料","这对演员意味着什么"),
 "ja":("本文へ移動","メインナビゲーション","パンくずリスト","ホーム","業界ニュース","ロンドンのフリンジ演劇","ジャーナル","Acting UK 編集部","画像の出典","ライセンス","出典・関連情報","主な出典","関連情報","俳優にとっての意味"),
 "it":("Vai al contenuto","Navigazione principale","Percorso di navigazione","Home","Notizie di settore","Fringe londinese","Magazine","Redazione di Acting UK","Fonte dell’immagine","Licenza","Fonti e approfondimenti","Fonte principale","Approfondimenti","Perché conta per chi recita"),
+"uk":("Перейти до основного вмісту","Головне меню","Навігаційний шлях","Головна","Новини індустрії","Незалежний театр Лондона","Журнал","Редакція Acting UK","Джерело зображення","Ліцензія","Джерела й додаткова інформація","Першоджерело","Додаткова інформація","Що це означає для акторів"),
 }
 KEYS=("Skip to content","Main navigation","Breadcrumb","Home","Industry news","London fringe","Journal","Acting UK editorial","Image source","Licence","Sources and further information","Primary source","Further information","What this means for actors")
 
@@ -49,7 +50,7 @@ def render(source, route, pack, locale):
     en=extract(source,route)
     if pack.get("schema")!=1 or pack.get("route")!=route or pack.get("source_sha256")!=en["source_sha256"]:
         raise ValueError("Translation does not match the source version")
-    if set(pack.get("translations",{}))!=set(LOCALES): raise ValueError("Require seven complete, reviewed translations")
+    if set(pack.get("translations",{}))!=set(LOCALES): raise ValueError("Require one complete reviewed translation per configured language")
     d=pack["translations"][locale]
     expected=("title","description","category","display_date","image_alt","takeaway","paragraphs")
     if set(d)!=set(expected): raise ValueError("Unknown or missing translation fields")

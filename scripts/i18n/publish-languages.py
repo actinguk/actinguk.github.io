@@ -19,7 +19,7 @@ APPROVED = {
     "/about/": "27081b3df2e4be46300db0de4fad8c9d7e97b0447cfc3342e02ff4f3bf46f4b8",
     "/guides/actor-calendar/2026-12-10.html": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
 }
-CODES = {"en":"EN","de":"DE","fr":"FR","es":"ES","ko":"KO","zh-cn":"中文","ja":"日本語","it":"IT"}
+CODES = {"en":"EN","de":"DE","fr":"FR","es":"ES","ko":"KO","zh-cn":"中文","ja":"日本語","it":"IT","uk":"УКР"}
 LANGUAGE = {"en":{"label":"English","lang":"en-GB","language":"Language"},**LOCALES}
 FALLBACK = {"en":"This page is in English. See what’s available in another language:",
     "de":"Diese Seite ist noch nicht in der ausgewählten Sprache verfügbar.",
@@ -28,7 +28,7 @@ FALLBACK = {"en":"This page is in English. See what’s available in another lan
     "ko":"이 페이지는 아직 선택한 언어로 제공되지 않습니다.",
     "zh-cn":"此页面尚未提供所选语言的版本。",
     "ja":"このページは選択した言語ではまだ公開されていません。",
-    "it":"Questa pagina non è ancora disponibile nella lingua scelta."}
+    "it":"Questa pagina non è ancora disponibile nella lingua scelta.","uk":"Ця сторінка ще не перекладена вибраною мовою."}
 HEADER = re.compile(r'<header\b[^>]*>.*?</header>',re.I|re.S)
 CSS = '<link rel="stylesheet" href="/assets/language-chip.css?v=underline-1">'
 JS = '<script src="/assets/language-chip.js?v=masthead-1" defer></script>'
@@ -47,14 +47,14 @@ def about_page(source, locale):
         "Why Acting UK exists":d["h1"],ABOUT_EN[0]:d["p1"],"Our editorial approach":d["h2"],ABOUT_EN[1]:d["p2"],"Our standards":d["h3"],
         "Keep exploring":d["more"],"Acting UK resources":d["resources"],"Full resource directory":d["full"],
         "Career guides":d["careers"],"The Actor’s Journal":d["journal"],"How we research our guides":d["research"],
-        "Home":t["home"],"Training":d["training"],"Agents":d["agents"],"Casting":t["casting"],
+        "Home":t["home"],**({"Skip to content":"Перейти до основного вмісту"} if locale=="uk" else {}),"Training":d["training"],"Agents":d["agents"],"Casting":t["casting"],
         "Coaches":d["coaches"],"Guides":t["guide"],"Journal":d["journal"],"About":d["about"],"Editorial policy":d["policy"],
         "Directory methodology":d["method"],"Contact":d["contact"],"Privacy":t["privacy"],"Independent guidance for UK actors.":d["footer"],
     }
     if locale in ("zh-cn","ja","ko"):
         separator,final = ("、","和") if locale=="zh-cn" else ("、","、") if locale=="ja" else (", ",", ")
     else:
-        separator,final=", ", {"de":" und ","fr":", ainsi que ","es":" y ","it":" e "}[locale]
+        separator,final=", ", {"de":" und ","fr":", ainsi que ","es":" y ","it":" e ","uk":" та "}[locale]
     links = [f'<a href="{path}">{escape(d[k])}</a>' for path,k in (
         ("/editorial-policy/","policyLink"),("/directory-methodology/","methodLink"),("/authors/","authorLink"))]
     tight=locale in ("ja","ko")
@@ -69,6 +69,9 @@ def about_page(source, locale):
     for name,value in [("og:title",d["title"]),("og:description",d["lead"])]:
         out=re.sub(f'<meta property="{name}" content="[^"]*">',lambda _:f'<meta property="{name}" content="{escape(value)}">',out,count=1)
     out = re.sub(r'(<html lang=")[^"]+(")',lambda m:m[1]+t["lang"]+m[2],out,count=1)
+    if locale=="uk":
+        for en,tr in (("Main navigation","Головне меню"),("Breadcrumb","Навігаційний шлях")):
+            out=out.replace(f'aria-label="{en}"',f'aria-label="{tr}"')
     return re.sub(r'<script type="application/ld\+json">.*?</script>','',out,flags=re.S)
 
 def alternate(routes, route):

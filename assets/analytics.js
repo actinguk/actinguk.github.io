@@ -63,10 +63,15 @@
       [/^\/news(?:\/|\.html$|$)/, "News"],
       [/^\/london-fringe-theatre(?:\/|$)/, "London Fringe"]
     ].find(([pattern]) => pattern.test(pathname))?.[1];
+    const ukrainian = document.documentElement.lang === "uk";
+    const localized = ukrainian ? {
+      Calendar:"Календар", Training:"Навчання", Agents:"Агенції", Casting:"Кастинги", Jobs:"Робота",
+      Coaches:"Викладачі", Guides:"Посібники", Journal:"Журнал", News:"Новини", "London Fringe":"Незалежний театр Лондона"
+    } : {};
     const anchors = destinations.map(([label, path]) => {
       const current = label === section;
       const exact = pathname === path;
-      return '<a href="' + path + '"' + (current ? ' aria-current="' + (exact ? "page" : "location") + '"' : "") + ">" + label + "</a>";
+      return '<a href="' + path + '"' + (current ? ' aria-current="' + (exact ? "page" : "location") + '"' : "") + ">" + (localized[label] || label) + "</a>";
     }).join("");
     masthead.innerHTML =
       '<div class="auk-masthead">' +
@@ -80,15 +85,16 @@
 
     const menu = masthead.querySelector(".auk-links");
     const toggle = masthead.querySelector(".auk-toggle");
+    if (ukrainian) { menu.setAttribute("aria-label", "Головне меню"); toggle.setAttribute("aria-label", "Відкрити меню"); }
     const closeMenu = () => {
       menu.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", "Open navigation");
+      toggle.setAttribute("aria-label", ukrainian ? "Відкрити меню" : "Open navigation");
     };
     toggle.addEventListener("click", () => {
       const expanded = menu.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(expanded));
-      toggle.setAttribute("aria-label", expanded ? "Close navigation" : "Open navigation");
+      toggle.setAttribute("aria-label", expanded ? (ukrainian ? "Закрити меню" : "Close navigation") : (ukrainian ? "Відкрити меню" : "Open navigation"));
     });
     menu.addEventListener("click", event => {
       if (event.target.closest("a")) closeMenu();

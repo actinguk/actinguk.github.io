@@ -2097,6 +2097,55 @@
       "developmentKey": "north-finchley-stage-run",
       "venue": "artsdepot, North Finchley",
       "status": "published"
+    },
+    {
+      "url": "/news/equity-wales-creative-work-draft-budget-2026.html",
+      "date": "2026-12-10",
+      "title": "Equity brings freelancers’ jobs into Wales’s draft budget debate",
+      "description": "The union asks for recurring arts funding and a rethink of proposed cuts to Creative Wales, citing a survey of members living in Wales.",
+      "category": "Industry policy",
+      "source": "https://www.equity.org.uk/news/2026/culture-is-work-investing-in-wales-creative-future",
+      "storyKey": "policy:wales-creative-work-budget-2027-28/equity-december-survey-and-budget-response",
+      "subjectKey": "policy:wales-creative-work-budget-2027-28",
+      "developmentKey": "equity-december-survey-and-budget-response",
+      "status": "published"
+    },
+    {
+      "url": "/news/maya-daisy-haggard-bella-ramsey-bfi-preview.html",
+      "date": "2026-12-10",
+      "title": "Daisy Haggard and Bella Ramsey bring Maya to BFI Southbank",
+      "description": "The Channel 4 thriller previews on the South Bank on 10th December, with its actors and executive producer due to take questions.",
+      "category": "Television",
+      "source": "https://whatson.bfi.org.uk/online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=maya-episode-1-preview-qanda",
+      "storyKey": "maya-channel-4-daisy-haggard/bfi-southbank-cast-preview-december-2026",
+      "subjectKey": "maya-channel-4-daisy-haggard",
+      "developmentKey": "bfi-southbank-cast-preview-december-2026",
+      "status": "published"
+    },
+    {
+      "url": "/news/glasgow-film-festival-2027-salvation-fight-me-galas.html",
+      "date": "2026-12-10",
+      "title": "Two Glasgow debut features land gala premieres at Glasgow Film Festival",
+      "description": "Tom Nicoll’s Salvation opens the 2027 festival, and Sarah Grant’s Fight Me gets the first Lord Provost of Glasgow Gala.",
+      "category": "Film",
+      "source": "https://www.screen.scot/news/2026/december/glasgow-film-festival-reveals-2027-opening-gala",
+      "storyKey": "glasgow-film-festival-2027/opening-gala-salvation-fight-me-announcement",
+      "subjectKey": "glasgow-film-festival-2027",
+      "developmentKey": "opening-gala-salvation-fight-me-announcement",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/so-this-is-what-happened-omnibus-december-2026.html",
+      "date": "2026-12-10",
+      "title": "Six true stories get a night of their own at Omnibus Theatre",
+      "description": "Clapham’s live storytelling series returns on 11th December, with six speakers telling stories from their own lives.",
+      "category": "Fringe preview",
+      "source": "https://www.omnibus-clapham.org/whatson/so,-this-is-what-happened",
+      "storyKey": "event:so-this-is-what-happened-omnibus:2026-12-11/december-edition-preview",
+      "subjectKey": "event:so-this-is-what-happened-omnibus:2026-12-11",
+      "developmentKey": "december-edition-preview",
+      "venue": "Omnibus Theatre, Clapham",
+      "status": "published"
     }
   ],
   "removed": [

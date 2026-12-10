@@ -4337,6 +4337,92 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/equity-wales-creative-work-draft-budget-2026.html",
+      "date": "2026-12-10",
+      "title": "Equity brings freelancers’ jobs into Wales’s draft budget debate",
+      "description": "The union asks for recurring arts funding and a rethink of proposed cuts to Creative Wales, citing a survey of members living in Wales.",
+      "category": "Industry policy",
+      "source": "https://www.equity.org.uk/news/2026/culture-is-work-investing-in-wales-creative-future",
+      "subjectKey": "policy:wales-creative-work-budget-2027-28",
+      "developmentKey": "equity-december-survey-and-budget-response",
+      "storyKey": "policy:wales-creative-work-budget-2027-28/equity-december-survey-and-budget-response",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Pierhead_%26_Senedd_Buildings.jpg",
+        "alt": "The Pierhead and Senedd buildings on Cardiff Bay",
+        "credit": "Archive photograph: Rtadams",
+        "source": "https://commons.wikimedia.org/wiki/File:Pierhead_%26_Senedd_Buildings.jpg",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "width": 4288,
+        "height": 2848,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/maya-daisy-haggard-bella-ramsey-bfi-preview.html",
+      "date": "2026-12-10",
+      "title": "Daisy Haggard and Bella Ramsey bring Maya to BFI Southbank",
+      "description": "The Channel 4 thriller previews on the South Bank on 10th December, with its actors and executive producer due to take questions.",
+      "category": "Television",
+      "source": "https://whatson.bfi.org.uk/online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=maya-episode-1-preview-qanda",
+      "subjectKey": "maya-channel-4-daisy-haggard",
+      "developmentKey": "bfi-southbank-cast-preview-december-2026",
+      "storyKey": "maya-channel-4-daisy-haggard/bfi-southbank-cast-preview-december-2026",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Bella_Ramsey-3057.jpg/1280px-Bella_Ramsey-3057.jpg",
+        "alt": "Bella Ramsey at the 2026 Berlin International Film Festival, archive photograph",
+        "credit": "Harald Krichel / Wikimedia Commons (archive; CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Bella_Ramsey-3057.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/glasgow-film-festival-2027-salvation-fight-me-galas.html",
+      "date": "2026-12-10",
+      "title": "Two Glasgow debut features land gala premieres at Glasgow Film Festival",
+      "description": "Tom Nicoll’s Salvation opens the 2027 festival, and Sarah Grant’s Fight Me gets the first Lord Provost of Glasgow Gala.",
+      "category": "Film",
+      "source": "https://www.screen.scot/news/2026/december/glasgow-film-festival-reveals-2027-opening-gala",
+      "subjectKey": "glasgow-film-festival-2027",
+      "developmentKey": "opening-gala-salvation-fight-me-announcement",
+      "storyKey": "glasgow-film-festival-2027/opening-gala-salvation-fight-me-announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Glasgow_Film_Theatre%2C_12_Rose_Street%2C_Glasgow.jpg/1280px-Glasgow_Film_Theatre%2C_12_Rose_Street%2C_Glasgow.jpg",
+        "alt": "The exterior of Glasgow Film Theatre on Rose Street, archive photograph",
+        "credit": "Stinglehammer / Wikimedia Commons (archive; CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Film_Theatre,_12_Rose_Street,_Glasgow.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 720,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/so-this-is-what-happened-omnibus-december-2026.html",
+      "date": "2026-12-10",
+      "title": "Six true stories get a night of their own at Omnibus Theatre",
+      "description": "Clapham’s live storytelling series returns on 11th December, with six speakers telling stories from their own lives.",
+      "category": "Fringe preview",
+      "source": "https://www.omnibus-clapham.org/whatson/so,-this-is-what-happened",
+      "subjectKey": "event:so-this-is-what-happened-omnibus:2026-12-11",
+      "developmentKey": "december-edition-preview",
+      "storyKey": "event:so-this-is-what-happened-omnibus:2026-12-11/december-edition-preview",
+      "venue": "Omnibus Theatre, Clapham",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-11",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/so-this-is-what-happened-omnibus-december-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/so-this-is-what-happened-omnibus-december-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

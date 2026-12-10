@@ -20,7 +20,11 @@ jobs:
       - name: Test translation, source freshness and canonical inventory
         run: |
           node --test scripts/i18n/preview.test.mjs scripts/i18n/original-layout.test.mjs
-          PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts/i18n -p test_inventory.py
+          PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts/i18n -p 'test_*.py'
+      - name: Evaluate backfill against the checked-out English pages
+        run: |
+          python3 scripts/i18n/translation_queue.py . --manifest scripts/i18n/pilot-manifest.json --summary
+          python3 scripts/i18n/translation_queue.py . --manifest scripts/i18n/pilot-manifest.json > translation-queue.json
       - name: Build isolated preview
         run: |
           node scripts/i18n/preview.mjs _translation_preview
@@ -42,5 +46,12 @@ jobs:
         with:
           name: acting-uk-languages-preview
           path: _translation_preview/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Publish the independently generated queue report
+        uses: actions/upload-artifact@v6
+        with:
+          name: acting-uk-translation-queue
+          path: translation-queue.json
           if-no-files-found: error
           retention-days: 14

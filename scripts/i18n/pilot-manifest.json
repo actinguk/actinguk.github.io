@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "route": "/guides/actor-calendar/2026-12-10.html",
+      "locale": "de",
+      "source_sha256": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
+      "status": "reviewed"
+    },
+    {
+      "route": "/guides/actor-calendar/2026-12-10.html",
+      "locale": "fr",
+      "source_sha256": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
+      "status": "reviewed"
+    },
+    {
+      "route": "/guides/actor-calendar/2026-12-10.html",
+      "locale": "es",
+      "source_sha256": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
+      "status": "reviewed"
+    },
+    {
+      "route": "/guides/actor-calendar/2026-12-10.html",
+      "locale": "ko",
+      "source_sha256": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
+      "status": "reviewed"
+    },
+    {
+      "route": "/guides/actor-calendar/2026-12-10.html",
+      "locale": "zh-cn",
+      "source_sha256": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
+      "status": "reviewed"
+    },
+    {
+      "route": "/guides/actor-calendar/2026-12-10.html",
+      "locale": "ja",
+      "source_sha256": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
+      "status": "reviewed"
+    },
+    {
+      "route": "/guides/actor-calendar/2026-12-10.html",
+      "locale": "it",
+      "source_sha256": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
+      "status": "reviewed"
+    }
+  ]
+}

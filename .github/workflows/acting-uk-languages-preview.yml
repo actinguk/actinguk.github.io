@@ -1,0 +1,46 @@
+name: Acting UK languages preview
+on:
+  push:
+    branches: [acting-uk-languages]
+    paths:
+      - scripts/i18n/**
+      - .github/workflows/acting-uk-languages-preview.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Test translation, source freshness and canonical inventory
+        run: |
+          node --test scripts/i18n/preview.test.mjs scripts/i18n/original-layout.test.mjs
+          PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts/i18n -p test_inventory.py
+      - name: Build isolated preview
+        run: |
+          node scripts/i18n/preview.mjs _translation_preview
+          node scripts/i18n/original-layout.mjs . _translation_preview
+          printf '%s\n' 'Serve this folder with python3 -m http.server 8787, then open http://127.0.0.1:8787/de/guides/actor-calendar/2026-12-10.html.' > _translation_preview/README.txt
+      - name: Install browser test dependency
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.62.1
+          npx playwright install --with-deps chromium
+      - name: Test language switching and layouts in Chromium
+        run: |
+          python3 -m http.server 8787 --bind 127.0.0.1 --directory _translation_preview &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          for i in {1..20}; do curl -fs http://127.0.0.1:8787/de/ >/dev/null && break; sleep .25; done
+          node scripts/i18n/browser-preview.mjs
+      - name: Publish tested GitHub preview artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: acting-uk-languages-preview
+          path: _translation_preview/
+          if-no-files-found: error
+          retention-days: 14

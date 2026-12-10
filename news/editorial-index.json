@@ -4205,6 +4205,26 @@
         "height": 720,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/little-voice-national-theatre-press-night-2026.html",
+      "date": "2026-12-10",
+      "title": "Little Voice puts the work behind a singing performance centre stage",
+      "description": "Francesca Mills leads Jim Cartwright’s play at the National Theatre before a seven-stop tour of England.",
+      "category": "Theatre production",
+      "source": "https://images.nationaltheatre.org.uk/uploads/2026/11/The-Rise-and-Fall-of-Little-Voice-Rehearsal-Images-19.11.2026-1.pdf#page=3",
+      "subjectKey": "production:little-voice-national-theatre-2026",
+      "developmentKey": "dorfman-press-performance",
+      "storyKey": "production:little-voice-national-theatre-2026/dorfman-press-performance",
+      "image": {
+        "src": "https://actinguk.com/news/little-voice-national-theatre-press-night-2026-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/little-voice-national-theatre-press-night-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

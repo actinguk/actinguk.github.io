@@ -2021,6 +2021,18 @@
       "developmentKey": "walthamstow-return",
       "venue": "Soho Theatre Walthamstow",
       "status": "published"
+    },
+    {
+      "url": "/news/little-voice-national-theatre-press-night-2026.html",
+      "date": "2026-12-10",
+      "title": "Little Voice puts the work behind a singing performance centre stage",
+      "description": "Francesca Mills leads Jim Cartwright’s play at the National Theatre before a seven-stop tour of England.",
+      "category": "Theatre production",
+      "source": "https://images.nationaltheatre.org.uk/uploads/2026/11/The-Rise-and-Fall-of-Little-Voice-Rehearsal-Images-19.11.2026-1.pdf#page=3",
+      "storyKey": "production:little-voice-national-theatre-2026/dorfman-press-performance",
+      "subjectKey": "production:little-voice-national-theatre-2026",
+      "developmentKey": "dorfman-press-performance",
+      "status": "published"
     }
   ],
   "removed": [

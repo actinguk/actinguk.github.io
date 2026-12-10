@@ -72,7 +72,7 @@ def report(html, js):
     shell_labels=['No edition has been published yet.','Latest edition','Also in this edition','More from this edition','Friday fringe picks','Three shows on our radar','See what’s on this week']
     for t in shell_labels:p.add(t,'daily.ui')
     dynamic=Static();dynamic.feed(daily);dynamic.close()
-    return {'schema':1,'source':{'page':'index.html','shell_sha256':key(shell),'js_sha256':key(js),'daily_sha256':key(daily)},
+    return {'schema':1,'source':{'page':'index.html','shell_sha256':key(shell.rstrip('\n')),'js_sha256':key(js),'daily_sha256':key(daily)},
             'strings':{key(t):{'en':t,'contexts':sorted(c)} for t,c in sorted(p.items.items())},
             'bindings':semantic,
             'daily':{'translatable_shell_labels':{t:key(t) for t in shell_labels},'sample_nodes':len(dynamic.items),'rebuild_from':'news/editorial-index.json','join_key':'canonical article URL + revision hash + locale'}}

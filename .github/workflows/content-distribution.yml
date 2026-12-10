@@ -15,7 +15,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pages: write
   actions: write
 concurrency:
   group: actinguk-distribution
@@ -38,6 +37,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          if [[ $(TZ=Europe/London date +%H%M) > 1130 ]]; then exit 0; fi
           day=$(TZ=Europe/London date +%F)
           if ! git ls-remote --exit-code --heads origin newsroom-inbox >/dev/null; then exit 0; fi
           git fetch --no-tags origin refs/heads/newsroom-inbox:refs/remotes/origin/newsroom-inbox
@@ -58,34 +58,45 @@ jobs:
           a=json.load(open('news/editorial-index.json'))['articles']
           assert len({x['url'] for x in a})==len(a)
           PY
-      - name: Save updated discovery files and request Pages build
+      - name: Save discovery files and reconcile workflow-mode Pages
+        id: reconcile
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "actinguk-distribution[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml london-fringe-theatre/calendar/index.html casting-opportunities/index.html follow/index.html
-          changed=false
           if ! git diff --cached --quiet; then
             git commit -m "Refresh newsroom discovery files"
             git push origin HEAD:main
-            changed=true
           fi
-          # Retry a previously unsuccessful build even when the generated files
-          # are already committed. Do not request a build for a live match.
-          if [ "$changed" = true ] || ! curl --fail --silent --show-error --max-time 15 https://actinguk.com/news-sitemap.xml | cmp -s - news-sitemap.xml; then
-            # A GITHUB_TOKEN commit does not trigger branch-based Pages builds.
-            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::Explicit Pages build request failed; live verification will determine whether submission is safe."
+          expected=$(git rev-parse HEAD)
+          actual=$(curl --fail --silent --show-error --max-time 15 -H 'Cache-Control: no-cache' "https://actinguk.com/release-id.txt?commit=$expected" || true)
+          if [ "$actual" = "$expected" ]; then
+            echo "release=$expected" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
+          remote=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+          if [ "$remote" != "$expected" ]; then
+            echo "::notice::A newer main commit is available; leaving distribution to its run."
+            exit 0
+          fi
+          active=$(gh run list --workflow kokoro-audio.yml --branch main --commit "$expected" --limit 15 --json status --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$active" = 0 ]; then
+            gh workflow run kokoro-audio.yml --ref main
+          fi
+          echo "::notice::Pages release $expected is not live yet; no notifications sent."
       - name: Verify live URLs and send notifications
+        if: steps.reconcile.outputs.release != ''
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          SITE_RELEASE_SHA: ${{ steps.reconcile.outputs.release }}
         run: node scripts/distribute.mjs
       - name: Independent daily publication quota audit
         if: always() && github.event_name == 'schedule'
         run: |
           python3 - <<'PY'
-          import json, sys
+          import json, re, sys
           from datetime import datetime, time
           from pathlib import Path
           from zoneinfo import ZoneInfo
@@ -93,6 +104,9 @@ jobs:
           now = datetime.now(ZoneInfo('Europe/London'))
           if now.time() < time(10, 30):
               print('Daily publication recovery window still open.')
+              sys.exit(0)
+          if now.time() >= time(11, 30):
+              print('Daily publication check window closed.')
               sys.exit(0)
           today = now.date().isoformat()
           index = json.loads(Path('news/editorial-index.json').read_text(encoding='utf-8'))['articles']
@@ -110,7 +124,7 @@ jobs:
           counts = {'/news/': 0, '/london-fringe-theatre/': 0}
           for url in sorted(indexed.keys() & registered.keys()):
               a, b = indexed[url], registered[url]
-              if url in retired or not url.endswith('.html') or '..' in url:
+              if url in retired or not re.fullmatch(r'/(?:news|london-fringe-theatre)/[a-z0-9-]+\.html', url):
                   errors.append('Invalid or retired URL: ' + url)
                   continue
               if any(a.get(k) != b.get(k) for k in ('date','title','description','source','storyKey','subjectKey','developmentKey')):
@@ -134,9 +148,35 @@ jobs:
           print(summary)
           if any(n != targets[section] for section, n in counts.items()):
               errors.append('Daily quota not met exactly: ' + summary)
+          if not errors:
+              from concurrent.futures import ThreadPoolExecutor
+              from time import time_ns
+              from urllib.request import Request, urlopen
+              base = 'https://actinguk.com'
+              def public_html(path):
+                  url = base + path + '?quota-audit=' + str(time_ns())
+                  req = Request(url, headers={'User-Agent': 'ActingUK-Quota-Check/1.0', 'Cache-Control': 'no-cache'})
+                  with urlopen(req, timeout=12) as response:
+                      if response.status != 200 or response.geturl() != url or response.headers.get_content_type() != 'text/html':
+                          raise ValueError('Unexpected public response for ' + path)
+                      return response.read().decode('utf-8')
+              def verify(path):
+                  try:
+                      html = public_html(path)
+                      if f'href="{base}{path}"' not in html or f'<time datetime="{today}"' not in html:
+                          return 'Live article canonical or date did not match: ' + path
+                  except Exception as exc:
+                      return f'Live article check failed: {path}: {exc}'
+              with ThreadPoolExecutor(max_workers=6) as pool:
+                  errors.extend(error for error in pool.map(verify, sorted(indexed)) if error)
+              try:
+                  homepage = public_html('/')
+                  errors.extend('Article missing from live homepage: ' + url for url in sorted(indexed) if f'href="{url}"' not in homepage)
+              except Exception as exc:
+                  errors.append(f'Live homepage check failed: {exc}')
           if errors:
               for e in errors:
                   print('::error::' + e)
               sys.exit(1)
-          print('Daily quota audit passed.')
+          print('Daily quota audit passed: article URLs and homepage verified live.')
           PY

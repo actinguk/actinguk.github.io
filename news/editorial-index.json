@@ -4217,13 +4217,13 @@
       "developmentKey": "dorfman-press-performance",
       "storyKey": "production:little-voice-national-theatre-2026/dorfman-press-performance",
       "image": {
-        "src": "https://actinguk.com/news/little-voice-national-theatre-press-night-2026-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/little-voice-national-theatre-press-night-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/assets/edition-2026-12-10/little-002.jpg",
+        "alt": "Little Voice cast rehearsing at the National Theatre, in four photographs",
+        "credit": "Rehearsal photographs: Sam Taylor / National Theatre",
+        "source": "https://images.nationaltheatre.org.uk/uploads/2026/11/The-Rise-and-Fall-of-Little-Voice-Rehearsal-Images-19.11.2026-1.pdf",
+        "width": 1001,
+        "height": 664,
+        "kind": "press photograph"
       }
     },
     {
@@ -4237,13 +4237,14 @@
       "developmentKey": "round-three-deadline",
       "storyKey": "funding:bfi-discovery-features-2026/round-three-deadline",
       "image": {
-        "src": "https://actinguk.com/news/bfi-discovery-feature-funding-december-deadline-2026-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/bfi-discovery-feature-funding-december-deadline-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/assets/edition-2026-12-10/bfi.webp",
+        "alt": "The entrance to BFI Southbank, London",
+        "credit": "Archive photograph of BFI Southbank: Ewan Munro (web version; uncropped)",
+        "source": "https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 542,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -4260,13 +4261,14 @@
       "startDate": "2026-12-13",
       "endDate": "2027-01-03",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/not-so-good-robin-hood-thisegg-omnibus-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/not-so-good-robin-hood-thisegg-omnibus-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/assets/edition-2026-12-10/omnibus.webp",
+        "alt": "The former Clapham library building that now houses Omnibus Theatre",
+        "credit": "Archive photograph of the Omnibus Theatre building: Reading Tom (web version; uncropped)",
+        "source": "https://commons.wikimedia.org/wiki/File:Former_Library_%288714311291%29.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1080,
+        "height": 810,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -4283,13 +4285,14 @@
       "startDate": "2026-12-17",
       "endDate": "2026-12-19",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/archives-of-a-crescent-cut-moose-pleasance-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/archives-of-a-crescent-cut-moose-pleasance-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/assets/edition-2026-12-10/hilldrop.webp",
+        "alt": "Hilldrop Crescent in north London, looking from Leighton Road",
+        "credit": "Archive photograph of Hilldrop Crescent: Christopher Hilton / Geograph (web version; uncropped)",
+        "source": "https://www.geograph.org.uk/photo/6022725",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1080,
+        "height": 718,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -4306,13 +4309,14 @@
       "startDate": "2026-12-12",
       "endDate": "2026-12-24",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/gingerbread-man-stuff-nonsense-albany-deptford-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/gingerbread-man-stuff-nonsense-albany-deptford-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/assets/edition-2026-12-10/albany.webp",
+        "alt": "The Albany arts centre on Douglas Way in Deptford",
+        "credit": "Archive photograph of The Albany: Stephen Craven / Geograph (web version; uncropped)",
+        "source": "https://www.geograph.org.uk/photo/260624",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -4329,13 +4333,14 @@
       "startDate": "2026-12-08",
       "endDate": "2027-01-03",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/aliens-love-panta-claus-artsdepot-north-finchley-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/aliens-love-panta-claus-artsdepot-north-finchley-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/assets/edition-2026-12-10/arts.webp",
+        "alt": "The artsdepot building at Tally Ho Corner in North Finchley",
+        "credit": "Archive photograph of artsdepot: Philafrenzy (web version; uncropped)",
+        "source": "https://commons.wikimedia.org/wiki/File:Artsdepot%2C_North_Finchley_01.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1080,
+        "height": 810,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -4415,13 +4420,14 @@
       "startDate": "2026-12-11",
       "endDate": "2026-12-11",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/so-this-is-what-happened-omnibus-december-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/so-this-is-what-happened-omnibus-december-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/assets/edition-2026-12-10/omnibus2.webp",
+        "alt": "The Old Clapham Library building, now Omnibus Theatre, seen from across the road",
+        "credit": "Archive photograph of the Omnibus Theatre building: Mike Faherty / Geograph (web version; uncropped)",
+        "source": "https://commons.wikimedia.org/wiki/File:Clapham_Library_-_geograph.org.uk_-_1402404.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
       }
     }
   ]

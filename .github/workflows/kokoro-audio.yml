@@ -144,6 +144,18 @@ jobs:
         run: |
           python scripts/normalise_site_ui.py --site _site
           python scripts/normalise_site_ui.py --site _site --check
+      - name: Add reviewed language editions without blocking English
+        if: steps.mode.outputs.deploy == 'true'
+        run: |
+          mkdir _site_i18n
+          if cp -a _site/. _site_i18n/ && python3 scripts/i18n/publish-languages.py --source . --site _site_i18n; then
+            mv _site _site_english
+            mv _site_i18n _site
+            rm -rf _site_english
+          else
+            rm -rf _site_i18n
+            echo "::warning::Language build skipped; publishing unchanged English edition"
+          fi
       - name: Install and verify shared favicons
         run: python scripts/install_favicons.py --site _site
       - name: Install privacy-conscious analytics on all published pages

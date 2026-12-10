@@ -1,0 +1,155 @@
+"""Build reviewed public translations and add a small, additive language control."""
+import argparse
+import hashlib
+from html import escape
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+
+from inventory import ORIGIN, inventory
+
+HERE = Path(__file__).resolve().parent
+LOCALES = json.loads((HERE / "locales.json").read_text())
+ABOUT = json.loads((HERE / "about.json").read_text())
+PATHS = {"/about/": "about/index.html", "/guides/actor-calendar/2026-12-10.html": "guides/actor-calendar/2026-12-10.html"}
+APPROVED = {
+    "/about/": "27081b3df2e4be46300db0de4fad8c9d7e97b0447cfc3342e02ff4f3bf46f4b8",
+    "/guides/actor-calendar/2026-12-10.html": "5c6ec2a9cdd7ab7574065f59cae0cac825660732b93fec71ff3cec2f9a705b11",
+}
+CODES = {"en":"EN","de":"DE","fr":"FR","es":"ES","ko":"KO","zh-cn":"中文","ja":"日本語","it":"IT"}
+LANGUAGE = {"en":{"label":"English","lang":"en-GB","language":"Language"},**LOCALES}
+FALLBACK = {"en":"This page is in English. See what’s available in another language:",
+    "de":"Diese Seite ist noch nicht in der ausgewählten Sprache verfügbar.",
+    "fr":"Cette page n’est pas encore disponible dans la langue choisie.",
+    "es":"Esta página aún no está disponible en el idioma elegido.",
+    "ko":"이 페이지는 아직 선택한 언어로 제공되지 않습니다.",
+    "zh-cn":"此页面尚未提供所选语言的版本。",
+    "ja":"このページは選択した言語ではまだ公開されていません。",
+    "it":"Questa pagina non è ancora disponibile nella lingua scelta."}
+HEADER = re.compile(r'<header\b[^>]*>.*?</header>',re.I|re.S)
+CSS = '<link rel="stylesheet" href="/assets/language-chip.css">'
+JS = '<script src="/assets/language-chip.js" defer></script>'
+ABOUT_EN = (
+    "Acting UK brings together practical career guidance, training, casting and representation resources for actors at different stages. The directory is selective and is not an official accreditation or ranking.",
+    "Our articles are editorial resources, not advice from a casting director, lawyer or immigration adviser unless explicitly attributed to a qualified contributor.",
+)
+def translated_path(locale, route):
+    return route if locale == "en" else "/" + locale + route
+
+def about_page(source, locale):
+    d = ABOUT[locale]; t = LOCALES[locale]
+    mapped = {
+        "About Acting UK":d["title"],"Independent editorial resource":d["kicker"],
+        "An independent, free-to-browse editorial guide for actors in the British acting industry.":d["lead"],
+        "Why Acting UK exists":d["h1"],ABOUT_EN[0]:d["p1"],"Our editorial approach":d["h2"],ABOUT_EN[1]:d["p2"],"Our standards":d["h3"],
+        "Keep exploring":d["more"],"Acting UK resources":d["resources"],"Full resource directory":d["full"],
+        "Career guides":d["careers"],"The Actor’s Journal":d["journal"],"How we research our guides":d["research"],
+        "Home":t["home"],"Training":d["training"],"Agents":d["agents"],"Casting":t["casting"],
+        "Coaches":d["coaches"],"Guides":t["guide"],"Journal":d["journal"],"About":d["about"],"Editorial policy":d["policy"],
+        "Directory methodology":d["method"],"Contact":d["contact"],"Privacy":t["privacy"],"Independent guidance for UK actors.":d["footer"],
+    }
+    if locale in ("zh-cn","ja","ko"):
+        separator,final = ("、","和") if locale=="zh-cn" else ("、","、") if locale=="ja" else (", ",", ")
+    else:
+        separator,final=", ", {"de":" und ","fr":", ainsi que ","es":" y ","it":" e "}[locale]
+    links = [f'<a href="{path}">{escape(d[k])}</a>' for path,k in (
+        ("/editorial-policy/","policyLink"),("/directory-methodology/","methodLink"),("/authors/","authorLink"))]
+    tight=locale in ("ja","ko")
+    cn=locale=="zh-cn"
+    para = "<p>" + (escape(d["pre"])+(" " if d["pre"] and not cn else "")) + links[0]+separator+links[1]+final+links[2]+("" if tight else "。" if cn else ". ")+escape(d["p3"])+"</p>"
+    out, n = re.subn(r"<p>Read our <a .*?</p>",lambda _:para,source,count=1,flags=re.S)
+    if n != 1: raise ValueError("About editorial links changed")
+    out = re.sub(r'>([^<>]+)<',lambda m: ">"+escape(mapped.get(m[1],m[1]))+"<" if m[1] in mapped else m[0],out)
+    out = out.replace("ACTING UK / Independent editorial resource","ACTING UK / "+escape(d["kicker"]))
+    out = re.sub(r'<title>.*?</title>',lambda _:f'<title>{escape(d["title"])} | Acting UK</title>',out,flags=re.S,count=1)
+    out = re.sub(r'<meta name="description" content="[^"]*">',lambda _:f'<meta name="description" content="{escape(d["lead"])}">',out,count=1)
+    for name,value in [("og:title",d["title"]),("og:description",d["lead"])]:
+        out=re.sub(f'<meta property="{name}" content="[^"]*">',lambda _:f'<meta property="{name}" content="{escape(value)}">',out,count=1)
+    out = re.sub(r'(<html lang=")[^"]+(")',lambda m:m[1]+t["lang"]+m[2],out,count=1)
+    return re.sub(r'<script type="application/ld\+json">.*?</script>','',out,flags=re.S)
+
+def alternate(routes, route):
+    if route not in routes: return ""
+    versions = [("x-default",route),*((v["lang"],translated_path(k,route)) for k,v in LANGUAGE.items())]
+    return "".join(f'<link rel="alternate" hreflang="{lang}" href="{ORIGIN}{path}">' for lang,path in versions)
+
+def chip(route, locale, routes):
+    same=route in routes
+    hub="/about/" if "/about/" in routes else next(iter(sorted(routes)),None)
+    note="" if same else '<li class="language-chip-note">'+escape(FALLBACK["en"] if hub else "More languages are in preparation.")+'</li>'
+    rows=[]
+    for key,meta in LANGUAGE.items():
+        current=key==locale
+        label=escape(meta["label"])+(' <span aria-hidden="true">✓</span>' if current else "")
+        dest=translated_path(key,route if same or key=="en" else hub) if same or key=="en" or hub else None
+        item=f'<a lang="{meta["lang"]}" href="{dest}"'+(' aria-current="page"' if current else '')+'>'+label+'</a>' if dest else f'<span lang="{meta["lang"]}">{label}</span>'
+        rows.append("<li>"+item+"</li>")
+    m=LANGUAGE[locale]
+    return '<details class="language-chip"><summary aria-label="'+escape(m["language"]+": "+m["label"])+'">'+CODES[locale]+'<span aria-hidden="true"> ▾</span></summary><ul>'+note+''.join(rows)+'</ul></details>'
+
+def add_control(source, route, locale, routes):
+    if 'class="language-chip"' in source: raise ValueError(f"{route}: language control already present")
+    control=chip(route,locale,routes)
+    head=HEADER.search(source)
+    if not head:
+        # Rare canonical templates without a masthead still get a usable control.
+        out,n=re.subn(r'(<body\b[^>]*>)',lambda m:m[1]+'<div class="language-chip-standalone">'+control+'</div>',source,1,flags=re.I)
+        if n!=1: raise ValueError(f"{route}: cannot find page body")
+    else:
+        mark=head[0].find('<button class="mobile"')
+        if mark<0: mark=head[0].lower().rfind("</div>")
+        if mark<0: mark=head[0].lower().rfind("</header>")
+        out=source[:head.start()+mark]+control+source[head.start()+mark:]
+    if "</head>" not in out: raise ValueError(f"{route}: no closing head")
+    return out.replace("</head>",CSS+JS+alternate(routes,route)+"</head>",1)
+
+def prepare_locale(raw, route, locale, source):
+    if route=="/about/":
+        html=about_page(raw,locale)
+    else:
+        html=subprocess.check_output(["node",str(HERE/"render-briefing.mjs"),str(source/PATHS[route]),locale],text=True)
+        html=re.sub(r'<nav class="crumb"[^>]*data-language-picker[^>]*>.*?</nav>','',html,1,flags=re.S)
+    html=re.sub(r'<meta name="robots"[^>]*>|<link rel="canonical"[^>]*>|<meta property="og:url"[^>]*>','',html)
+    html=re.sub(r'<script\b[^>]*src="/assets/analytics\.js"[^>]*>\s*</script>','',html)
+    # Existing relative public links still resolve to their English originals.
+    # Root-relative paths need no rewriting; hash links stay on the current page.
+    html=re.sub(r'href="(?![a-zA-Z]+:|/|#)([^"]+)"',lambda m:f'href="/{m[1]}"',html)
+    dest=ORIGIN+translated_path(locale,route)
+    html=html.replace("</head>",f'<link rel="canonical" href="{dest}"><meta property="og:url" content="{dest}"><meta name="robots" content="index,follow"></head>',1)
+    return html
+
+def apply(site, source):
+    inv=inventory(site)
+    if not inv["entries"]: raise ValueError("No canonical English public pages")
+    rows={r["route"]:r["file"] for r in inv["entries"]}
+    routes=set()
+    for route,file in PATHS.items():
+        if route in rows and hashlib.sha256((source/file).read_bytes()).hexdigest()==APPROVED[route]:
+            routes.add(route)
+        else:
+            print(f"Not publishing stale or unavailable translation: {route}",flush=True)
+    updates={}
+    for route, file in rows.items():
+        p=site/file
+        updates[p]=add_control(p.read_text(encoding="utf-8"),route,"en",routes)
+    for route in sorted(routes):
+        raw=(source/PATHS[route]).read_text(encoding="utf-8")
+        for locale in LOCALES:
+            path=site/locale/PATHS[route]
+            updates[path]=add_control(prepare_locale(raw,route,locale,source),route,locale,routes)
+    for path,html in updates.items():
+        path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_text(html,encoding="utf-8")
+    for name in ("language-chip.css","language-chip.js"):
+        shutil.copyfile(HERE/name,site/"assets"/name)
+    print(f"Added language control to {len(rows)} English pages; published {len(routes)*len(LOCALES)} approved translations.")
+    return routes
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--site",type=Path,required=True)
+    p.add_argument("--source",type=Path,required=True)
+    args=p.parse_args()
+    apply(args.site.resolve(),args.source.resolve())

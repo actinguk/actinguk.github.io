@@ -21,6 +21,8 @@ for(const width of [1440,390]){
    const languagePicker=page.locator('#acting-uk-header .language-chip > summary');
    if(!(await languagePicker.isVisible())) errors.push('Live language picker missing from the shared masthead at '+width+'px');
    else {
+    const underline=await languagePicker.locator('.language-chip-label').evaluate(el=>{const style=getComputedStyle(el,'::after');return {height:style.height,display:style.display,color:style.backgroundColor}});
+    if(underline.height!=='3px'||underline.display==='none'||underline.color==='rgba(0, 0, 0, 0)') errors.push('Language underline missing at '+width+'px');
     await languagePicker.click();
     const french=page.locator('#acting-uk-header .language-chip a[lang="fr"]');
     if(!(await french.isVisible())) errors.push('Language menu did not open at '+width+'px');

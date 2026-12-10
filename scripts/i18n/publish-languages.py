@@ -30,7 +30,7 @@ FALLBACK = {"en":"This page is in English. See what’s available in another lan
     "ja":"このページは選択した言語ではまだ公開されていません。",
     "it":"Questa pagina non è ancora disponibile nella lingua scelta."}
 HEADER = re.compile(r'<header\b[^>]*>.*?</header>',re.I|re.S)
-CSS = '<link rel="stylesheet" href="/assets/language-chip.css?v=masthead-1">'
+CSS = '<link rel="stylesheet" href="/assets/language-chip.css?v=underline-1">'
 JS = '<script src="/assets/language-chip.js?v=masthead-1" defer></script>'
 ABOUT_EN = (
     "Acting UK brings together practical career guidance, training, casting and representation resources for actors at different stages. The directory is selective and is not an official accreditation or ranking.",
@@ -88,7 +88,7 @@ def chip(route, locale, routes):
         item=f'<a lang="{meta["lang"]}" href="{dest}"'+(' aria-current="page"' if current else '')+'>'+label+'</a>' if dest else f'<span lang="{meta["lang"]}">{label}</span>'
         rows.append("<li>"+item+"</li>")
     m=LANGUAGE[locale]
-    return '<details class="language-chip"><summary aria-label="'+escape(m["language"]+": "+m["label"])+'">'+CODES[locale]+'<span aria-hidden="true"> ▾</span></summary><ul>'+note+''.join(rows)+'</ul></details>'
+    return '<details class="language-chip"><summary aria-label="'+escape(m["language"]+": "+m["label"])+'">'+'<span class="language-chip-label">'+CODES[locale]+'</span><span aria-hidden="true"> ▾</span></summary><ul>'+note+''.join(rows)+'</ul></details>'
 
 def add_control(source, route, locale, routes):
     if 'class="language-chip"' in source: raise ValueError(f"{route}: language control already present")

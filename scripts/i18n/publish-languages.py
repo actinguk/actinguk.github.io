@@ -195,6 +195,30 @@ def apply(site, source):
                 routes.add(route)
             except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
                 print(f"Translation held: {file.name}: {err}",flush=True)
+    # The calendar owns its structured source plus a known, isolated filter script.
+    # A missing, stale or malformed pack remains a noindex availability notice.
+    for pack_path in sorted((HERE/"calendar-reviewed").glob("*.json")):
+        route="/guides/actor-calendar/"
+        try:
+            if pack_path.is_symlink() or pack_path.stat().st_size>500000:
+                raise ValueError("unexpected calendar translation pack")
+            pack=json.loads(pack_path.read_text(encoding="utf-8"))
+            locale=pack["locale"]
+            if route not in rows or locale not in LOCALES or pack["route"]!=route or pack.get("reviewed") is not True or locale in availability.get(route,set()):
+                raise ValueError("unreviewed, duplicate or noncanonical calendar pack")
+            ready=subprocess.check_output([
+                "node", str(HERE/"calendar-index-locale.mjs"), "render",
+                str(source/rows[route]), str(source/"content/actor-calendar.json"),
+                str(pack_path)
+            ], text=True, stderr=subprocess.PIPE, timeout=30)
+            article_pages.setdefault(route,{})[locale]=ready
+            availability.setdefault(route,set()).add(locale)
+            routes.add(route)
+        except subprocess.CalledProcessError as err:
+            reason=re.search(r"(?:^|\n)Error: ([^\n]+)",err.stderr or "")
+            print(f"Translation held: {pack_path.name}: {reason[1] if reason else err}",flush=True)
+        except (OSError, ValueError, TypeError, KeyError, subprocess.TimeoutExpired) as err:
+            print(f"Translation held: {pack_path.name}: {err}",flush=True)
     updates={}
     for route, file in rows.items():
         p=site/file
@@ -225,7 +249,7 @@ def apply(site, source):
     for path,html in updates.items():
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(html,encoding="utf-8")
-    for name in ("language-chip.css","language-chip.js"):
+    for name in ("language-chip.css","language-chip.js","actor-calendar-locale.js"):
         shutil.copyfile(HERE/name,site/"assets"/name)
     print(f"Added language control to {len(rows)} English pages; published {sum(len(v) for v in availability.values())} approved translations.")
     return routes

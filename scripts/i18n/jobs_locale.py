@@ -106,6 +106,29 @@ def numeric(text):
     # Preserve factual numerals, even where the date's grammar/order changes.
     return Counter(v.replace(",","").replace(".","") for v in DIGITS.findall(text))
 
+MONTHS = ("January", "February", "March", "April", "May", "June",
+          "July", "August", "September", "October", "November", "December")
+MONTH_DAY_EN = re.compile(r"\b([0-9]{1,2})(?:st|nd|rd|th)\s+(" + "|".join(MONTHS) + r")\b")
+MONTH_DAY_EAST = re.compile(r"(?<![0-9])([0-9]{1,2})\s*[월月]\s*([0-9]{1,2})\s*[일日]")
+MONTH_EAST = re.compile(r"(?<![0-9])([0-9]{1,2})\s*[월月]")
+
+def matching_numbers_and_dates(english, target, locale):
+    if locale not in {"ja", "ko", "zh-cn"}:
+        return numeric(english) == numeric(target)
+    # East Asian dates normally number the month. Validate month/day pairs
+    # instead of rejecting the extra digits or discarding them unchecked.
+    en_dates = Counter((MONTHS.index(month)+1, int(day))
+                       for day, month in MONTH_DAY_EN.findall(english))
+    local_dates = Counter((int(month), int(day))
+                          for month, day in MONTH_DAY_EAST.findall(target))
+    if en_dates != local_dates:
+        return False
+    masked = MONTH_EAST.sub(" ", target)
+    # Never discard a numbered month that wasn't part of a validated pair.
+    if len(MONTH_EAST.findall(target)) != sum(local_dates.values()):
+        return False
+    return numeric(english) == numeric(masked)
+
 def amounts(text):
     return Counter(re.sub(r"\s+","",v) for v in MONEY.findall(text))
 
@@ -123,7 +146,7 @@ def render(source, pack):
         en=current["fields"][k]["english"]
         if not isinstance(v,str) or not v.strip() or v.strip()!=v or len(v)>4000 or any(ord(c)<32 for c in v):
             raise ValueError("invalid translated text: "+k)
-        if numeric(en)!=numeric(v) or amounts(en)!=amounts(v):raise ValueError("numerals or pounds changed: "+k)
+        if not matching_numbers_and_dates(en,v,locale) or amounts(en)!=amounts(v):raise ValueError("dates, numerals or pounds changed: "+k)
     out=source
     for start,end,old,_scope in reversed(Slots(source).spans):
         out=out[:start]+escape(targets[key(old)],quote=True)+out[end:]

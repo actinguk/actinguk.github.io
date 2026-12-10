@@ -4225,6 +4225,118 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/bfi-discovery-feature-funding-december-deadline-2026.html",
+      "date": "2026-12-10",
+      "title": "BFI’s December funding deadline is for producers, not casting applicants",
+      "description": "Discovery funding for debut feature directors closes at 5pm on the 16th of December, with a separate rolling route for Impact projects.",
+      "category": "Screen production",
+      "source": "https://www.bfi.org.uk/get-funding-support/create-films-tv-or-new-formats-storytelling/bfi-filmmaking-fund-discovery-impact-feature-funding",
+      "subjectKey": "funding:bfi-discovery-features-2026",
+      "developmentKey": "round-three-deadline",
+      "storyKey": "funding:bfi-discovery-features-2026/round-three-deadline",
+      "image": {
+        "src": "https://actinguk.com/news/bfi-discovery-feature-funding-december-deadline-2026-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/bfi-discovery-feature-funding-december-deadline-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/not-so-good-robin-hood-thisegg-omnibus-2026.html",
+      "date": "2026-12-10",
+      "title": "ThisEgg’s Robin Hood keeps the money in Clapham",
+      "description": "ThisEgg’s Christmas comedy musical at Omnibus Theatre turns its folk hero into the problem and builds audio description into every performance.",
+      "category": "Fringe preview",
+      "source": "https://www.omnibus-clapham.org/whatson/not-so-good-robin-hood",
+      "subjectKey": "production:not-so-good-robin-hood-thisegg-omnibus-2026",
+      "developmentKey": "clapham-run-preview",
+      "storyKey": "production:not-so-good-robin-hood-thisegg-omnibus-2026/clapham-run-preview",
+      "venue": "Omnibus Theatre, Clapham",
+      "startDate": "2026-12-13",
+      "endDate": "2027-01-03",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/not-so-good-robin-hood-thisegg-omnibus-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/not-so-good-robin-hood-thisegg-omnibus-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/archives-of-a-crescent-cut-moose-pleasance-2026.html",
+      "date": "2026-12-10",
+      "title": "Cut Moose looks beneath the floorboards of Hilldrop Crescent",
+      "description": "Puppetry, stop-motion and tiny cameras share the stage in Archives of a Crescent, a Pleasance preview built around North London residents’ memories.",
+      "category": "Fringe preview",
+      "source": "https://www.pleasance.co.uk/event/archives-crescent",
+      "subjectKey": "production:archives-of-a-crescent-cut-moose-pleasance-2026",
+      "developmentKey": "pleasance-london-preview",
+      "storyKey": "production:archives-of-a-crescent-cut-moose-pleasance-2026/pleasance-london-preview",
+      "venue": "Pleasance London, Studio",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-19",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/archives-of-a-crescent-cut-moose-pleasance-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/archives-of-a-crescent-cut-moose-pleasance-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/gingerbread-man-stuff-nonsense-albany-deptford-2026.html",
+      "date": "2026-12-10",
+      "title": "Stuff and Nonsense sends the Gingerbread Man running through Deptford",
+      "description": "The Albany’s Christmas show combines puppetry and live action, with a relaxed and BSL-interpreted performance on the first day.",
+      "category": "Fringe preview",
+      "source": "https://www.thealbany.org.uk/events/the-gingerbread-man",
+      "subjectKey": "production:gingerbread-man-stuff-nonsense-albany-2026",
+      "developmentKey": "deptford-public-run",
+      "storyKey": "production:gingerbread-man-stuff-nonsense-albany-2026/deptford-public-run",
+      "venue": "The Albany, Deptford",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-24",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/gingerbread-man-stuff-nonsense-albany-deptford-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/gingerbread-man-stuff-nonsense-albany-deptford-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/aliens-love-panta-claus-artsdepot-north-finchley-2026.html",
+      "date": "2026-12-10",
+      "title": "Aliens Love Panta Claus makes a musical out of a picture book",
+      "description": "Chandni Mistry and Jude Taylor’s stage adaptation plays at artsdepot in North Finchley until 3rd January.",
+      "category": "Fringe preview",
+      "source": "https://www.artsdepot.co.uk/event/aliens-love-panta-claus/",
+      "subjectKey": "production:aliens-love-panta-claus-artsdepot-2026",
+      "developmentKey": "north-finchley-stage-run",
+      "storyKey": "production:aliens-love-panta-claus-artsdepot-2026/north-finchley-stage-run",
+      "venue": "artsdepot, North Finchley",
+      "startDate": "2026-12-08",
+      "endDate": "2027-01-03",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/aliens-love-panta-claus-artsdepot-north-finchley-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/aliens-love-panta-claus-artsdepot-north-finchley-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

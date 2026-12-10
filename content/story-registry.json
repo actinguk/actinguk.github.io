@@ -2033,6 +2033,70 @@
       "subjectKey": "production:little-voice-national-theatre-2026",
       "developmentKey": "dorfman-press-performance",
       "status": "published"
+    },
+    {
+      "url": "/news/bfi-discovery-feature-funding-december-deadline-2026.html",
+      "date": "2026-12-10",
+      "title": "BFI’s December funding deadline is for producers, not casting applicants",
+      "description": "Discovery funding for debut feature directors closes at 5pm on the 16th of December, with a separate rolling route for Impact projects.",
+      "category": "Screen production",
+      "source": "https://www.bfi.org.uk/get-funding-support/create-films-tv-or-new-formats-storytelling/bfi-filmmaking-fund-discovery-impact-feature-funding",
+      "storyKey": "funding:bfi-discovery-features-2026/round-three-deadline",
+      "subjectKey": "funding:bfi-discovery-features-2026",
+      "developmentKey": "round-three-deadline",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/not-so-good-robin-hood-thisegg-omnibus-2026.html",
+      "date": "2026-12-10",
+      "title": "ThisEgg’s Robin Hood keeps the money in Clapham",
+      "description": "ThisEgg’s Christmas comedy musical at Omnibus Theatre turns its folk hero into the problem and builds audio description into every performance.",
+      "category": "Fringe preview",
+      "source": "https://www.omnibus-clapham.org/whatson/not-so-good-robin-hood",
+      "storyKey": "production:not-so-good-robin-hood-thisegg-omnibus-2026/clapham-run-preview",
+      "subjectKey": "production:not-so-good-robin-hood-thisegg-omnibus-2026",
+      "developmentKey": "clapham-run-preview",
+      "venue": "Omnibus Theatre, Clapham",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/archives-of-a-crescent-cut-moose-pleasance-2026.html",
+      "date": "2026-12-10",
+      "title": "Cut Moose looks beneath the floorboards of Hilldrop Crescent",
+      "description": "Puppetry, stop-motion and tiny cameras share the stage in Archives of a Crescent, a Pleasance preview built around North London residents’ memories.",
+      "category": "Fringe preview",
+      "source": "https://www.pleasance.co.uk/event/archives-crescent",
+      "storyKey": "production:archives-of-a-crescent-cut-moose-pleasance-2026/pleasance-london-preview",
+      "subjectKey": "production:archives-of-a-crescent-cut-moose-pleasance-2026",
+      "developmentKey": "pleasance-london-preview",
+      "venue": "Pleasance London, Studio",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/gingerbread-man-stuff-nonsense-albany-deptford-2026.html",
+      "date": "2026-12-10",
+      "title": "Stuff and Nonsense sends the Gingerbread Man running through Deptford",
+      "description": "The Albany’s Christmas show combines puppetry and live action, with a relaxed and BSL-interpreted performance on the first day.",
+      "category": "Fringe preview",
+      "source": "https://www.thealbany.org.uk/events/the-gingerbread-man",
+      "storyKey": "production:gingerbread-man-stuff-nonsense-albany-2026/deptford-public-run",
+      "subjectKey": "production:gingerbread-man-stuff-nonsense-albany-2026",
+      "developmentKey": "deptford-public-run",
+      "venue": "The Albany, Deptford",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/aliens-love-panta-claus-artsdepot-north-finchley-2026.html",
+      "date": "2026-12-10",
+      "title": "Aliens Love Panta Claus makes a musical out of a picture book",
+      "description": "Chandni Mistry and Jude Taylor’s stage adaptation plays at artsdepot in North Finchley until 3rd January.",
+      "category": "Fringe preview",
+      "source": "https://www.artsdepot.co.uk/event/aliens-love-panta-claus/",
+      "storyKey": "production:aliens-love-panta-claus-artsdepot-2026/north-finchley-stage-run",
+      "subjectKey": "production:aliens-love-panta-claus-artsdepot-2026",
+      "developmentKey": "north-finchley-stage-run",
+      "venue": "artsdepot, North Finchley",
+      "status": "published"
     }
   ],
   "removed": [

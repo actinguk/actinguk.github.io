@@ -151,6 +151,23 @@ for(const width of [1440,390]){
  if(!(await page.locator('#result').innerText()).startsWith('24 of 24'))errors.push('Journal topic filter reset failed '+width);
  await page.close();
 }
+
+async function checkLocaleMasthead(page,width,locale){
+ const layout=await page.locator('#acting-uk-header .auk-masthead').evaluate(el=>{
+  const rect=e=>e.getBoundingClientRect();
+  const nav=el.querySelector('.auk-links'), logo=rect(el.querySelector('.auk-logo'));
+  const chip=rect(el.querySelector('.language-chip > summary')), toggle=rect(el.querySelector('.auk-toggle'));
+  const header=rect(el), links=[...nav.querySelectorAll('a')].map(rect), epsilon=1;
+  const mobile=matchMedia('(max-width:1060px)').matches;
+  return {overlap:mobile
+   ? !toggle.width||chip.left<logo.right-epsilon||chip.right>toggle.left+epsilon||links.some(r=>r.width>0)
+   : !!toggle.width||!chip.width||links.some(r=>!r.width||r.left<logo.right-epsilon||r.right>chip.left+epsilon||r.top<header.top-epsilon||r.bottom>header.bottom+epsilon),
+   rows:new Set(links.map(r=>Math.round(r.top))).size};
+ });
+ if(layout.overlap)throw Error('Masthead overlaps or clips at '+locale+' '+width+'px');
+ if(locale==='uk'&&width===1440&&layout.rows<2)throw Error('Long Ukrainian menu no longer wraps into rows');
+}
+
 for(const width of [390,1440]){
  const page=await browser.newPage({viewport:{width,height:900}});
  await page.route('https://actinguk-analytics.actinguk.workers.dev/**',route=>route.abort());
@@ -173,6 +190,15 @@ for(const width of [390,1440]){
    await page.locator('main a[href="/'+locale+'/guides/"]').first().click({timeout:5000});
    await page.waitForURL('**/'+locale+'/guides/',{timeout:8000});
    if((await page.locator('html').getAttribute('lang'))!==lang)throw Error('Guides changed language');
+   await checkLocaleMasthead(page,width,locale);
+   if(width===1440){
+    for(const intermediate of [1060,1061,1200,1920]){
+     await page.setViewportSize({width:intermediate,height:900});
+     await page.waitForFunction(w=>window.innerWidth===w,intermediate);
+     await checkLocaleMasthead(page,intermediate,locale);
+    }
+    await page.setViewportSize({width,height:900});
+   }
    const notice=page.locator('[data-reading-original]');
    if(await notice.count()){
     if(!((await page.locator('meta[name="robots"]').getAttribute('content'))||'').includes('noindex'))throw Error('Notice is indexable');

@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Read-only post-deployment HTTP/TLS, CSS and sitemap checks."""
-from pathlib import re
-import Path
+from pathlib import Path
 from html.parser import HTMLParser
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError

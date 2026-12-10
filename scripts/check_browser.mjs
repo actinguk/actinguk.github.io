@@ -19,7 +19,7 @@ for(const width of [1440,390]){
   if(info.scroll>info.width+5)errors.push('Horizontal overflow '+path+' '+width);
   if(path==='/'){
    const languagePicker=page.locator('#acting-uk-header .language-chip > summary');
-   if(!(await languagePicker.isVisible())) errors.push('Live language picker missing from the shared masthead at '+width+'px');
+   if(!(await languagePicker.isVisible())) errors.push('Live language picker missing from the shared masthead at '+width+'px '+JSON.stringify(layout));
    else {
     const underline=await languagePicker.locator('.language-chip-label').evaluate(el=>{const style=getComputedStyle(el,'::after');return {height:style.height,display:style.display,color:style.backgroundColor}});
     if(underline.height!=='3px'||underline.display==='none'||underline.color==='rgba(0, 0, 0, 0)') errors.push('Language underline missing at '+width+'px');
@@ -162,7 +162,7 @@ async function checkLocaleMasthead(page,width,locale){
   return {overlap:mobile
    ? !toggle.width||chip.left<logo.right-epsilon||chip.right>toggle.left+epsilon||links.some(r=>r.width>0)
    : !!toggle.width||!chip.width||links.some(r=>!r.width||r.left<logo.right-epsilon||r.right>chip.left+epsilon||r.top<header.top-epsilon||r.bottom>header.bottom+epsilon),
-   rows:new Set(links.map(r=>Math.round(r.top))).size};
+   rows:new Set(links.map(r=>Math.round(r.top))).size, width:innerWidth, menu:rect(nav).toJSON(), logo:logo.toJSON(), chip:chip.toJSON(), toggle:toggle.toJSON(), links:links.map(r=>r.toJSON())};
  });
  if(layout.overlap)throw Error('Masthead overlaps or clips at '+locale+' '+width+'px');
  if(locale==='uk'&&width===1440&&layout.rows<2)throw Error('Long Ukrainian menu no longer wraps into rows');
@@ -195,6 +195,7 @@ for(const width of [390,1440]){
     for(const intermediate of [1060,1061,1200,1920]){
      await page.setViewportSize({width:intermediate,height:900});
      await page.waitForFunction(w=>window.innerWidth===w,intermediate);
+     await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
      await checkLocaleMasthead(page,intermediate,locale);
     }
     await page.setViewportSize({width,height:900});

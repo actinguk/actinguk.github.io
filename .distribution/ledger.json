@@ -27,9 +27,9 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/london-fringe-theatre/the-moth.html": {
-      "hash": "2220f5ded38533ac8886e7b5fad41294d79afcae29593ca611e8fca1c55235d5",
+      "hash": "0fb41e915bcf37d563489b70697311d663797db8a65f8c21c1269eed5e689e0a",
       "status": 200,
-      "at": "2026-11-14T18:13:51.762Z"
+      "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/news/barbara-broccoli-nfts-president.html": {
       "hash": "fe5b362f4ebaf078687223e6a5db54467886b09b3c7a8b7c7d1fe26cddec4dae",
@@ -62,34 +62,34 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/": {
-      "hash": "5e00d46770521ad14e970dcecabdeed4e9dd5e7a5471b0610126b712e343ffce",
+      "hash": "c5e4cf904c326feca93897b415c07c1e8c735fd93bae6597ab63d57f45c38a68",
       "status": 200,
-      "at": "2026-11-18T14:04:44.557Z"
+      "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "f966066559eb6a031c47826b508088faee74b8637ead9895ede5626c2a4e648b",
-      "status": 202,
-      "at": "2026-11-14T18:11:03.466Z"
+      "hash": "159822436eccec985c436a54c1e2139e8bdec17f3531a3cc0d16448a579b003f",
+      "status": 200,
+      "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "0551b6466edafdb956258b9f40f329d4481eac842529e26d4e9f0b37f4da456a",
+      "hash": "fb738288e5c7cc11340f667aeb101c3211f07f44d4b18b5cd0d5ea61eea3a59d",
       "status": 200,
-      "at": "2026-11-14T18:22:28.909Z"
+      "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/follow/": {
-      "hash": "ff5229508797833350b35b3a7258d09433f09a5d0a264a7c83b9aabe8c71ad7c",
-      "status": 202,
-      "at": "2026-11-14T18:11:03.466Z"
+      "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
+      "status": 200,
+      "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "14a5ba61fa9d47436acc84620ebbfff682d4381adc5dc1b2f0f4de6fb3f3b71c",
+      "hash": "809770cc734725237dac586b9e03fbf0f6d2a3e6f6a3e73b28a65723cdfbce2c",
       "status": 200,
-      "at": "2026-11-14T18:22:28.909Z"
+      "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "f5d3b9d0add634cd232f7872f67fe6e1e2074f3981b389c0416ff959527bcc8b",
-      "status": 202,
-      "at": "2026-11-14T18:11:03.466Z"
+      "hash": "f1d1c8aa20b40c2d6513124497565811327b959f48cd28bb0126d725bec4bd41",
+      "status": 200,
+      "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "22ccc50cb9062e1a9ff60fc8f92f19f38e5b0f16a9c7ffa4b12e0e5a2ddc299d",
@@ -920,12 +920,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T21:30:02.532Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/northern-broadsides-crime-and-punishment-tour-2027.html"
-    },
     {
       "at": "2026-12-09T21:30:02.532Z",
       "service": "IndexNow",
@@ -2303,6 +2297,20 @@
         "https://actinguk.com/news/uk-screen-statistics.html",
         "https://actinguk.com/news/bradford-venue-closure.html",
         "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html"
+      ]
+    },
+    {
+      "at": "2026-12-10T22:33:45.853Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/",
+        "https://actinguk.com/follow/",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/london-fringe-theatre/the-moth.html",
+        "https://actinguk.com/casting-opportunities/"
       ]
     }
   ]

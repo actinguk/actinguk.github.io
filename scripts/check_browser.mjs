@@ -119,13 +119,13 @@ for(const width of [1440,390]){
  }
  await nav.getByRole('link',{name:'Calendar',exact:true}).click();
  await page.waitForURL('**/guides/actor-calendar/');
- await page.waitForFunction(()=>document.querySelector('#acting-uk-header a[aria-current]')?.textContent==='Calendar');
+ await page.waitForFunction(()=>document.querySelector('#acting-uk-header .auk-links a[aria-current]')?.textContent==='Calendar');
  await page.goto(base+'/news/',{waitUntil:'domcontentloaded'});
  const jobsHeader=page.locator('#acting-uk-header');
  if(width===390) await jobsHeader.getByRole('button',{name:/open navigation/i}).click();
  await jobsHeader.getByRole('link',{name:'Jobs',exact:true}).click();
  await page.waitForURL('**/casting-opportunities/');
- await page.waitForFunction(()=>document.querySelector('#acting-uk-header a[aria-current="page"]')?.textContent==='Jobs');
+ await page.waitForFunction(()=>document.querySelector('#acting-uk-header .auk-links a[aria-current="page"]')?.textContent==='Jobs');
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  const disclosure=page.locator('#directory-search');
  if(await disclosure.getAttribute('open')!==null)errors.push('Homepage directory expanded by default '+width);

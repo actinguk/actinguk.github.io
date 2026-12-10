@@ -1,0 +1,21 @@
+name: Acting UK public edition audit
+on:
+  schedule:
+    - cron: '23 11 * * *'
+      timezone: Europe/London
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: actinguk-public-edition-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Verify the article pages, homepage, and media on the public site
+        run: python3 scripts/audit-public-edition.py

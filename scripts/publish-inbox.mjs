@@ -5,6 +5,7 @@ import {validate} from './editorial-guard.mjs';
 import {ordinalDateLabel as visible} from './editorial-date-labels.mjs';
 import {renderHomeEdition} from './render-home-edition.mjs';
 import {archiveCard} from './archive-card.mjs';
+import {readReserve} from './editorial-reserve.mjs';
 const day=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()),base='https://actinguk.com',sections=['news','london-fringe-theatre'];
 const read=p=>fs.readFileSync(p,'utf8'),write=(p,s)=>fs.writeFileSync(p,s),json=p=>JSON.parse(read(p)),save=(p,x)=>write(p,JSON.stringify(x,null,2)+'\n');
 const quota=json('scripts/editorial-quota.json');
@@ -56,17 +57,35 @@ function page(a,template){const {r,image,section,paragraphs,sources}=a,fringe=se
  const format=s=>execFileSync(process.execPath,['scripts/format_articles.mjs','--stdin'],{input:s,encoding:'utf8',maxBuffer:1024*1024});const result=format(html);if(format(result)!==result)throw Error('Formatting not idempotent');return result;
 }
 function insert(s,marker,add){if(s.split(marker).length!==2)throw Error('Expected unique insertion marker '+marker);return s.replace(marker,marker+'\n'+add+'\n')}
-const inbox=process.argv[2];if(!inbox)throw Error('Usage: node scripts/publish-inbox.mjs <inbox-directory>');
+const [inbox,flag,reserve,...extra]=process.argv.slice(2);if(!inbox||extra.length||(flag!==undefined&&(flag!=='--reserve'||!reserve)))throw Error('Usage: node scripts/publish-inbox.mjs <inbox-directory> [--reserve <reserve-directory>]');
 const index=json('news/editorial-index.json'),registry=json('content/story-registry.json');const baseline=validate(index,registry);if(baseline.length)throw Error('Existing editorial state invalid: '+baseline.join('; '));
 const counts=Object.fromEntries(sections.map(s=>[s,index.articles.filter(a=>a.date===day&&a.url.startsWith('/'+s+'/')).length]));
 if(sections.some(s=>counts[s]>quota[s]))throw Error('Existing quota exceeded; refusing additional writes');
 if(sections.every(s=>counts[s]===quota[s])){console.log('Quota already complete',counts);process.exit(0)}
-const directory=path.join(inbox,day);if(!fs.existsSync(directory)){console.log('No editorial input for',day,counts);process.exit(0)}
-const accepted=[];for(const name of fs.readdirSync(directory).filter(n=>/^[a-z0-9-]+\.json$/.test(n)).sort()){
- let batch;try{const p=path.join(directory,name);if(fs.lstatSync(p).isSymbolicLink()||fs.statSync(p).size>128000)throw Error('Invalid submission file');batch=json(p);if(!Array.isArray(batch)||batch.length>12)throw Error('Expected array of at most 12 articles')}catch(err){console.error('REJECT',name,err.message);continue}
- for(const draft of batch){try{const a=candidate(draft);if(counts[a.section]>=quota[a.section])continue;if(index.articles.some(r=>r.url===a.r.url)){console.log('Already published',a.r.url);continue}
- if(fs.existsSync(a.r.url.slice(1)))throw Error('Article path already exists');const problems=validate(index,registry,{preflight:true,candidates:[...accepted.map(x=>x.r),a.r]});if(problems.length)throw Error(problems.join('; '));accepted.push(a);counts[a.section]++;
- }catch(err){console.error('REJECT',name,err.message)}}
+const directory=path.join(inbox,day),accepted=[];
+function consider(draft,label,fromReserve=false){
+ try{
+  if(draft&&sections.includes(draft.section)&&counts[draft.section]>=quota[draft.section])return;
+  const a=candidate(draft);
+  if(index.articles.some(r=>r.url===a.r.url)){if(!fromReserve)console.log('Already published',a.r.url);return;}
+  if(fs.existsSync(a.r.url.slice(1)))throw Error('Article path already exists');
+  const problems=validate(index,registry,{preflight:true,candidates:[...accepted.map(x=>x.r),a.r]});
+  if(problems.length)throw Error(problems.join('; '));
+  accepted.push(a);counts[a.section]++;
+  if(fromReserve)console.log('RESERVE ACCEPTED',label,a.r.url);
+ }catch(err){console.error('REJECT',label,err.message);}
+}
+if(fs.existsSync(directory))for(const name of fs.readdirSync(directory).filter(n=>/^[a-z0-9-]+\.json$/.test(n)).sort()){
+ let batch;try{const p=path.join(directory,name);if(!fs.lstatSync(p).isFile()||fs.statSync(p).size>128000)throw Error('Invalid submission file');batch=json(p);if(!Array.isArray(batch)||batch.length>12)throw Error('Expected array of at most 12 articles');}catch(err){console.error('REJECT',name,err.message);continue;}
+ for(const draft of batch)consider(draft,name);
+}
+if(reserve&&sections.some(s=>counts[s]<quota[s])){
+ let reserveDrafts=[];
+ try{reserveDrafts=readReserve(reserve,day);}catch(err){console.error('RESERVE READ FAILED',err.message);}
+ for(const {label,draft} of reserveDrafts){
+  consider(draft,label,true);
+  if(sections.every(s=>counts[s]===quota[s]))break;
+ }
 }
 if(!accepted.length){console.log('No qualifying new stories',counts);process.exit(0)}
 const templateRow=[...index.articles].reverse().find(r=>r.url.startsWith('/news/')&&fs.existsSync(r.url.slice(1)));if(!templateRow)throw Error('No current article template');const template=read(templateRow.url.slice(1));

@@ -1,16 +1,23 @@
 name: Acting UK newsroom publisher
 on:
   push:
-    branches: [newsroom-inbox]
+    branches: [newsroom-inbox, main]
     paths:
       - 'inbox/**'
+      - 'scripts/editorial-reserve*.mjs'
+      - 'scripts/publish-inbox.mjs'
       - '.github/workflows/newsroom-publisher.yml'
+  schedule:
+    - cron: '53 10 * * *'
+      timezone: Europe/London
+    - cron: '07 11 * * *'
+      timezone: Europe/London
   workflow_dispatch:
 permissions:
   contents: write
   actions: write
 concurrency:
-  group: actinguk-newsroom-publisher
+  group: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && 'actinguk-newsroom-tests' || 'actinguk-newsroom-publisher' }}
   cancel-in-progress: false
 jobs:
   publish:
@@ -28,17 +35,18 @@ jobs:
       - name: Syntax and duplicate guard tests
         run: |
           node --check scripts/publish-inbox.mjs
-          node --test scripts/editorial-guard.test.mjs scripts/render-home-edition.test.mjs
+          node --test scripts/editorial-guard.test.mjs scripts/render-home-edition.test.mjs scripts/editorial-reserve.test.mjs
       - name: Recover ready editorial submissions atomically
+        if: github.event_name != 'push' || github.ref == 'refs/heads/newsroom-inbox'
         id: publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if ! git ls-remote --exit-code --heads origin newsroom-inbox >/dev/null; then
-            echo 'No submission branch yet.'
-            exit 0
-          fi
+          status=0
+          git ls-remote --exit-code --heads origin newsroom-inbox >/dev/null || status=$?
+          if [ "$status" = 2 ]; then exit 0; fi
+          if [ "$status" != 0 ]; then echo '::error::Cannot read the newsroom submission branch'; exit "$status"; fi
           git fetch --no-tags origin refs/heads/newsroom-inbox:refs/remotes/origin/newsroom-inbox
           git worktree add --detach "$RUNNER_TEMP/newsroom-inbox" origin/newsroom-inbox
           git config user.name "actinguk-newsroom[bot]"
@@ -47,7 +55,14 @@ jobs:
             git fetch --no-tags origin main
             git reset --hard origin/main
             git clean -fd -- news/ london-fringe-theatre/
-            node scripts/publish-inbox.mjs "$RUNNER_TEMP/newsroom-inbox/inbox"
+            local_hhmm=$(TZ=Europe/London date +%H%M)
+            if [ "$GITHUB_EVENT_NAME" = schedule ] && [[ "$local_hhmm" < 1052 || "$local_hhmm" > 1120 ]]; then
+              echo "::error::Scheduled reserve pass missed its London recovery window ($local_hhmm)"
+              exit 1
+            fi
+            args=("$RUNNER_TEMP/newsroom-inbox/inbox")
+            if [[ "$local_hhmm" > 1051 && "$local_hhmm" < 1121 ]]; then args+=(--reserve "$RUNNER_TEMP/newsroom-inbox/reserve"); fi
+            node scripts/publish-inbox.mjs "${args[@]}"
             git add -- news/ london-fringe-theatre/ content/story-registry.json index.html sitemap.xml news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml casting-opportunities/index.html follow/index.html
             if git diff --cached --quiet; then
               echo 'No new publication required or ready.'

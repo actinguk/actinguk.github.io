@@ -19,7 +19,7 @@ for(const width of [1440,390]){
   if(info.scroll>info.width+5)errors.push('Horizontal overflow '+path+' '+width);
   if(path==='/'){
    const languagePicker=page.locator('#acting-uk-header .language-chip > summary');
-   if(!(await languagePicker.isVisible())) errors.push('Live language picker missing from the shared masthead at '+width+'px '+JSON.stringify(layout));
+   if(!(await languagePicker.isVisible())) errors.push('Live language picker missing from the shared masthead at '+width+'px');
    else {
     const underline=await languagePicker.locator('.language-chip-label').evaluate(el=>{const style=getComputedStyle(el,'::after');return {height:style.height,display:style.display,color:style.backgroundColor}});
     if(underline.height!=='3px'||underline.display==='none'||underline.color==='rgba(0, 0, 0, 0)') errors.push('Language underline missing at '+width+'px');
@@ -164,7 +164,7 @@ async function checkLocaleMasthead(page,width,locale){
    : !!toggle.width||!chip.width||links.some(r=>!r.width||r.left<logo.right-epsilon||r.right>chip.left+epsilon||r.top<header.top-epsilon||r.bottom>header.bottom+epsilon),
    rows:new Set(links.map(r=>Math.round(r.top))).size, width:innerWidth, menu:rect(nav).toJSON(), logo:logo.toJSON(), chip:chip.toJSON(), toggle:toggle.toJSON(), links:links.map(r=>r.toJSON())};
  });
- if(layout.overlap)throw Error('Masthead overlaps or clips at '+locale+' '+width+'px');
+ if(layout.overlap)throw Error('Masthead overlaps or clips at '+locale+' '+width+'px '+JSON.stringify(layout));
  if(locale==='uk'&&width===1440&&layout.rows<2)throw Error('Long Ukrainian menu no longer wraps into rows');
 }
 
@@ -209,6 +209,31 @@ for(const width of [390,1440]){
    console.log('Locale navigation',width,locale,'passed');
   } catch(e){errors.push('Locale navigation '+width+' '+locale+': '+e.message);}
  }
+ try {
+  await page.goto(base+'/fr/guides/actor-calendar/',{waitUntil:'domcontentloaded'});
+  const form=page.locator('.calendar-filters[data-status-other]');
+  if(await form.count()){
+   await form.waitFor({state:'visible',timeout:8000});
+   await form.locator('[data-calendar-past]').check();
+   await form.locator('[data-calendar-type]').selectOption('extras');
+   const events=page.locator('.calendar-event:visible');
+   if(await events.count()<1||(await events.evaluateAll(rows=>rows.map(row=>row.dataset.type))).some(type=>type!=='extras'))throw Error('Wrong French calendar category');
+   if(!(await form.locator('[role=status]').textContent()).match(/[0-9]/))throw Error('Missing French calendar result count');
+   if(!((await events.first().locator('h3 a').getAttribute('href'))||'').startsWith('/fr/'))throw Error('Calendar event link leaves French edition');
+   console.log('French Calendar interactive',width,'passed');
+  }
+  await page.goto(base+'/uk/#directory',{waitUntil:'domcontentloaded'});
+  if(await page.locator('script[src^="/assets/home-uk-"]').count()){
+   if(!(await page.locator('main .call-sheet h1').innerText()).includes('Акторська газета'))throw Error('Missing Ukrainian homepage headline');
+   if(await page.locator('main .call-sheet time[datetime]').count()!==1)throw Error('Ukrainian edition has no actual publication date');
+   await page.locator('#directory-search[open]').waitFor({timeout:8000});
+   await page.locator('#search').fill('RADA');
+   const result=page.locator('#entries .entry h3 a').first();
+   if(!(await result.innerText()).includes('RADA')||!((await result.getAttribute('href'))||'').startsWith('/uk/'))throw Error('Ukrainian directory search lost result or language');
+   if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Ukrainian homepage overflows');
+   console.log('Ukrainian homepage interactive',width,'passed');
+  }
+ }catch(e){errors.push('Localized core controls '+width+': '+e.message);}
  await page.close();
 }
 await browser.close();

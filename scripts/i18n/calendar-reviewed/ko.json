@@ -1,0 +1,292 @@
+{
+  "format": 1,
+  "route": "/guides/actor-calendar/",
+  "sourceSha256": {
+    "html": "5e53833ffd275a85c1b5fb57137bd169990c794331d9d345f075bd7ad8dcbed8",
+    "data": "8c48860e10b97a4afcdeb28a7859d7f3e6162d7a4038ef9997f99f2ea214b391"
+  },
+  "ui": {
+    "eyebrow": "배우 신문 / 주요 일정",
+    "headline": "영국 배우 캘린더",
+    "lead": "지원할 때와 참석할 때를 알아보고, 각 일정이 배우 활동에 어떤 의미인지 확인하세요.",
+    "skip": "본문으로 건너뛰기",
+    "mainNavigation": "주 메뉴",
+    "industryNav": "업계 소식",
+    "castingNav": "캐스팅 기회",
+    "fringeNav": "런던 프린지",
+    "breadcrumb": "탐색 경로",
+    "home": "홈",
+    "crumbCalendar": "배우 캘린더",
+    "download": "캘린더 다운로드(.ics)",
+    "spotlight": "Spotlight 지원 시기",
+    "yearGuide": "2027년 배우 연간 가이드 읽기",
+    "extrasGuide": "유급 영화·TV 보조출연 일자리 찾기",
+    "headshots": "프로필 사진을 갱신할 시기",
+    "jumpMonth": "월 바로 가기",
+    "show": "표시할 일정",
+    "all": "전체 분류",
+    "past": "지난 일정 포함",
+    "watch": "주목할 일정",
+    "graduate": "Spotlight Graduate 멤버십:",
+    "festivals": "런던영화제, 그레이터맨체스터 프린지, 벨파스트 국제예술제:",
+    "verified": "현재 확인된 캐스팅 기회 보기",
+    "policy": "편집 방침",
+    "contact": "문의",
+    "follow": "팔로우",
+    "title": "영국 배우 캘린더",
+    "description": "영국 배우를 위한 지원, 축제 등록, 업계 행사 및 프리랜서 마감 일정입니다. 각 일정에는 간략한 안내와 공식 출처가 있습니다.",
+    "intro": "일자리를 찾거나 공연을 개발 중이라면 지원 일정부터 살펴보세요. 축제 일정은 참석 계획을 위한 것이며 오디션 날짜가 아닙니다. 유급 보조출연 일정은 촬영에 참여할 수 있어야 하는 날짜이며 지원 마감일이 아닙니다. 확인일: {0}. 모든 시간은 영국 현지 시각입니다.",
+    "graduateBody": "공식 안내상 마감은 1월이지만 정확한 날짜는 이 캘린더에서 확인되지 않았습니다. 이번 모집 마감일은 소속 과정 책임자에게 문의하세요. 일반 Performer 가입 절차는 별도입니다.",
+    "festivalBody": "{0}, {1}, {2}에서 2027년 전체 일정과 지원 기간을 확인하세요. 지난 일정의 연도만 바꿔 새 일정으로 표기하지 않습니다.",
+    "timeLocal": "영국 현지 시각 {0}",
+    "through": "{0}까지",
+    "type_apply": "지원 및 마감",
+    "type_festival": "축제",
+    "type_industry": "업계 일정",
+    "type_career": "경력 관리·행정",
+    "type_extras": "유급 보조출연 · 촬영일",
+    "count_one": "일정 {count}건",
+    "count_other": "일정 {count}건",
+    "count_empty": "조건에 맞는 예정 일정이 없습니다. 다른 분류를 선택하거나 지난 일정을 포함해 보세요."
+  },
+  "entries": {
+    "2026-12-10-0": {
+      "title": "WhatsOnStage 후보 명단 발표",
+      "summary": "대중 투표로 결정하는 연극상 후보 명단입니다. 캐스팅 공고가 아닙니다."
+    },
+    "2026-12-13-1": {
+      "title": "SeeSaw 유급 신체극 캐스팅 마감",
+      "summary": "Reallynice에 런던에서 오디션을 보는 프리랜서 신체극 또는 서커스 공연자 모집 공고가 올라왔습니다. 출연료는 하루 £175입니다."
+    },
+    "2026-12-16-2": {
+      "title": "Barbican Theatre Open Lab 온라인 질의응답",
+      "summary": "Open Lab 팀이 지원을 고려하는 사람들과 온라인으로 만납니다. 설명회이며 오디션이 아닙니다."
+    },
+    "2026-12-16-3": {
+      "title": "BFI Discovery 장편영화 제작 지원 마감",
+      "summary": "장편 데뷔 감독과 함께 제작자가 주도하는 자격 요건 충족 프로젝트의 영화 제작 지원 마감입니다. 배우 모집이 아닙니다."
+    },
+    "2027-01-04-4": {
+      "title": "Camden Fringe 공연 지원 접수 시작",
+      "summary": "런던에서 열리는 이 축제는 1월 4일에 공연 지원 접수를 시작한다고 밝혔습니다. 이 캘린더에는 마감일이 명시되어 있지 않습니다."
+    },
+    "2027-01-07-5": {
+      "title": "BAFTA 영화상 1차 후보 명단",
+      "summary": "BAFTA가 1월 하순 최종 후보 발표에 앞서 영화상 1차 후보 명단을 공개합니다."
+    },
+    "2027-01-11-6": {
+      "title": "Edinburgh Fringe 공연 등록 시작",
+      "summary": "Edinburgh Festival Fringe Society가 2027년 공연 등록을 시작합니다."
+    },
+    "2027-01-11-7": {
+      "title": "Jerwood Royal Court 신작 위촉 지원 마감",
+      "summary": "전국 단위의 이 기금은 제작자와 공연장을 통해 새 연극의 위촉을 지원합니다."
+    },
+    "2027-01-15-8": {
+      "title": "Barbican Theatre Open Lab 지원 마감",
+      "summary": "경력 초기·중기의 연극·무용 예술가와 단체를 위한 2027년 창작 개발 레지던시입니다. 협업자 보수에 보탤 수 있도록 £2,500를 지원합니다."
+    },
+    "2027-01-15-9": {
+      "title": "National Student Drama Festival 공연 신청 마감",
+      "summary": "Curve는 레스터의 NSDF27에 작품을 선보이기 위한 신청 마감일을 1월 15일로 안내합니다."
+    },
+    "2027-01-18-10": {
+      "title": "Theatre503 Rapid Write Response 접수 마감",
+      "summary": "Theatre503 프로그램에 응답하는 단막 대본의 접수 마감입니다. 해당 회차의 안내를 확인하세요."
+    },
+    "2027-01-19-11": {
+      "title": "BAFTA 영화상 최종 후보 발표",
+      "summary": "BAFTA가 2027년 영화상의 최종 후보 명단을 발표합니다."
+    },
+    "2027-01-27-12": {
+      "title": "Edinburgh Fringe 1차 티켓 판매용 공연 소개 교정본 승인",
+      "summary": "1차 티켓 판매에 참여하려는 공연은 1월 27일까지 공연 소개 교정본을 승인해야 합니다."
+    },
+    "2027-01-31-13": {
+      "title": "Self Assessment 온라인 세금 신고 마감",
+      "summary": "신고 의무가 있는 경우 영국 2025–26 과세연도 온라인 신고는 1월 31일 오후 11시 59분까지입니다. 납부할 세금도 보통 같은 기한이 적용됩니다."
+    },
+    "2027-01-31-14": {
+      "title": "Theatre503 International Playwriting Award 접수 마감",
+      "summary": "Theatre503은 데뷔 및 경력 초기 극작가의 마감일을 1월 31일로 안내합니다. 마감 시각에 관한 안내 문구는 서로 일치하지 않습니다."
+    },
+    "2027-02-10-15": {
+      "title": "Brighton Fringe 인쇄 안내책자 등록 마감",
+      "summary": "인쇄 안내책자에 실리려면 이 날까지 등록하세요. 축제 최종 등록 마감보다 이른 일정입니다."
+    },
+    "2027-02-21-16": {
+      "title": "EE BAFTA 영화상",
+      "summary": "BAFTA가 2027년 영화상 수상자를 발표합니다."
+    },
+    "2027-02-24-17": {
+      "title": "Glasgow Film Festival",
+      "summary": "글래스고에서 2월 24일부터 3월 7일까지 열립니다."
+    },
+    "2027-02-28-18": {
+      "title": "WhatsOnStage Awards 시상식",
+      "summary": "대중 투표로 결정하는 연극상 시상식이 다시 London Palladium에서 열립니다."
+    },
+    "2027-03-03-19": {
+      "title": "Edinburgh Fringe 조기 할인 등록 마감",
+      "summary": "할인 등록은 그리니치 표준시(GMT) 오후 5시에 마감합니다. 인쇄 프로그램 등록 마감과는 별개입니다."
+    },
+    "2027-03-17-20": {
+      "title": "BFI Flare: 런던 LGBTQIA+ 영화제",
+      "summary": "BFI Flare는 3월 17일부터 28일까지 BFI Southbank에서 열립니다. 관람 일정이며 영화 출품 마감이 아닙니다."
+    },
+    "2027-03-30-21": {
+      "title": "National Student Drama Festival",
+      "summary": "NSDF27은 3월 30일부터 4월 3일까지 레스터의 Curve에서 열립니다."
+    },
+    "2027-04-07-22": {
+      "title": "Edinburgh Fringe 인쇄 프로그램 등록 마감",
+      "summary": "인쇄 프로그램에 실리기 위한 마지막 등록 기한은 4월 7일 오후 5시 영국 서머타임(BST)입니다."
+    },
+    "2027-04-11-23": {
+      "title": "Olivier Awards",
+      "summary": "2027년 Olivier Awards는 Royal Albert Hall에서 열립니다."
+    },
+    "2027-04-30-24": {
+      "title": "Brighton Fringe 최종 등록",
+      "summary": "Brighton Fringe는 최종 공연 등록을 오후 5시에 마감한다고 안내합니다."
+    },
+    "2027-05-07-25": {
+      "title": "Brighton Fringe",
+      "summary": "누구나 참가할 수 있는 이 축제는 브라이턴에서 5월 7일부터 6월 6일까지 열립니다."
+    },
+    "2027-05-09-26": {
+      "title": "BAFTA 텔레비전상",
+      "summary": "BAFTA 텔레비전상 시상식은 5월 9일로 예정되어 있습니다."
+    },
+    "2027-05-24-27": {
+      "title": "Edinburgh Fringe 온라인 전용 공연 등록 재개",
+      "summary": "Edinburgh Festival Fringe Society는 온라인 전용 공연 등록을 5월 24일에 재개한다고 안내합니다."
+    },
+    "2027-06-09-28": {
+      "title": "Sheffield DocFest",
+      "summary": "다큐멘터리 영화제는 6월 9일부터 14일까지 열립니다."
+    },
+    "2027-06-24-29": {
+      "title": "Fringe TheatreFest, 반스터플",
+      "summary": "노스데번의 Fringe TheatreFest는 6월 24일부터 27일까지 열립니다."
+    },
+    "2027-08-06-30": {
+      "title": "Edinburgh Festival Fringe",
+      "summary": "제80회 축제는 8월 6일부터 30일까지 열립니다."
+    },
+    "2027-09-24-31": {
+      "title": "Improv Fest Ireland, 벨파스트",
+      "summary": "주최 측이 안내한 벨파스트 일정은 9월 24일부터 27일까지입니다. 더블린 일정은 별도입니다."
+    },
+    "lsff-industry-programme": {
+      "title": "London Short Film Festival 업계 프로그램 발표",
+      "summary": "1월 영화제에 앞서 이날 2027년 업계 프로그램이 공개될 예정입니다."
+    },
+    "hidden-door-lab": {
+      "title": "Hidden Door 연극 랩 지원 마감",
+      "summary": "활동 기반의 일부 또는 전부가 스코틀랜드에 있는 연극 창작자를 대상으로 합니다. 1월 30일 에든버러 랩에 선정된 예술가에게 참가 사례비 £100를 지급하는 안이 제시되었습니다. 캐스팅 공고가 아니며 축제 참가도 보장되지 않습니다."
+    },
+    "fuse-application": {
+      "title": "FUSE International 지원 마감",
+      "summary": "Creative Youth가 킹스턴에서 열리는 축제의 공연 제안서를 받습니다. 주로 젊은 창작자를 위한 프로그램으로, 작품별 세부 지원 자격을 확인하세요."
+    },
+    "brighton-bursaries": {
+      "title": "Brighton Fringe 보조금 지원 마감",
+      "summary": "보조금마다 지원 대상과 지원 내용이 다릅니다. 마감은 영국 현지 시각 오후 5시입니다."
+    },
+    "lsff-festival": {
+      "title": "London Short Film Festival",
+      "summary": "런던에서 열리는 상영과 업계 프로그램을 통해 단편 작품을 조명합니다."
+    },
+    "totnes-applications": {
+      "title": "Totnes Fringe 공연 제안 접수 마감",
+      "summary": "데번의 이 축제는 7월에 무대에 올릴 준비가 된 연극 등 라이브 공연을 찾습니다."
+    },
+    "actors-pro-expo": {
+      "title": "Actors Pro Expo, 런던",
+      "summary": "155 Bishopsgate에서 배우를 위한 워크숍과 세미나, 교류 프로그램이 하루 동안 열립니다."
+    },
+    "agor-drysau": {
+      "title": "Agor Drysau / Opening Doors, 웨일스",
+      "summary": "Arad Goch 축제는 어린이·청소년 관객을 위한 공연과 워크숍, 토론을 함께 진행합니다. 행사 일정이며 공개 모집 공고가 아닙니다."
+    },
+    "unity-up-next": {
+      "title": "Up Next, 리버풀 Unity Theatre",
+      "summary": "대본을 들고 진행하는 낭독 공연부터 더 발전된 형태의 작품까지 신작을 소개하는 소규모 축제입니다."
+    },
+    "glasgow-short-film": {
+      "title": "Glasgow Short Film Festival",
+      "summary": "글래스고의 단편 전문 영화제로, 도시의 주요 영화제와 비슷한 시기에 열리지만 별도로 운영됩니다."
+    },
+    "flatpack": {
+      "title": "Flatpack Festival, 버밍엄",
+      "summary": "단편 프로그램을 운영하는 독립 영화제입니다."
+    },
+    "aesthetica-film-deadline": {
+      "title": "Aesthetica 영화 출품 일반 마감",
+      "summary": "완성된 영화의 권리자가 출품하는 기한으로, 배우가 출연을 지원하는 기한이 아닙니다. 주최 측은 수수료가 더 높은 추가 접수 기간도 안내합니다."
+    },
+    "raindance": {
+      "title": "Raindance Film Festival",
+      "summary": "런던에서 독립영화 상영과 업계 패널 토론, 교류 프로그램이 열립니다."
+    },
+    "fuse-festival": {
+      "title": "FUSE International, 킹스턴",
+      "summary": "Creative Youth의 이 축제는 신진 및 기성 라이브 공연 창작자를 킹스턴어폰템스로 초대합니다."
+    },
+    "totnes-festival": {
+      "title": "Totnes Fringe, 데번",
+      "summary": "소규모 프린지 축제로 극장과 공연장으로 개조한 공간에서 작품을 선보입니다."
+    },
+    "national-eisteddfod": {
+      "title": "Maldwyn Meirionnydd National Eisteddfod",
+      "summary": "웨일스어 문화 축제가 마킨슬레스 인근 글란트위민에서 열립니다."
+    },
+    "encounters": {
+      "title": "Encounters Film Festival, 브리스틀",
+      "summary": "독립 단편영화제로, 업계 강연과 영화 제작자를 만날 기회가 있습니다."
+    },
+    "aesthetica-festival": {
+      "title": "Aesthetica Short Film Festival, 요크",
+      "summary": "요크에서 현장 축제가 열리며 여러 장르의 독립 단편영화를 선보입니다."
+    },
+    "syd-tour": {
+      "title": "로더럼 학교 순회공연 유급 출연자 2명 모집",
+      "summary": "The Ballad of Syd the Hedgehog 측이 안내한 출연료는 1인당 최소 £3,585입니다."
+    },
+    "creative-curations": {
+      "title": "Creative Curations 레지던시 지원 마감, 뉴포트",
+      "summary": "Tin Shed Theatre Company가 뉴포트에서 열리는 Live Act Fringe에 앞서 창작 개발 레지던시를 제공합니다."
+    },
+    "outdoor-arts-wales": {
+      "title": "Four Nations Outdoor Arts Bursary의 웨일스 기반 예술가 지원 마감",
+      "summary": "웨일스 부문은 예술가 1인, 2인 팀 또는 3인 팀이 여러 장소에서 선보일 수 있는 새로운 야외 작품을 지원합니다."
+    },
+    "here4": {
+      "title": "HERE4 런던 연극 제안 접수 마감",
+      "summary": "Proforca의 신작 프로그램은 극단의 공연 제안서를 받습니다. 배우 개인의 지원은 대상이 아닙니다."
+    },
+    "nymt-self-tapes": {
+      "title": "National Youth Music Theatre 셀프테이프 마감",
+      "summary": "청소년 뮤지컬 오디션이며 유급 전문 일자리가 아닙니다."
+    },
+    "space-proposals": {
+      "title": "The Space 여름 시즌 공연 제안 접수 마감",
+      "summary": "런던 동부의 이 공연장은 무대에 올릴 작품이 있는 팀을 모집합니다. 공연자 개인 일자리 공고가 아닙니다."
+    },
+    "rainy-day": {
+      "title": "유급 보조출연: 카디프 인근 버스 승객",
+      "summary": "12월 16~17일에 촬영에 참여할 수 있어야 합니다. 지원 마감일이 아닙니다."
+    },
+    "christmas-market-extras": {
+      "title": "유급 보조출연: 골더스그린 크리스마스 마켓 장면",
+      "summary": "런던에서 진행되는 TV 보조출연 촬영일입니다. 지원 마감일이 아닙니다."
+    },
+    "chop-chop-extras": {
+      "title": "유급 보조출연: 리버풀 촬영에 전문 요리 기술을 갖춘 사람 모집",
+      "summary": "촬영은 2월 4~10일입니다. 의상 피팅은 12월로 공고되었으니 지금 모집 안내를 확인하세요."
+    }
+  },
+  "locale": "ko",
+  "reviewed": true
+}

@@ -1,0 +1,292 @@
+{
+  "format": 1,
+  "route": "/guides/actor-calendar/",
+  "sourceSha256": {
+    "html": "5e53833ffd275a85c1b5fb57137bd169990c794331d9d345f075bd7ad8dcbed8",
+    "data": "8c48860e10b97a4afcdeb28a7859d7f3e6162d7a4038ef9997f99f2ea214b391"
+  },
+  "ui": {
+    "eyebrow": "《演员报》／重要日期",
+    "headline": "英国演员日历",
+    "lead": "何时提交申请、何时到场，以及每个日期与你的工作有什么关系。",
+    "skip": "跳至正文",
+    "mainNavigation": "主导航",
+    "industryNav": "行业新闻",
+    "castingNav": "试镜与选角机会",
+    "fringeNav": "伦敦艺穗演出",
+    "breadcrumb": "当前位置",
+    "home": "首页",
+    "crumbCalendar": "演员日历",
+    "download": "下载日历（.ics）",
+    "spotlight": "何时申请加入 Spotlight",
+    "yearGuide": "阅读《演员的2027年指南》",
+    "extrasGuide": "寻找有报酬的影视群演工作",
+    "headshots": "何时更新演员头像照",
+    "jumpMonth": "跳转到月份",
+    "show": "显示",
+    "all": "所有类别",
+    "past": "包括已过日期",
+    "watch": "值得关注的日期",
+    "graduate": "Spotlight 毕业生会员资格：",
+    "festivals": "伦敦电影节、大曼彻斯特艺穗节和贝尔法斯特国际艺术节：",
+    "verified": "查看当前已核实的试镜与选角机会",
+    "policy": "编辑方针",
+    "contact": "联系我们",
+    "follow": "关注",
+    "title": "英国演员日历",
+    "description": "汇集英国演员的申请截止日、节展报名日期、行业活动和自由职业相关截止日。每项均附简要说明和官方来源。",
+    "intro": "如果你正在找工作或开发演出项目，请先看申请类事项。节展日期供安排行程，不是试镜日期。有报酬的群演日期指需要配合拍摄的日期，并非报名截止日。日期核实于{0}。时间均为英国当地时间。",
+    "graduateBody": "官方指引说明截止日期在1月，但本日历尚未确认具体日期。请向课程负责人查询本届招生对应的截止日。普通表演者（Performer）申请渠道与此不同。",
+    "festivalBody": "请通过{0}、{1}和{2}查询完整的2027年活动日期和申请时段。我们不会把旧日期顺延到下一年。",
+    "timeLocal": "英国时间 {0}",
+    "through": "持续至{0}",
+    "type_apply": "申请与截止日期",
+    "type_festival": "节展",
+    "type_industry": "行业活动",
+    "type_career": "职业事务",
+    "type_extras": "有报酬的群演 · 拍摄日期",
+    "count_one": "{count} 项",
+    "count_other": "{count} 项",
+    "count_empty": "没有符合条件的未来事项。请试试其他类别，或包含已过日期。"
+  },
+  "entries": {
+    "2026-12-10-0": {
+      "title": "WhatsOnStage 公布入围名单",
+      "summary": "这是由公众投票的戏剧奖项入围名单，并非选角公告。"
+    },
+    "2026-12-13-1": {
+      "title": "SeeSaw 有报酬的形体剧场选角申请截止",
+      "summary": "Reallynice 刊登了一则自由职业招聘，招募形体剧场或马戏表演者，报酬为每天 £175，试镜在伦敦举行。"
+    },
+    "2026-12-16-2": {
+      "title": "Barbican Theatre Open Lab 在线答疑",
+      "summary": "Open Lab 团队将在网上与有意申请的人见面。这是说明会，不是试镜。"
+    },
+    "2026-12-16-3": {
+      "title": "BFI Discovery 长片资助申请截止",
+      "summary": "这项电影资助面向符合条件、由制片人主导的长片导演处女作项目，并非演员申请。"
+    },
+    "2027-01-04-4": {
+      "title": "卡姆登艺穗节开放申请",
+      "summary": "这一伦敦艺穗节表示，演出项目申请将于1月4日开放；本日历未列出截止日期。"
+    },
+    "2027-01-07-5": {
+      "title": "英国电影学院奖初选长名单",
+      "summary": "英国电影和电视艺术学院（BAFTA）将在1月稍晚公布正式提名前发布电影奖初选长名单。"
+    },
+    "2027-01-11-6": {
+      "title": "爱丁堡艺穗节演出报名开放",
+      "summary": "爱丁堡艺穗节协会开放2027年演出报名。"
+    },
+    "2027-01-11-7": {
+      "title": "Jerwood Royal Court 新剧剧本委约计划申请截止",
+      "summary": "这项全国性基金通过制作方和演出场馆资助新剧本委约。"
+    },
+    "2027-01-15-8": {
+      "title": "Barbican Theatre Open Lab 申请截止",
+      "summary": "2027年面向处于职业早期或中期的戏剧和舞蹈艺术家及团体的创作驻留项目，提供 £2,500 资助，用于协助支付合作者的报酬。"
+    },
+    "2027-01-15-9": {
+      "title": "全国学生戏剧节演出项目申请截止",
+      "summary": "莱斯特的 Curve 剧院将1月15日列为申请携作品参加 NSDF27 的截止日。"
+    },
+    "2027-01-18-10": {
+      "title": "Theatre503 Rapid Write Response 征稿截止",
+      "summary": "征集回应 Theatre503 演出单元的短剧本；请查阅本期投稿说明。"
+    },
+    "2027-01-19-11": {
+      "title": "英国电影学院奖公布提名",
+      "summary": "BAFTA 公布2027年电影奖提名名单。"
+    },
+    "2027-01-27-12": {
+      "title": "爱丁堡艺穗节首批开售演出须确认资料校样",
+      "summary": "希望纳入首批开售的演出须在1月27日前确认演出资料校样。"
+    },
+    "2027-01-31-13": {
+      "title": "英国个人税务自评在线申报截止",
+      "summary": "对必须申报的人而言，英国2025–26税务年度的在线申报截止时间为1月31日晚上11:59；应缴税款通常也须在同一时间前缴纳。"
+    },
+    "2027-01-31-14": {
+      "title": "Theatre503 国际剧本创作奖投稿截止",
+      "summary": "Theatre503 将1月31日列为首次创作或处于职业早期的剧作家的投稿截止日；其指引对具体截止时间的表述不一致。"
+    },
+    "2027-02-10-15": {
+      "title": "布莱顿艺穗节纸质宣传册收录截止",
+      "summary": "如希望收录到纸质宣传册，请及时报名；该日期早于艺穗节的最终报名截止日。"
+    },
+    "2027-02-21-16": {
+      "title": "EE 英国电影学院奖颁奖",
+      "summary": "BAFTA 公布2027年电影奖获奖名单。"
+    },
+    "2027-02-24-17": {
+      "title": "格拉斯哥电影节",
+      "summary": "电影节于2月24日至3月7日在格拉斯哥举行。"
+    },
+    "2027-02-28-18": {
+      "title": "WhatsOnStage 颁奖典礼",
+      "summary": "这项由公众投票的戏剧奖项将再次在伦敦帕拉迪姆剧院颁奖。"
+    },
+    "2027-03-03-19": {
+      "title": "爱丁堡艺穗节早鸟报名截止",
+      "summary": "折扣报名于格林尼治标准时间（GMT）下午5点截止；这不是纸质节目册的报名截止时间。"
+    },
+    "2027-03-17-20": {
+      "title": "BFI Flare：伦敦 LGBTQIA+ 电影节",
+      "summary": "BFI Flare 于3月17日至28日在 BFI Southbank 举办。这些是观展日期，不是影片投稿截止日。"
+    },
+    "2027-03-30-21": {
+      "title": "全国学生戏剧节",
+      "summary": "NSDF27 于3月30日至4月3日在莱斯特的 Curve 剧院举行。"
+    },
+    "2027-04-07-22": {
+      "title": "爱丁堡艺穗节纸质节目册收录截止",
+      "summary": "要收录到纸质节目册，最迟须在4月7日英国夏令时间（BST）下午5点前报名。"
+    },
+    "2027-04-11-23": {
+      "title": "奥利弗奖",
+      "summary": "2027年奥利弗奖颁奖典礼在皇家阿尔伯特音乐厅举行。"
+    },
+    "2027-04-30-24": {
+      "title": "布莱顿艺穗节演出最终报名截止",
+      "summary": "布莱顿艺穗节列出的演出最终报名截止时间为下午5点。"
+    },
+    "2027-05-07-25": {
+      "title": "布莱顿艺穗节",
+      "summary": "这一开放报名的艺穗节于5月7日至6月6日在布莱顿举行。"
+    },
+    "2027-05-09-26": {
+      "title": "英国电视学院奖",
+      "summary": "BAFTA 的电视奖颁奖典礼定于5月9日。"
+    },
+    "2027-05-24-27": {
+      "title": "爱丁堡艺穗节重新开放仅在线收录的演出报名",
+      "summary": "协会列出的重新开放日期为5月24日；演出信息只会收录于线上。"
+    },
+    "2027-06-09-28": {
+      "title": "谢菲尔德国际纪录片节（Sheffield DocFest）",
+      "summary": "纪录片节于6月9日至14日举行。"
+    },
+    "2027-06-24-29": {
+      "title": "巴恩斯特珀尔 Fringe TheatreFest",
+      "summary": "北德文郡的 Fringe TheatreFest 于6月24日至27日举行。"
+    },
+    "2027-08-06-30": {
+      "title": "爱丁堡艺穗节",
+      "summary": "第80届艺穗节于8月6日至30日举行。"
+    },
+    "2027-09-24-31": {
+      "title": "爱尔兰即兴表演节：贝尔法斯特站",
+      "summary": "主办方列出的贝尔法斯特站日期是9月24日至27日；都柏林站另有日期。"
+    },
+    "lsff-industry-programme": {
+      "title": "伦敦短片电影节公布行业活动安排",
+      "summary": "2027年的行业活动安排预计在这一天发布，早于1月举行的电影节。"
+    },
+    "hidden-door-lab": {
+      "title": "Hidden Door 戏剧实验室申请截止",
+      "summary": "面向全部或部分工作以苏格兰为基地的戏剧创作者。1月30日于爱丁堡举行的实验室拟向入选艺术家支付 £100 的参与报酬；这不是选角，也不保证获得艺术节演出名额。"
+    },
+    "fuse-application": {
+      "title": "FUSE International 申请截止",
+      "summary": "Creative Youth 为其金斯顿的艺术节征集演出方案。项目主要服务年轻创作者；请核对你的项目是否符合具体条件。"
+    },
+    "brighton-bursaries": {
+      "title": "布莱顿艺穗节资助申请截止",
+      "summary": "各项资助的申请资格和支持内容不同；截止时间为英国时间下午5点。"
+    },
+    "lsff-festival": {
+      "title": "伦敦短片电影节",
+      "summary": "在伦敦举办的放映与行业活动聚焦短片创作。"
+    },
+    "totnes-applications": {
+      "title": "托特尼斯艺穗节演出提案截止",
+      "summary": "德文郡的这一节展正为7月征集可直接上演的戏剧和其他现场作品。"
+    },
+    "actors-pro-expo": {
+      "title": "Actors Pro Expo：伦敦",
+      "summary": "在主教门街155号（155 Bishopsgate）举行为期一天的演员工作坊、研讨会和交流活动。"
+    },
+    "agor-drysau": {
+      "title": "Agor Drysau／Opening Doors：威尔士",
+      "summary": "Arad Goch 主办的艺术节将面向年轻观众的演出与工作坊、讨论相结合。这是活动日期，不是公开征集。"
+    },
+    "unity-up-next": {
+      "title": "利物浦 Unity Theatre 的 Up Next 艺术节",
+      "summary": "这是一场分享新作品的小型艺术节，内容从手持剧本的呈现到较成熟的作品都有。"
+    },
+    "glasgow-short-film": {
+      "title": "格拉斯哥短片电影节",
+      "summary": "这一专门放映短片的电影节与格拉斯哥的主要电影节同期举办，但各自独立。"
+    },
+    "flatpack": {
+      "title": "Flatpack 电影节：伯明翰",
+      "summary": "这是一场设有短片单元的独立电影节。"
+    },
+    "aesthetica-film-deadline": {
+      "title": "Aesthetica 影片常规投稿截止",
+      "summary": "这是权利人报名提交已完成影片的截止日，并非演员申请参演的截止日。主办方还列有较晚、费用较高的投稿时段。"
+    },
+    "raindance": {
+      "title": "瑞丹斯电影节（Raindance）",
+      "summary": "这一伦敦电影节结合独立电影放映、行业座谈与交流活动。"
+    },
+    "fuse-festival": {
+      "title": "FUSE International：金斯顿",
+      "summary": "Creative Youth 的艺术节将新锐和资深的现场表演创作者汇聚到泰晤士河畔金斯顿。"
+    },
+    "totnes-festival": {
+      "title": "托特尼斯艺穗节：德文郡",
+      "summary": "这是一个规模较小的艺穗节，在剧场和临时改造的场地呈现作品。"
+    },
+    "national-eisteddfod": {
+      "title": "Maldwyn Meirionnydd 威尔士全国艺术节",
+      "summary": "这一威尔士语文化节在马汉莱斯（Machynlleth）附近的 Glantwymyn 举办。"
+    },
+    "encounters": {
+      "title": "Encounters 电影节：布里斯托尔",
+      "summary": "这是一场独立短片电影节，设有行业讲座及与电影创作者交流的机会。"
+    },
+    "aesthetica-festival": {
+      "title": "Aesthetica 短片电影节：约克",
+      "summary": "线下电影节在约克举办，展映多个类型的独立短片。"
+    },
+    "syd-tour": {
+      "title": "罗瑟勒姆有报酬的校园巡演招募两名表演者",
+      "summary": "《刺猬 Syd 的歌谣》（The Ballad of Syd the Hedgehog）列出的最低报酬为每位表演者 £3,585。"
+    },
+    "creative-curations": {
+      "title": "纽波特 Creative Curations 创作驻留申请截止",
+      "summary": "Tin Shed Theatre Company 在纽波特 Live Act Fringe 开幕前提供创作发展驻留机会。"
+    },
+    "outdoor-arts-wales": {
+      "title": "四地户外艺术资助：以威尔士为基地的艺术家申请截止",
+      "summary": "威尔士申请渠道支持可灵活搬演的新户外作品，适合独演者、双人组或三人组。"
+    },
+    "here4": {
+      "title": "伦敦 HERE4 戏剧提案截止",
+      "summary": "Proforca 的新作计划向剧团征集提案，并非面向演员个人征集报名。"
+    },
+    "nymt-self-tapes": {
+      "title": "英国国家青年音乐剧院试镜录像提交截止",
+      "summary": "这是面向青少年的音乐剧试镜渠道，并非有报酬的专业工作。"
+    },
+    "space-proposals": {
+      "title": "The Space 夏季演出季制作提案截止",
+      "summary": "东伦敦一处演出场馆征集有作品可上演的团队，并非招聘表演者。"
+    },
+    "rainy-day": {
+      "title": "有报酬的群演：卡迪夫附近的公交车乘客",
+      "summary": "需能在12月16日至17日参加拍摄；不是报名截止日。"
+    },
+    "christmas-market-extras": {
+      "title": "有报酬的群演：戈尔德斯格林的圣诞集市场景",
+      "summary": "这是伦敦一则电视背景群演通告的拍摄日期，不是申请截止日。"
+    },
+    "chop-chop-extras": {
+      "title": "有报酬的群演：利物浦项目寻找具备专业烹饪技能者",
+      "summary": "2月4日至10日拍摄。通告显示试装安排在12月，请立即查看通告。"
+    }
+  },
+  "locale": "zh-cn",
+  "reviewed": true
+}

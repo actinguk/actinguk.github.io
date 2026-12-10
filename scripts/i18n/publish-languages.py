@@ -13,6 +13,7 @@ from article_locale import render as render_article
 from language_navigation import localized_destination, localize_anchors, avail_page
 from static_locale import render as render_static
 from jobs_locale import render as render_jobs
+from home_locale import render as render_home
 
 HERE = Path(__file__).resolve().parent
 LOCALES = json.loads((HERE / "locales.json").read_text())
@@ -220,6 +221,27 @@ def apply(site, source):
         except (OSError, ValueError, TypeError, KeyError, subprocess.TimeoutExpired) as err:
             print(f"Translation held: {pack_path.name}: {err}",flush=True)
     updates={}
+    # The homepage edition is edited during assembly; never evaluate its raw, pre-newsroom source.
+    home_path=site/rows["/"] if "/" in rows else None
+    if home_path is not None:
+        for pack_file in sorted((HERE/"home-reviewed").glob("*.json")):
+            try:
+                if pack_file.is_symlink() or pack_file.stat().st_size>500000:
+                    raise ValueError("unexpected homepage pack file")
+                pack=json.loads(pack_file.read_text(encoding="utf-8"))
+                locale=pack["locale"]
+                if pack.get("route")!="/" or locale not in LOCALES or locale in availability.get("/",set()):
+                    raise ValueError("noncanonical or duplicate homepage pack")
+                homepage,asset,bundle,ready=render_home(
+                    home_path.read_text(encoding="utf-8"),(source/"assets/index.js").read_text(encoding="utf-8"),pack,locale,set(rows))
+                if not ready:
+                    raise ValueError("no fully reviewed current or previous localized edition")
+                article_pages.setdefault("/",{})[locale]=homepage
+                availability.setdefault("/",set()).add(locale)
+                routes.add("/")
+                updates[site/asset]=bundle
+            except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
+                print(f"Homepage translation held: {pack_file.name}: {err}",flush=True)
     for route, file in rows.items():
         p=site/file
         updates[p]=add_control(p.read_text(encoding="utf-8"),route,"en",routes,set(rows),availability=availability)
@@ -237,9 +259,10 @@ def apply(site, source):
             updates[path]=add_control(page,route,locale,routes,set(rows),availability=availability)
     for locale, info in LOCALES.items():
         ready_routes=set(names[locale])
-        index=avail_page(locale,info["lang"],ready_routes,names[locale])
-        updates[site/locale/"index.html"]=add_control(index,"/",locale,routes,set(rows),is_notice=True)
-        missing=avail_page(locale,info["lang"],ready_routes,names[locale],unavailable=True)
+        if "/" not in ready_routes:
+            index=avail_page(locale,info["lang"],ready_routes,names[locale])
+            updates[site/locale/"index.html"]=add_control(index,"/",locale,routes,set(rows),is_notice=True)
+        missing=avail_page(locale,info["lang"],ready_routes-{"/"},names[locale],unavailable=True)
         updates[site/locale/"available/index.html"]=add_control(missing,"/available/",locale,routes,set(rows),is_notice=True)
         for route,file in rows.items():
             if route=="/" or route in ready_routes:
@@ -260,3 +283,4 @@ if __name__=="__main__":
     p.add_argument("--source",type=Path,required=True)
     args=p.parse_args()
     apply(args.site.resolve(),args.source.resolve())
+

@@ -1,0 +1,292 @@
+{
+  "format": 1,
+  "route": "/guides/actor-calendar/",
+  "sourceSha256": {
+    "html": "5e53833ffd275a85c1b5fb57137bd169990c794331d9d345f075bd7ad8dcbed8",
+    "data": "8c48860e10b97a4afcdeb28a7859d7f3e6162d7a4038ef9997f99f2ea214b391"
+  },
+  "ui": {
+    "eyebrow": "El periódico de los actores / Fechas clave",
+    "headline": "Calendario para actores del Reino Unido",
+    "lead": "Cuándo presentar una solicitud, cuándo asistir y qué significa cada fecha para tu carrera.",
+    "skip": "Saltar al contenido",
+    "mainNavigation": "Navegación principal",
+    "industryNav": "Noticias del sector",
+    "castingNav": "Ofertas de casting",
+    "fringeNav": "Teatro alternativo de Londres",
+    "breadcrumb": "Ruta de navegación",
+    "home": "Inicio",
+    "crumbCalendar": "Calendario para actores",
+    "download": "Descargar el calendario (.ics)",
+    "spotlight": "Cuándo solicitar el alta en Spotlight",
+    "yearGuide": "Consulta la guía para actores de 2027",
+    "extrasGuide": "Encuentra trabajo remunerado de figuración en cine y televisión",
+    "headshots": "Cuándo actualizar tus fotos de casting",
+    "jumpMonth": "Ir a un mes",
+    "show": "Mostrar",
+    "all": "Todas las categorías",
+    "past": "Incluir fechas pasadas",
+    "watch": "Fechas a tener en cuenta",
+    "graduate": "Afiliación a Spotlight Graduate:",
+    "festivals": "London Film Festival, Greater Manchester Fringe y Belfast International Arts Festival:",
+    "verified": "Consultar los castings vigentes y verificados",
+    "policy": "Política editorial",
+    "contact": "Contacto",
+    "follow": "Seguir",
+    "title": "Calendario para actores del Reino Unido",
+    "description": "Fechas de convocatorias, inscripciones a festivales, eventos del sector y plazos para profesionales autónomos en el Reino Unido. Cada fecha incluye un resumen y fuentes oficiales.",
+    "intro": "Empieza por las convocatorias si buscas trabajo o estás preparando un espectáculo. Las fechas de los festivales sirven para planificar la asistencia, no son fechas de audición. Las de figuración remunerada indican cuándo hay que estar disponible para rodar, no el plazo de inscripción. Fechas verificadas el {0}. Las horas corresponden a la hora local del Reino Unido.",
+    "graduateBody": "La guía oficial indica un plazo en enero, pero este calendario no confirma el día exacto. Pregunta a la persona responsable de tu curso por la fecha límite de la convocatoria actual. La vía habitual, Performer, es independiente.",
+    "festivalBody": "Consulta las fechas completas de 2027 y los plazos de inscripción en {0}, {1} y {2}. No trasladamos al año siguiente las fechas de ediciones anteriores.",
+    "timeLocal": "{0}, hora del Reino Unido",
+    "through": "Hasta el {0}",
+    "type_apply": "Convocatorias y plazos",
+    "type_festival": "Festivales",
+    "type_industry": "Eventos del sector",
+    "type_career": "Trámites profesionales",
+    "type_extras": "Figuración remunerada · fechas de rodaje",
+    "count_one": "{count} resultado",
+    "count_other": "{count} resultados",
+    "count_empty": "No hay próximas fechas que coincidan. Prueba otra categoría o incluye fechas pasadas."
+  },
+  "entries": {
+    "2026-12-10-0": {
+      "title": "WhatsOnStage anuncia la lista de finalistas",
+      "summary": "Lista de finalistas de unos premios teatrales votados por el público; no es un anuncio de casting."
+    },
+    "2026-12-13-1": {
+      "title": "Cierra el casting remunerado de teatro físico de SeeSaw",
+      "summary": "Reallynice publica una oferta para un profesional autónomo del teatro físico o el circo, con una remuneración de £175 al día y audiciones en Londres."
+    },
+    "2026-12-16-2": {
+      "title": "Sesión de preguntas en línea sobre Open Lab de Barbican Theatre",
+      "summary": "El equipo de Open Lab se reúne en línea con quienes estén pensando en presentar una solicitud. Es una sesión informativa, no una audición."
+    },
+    "2026-12-16-3": {
+      "title": "Cierra el plazo de financiación de largometrajes BFI Discovery",
+      "summary": "Plazo de financiación cinematográfica para proyectos que cumplan los requisitos, impulsados por productores y dirigidos por cineastas que debutan en el largometraje. No es una convocatoria para actores."
+    },
+    "2027-01-04-4": {
+      "title": "Camden Fringe abre la convocatoria",
+      "summary": "El festival londinense indica que el 4 de enero empieza a aceptar propuestas de espectáculos. Aquí no se indica una fecha de cierre."
+    },
+    "2027-01-07-5": {
+      "title": "Lista preliminar de los premios de cine BAFTA",
+      "summary": "BAFTA publica la lista preliminar de películas antes de anunciar las nominaciones más adelante en enero."
+    },
+    "2027-01-11-6": {
+      "title": "Abre la inscripción de espectáculos para Edinburgh Fringe",
+      "summary": "La Edinburgh Festival Fringe Society abre la inscripción de espectáculos para 2027."
+    },
+    "2027-01-11-7": {
+      "title": "Cierra la convocatoria de encargos de Jerwood y Royal Court",
+      "summary": "Este fondo de ámbito nacional apoya encargos de nuevas obras a través de productoras y salas."
+    },
+    "2027-01-15-8": {
+      "title": "Cierra la convocatoria de Open Lab de Barbican Theatre",
+      "summary": "Una residencia de desarrollo en 2027 para artistas y compañías de teatro y danza en etapas iniciales o intermedias de su trayectoria. Incluye £2,500 para ayudar a pagar a sus colaboradores."
+    },
+    "2027-01-15-9": {
+      "title": "Cierra el plazo de propuestas para el National Student Drama Festival",
+      "summary": "Curve señala el 15 de enero como fecha límite para solicitar presentar un trabajo en el NSDF27 de Leicester."
+    },
+    "2027-01-18-10": {
+      "title": "Cierra el plazo de Rapid Write Response de Theatre503",
+      "summary": "Fecha límite para enviar textos breves en respuesta a la programación de Theatre503. Consulta las instrucciones de esta edición."
+    },
+    "2027-01-19-11": {
+      "title": "Nominaciones a los premios de cine BAFTA",
+      "summary": "BAFTA anuncia las candidaturas finalistas de sus premios de cine de 2027."
+    },
+    "2027-01-27-12": {
+      "title": "Edinburgh Fringe: aprobación de la ficha para la primera tanda de venta",
+      "summary": "Los espectáculos que quieran salir a la venta en la primera tanda deben aprobar la prueba de su ficha como máximo el 27 de enero."
+    },
+    "2027-01-31-13": {
+      "title": "Plazo de presentación en línea de Self Assessment",
+      "summary": "Para quienes deban presentar la declaración del ejercicio fiscal británico 2025–26, el plazo en línea vence el 31 de enero a las 23:59. Normalmente, ese es también el plazo para pagar el impuesto adeudado."
+    },
+    "2027-01-31-14": {
+      "title": "Cierra el plazo del Premio Internacional de Dramaturgia de Theatre503",
+      "summary": "Theatre503 indica el 31 de enero como fecha límite para dramaturgos debutantes o al inicio de su carrera. Las indicaciones publicadas sobre la hora de cierre son contradictorias."
+    },
+    "2027-02-10-15": {
+      "title": "Plazo para aparecer en el folleto impreso de Brighton Fringe",
+      "summary": "Inscríbete a tiempo para figurar en el folleto impreso. Este plazo vence antes que el de inscripción definitiva en el festival."
+    },
+    "2027-02-21-16": {
+      "title": "Premios de cine EE BAFTA",
+      "summary": "BAFTA anuncia los ganadores de sus premios de cine de 2027."
+    },
+    "2027-02-24-17": {
+      "title": "Glasgow Film Festival",
+      "summary": "El festival se celebra en Glasgow del 24 de febrero al 7 de marzo."
+    },
+    "2027-02-28-18": {
+      "title": "Ceremonia de los premios WhatsOnStage",
+      "summary": "Los premios teatrales votados por el público regresan al London Palladium."
+    },
+    "2027-03-03-19": {
+      "title": "Cierra la inscripción anticipada de Edinburgh Fringe",
+      "summary": "La inscripción con descuento cierra a las 17:00 GMT. No es el plazo para figurar en el programa impreso."
+    },
+    "2027-03-17-20": {
+      "title": "BFI Flare: festival de cine LGBTQIA+ de Londres",
+      "summary": "BFI Flare se celebra en BFI Southbank del 17 al 28 de marzo. Son fechas para asistir, no un plazo para presentar películas."
+    },
+    "2027-03-30-21": {
+      "title": "National Student Drama Festival",
+      "summary": "El NSDF27 se celebra en Curve, Leicester, del 30 de marzo al 3 de abril."
+    },
+    "2027-04-07-22": {
+      "title": "Plazo del programa impreso de Edinburgh Fringe",
+      "summary": "El 7 de abril a las 17:00 BST es el último momento para inscribirse y figurar en el programa impreso."
+    },
+    "2027-04-11-23": {
+      "title": "Premios Olivier",
+      "summary": "Los premios Olivier de 2027 se celebran en el Royal Albert Hall."
+    },
+    "2027-04-30-24": {
+      "title": "Cierra la inscripción definitiva de Brighton Fringe",
+      "summary": "Brighton Fringe indica que la inscripción definitiva de espectáculos cierra a las 17:00."
+    },
+    "2027-05-07-25": {
+      "title": "Brighton Fringe",
+      "summary": "El festival, de participación abierta, se celebra en Brighton del 7 de mayo al 6 de junio."
+    },
+    "2027-05-09-26": {
+      "title": "Premios de televisión BAFTA",
+      "summary": "La ceremonia de los premios de televisión de BAFTA está anunciada para el 9 de mayo."
+    },
+    "2027-05-24-27": {
+      "title": "Edinburgh Fringe reabre la inscripción para el programa digital",
+      "summary": "La Society indica el 24 de mayo como fecha de reapertura de la inscripción de espectáculos exclusivamente para el programa en línea."
+    },
+    "2027-06-09-28": {
+      "title": "Sheffield DocFest",
+      "summary": "El festival de cine documental se celebra del 9 al 14 de junio."
+    },
+    "2027-06-24-29": {
+      "title": "Fringe TheatreFest, Barnstaple",
+      "summary": "El Fringe TheatreFest de North Devon se celebra del 24 al 27 de junio."
+    },
+    "2027-08-06-30": {
+      "title": "Edinburgh Festival Fringe",
+      "summary": "La 80.ª edición se celebra del 6 al 30 de agosto."
+    },
+    "2027-09-24-31": {
+      "title": "Improv Fest Ireland en Belfast",
+      "summary": "La organización indica que las fechas de Belfast son del 24 al 27 de septiembre. Las de Dublín son distintas."
+    },
+    "lsff-industry-programme": {
+      "title": "London Short Film Festival anuncia su programa profesional",
+      "summary": "Está previsto que el programa profesional de 2027 se publique en esta fecha, antes del festival de enero."
+    },
+    "hidden-door-lab": {
+      "title": "Cierra la convocatoria del laboratorio teatral Hidden Door",
+      "summary": "Para creadores teatrales que desarrollen su actividad total o parcialmente en Escocia. Se propone una remuneración de £100 para los artistas seleccionados para el laboratorio del 30 de enero en Edimburgo. No es un casting ni garantiza una plaza en el festival."
+    },
+    "fuse-application": {
+      "title": "Cierra la convocatoria de FUSE International",
+      "summary": "Creative Youth invita a presentar propuestas de espectáculos para su festival en Kingston. El programa se dirige principalmente a jóvenes creadores. Comprueba los requisitos específicos para tu proyecto."
+    },
+    "brighton-bursaries": {
+      "title": "Cierra el plazo de las ayudas de Brighton Fringe",
+      "summary": "Los requisitos y el apoyo varían según la ayuda. El plazo cierra a las 17:00, hora del Reino Unido."
+    },
+    "lsff-festival": {
+      "title": "London Short Film Festival",
+      "summary": "Proyecciones en Londres y un programa profesional dedicado al cortometraje."
+    },
+    "totnes-applications": {
+      "title": "Cierra el plazo de propuestas de espectáculos para Totnes Fringe",
+      "summary": "El festival de Devon busca obras teatrales y otros espectáculos en vivo listos para presentar en julio."
+    },
+    "actors-pro-expo": {
+      "title": "Actors Pro Expo, Londres",
+      "summary": "Una jornada de talleres, seminarios y contactos profesionales para actores en 155 Bishopsgate."
+    },
+    "agor-drysau": {
+      "title": "Agor Drysau / Opening Doors, Gales",
+      "summary": "El festival de Arad Goch combina funciones para público joven con talleres y coloquios. Es la fecha del evento, no una convocatoria abierta."
+    },
+    "unity-up-next": {
+      "title": "Up Next en Unity Theatre, Liverpool",
+      "summary": "Un pequeño festival para compartir obras nuevas, desde lecturas dramatizadas hasta piezas más desarrolladas."
+    },
+    "glasgow-short-film": {
+      "title": "Glasgow Short Film Festival",
+      "summary": "El festival de cortometrajes de Glasgow coincide con el principal festival de cine de la ciudad, pero se organiza por separado."
+    },
+    "flatpack": {
+      "title": "Flatpack Festival, Birmingham",
+      "summary": "Un festival de cine independiente que incluye un programa de cortometrajes."
+    },
+    "aesthetica-film-deadline": {
+      "title": "Plazo ordinario de presentación de películas para Aesthetica",
+      "summary": "Plazo para que los titulares de derechos inscriban una película terminada, no para que los actores se presenten para trabajar en ella. La organización anuncia un plazo posterior con una tarifa más alta."
+    },
+    "raindance": {
+      "title": "Raindance Film Festival",
+      "summary": "El festival londinense combina proyecciones de cine independiente, mesas redondas del sector y encuentros para ampliar contactos."
+    },
+    "fuse-festival": {
+      "title": "FUSE International, Kingston",
+      "summary": "El festival de Creative Youth reúne en Kingston upon Thames a creadores emergentes y consolidados de las artes en vivo."
+    },
+    "totnes-festival": {
+      "title": "Totnes Fringe, Devon",
+      "summary": "Un festival alternativo de menor formato que acoge espectáculos en teatros y espacios adaptados."
+    },
+    "national-eisteddfod": {
+      "title": "Maldwyn Meirionnydd National Eisteddfod",
+      "summary": "El festival cultural en lengua galesa se celebra en Glantwymyn, cerca de Machynlleth."
+    },
+    "encounters": {
+      "title": "Encounters Film Festival, Bristol",
+      "summary": "Un festival de cortometrajes independientes con charlas del sector y oportunidades de conocer a cineastas."
+    },
+    "aesthetica-festival": {
+      "title": "Aesthetica Short Film Festival, York",
+      "summary": "El festival presencial se celebra en York y presenta cortometrajes independientes de distintos géneros."
+    },
+    "syd-tour": {
+      "title": "Se buscan dos intérpretes para una gira escolar remunerada en Rotherham",
+      "summary": "The Ballad of Syd the Hedgehog indica una remuneración mínima de £3,585 por intérprete."
+    },
+    "creative-curations": {
+      "title": "Cierra la convocatoria de residencias Creative Curations, Newport",
+      "summary": "Tin Shed Theatre Company ofrece residencias de desarrollo antes del festival Live Act Fringe de Newport."
+    },
+    "outdoor-arts-wales": {
+      "title": "Cierra Four Nations Outdoor Arts Bursary para artistas afincados en Gales",
+      "summary": "La modalidad galesa apoya la creación de nuevas obras para espacios al aire libre, fáciles de trasladar, para un artista en solitario, un dúo o un trío."
+    },
+    "here4": {
+      "title": "Cierra el plazo de propuestas teatrales para HERE4 London",
+      "summary": "El programa de nuevas obras de Proforca solicita propuestas de compañías teatrales, no candidaturas individuales de actores."
+    },
+    "nymt-self-tapes": {
+      "title": "Plazo de envío de pruebas grabadas para National Youth Music Theatre",
+      "summary": "Una vía de audición de teatro musical juvenil, no trabajo profesional remunerado."
+    },
+    "space-proposals": {
+      "title": "The Space cierra el plazo de propuestas para su temporada de verano",
+      "summary": "Esta sala del este de Londres busca equipos con un espectáculo que presentar. No es una oferta de trabajo para intérpretes."
+    },
+    "rainy-day": {
+      "title": "Figuración remunerada: pasajeros de autobús cerca de Cardiff",
+      "summary": "Hay que estar disponible para el rodaje del 16 al 17 de diciembre. Estas fechas no corresponden al plazo de inscripción."
+    },
+    "christmas-market-extras": {
+      "title": "Figuración remunerada: escenas de un mercado navideño en Golders Green",
+      "summary": "Es una fecha de rodaje en Londres para figuración en televisión, no un plazo de inscripción."
+    },
+    "chop-chop-extras": {
+      "title": "Figuración remunerada: conocimientos especializados de cocina para un rodaje en Liverpool",
+      "summary": "El rodaje será del 4 al 10 de febrero. Las pruebas de vestuario están anunciadas para diciembre, así que consulta ya la convocatoria."
+    }
+  },
+  "locale": "es",
+  "reviewed": true
+}

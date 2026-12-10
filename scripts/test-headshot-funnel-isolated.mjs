@@ -30,7 +30,7 @@ try{
    const until=async (kind,n=1)=>{for(let i=0;i<60;i++){if(events.filter(x=>x.type===kind).length>=n)return; await new Promise(r=>setTimeout(r,25));}throw Error('Missing '+kind+' '+JSON.stringify(events));};
    await until('headshot_guide_view');
    const photos=page.locator('.portfolio-grid a');
-   assert.equal(await photos.count(),2);
+   assert.equal(await photos.count(),6);
    await photos.first().locator('img').scrollIntoViewIfNeeded();
    await until('headshot_gallery_view');
    await page.locator('h1').scrollIntoViewIfNeeded(); await photos.last().locator('img').scrollIntoViewIfNeeded();

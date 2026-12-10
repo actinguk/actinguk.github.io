@@ -9,7 +9,7 @@ try {
     const page=await browser.newPage({viewport:{width,height:900}});
     const errors=[];
     page.on('pageerror', error=>errors.push(error.message));
-    page.on('response', response=>{ if(response.url().startsWith(base)&&!response.ok()) errors.push(response.url()+' '+response.status()); });
+    page.on('response', response=>{ if(response.url().startsWith(base)&&!response.ok()&&response.status()!==304) errors.push(response.url()+' '+response.status()); });
     const start=await page.goto(base+'/de'+route,{waitUntil:'networkidle'});
     assert.equal(start.status(),200);
     for(const locale of locales) {

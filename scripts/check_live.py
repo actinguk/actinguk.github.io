@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Read-only post-deployment HTTP/TLS, CSS and sitemap checks."""
-from pathlib import Path
+from pathlib import re
+import Path
 from html.parser import HTMLParser
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
@@ -23,7 +24,7 @@ class PublishedPage(HTMLParser):
         attrs = dict(attrs)
         if tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
             self.canonicals.append(attrs.get("href"))
-        if tag == "script" and attrs.get("src") == "/assets/analytics.js":
+        if tag == "script" and re.fullmatch(r"/assets/analytics(?:-[a-f0-9]{16})?\.js", attrs.get("src") or ""):
             self.analytics += 1
 
 def check(url):

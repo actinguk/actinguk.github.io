@@ -159,7 +159,7 @@ jobs:
       - name: Install and verify shared favicons
         run: python scripts/install_favicons.py --site _site
       - name: Install privacy-conscious analytics on all published pages
-        run: python scripts/install_analytics.py --site _site
+        run: python scripts/install_analytics.py --site _site --fingerprint
       - name: Protect every public page with a content policy
         run: python scripts/install_public_security.py --site _site
       - name: Stamp the exact release for live checks

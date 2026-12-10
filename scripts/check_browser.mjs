@@ -151,6 +151,39 @@ for(const width of [1440,390]){
  if(!(await page.locator('#result').innerText()).startsWith('24 of 24'))errors.push('Journal topic filter reset failed '+width);
  await page.close();
 }
+for(const width of [390,1440]){
+ const page=await browser.newPage({viewport:{width,height:900}});
+ await page.route('https://actinguk-analytics.actinguk.workers.dev/**',route=>route.abort());
+ await page.addInitScript(()=>Object.defineProperty(navigator,'globalPrivacyControl',{value:true,configurable:true}));
+ for(const locale of ['de','fr','es','ko','zh-cn','ja','it','uk']){
+  try {
+   await page.goto(base+'/about/',{waitUntil:'domcontentloaded'});
+   const reject=page.getByRole('button',{name:'Continue without accepting',exact:true});
+   if(await reject.isVisible()) await reject.click();
+   const picker=page.locator('#acting-uk-header .language-chip > summary');
+   await picker.click({timeout:5000});
+   await page.locator('#acting-uk-header .language-chip a[href="/'+locale+'/about/"]').click({timeout:5000});
+   await page.waitForURL('**/'+locale+'/about/',{timeout:8000});
+   const lang=locale==='zh-cn'?'zh-CN':locale;
+   if((await page.locator('html').getAttribute('lang'))!==lang)throw Error('Wrong document language');
+   const shared=page.locator('#acting-uk-header .auk-links a');
+   if(await shared.count()<9 || (await shared.evaluateAll(links=>links.map(a=>a.getAttribute('href')))).some(u=>!u.startsWith('/'+locale+'/')))
+     throw Error('Shared masthead points outside the selected locale');
+   if((await page.locator('#acting-uk-header .auk-logo').getAttribute('href'))!=='/'+locale+'/')throw Error('Logo returns to English');
+   await page.locator('main a[href="/'+locale+'/guides/"]').first().click({timeout:5000});
+   await page.waitForURL('**/'+locale+'/guides/',{timeout:8000});
+   if((await page.locator('html').getAttribute('lang'))!==lang)throw Error('Guides changed language');
+   const notice=page.locator('[data-reading-original]');
+   if(await notice.count()){
+    if(!((await page.locator('meta[name="robots"]').getAttribute('content'))||'').includes('noindex'))throw Error('Notice is indexable');
+    if(await notice.getAttribute('href')!=='/guides/')throw Error('Explicit original link changed');
+   }
+   if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Locale page overflows');
+   console.log('Locale navigation',width,locale,'passed');
+  } catch(e){errors.push('Locale navigation '+width+' '+locale+': '+e.message);}
+ }
+ await page.close();
+}
 await browser.close();
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 console.log('Desktop and mobile browser smoke checks passed.');

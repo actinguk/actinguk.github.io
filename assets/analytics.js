@@ -50,7 +50,7 @@
     const masthead = document.createElement("header");
     masthead.id = "acting-uk-header";
     // Select the current section by URL, including deep links and article pages.
-    const pathname = location.pathname.replace(/\/index\.html$/, "/");
+    const pathname = location.pathname.replace(/^\/(?:de|fr|es|ko|zh-cn|ja|it|uk)(?=\/)/, "").replace(/\/index\.html$/, "/");
     const section = [
       [/^\/(?:resources\/)?training(?:\/|\.html$|$)/, "Training"],
       [/^\/(?:resources\/)?agents(?:\/|\.html$|$)/, "Agents"],
@@ -68,14 +68,17 @@
       Calendar:"Календар", Training:"Навчання", Agents:"Агенції", Casting:"Кастинги", Jobs:"Робота",
       Coaches:"Викладачі", Guides:"Посібники", Journal:"Журнал", News:"Новини", "London Fringe":"Незалежний театр Лондона"
     } : {};
+    let edition = {};
+    try { edition = JSON.parse(document.documentElement.dataset.auEdition || "{}"); } catch {}
+    const editionHref = path => edition.routes?.[path] || path;
     const anchors = destinations.map(([label, path]) => {
       const current = label === section;
       const exact = pathname === path;
-      return '<a href="' + path + '"' + (current ? ' aria-current="' + (exact ? "page" : "location") + '"' : "") + ">" + (localized[label] || label) + "</a>";
+      return '<a href="' + editionHref(path) + '"' + (current ? ' aria-current="' + (exact ? "page" : "location") + '"' : "") + ">" + (edition.labels?.[label] || localized[label] || label) + "</a>";
     }).join("");
     masthead.innerHTML =
       '<div class="auk-masthead">' +
-        '<a class="auk-logo" href="/" aria-label="Acting UK homepage">Acting<span> UK</span></a>' +
+        '<a class="auk-logo" href="' + editionHref("/") + '" aria-label="' + (edition.routes ? "Acting UK" : "Acting UK homepage") + '">Acting<span> UK</span></a>' +
         '<button type="button" class="auk-toggle" aria-label="Open navigation" aria-controls="acting-uk-menu-links" aria-expanded="false">☰</button>' +
         '<nav class="auk-links" id="acting-uk-menu-links" aria-label="Main navigation">' + anchors + '</nav>' +
       '</div>';
@@ -86,12 +89,22 @@
     const menu = masthead.querySelector(".auk-links");
     const toggle = masthead.querySelector(".auk-toggle");
     if (ukrainian) { menu.setAttribute("aria-label", "Головне меню"); toggle.setAttribute("aria-label", "Відкрити меню"); }
+    const compactHeader = window.matchMedia?.("(max-width: 1060px)");
+    const placeLanguage = () => {
+      if (!languageControl) return;
+      if (compactHeader?.matches) toggle.before(languageControl);
+      else masthead.querySelector(".auk-masthead").appendChild(languageControl);
+    };
+    placeLanguage();
+    compactHeader?.addEventListener("change", placeLanguage);
     const closeMenu = () => {
       menu.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
       toggle.setAttribute("aria-label", ukrainian ? "Відкрити меню" : "Open navigation");
     };
+    languageControl?.addEventListener("toggle", () => { if (languageControl.open) closeMenu(); });
     toggle.addEventListener("click", () => {
+      if (languageControl) languageControl.open = false;
       const expanded = menu.classList.toggle("is-open");
       toggle.setAttribute("aria-expanded", String(expanded));
       toggle.setAttribute("aria-label", expanded ? (ukrainian ? "Закрити меню" : "Close navigation") : (ukrainian ? "Відкрити меню" : "Open navigation"));
@@ -344,6 +357,9 @@
         '<button type="button" class="auk-ga-decline" data-ga4-choice="reject">Continue without accepting</button>' +
         '<button type="button" class="auk-ga-settings" data-ga4-open>Cookie settings</button>' +
         '<button type="button" class="auk-ga-accept" data-ga4-choice="allow">Accept all cookies</button></div>';
+    const info = prompt.querySelector('a[href="/privacy/#google-analytics"]');
+    const localPrivacy = document.querySelector('a[data-au-privacy]')?.getAttribute("href");
+    if (info && localPrivacy) info.href = localPrivacy + "#google-analytics";
     prompt.hidden = false;
     if (settings) {
       prompt.querySelector("input").checked = (inPageChoice ?? choice()) === "allow";
@@ -351,10 +367,10 @@
     }
   }
   const footer = document.querySelector("footer");
-  const privacyLink = footer?.querySelector('a[href="/privacy/"], a[href="/privacy"]');
+  const privacyLink = footer?.querySelector('a[href="/privacy/"], a[href="/privacy"], a[data-au-privacy]');
   if (privacyLink) {
     const link = document.createElement("a");
-    link.href = "/privacy/#google-analytics";
+    link.href = (privacyLink.getAttribute("href") || "/privacy/") + "#google-analytics";
     link.textContent = "Cookie settings";
     link.addEventListener("click", event => {
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;

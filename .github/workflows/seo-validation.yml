@@ -38,6 +38,7 @@ jobs:
           SITE_DIR="$(mktemp -d)"
           git archive HEAD | tar -x -C "$SITE_DIR"
           python3 scripts/i18n/publish-languages.py --source "$PWD" --site "$SITE_DIR"
+          python3 scripts/install_analytics.py --site "$SITE_DIR"
           python3 -m http.server 8765 --bind 127.0.0.1 --directory "$SITE_DIR" > /tmp/actinguk-server.log 2>&1 &
           SERVER_PID=$!
           trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT

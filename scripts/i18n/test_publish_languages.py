@@ -16,8 +16,8 @@ class Rollout(unittest.TestCase):
         base='<html><head></head><body><header><div><a href="/">Logo</a><nav>Original menu</nav><button class="mobile">Menu</button></div></header></body></html>'
         result=mod.add_control(base,"/","en",{"/about/"})
         self.assertEqual(mod.HEADER.search(base)[0],re.sub(r'<details class="language-chip">.*?</details>',"",mod.HEADER.search(result)[0]))
-        self.assertIn('</summary><ul><li class="language-chip-note">',result)
-        self.assertIn('href="/fr/about/"',result)
+        self.assertIn('</summary><ul>',result)
+        self.assertIn('href="/fr/"',result)
         self.assertNotIn('hreflang',result)
 
     def test_same_page_reciprocal(self):

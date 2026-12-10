@@ -18,3 +18,27 @@ if (lang) {
   if (e.key === 'Escape' && lang.open) { lang.open = false; lang.querySelector('summary').focus(); }
  });
 }
+
+const original = document.querySelector('[data-reading-original]');
+if (original) {
+ const from = new URLSearchParams(location.search).get('page');
+ const base = original.dataset.readingPath || '/';
+ const raw = base === '/' && from ? from : base + location.search + location.hash;
+ // English fallback is strictly a same-site, root-relative user choice.
+ if (raw.startsWith('/') && !raw.startsWith('//') && !/[\\\u0000-\u001f]/.test(raw)) {
+  const target = new URL(raw, location.origin);
+  if (target.origin === location.origin && target.pathname.startsWith('/')) original.href = target.pathname + target.search + target.hash;
+ }
+}
+
+// For a noncanonical internal alias, changing editions must keep the same missing destination.
+if (original?.dataset.readingPath === '/' && location.pathname.endsWith('/available/')) {
+ const from = new URLSearchParams(location.search).get('page');
+ if (from && from.startsWith('/') && !from.startsWith('//') && !/[\\\u0000-\u001f]/.test(from)) {
+  const target = new URL(from, location.origin);
+  if (target.origin === location.origin) for (const link of document.querySelectorAll('.language-chip a')) {
+   if (link.lang === 'en-GB') link.href = target.pathname + target.search + target.hash;
+   else if (link.pathname.endsWith('/available/')) link.search = new URLSearchParams({page: from}).toString();
+  }
+ }
+}

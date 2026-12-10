@@ -1,7 +1,7 @@
 """Build reviewed public translations and add a small, additive language control."""
 import argparse
 import hashlib
-from html import escape
+from html import escape, unescape
 import json
 from pathlib import Path
 import re
@@ -10,6 +10,7 @@ import subprocess
 
 from inventory import ORIGIN, inventory
 from article_locale import render as render_article
+from language_navigation import localized_destination, localize_anchors, avail_page
 
 HERE = Path(__file__).resolve().parent
 LOCALES = json.loads((HERE / "locales.json").read_text())
@@ -31,7 +32,7 @@ FALLBACK = {"en":"This page is in English. See what’s available in another lan
     "it":"Questa pagina non è ancora disponibile nella lingua scelta.","uk":"Ця сторінка ще не перекладена вибраною мовою."}
 HEADER = re.compile(r'<header\b[^>]*>.*?</header>',re.I|re.S)
 CSS = '<link rel="stylesheet" href="/assets/language-chip.css?v=underline-1">'
-JS = '<script src="/assets/language-chip.js?v=masthead-1" defer></script>'
+JS = '<script src="/assets/language-chip.js?v=editions-1" defer></script>'
 ABOUT_EN = (
     "Acting UK brings together practical career guidance, training, casting and representation resources for actors at different stages. The directory is selective and is not an official accreditation or ranking.",
     "Our articles are editorial resources, not advice from a casting director, lawyer or immigration adviser unless explicitly attributed to a qualified contributor.",
@@ -79,23 +80,38 @@ def alternate(routes, route):
     versions = [("x-default",route),*((v["lang"],translated_path(k,route)) for k,v in LANGUAGE.items())]
     return "".join(f'<link rel="alternate" hreflang="{lang}" href="{ORIGIN}{path}">' for lang,path in versions)
 
-def chip(route, locale, routes):
+def chip(route, locale, routes, canonical=None):
     same=route in routes
-    hub="/about/" if "/about/" in routes else next(iter(sorted(routes)),None)
-    note="" if same else '<li class="language-chip-note">'+escape(FALLBACK["en"] if hub else "More languages are in preparation.")+'</li>'
+    note=""
     rows=[]
     for key,meta in LANGUAGE.items():
         current=key==locale
         label=escape(meta["label"])+(' <span aria-hidden="true">✓</span>' if current else "")
-        dest=translated_path(key,route if same or key=="en" else hub) if same or key=="en" or hub else None
+        if route=="/available/":
+            dest="/" if key=="en" else f"/{key}/available/"
+        else:
+            dest=route if key=="en" else localized_destination(route,route,key,canonical or routes)
         item=f'<a lang="{meta["lang"]}" href="{dest}"'+(' aria-current="page"' if current else '')+'>'+label+'</a>' if dest else f'<span lang="{meta["lang"]}">{label}</span>'
         rows.append("<li>"+item+"</li>")
     m=LANGUAGE[locale]
     return '<details class="language-chip"><summary aria-label="'+escape(m["language"]+": "+m["label"])+'">'+'<span class="language-chip-label">'+CODES[locale]+'</span><span aria-hidden="true"> ▾</span></summary><ul>'+note+''.join(rows)+'</ul></details>'
 
-def add_control(source, route, locale, routes):
+def add_control(source, route, locale, routes, canonical=None, is_notice=False):
     if 'class="language-chip"' in source: raise ValueError(f"{route}: language control already present")
-    control=chip(route,locale,routes)
+    control=chip(route,locale,routes,canonical)
+    if locale!="en":
+        choices=sorted(canonical or routes)
+        # Only the shared navbar needs this map; ordinary edition links are rewritten server-side.
+        # Every hardcoded masthead path is verified before use.
+        top=("/","/guides/actor-calendar/","/training/","/agents/","/casting/","/casting-opportunities/","/coaches.html","/guides/","/journal.html","/news/","/london-fringe-theatre/","/privacy/")
+        data={path:localized_destination(path,route,locale,choices) for path in top}
+        names=LOCALES[locale]
+        names_about=ABOUT[locale]
+        labels={"Calendar":names["calendar"],"Training":names_about["training"],"Agents":names_about["agents"],
+          "Casting":names["casting"],"Jobs":names["jobs"],"Coaches":names_about["coaches"],
+          "Guides":names["guide"],"Journal":names_about["journal"],"News":names["news"],"London Fringe":names["theatre"]}
+        payload=escape(json.dumps({"routes":data,"labels":labels},ensure_ascii=False),quote=True)
+        source=re.sub(r'<html\b[^>]*>',lambda m:m[0][:-1]+' data-au-edition="'+payload+'">',source,1,flags=re.I)
     head=HEADER.search(source)
     if not head:
         # Rare canonical templates without a masthead still get a usable control.
@@ -107,7 +123,7 @@ def add_control(source, route, locale, routes):
         if mark<0: mark=head[0].lower().rfind("</header>")
         out=source[:head.start()+mark]+control+source[head.start()+mark:]
     if "</head>" not in out: raise ValueError(f"{route}: no closing head")
-    return out.replace("</head>",CSS+JS+alternate(routes,route)+"</head>",1)
+    return out.replace("</head>",CSS+JS+("" if is_notice else alternate(routes,route))+"</head>",1)
 
 def prepare_locale(raw, route, locale, source, prebuilt=None):
     if prebuilt is not None:
@@ -121,7 +137,6 @@ def prepare_locale(raw, route, locale, source, prebuilt=None):
     html=re.sub(r'<script\b[^>]*src="/assets/analytics\.js"[^>]*>\s*</script>','',html)
     # Existing relative public links still resolve to their English originals.
     # Root-relative paths need no rewriting; hash links stay on the current page.
-    html=re.sub(r'href="(?![a-zA-Z]+:|/|#)([^"]+)"',lambda m:f'href="/{m[1]}"',html)
     dest=ORIGIN+translated_path(locale,route)
     html=html.replace("</head>",f'<link rel="canonical" href="{dest}"><meta property="og:url" content="{dest}"><meta name="robots" content="index,follow"></head>',1)
     return html
@@ -154,14 +169,29 @@ def apply(site, source):
     updates={}
     for route, file in rows.items():
         p=site/file
-        updates[p]=add_control(p.read_text(encoding="utf-8"),route,"en",routes)
+        updates[p]=add_control(p.read_text(encoding="utf-8"),route,"en",routes,set(rows))
+    names={k:{} for k in LOCALES}
     for route in sorted(routes):
         file=rows[route]
         raw=(source/file).read_text(encoding="utf-8")
         for locale in LOCALES:
             path=site/locale/file
             ready=article_pages.get(route,{}).get(locale)
-            updates[path]=add_control(prepare_locale(raw,route,locale,source,prebuilt=ready),route,locale,routes)
+            page=prepare_locale(raw,route,locale,source,prebuilt=ready)
+            title=re.search(r"<h1>([^<]+)</h1>",page,re.S)
+            names[locale][route]=unescape(title[1]) if title else route
+            page=localize_anchors(page,route,locale,set(rows))
+            updates[path]=add_control(page,route,locale,routes,set(rows))
+    for locale, info in LOCALES.items():
+        index=avail_page(locale,info["lang"],routes,names[locale])
+        updates[site/locale/"index.html"]=add_control(index,"/",locale,routes,set(rows),is_notice=True)
+        missing=avail_page(locale,info["lang"],routes,names[locale],unavailable=True)
+        updates[site/locale/"available/index.html"]=add_control(missing,"/available/",locale,routes,set(rows),is_notice=True)
+        for route,file in rows.items():
+            if route=="/" or route in routes:
+                continue
+            page=avail_page(locale,info["lang"],routes,names[locale],unavailable=True,original=route)
+            updates[site/locale/file]=add_control(page,route,locale,routes,set(rows),is_notice=True)
     for path,html in updates.items():
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(html,encoding="utf-8")

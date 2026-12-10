@@ -1,0 +1,47 @@
+name: Offline translation benchmark
+on:
+  push:
+    branches: [acting-uk-languages]
+    paths: ['scripts/i18n-benchmark/**', '.github/workflows/i18n-benchmark.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qwen-cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 13
+    steps:
+      - uses: actions/checkout@v6
+      - name: Fetch pinned official model and runtime
+        run: |
+          mkdir /tmp/i18n-model
+          cd /tmp/i18n-model
+          curl -fLsS --connect-timeout 15 --max-time 170 --retry 1 -o llama.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13129/llama-b13129-bin-ubuntu-x64.tar.gz
+          echo 'dc7b82c2d85f795192f2c38d14bc7a9f821ccc76605a87572d1cfc82391dc0a6  llama.tar.gz' | sha256sum -c
+          tar -xf llama.tar.gz
+          curl -fLsS --connect-timeout 15 --max-time 240 --retry 1 -o qwen.gguf https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf
+          echo '7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5  qwen.gguf' | sha256sum -c
+      - name: Measure 32 source-verified translation samples offline
+        run: |
+          SERVER="$(find /tmp/i18n-model -type f -name llama-server | head -n 1)"
+          test -x "$SERVER"
+          export LD_LIBRARY_PATH="$(dirname "$SERVER"):${LD_LIBRARY_PATH:-}"
+          "$SERVER" --host 127.0.0.1 --port 18766 -m /tmp/i18n-model/qwen.gguf --parallel 2 -c 4096 -t 4 -ngl 0 > /tmp/i18n-model/server.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in {1..60}; do curl -fsS http://127.0.0.1:18766/health >/dev/null && break; sleep 1; done
+          curl -fsS http://127.0.0.1:18766/health
+          python3 scripts/i18n-benchmark/bench.py --parallel 2
+          python3 - <<'PY'
+          import json
+          d=json.load(open("results.json"))
+          assert len(d["results"])==8 and all(i.get("valid_structure") for i in d["results"].values()), "Missing valid structured outputs"
+          PY
+      - name: Retain draft samples for human factual review
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: draft-translation-benchmark-not-for-publication
+          path: results.json
+          if-no-files-found: ignore
+          retention-days: 14

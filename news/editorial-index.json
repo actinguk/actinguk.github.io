@@ -4516,6 +4516,29 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/50-ways-leave-brain-worm-camden-2026.html",
+      "date": "2026-12-11",
+      "title": "A brain worm becomes a scene partner in Camden",
+      "description": "Philip Bayntun performs Pat Coghlan’s solo play at the Etcetera Theatre, directed by Raf Solimeno Harris.",
+      "category": "London theatre",
+      "source": "https://etceteratheatrecamden.squarespace.com/events/50-ways-to-leave-your-brain-worm",
+      "subjectKey": "production:50-ways-to-leave-your-brain-worm-2026",
+      "developmentKey": "etcetera-december-solo-show",
+      "storyKey": "production:50-ways-to-leave-your-brain-worm-2026/etcetera-december-solo-show",
+      "venue": "Etcetera Theatre",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/50-ways-leave-brain-worm-camden-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/50-ways-leave-brain-worm-camden-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

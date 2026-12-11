@@ -2196,6 +2196,19 @@
       "developmentKey": "etcetera-seven-ages-one-night-performance",
       "venue": "Etcetera Theatre",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/50-ways-leave-brain-worm-camden-2026.html",
+      "date": "2026-12-11",
+      "title": "A brain worm becomes a scene partner in Camden",
+      "description": "Philip Bayntun performs Pat Coghlan’s solo play at the Etcetera Theatre, directed by Raf Solimeno Harris.",
+      "category": "London theatre",
+      "source": "https://etceteratheatrecamden.squarespace.com/events/50-ways-to-leave-your-brain-worm",
+      "storyKey": "production:50-ways-to-leave-your-brain-worm-2026/etcetera-december-solo-show",
+      "subjectKey": "production:50-ways-to-leave-your-brain-worm-2026",
+      "developmentKey": "etcetera-december-solo-show",
+      "venue": "Etcetera Theatre",
+      "status": "published"
     }
   ],
   "removed": [

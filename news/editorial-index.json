@@ -4449,6 +4449,30 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/no-apologies-emma-frankland-brixton-house-2026.html",
+      "date": "2026-12-11",
+      "title": "Emma Frankland revisits an unplugged concert in No Apologies",
+      "description": "Frankland’s piece puts grunge, autobiography and live performance together at Brixton House, where it closes on 12th December.",
+      "category": "London theatre",
+      "source": "https://brixtonhouse.co.uk/shows/no-apologies/",
+      "subjectKey": "production:no-apologies-emma-frankland-brixton-house-2026",
+      "developmentKey": "london-premiere-december-run",
+      "storyKey": "production:no-apologies-emma-frankland-brixton-house-2026/london-premiere-december-run",
+      "venue": "Brixton House",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-12",
+      "fringePickNote": "Notice what a solo performer can ask of a concert audience that would be harder to ask in an ordinary spoken scene.",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/no-apologies-emma-frankland-brixton-house-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/no-apologies-emma-frankland-brixton-house-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

@@ -2158,6 +2158,19 @@
       "subjectKey": "policy:equity-digital-replica-personality-rights",
       "developmentKey": "stephen-fry-public-campaign-film-december-2026",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/no-apologies-emma-frankland-brixton-house-2026.html",
+      "date": "2026-12-11",
+      "title": "Emma Frankland revisits an unplugged concert in No Apologies",
+      "description": "Frankland’s piece puts grunge, autobiography and live performance together at Brixton House, where it closes on 12th December.",
+      "category": "London theatre",
+      "source": "https://brixtonhouse.co.uk/shows/no-apologies/",
+      "storyKey": "production:no-apologies-emma-frankland-brixton-house-2026/london-premiere-december-run",
+      "subjectKey": "production:no-apologies-emma-frankland-brixton-house-2026",
+      "developmentKey": "london-premiere-december-run",
+      "venue": "Brixton House",
+      "status": "published"
     }
   ],
   "removed": [

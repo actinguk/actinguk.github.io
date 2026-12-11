@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "fr",
   "reviewed": true,
-  "source_sha256": "f1d1c8aa20b40c2d6513124497565811327b959f48cd28bb0126d725bec4bd41",
+  "source_sha256": "a21dd4643f1e3d94b73bba29cb5307f0d78bf8993bbebfc60489636f53378db4",
   "translations": {
     "14e01c03d40a26653cb8": "Castings et emplois dans le théâtre au Royaume-Uni | Acting UK",
     "0735384a5adec10b02de": "Offres de casting et emplois dans le théâtre au Royaume-Uni, vérifiés et accompagnés des dates limites et des liens directs pour postuler.",
@@ -23,7 +23,7 @@
     "0f48ced20245f207e932": "Anticipez avec le calendrier des artistes-interprètes au Royaume-Uni",
     "946c2f831cbaaed738aa": "pour les échéances confirmées des festivals et du secteur.",
     "2b89ef7442de071c356b": "Annonces d’Acting UK vérifiées le :",
-    "841e802224e3b9100a6f": "10 décembre 2026",
+    "12d83091c5f11c319a7a": "11 décembre 2026",
     "18d9c1ddbf3e2fa32088": "Reallynice ouvre un casting rémunéré de théâtre physique pour SeeSaw",
     "261d7305022073b5ae0c": "Ce rôle indépendant dans un spectacle de cirque sensoriel est rémunéré £175 par jour. Les candidatures ferment à 10 heures du soir, heure britannique, le 13 décembre ; les auditions se déroulent sous forme d’atelier à Londres.",
     "8bf22e7bf5574a87cd6f": "Date limite : 13 décembre 2026",
@@ -115,6 +115,15 @@
     "7237a0d66ff26351183d": "Postulez avant 11 heures du matin le 18 janvier 2027.",
     "fb0c79b6ce260ba9d33e": "Responsable des perruques, de la coiffure et du maquillage",
     "40e6acd12a992e045bca": "Dirigez l’équipe des perruques, de la coiffure et du maquillage pour la saison 2027. Une expérience pratique des cheveux texturés est importante.",
+    "4368abb3c0e30f0556e8": "Coordination de production",
+    "f0fb7de4f01a1e3c3e66": "Playful Productions · Londres",
+    "0cd0be7ef094e44a730d": "Rejoignez l’équipe de production de ce producteur de théâtre. Vous devez avoir le droit de travailler au Royaume-Uni.",
+    "cd075950182912e2d223": "Candidatez avant 9 h le 4 janvier 2027.",
+    "631cb69702362ab7a2d0": "Assistanat de production",
+    "8a297b2965f3c0d66e40": "Épaulez l’équipe de production de ce producteur de théâtre. Vous devez avoir le droit de travailler au Royaume-Uni.",
+    "fade3913da88efb39a32": "Assistanat de comptabilité de production",
+    "ba3819b57f667314824d": "Épaulez le service de comptabilité de production. Vous devez avoir le droit de travailler au Royaume-Uni.",
+    "4a29018f51fff3fa7195": "Candidatez avant 9 h le 11 janvier 2027.",
     "3cd1d6ea2c12ccea8d70": "Politique éditoriale",
     "2b5c3d26721ae9c350cf": "Contact"
   }

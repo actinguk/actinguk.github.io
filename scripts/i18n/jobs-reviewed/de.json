@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "de",
   "reviewed": true,
-  "source_sha256": "f1d1c8aa20b40c2d6513124497565811327b959f48cd28bb0126d725bec4bd41",
+  "source_sha256": "a21dd4643f1e3d94b73bba29cb5307f0d78bf8993bbebfc60489636f53378db4",
   "translations": {
     "14e01c03d40a26653cb8": "Castings und Theaterjobs im Vereinigten Königreich | Acting UK",
     "0735384a5adec10b02de": "Geprüfte Castings und Stellen in der britischen Theaterbranche, mit Fristen und direkten Bewerbungslinks.",
@@ -23,7 +23,7 @@
     "0f48ced20245f207e932": "Mit dem britischen Kalender für Schauspielschaffende können Sie vorausplanen",
     "946c2f831cbaaed738aa": "und die bestätigten Festival- und Branchenfristen nachschlagen.",
     "2b89ef7442de071c356b": "Acting UK hat die Angebote geprüft am:",
-    "841e802224e3b9100a6f": "10. Dezember 2026",
+    "12d83091c5f11c319a7a": "11. Dezember 2026",
     "18d9c1ddbf3e2fa32088": "Reallynice eröffnet bezahltes Physical-Theatre-Casting für SeeSaw",
     "261d7305022073b5ae0c": "Die freiberufliche Rolle im sensorischen Zirkus wird mit £175 pro Tag vergütet. Bewerbungsschluss ist am 13. Dezember um 10 Uhr abends britischer Zeit; die Vorsprechen finden als Workshops in London statt.",
     "8bf22e7bf5574a87cd6f": "Bewerbungsschluss: 13. Dezember 2026",
@@ -115,6 +115,15 @@
     "7237a0d66ff26351183d": "Bewerbung bis zum 18. Januar 2027 um 11 Uhr vormittags.",
     "fb0c79b6ce260ba9d33e": "Leitung für Perücken, Haare und Maske",
     "40e6acd12a992e045bca": "Leiten Sie das Team für Perücken, Haare und Maske in der Spielzeit 2027. Praktische Erfahrung mit strukturiertem Haar ist wichtig.",
+    "4368abb3c0e30f0556e8": "Produktionskoordination",
+    "f0fb7de4f01a1e3c3e66": "Playful Productions · London",
+    "0cd0be7ef094e44a730d": "Werden Sie Teil des Produktionsteams des Theaterproduzenten. Eine Arbeitserlaubnis für das Vereinigte Königreich ist erforderlich.",
+    "cd075950182912e2d223": "Bewerbung bis zum 4. Januar 2027 um 9 Uhr.",
+    "631cb69702362ab7a2d0": "Produktionsassistenz",
+    "8a297b2965f3c0d66e40": "Unterstützen Sie das Produktionsteam des Theaterproduzenten. Eine Arbeitserlaubnis für das Vereinigte Königreich ist erforderlich.",
+    "fade3913da88efb39a32": "Assistenz der Produktionsbuchhaltung",
+    "ba3819b57f667314824d": "Unterstützen Sie die Produktionsbuchhaltung. Eine Arbeitserlaubnis für das Vereinigte Königreich ist erforderlich.",
+    "4a29018f51fff3fa7195": "Bewerbung bis zum 11. Januar 2027 um 9 Uhr.",
     "3cd1d6ea2c12ccea8d70": "Redaktionelle Richtlinien",
     "2b5c3d26721ae9c350cf": "Kontakt"
   }

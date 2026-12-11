@@ -62,19 +62,19 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/": {
-      "hash": "c5e4cf904c326feca93897b415c07c1e8c735fd93bae6597ab63d57f45c38a68",
+      "hash": "339d9687f8a9822823ca3c810b3c5eeb4daadf3b4c5d42c79e75959072042e36",
       "status": 200,
-      "at": "2026-12-10T22:33:45.854Z"
+      "at": "2026-12-11T12:42:42.587Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "159822436eccec985c436a54c1e2139e8bdec17f3531a3cc0d16448a579b003f",
+      "hash": "506b8e2c55c3f3608aed49ee5aa3e390c1933f6c7bd44777746e93d2ea83e8e1",
       "status": 200,
-      "at": "2026-12-10T22:33:45.854Z"
+      "at": "2026-12-11T12:42:42.587Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "fb738288e5c7cc11340f667aeb101c3211f07f44d4b18b5cd0d5ea61eea3a59d",
+      "hash": "afae2d8c75ab5b12b5001fa6a0aca9751b9e7dce3382986acc53b05642e13dac",
       "status": 200,
-      "at": "2026-12-10T22:33:45.854Z"
+      "at": "2026-12-11T12:42:42.587Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "43c38f0b2213a0bf2ba04baa464706f519a5ad5eda70f19b4866c1e6760ba0c4",
+      "hash": "bc4f81b017b33e1d5da3900a9717aa899617f5494c6111ae03cc430e6ba1ba39",
       "status": 200,
-      "at": "2026-12-11T03:00:09.105Z"
+      "at": "2026-12-11T12:42:42.587Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "a21dd4643f1e3d94b73bba29cb5307f0d78bf8993bbebfc60489636f53378db4",
@@ -900,50 +900,76 @@
       "hash": "0602d27f1c044bb7ff5c5803610f51d4c53fbbbd23157a33c44529a0e67d1b10",
       "status": 200,
       "at": "2026-12-10T20:41:28.283Z"
+    },
+    "https://actinguk.com/news/equity-stephen-fry-digital-replica-campaign-video.html": {
+      "hash": "6490ee9b0b6e0e4ec9829cfcc9d13e0e022e9c83d51a0aa1308b0469dde09489",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/no-apologies-emma-frankland-brixton-house-2026.html": {
+      "hash": "cb17ac2776cbd7f5378437d9481af2c234aa7cd935c3efbb5eec810550242076",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026.html": {
+      "hash": "e0b08ac405bfb0c33ce5f529c120ef917f9ed6f60622a4d9ce78c062c59ff191",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/news/bread-roses-emerging-theatre-artist-attachment-2027.html": {
+      "hash": "d3344b6d3609d6f62e40370092bfbbc4f94a0e9a66b7bbaeb540974eb2765ed6",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/news/once-upon-a-time-in-harlem-bfi-southbank-december-2026.html": {
+      "hash": "2fd2ad2baec18fc0ea234a1f889cb6e3c90ab0d4a772d11d3e32b3697a580327",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/50-ways-leave-brain-worm-camden-2026.html": {
+      "hash": "651fd5d2c1cbb9d7d8d22474bc162bece5e2bc02bcdf82f642b4a06d6e933eae",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/house-of-pitman-etcetera-camden-2026.html": {
+      "hash": "76baca279d22b90688ef0b081c767cb74288900cd9f632648e175b32835e54e8",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/news/mark-gatiss-brides-chamber-bfi-television-preview-2026.html": {
+      "hash": "4f19b17b987fe3ca8776b363b30f41a823dce1e6a650e00993bec6f7ce18a61a",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/news/lupus-films-mogs-bad-thing-voice-cast-bfi-preview-2026.html": {
+      "hash": "dbd54623c90adfd19c312e9d2d0e96bd2d1da96759c5345ec16dfd42feecd5ba",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/lil-wenker-boyking-soho-upstairs-2026.html": {
+      "hash": "6ddb748e941f0fbe74da7cd0752518a6441b6191699c816bbda5b10c3d0a1353",
+      "status": 200,
+      "at": "2026-12-11T12:42:42.587Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "cdbc2cf332a322d9536ed68370b50026458a831a8ae11e49fa8e108ed09bfa49",
+      "hash": "c66da9a0f40a7934c605b0ff092a2d9fc12c247c805d6f7141e14befe939421a",
       "status": 204,
-      "at": "2026-12-10T12:50:01.122Z"
+      "at": "2026-12-11T12:42:43.564Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "faa55be402490beadf09a4c1c53f14413b6fab6fda7cc587ba59b7de0518b7c4",
+      "hash": "ed2645afa7147e8c0c15ba0e40c617d782dd1fc304ac64902ecd39b7c89b0872",
       "status": 204,
-      "at": "2026-12-10T12:50:02.270Z"
+      "at": "2026-12-11T12:42:44.773Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "debda393526802d85ad57f18394067ce29cb63bec14a6b42ced9cd6a035d00d0",
+      "hash": "cadc03c397e9c8cd4d7a6b17d00fcbf8c34de2ac652b91341ec0df04722a04a6",
       "status": 204,
-      "at": "2026-12-10T12:50:03.015Z"
+      "at": "2026-12-11T12:42:45.346Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:27:10.604Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/megasquirt-fully-loaded-soho-walthamstow.html"
-    },
-    {
-      "at": "2026-12-09T23:27:10.699Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/making-noise-evelyn-glennie-film-manchester.html"
-    },
-    {
-      "at": "2026-12-09T23:27:10.815Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/august-osage-county-full-cast-west-end-2027.html"
-    },
-    {
-      "at": "2026-12-09T23:27:10.823Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/rsc-phil-dunster-bolingbroke-richard-ii-2027.html"
-    },
     {
       "at": "2026-12-09T23:27:10.828Z",
       "service": "live",
@@ -2317,6 +2343,45 @@
       "detail": [
         "https://actinguk.com/casting-opportunities/"
       ]
+    },
+    {
+      "at": "2026-12-11T12:42:42.587Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/equity-stephen-fry-digital-replica-campaign-video.html",
+        "https://actinguk.com/london-fringe-theatre/no-apologies-emma-frankland-brixton-house-2026.html",
+        "https://actinguk.com/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026.html",
+        "https://actinguk.com/news/bread-roses-emerging-theatre-artist-attachment-2027.html",
+        "https://actinguk.com/news/once-upon-a-time-in-harlem-bfi-southbank-december-2026.html",
+        "https://actinguk.com/london-fringe-theatre/50-ways-leave-brain-worm-camden-2026.html",
+        "https://actinguk.com/london-fringe-theatre/house-of-pitman-etcetera-camden-2026.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/news/mark-gatiss-brides-chamber-bfi-television-preview-2026.html",
+        "https://actinguk.com/news/lupus-films-mogs-bad-thing-voice-cast-bfi-preview-2026.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/london-fringe-theatre/lil-wenker-boyking-soho-upstairs-2026.html",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-11T12:42:43.564Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-11T12:42:44.773Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-11T12:42:45.346Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

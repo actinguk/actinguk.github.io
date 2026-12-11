@@ -87,9 +87,9 @@
       "at": "2026-12-11T03:00:09.105Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "b80996fedf2f3a587f2d400e642083fe83c211028f3461893cefc8c2bfc976db",
+      "hash": "a21dd4643f1e3d94b73bba29cb5307f0d78bf8993bbebfc60489636f53378db4",
       "status": 200,
-      "at": "2026-12-11T03:00:09.105Z"
+      "at": "2026-12-11T09:11:13.792Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "22ccc50cb9062e1a9ff60fc8f92f19f38e5b0f16a9c7ffa4b12e0e5a2ddc299d",
@@ -920,12 +920,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:27:10.553Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/rsc-bear-and-the-piano-wordless-premiere.html"
-    },
     {
       "at": "2026-12-09T23:27:10.604Z",
       "service": "live",
@@ -2314,6 +2308,14 @@
       "detail": [
         "https://actinguk.com/casting-opportunities/",
         "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-11T09:11:13.791Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/casting-opportunities/"
       ]
     }
   ]

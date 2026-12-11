@@ -2171,6 +2171,31 @@
       "developmentKey": "london-premiere-december-run",
       "venue": "Brixton House",
       "status": "published"
+    },
+    {
+      "url": "/news/bread-roses-emerging-theatre-artist-attachment-2027.html",
+      "date": "2026-12-11",
+      "title": "Bread & Roses opens a year-long attachment for an emerging theatre-maker",
+      "description": "The Clapham theatre invites applications from makers across disciplines, with mentoring and space to develop a project.",
+      "category": "Artist development",
+      "source": "https://www.breadandrosestheatre.co.uk/emerging-artist-2027.html",
+      "storyKey": "programme:bread-and-roses-emerging-artist-2027/2027-attachment-applications",
+      "subjectKey": "programme:bread-and-roses-emerging-artist-2027",
+      "developmentKey": "2027-attachment-applications",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026.html",
+      "date": "2026-12-11",
+      "title": "The Chimney Sweepers make an evening out of Shakespeare’s seven ages",
+      "description": "An emerging company brings scenes, soliloquies and some music to Camden’s Etcetera Theatre on 17th December.",
+      "category": "London theatre",
+      "source": "https://www.etceteratheatrecamden.com/events/brush-up-your-shakespeare",
+      "storyKey": "production:brush-up-your-shakespeare-chimney-sweepers-2026/etcetera-seven-ages-one-night-performance",
+      "subjectKey": "production:brush-up-your-shakespeare-chimney-sweepers-2026",
+      "developmentKey": "etcetera-seven-ages-one-night-performance",
+      "venue": "Etcetera Theatre",
+      "status": "published"
     }
   ],
   "removed": [

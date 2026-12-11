@@ -4473,6 +4473,49 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/bread-roses-emerging-theatre-artist-attachment-2027.html",
+      "date": "2026-12-11",
+      "title": "Bread & Roses opens a year-long attachment for an emerging theatre-maker",
+      "description": "The Clapham theatre invites applications from makers across disciplines, with mentoring and space to develop a project.",
+      "category": "Artist development",
+      "source": "https://www.breadandrosestheatre.co.uk/emerging-artist-2027.html",
+      "subjectKey": "programme:bread-and-roses-emerging-artist-2027",
+      "developmentKey": "2027-attachment-applications",
+      "storyKey": "programme:bread-and-roses-emerging-artist-2027/2027-attachment-applications",
+      "image": {
+        "src": "https://actinguk.com/news/bread-roses-emerging-theatre-artist-attachment-2027-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/bread-roses-emerging-theatre-artist-attachment-2027.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026.html",
+      "date": "2026-12-11",
+      "title": "The Chimney Sweepers make an evening out of Shakespeare’s seven ages",
+      "description": "An emerging company brings scenes, soliloquies and some music to Camden’s Etcetera Theatre on 17th December.",
+      "category": "London theatre",
+      "source": "https://www.etceteratheatrecamden.com/events/brush-up-your-shakespeare",
+      "subjectKey": "production:brush-up-your-shakespeare-chimney-sweepers-2026",
+      "developmentKey": "etcetera-seven-ages-one-night-performance",
+      "storyKey": "production:brush-up-your-shakespeare-chimney-sweepers-2026/etcetera-seven-ages-one-night-performance",
+      "venue": "Etcetera Theatre",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

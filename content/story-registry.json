@@ -2146,6 +2146,18 @@
       "developmentKey": "december-edition-preview",
       "venue": "Omnibus Theatre, Clapham",
       "status": "published"
+    },
+    {
+      "url": "/news/equity-stephen-fry-digital-replica-campaign-video.html",
+      "date": "2026-12-11",
+      "title": "Stephen Fry fronts Equity’s public push on digital replicas",
+      "description": "A new campaign film asks for protections for voices and likenesses. The union says no consultation timetable has been set.",
+      "category": "Industry rights",
+      "source": "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse",
+      "storyKey": "policy:equity-digital-replica-personality-rights/stephen-fry-public-campaign-film-december-2026",
+      "subjectKey": "policy:equity-digital-replica-personality-rights",
+      "developmentKey": "stephen-fry-public-campaign-film-december-2026",
+      "status": "published"
     }
   ],
   "removed": [

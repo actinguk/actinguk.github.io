@@ -4429,6 +4429,26 @@
         "height": 480,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/equity-stephen-fry-digital-replica-campaign-video.html",
+      "date": "2026-12-11",
+      "title": "Stephen Fry fronts Equity’s public push on digital replicas",
+      "description": "A new campaign film asks for protections for voices and likenesses. The union says no consultation timetable has been set.",
+      "category": "Industry rights",
+      "source": "https://www.equity.org.uk/news/2026/sir-stephen-fry-fronts-call-for-new-law-to-curb-ai-abuse",
+      "subjectKey": "policy:equity-digital-replica-personality-rights",
+      "developmentKey": "stephen-fry-public-campaign-film-december-2026",
+      "storyKey": "policy:equity-digital-replica-personality-rights/stephen-fry-public-campaign-film-december-2026",
+      "image": {
+        "src": "https://actinguk.com/news/equity-stephen-fry-digital-replica-campaign-video-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/equity-stephen-fry-digital-replica-campaign-video.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

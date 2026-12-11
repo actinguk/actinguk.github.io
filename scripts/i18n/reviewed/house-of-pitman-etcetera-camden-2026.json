@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/house-of-pitman-etcetera-camden-2026.html",
+  "source_sha256": "76baca279d22b90688ef0b081c767cb74288900cd9f632648e175b32835e54e8",
+  "translations": {
+    "de": {
+      "title": "Luke Pitman lässt die Zweitbesetzung der Familie einen Abend lang das Sagen haben",
+      "description": "The House of Pitman, ein Clown-Solo über den widerwilligen Erben einer Familiennummer, kommt am 15. Dezember ins Etcetera Theatre in Camden.",
+      "category": "Fringe-Vorschau",
+      "display_date": "11. Dezember 2026",
+      "image_alt": "The Oxford Arms an der Camden High Street, Sitz des Etcetera Theatre (Archivfoto)",
+      "takeaway": null,
+      "paragraphs": [
+        "The House of Pitman beginnt mit einem Problem, das jede Zweitbesetzung kennt, allerdings an einem Ort, der den meisten weniger vertraut sein dürfte. Nach einem Zwischenfall kann in einem familiengeführten Stripclub nur ein Familienmitglied auftreten. Little Pitman hat sich selbst nie als Hauptattraktion gesehen, doch diesmal kann niemand sonst auf die Bühne. Luke Pitman hat das Solostück geschaffen und spielt es am 15. Dezember um 21 Uhr im Etcetera Theatre in Camden. Oli Bates und Josh McClure werden als Co-Regisseure genannt.",
+        "Die Prämisse gibt der Clownfigur zwei widersprüchliche Aufgaben. Er muss die Nummer spielen, ist aber daran gewöhnt, das Publikum zu gewinnen, indem er es allen recht macht. Wer eine Solofigur entwickelt, kann damit mehr anfangen als mit der Frage, wie sonderbar das Kostüm sein soll. Stellen Sie sich eine einfache Aufgabe und lassen Sie den Unmut einer vorgestellten Person im Publikum verändern, wie Sie diese Aufgabe ausführen. Wird sie dadurch schwieriger, hat die Szene eine Richtung, ohne dass Sie anhalten und die Nervosität der Figur erklären müssen.",
+        "Das Theater gibt eine Dauer von einer Stunde an und empfiehlt die Aufführung ab 16 Jahren. Die Inhaltshinweise nennen Publikumsbeteiligung, derbe Sprache und Szenen sexueller Natur."
+      ]
+    },
+    "fr": {
+      "title": "Luke Pitman confie les rênes à la doublure de la famille pour une soirée",
+      "description": "The House of Pitman, un solo de clown sur l’héritier réticent d’un numéro familial, se joue à l’Etcetera Theatre de Camden le 15 décembre.",
+      "category": "Spectacles à venir",
+      "display_date": "11 décembre 2026",
+      "image_alt": "L’Oxford Arms, sur Camden High Street, qui abrite l’Etcetera Theatre (photo d’archive)",
+      "takeaway": null,
+      "paragraphs": [
+        "The House of Pitman commence par un problème que toute doublure reconnaîtra, dans un cadre que peu connaîtront. Après un incident, il ne reste qu’un membre de la famille à pouvoir se produire dans le strip-club familial. Little Pitman ne s’est jamais vu en tête d’affiche, mais cette fois personne d’autre ne peut monter sur scène. Luke Pitman a créé et interprète ce seul-en-scène, présenté à l’Etcetera Theatre de Camden à 21 h le 15 décembre. Oli Bates et Josh McClure sont crédités à la co-mise en scène.",
+        "Le point de départ assigne au clown deux tâches contradictoires. Il faut assurer le numéro, mais il a l’habitude de gagner la salle en cherchant à plaire à tout le monde. Pour créer un personnage solo, c’est plus concret que de se demander à quel point le costume doit être étrange. Fixez-vous une tâche simple et laissez la désapprobation d’un spectateur imaginaire modifier votre façon de l’accomplir. Si la tâche se complique, vous avez de quoi faire avancer la scène sans l’interrompre pour expliquer pourquoi le personnage est nerveux.",
+        "Le théâtre annonce un spectacle d’une heure et le recommande à partir de 16 ans. Il indique une participation du public, un langage cru et des scènes à caractère sexuel."
+      ]
+    },
+    "es": {
+      "title": "Luke Pitman deja al suplente de la familia al mando por una noche",
+      "description": "The House of Pitman, un solo de clown sobre el heredero a su pesar de un número familiar, llega al Etcetera Theatre de Camden el 15 de diciembre.",
+      "category": "Adelanto del fringe",
+      "display_date": "11 de diciembre de 2026",
+      "image_alt": "El Oxford Arms de Camden High Street, sede del Etcetera Theatre, en una fotografía de archivo",
+      "takeaway": null,
+      "paragraphs": [
+        "The House of Pitman parte de un problema que cualquier suplente reconoce, pero lo sitúa en un lugar que pocos reconocerán. Un incidente deja a un solo miembro de la familia que dirige un club de estriptis en condiciones de actuar. Little Pitman nunca se ha considerado la atracción principal, pero por una vez no hay nadie más que pueda salir a escena. Luke Pitman crea e interpreta este espectáculo unipersonal, que se representa en el Etcetera Theatre de Camden a las 21:00 del 15 de diciembre, con Oli Bates y Josh McClure como codirectores.",
+        "La premisa le da al clown dos tareas contrapuestas. Tiene que sacar adelante el número, pero está acostumbrado a ganarse a la sala complaciendo a todo el mundo. Para quien esté construyendo un personaje en solitario, es un punto de partida más práctico que decidir lo raro que será el vestuario. Plantéate una tarea sencilla y deja que la desaprobación de un espectador imaginario cambie cómo la haces. Si el cambio complica la tarea, tendrás cómo seguir sin parar la escena para explicar por qué está nervioso el personaje.",
+        "El teatro indica que el espectáculo dura una hora y lo recomienda a partir de los dieciséis años. Sus avisos de contenido incluyen participación del público, lenguaje fuerte y escenas de carácter sexual."
+      ]
+    },
+    "ko": {
+      "title": "루크 피트먼, 단 하룻밤 집안의 대역에게 주도권을 넘기다",
+      "description": "집안 공연을 떠맡기 싫은 후계자의 이야기를 그린 1인 광대극 《The House of Pitman》이 12월 15일 캠던 에트세테라 극장에 오른다.",
+      "category": "프린지 프리뷰",
+      "display_date": "2026년 12월 11일",
+      "image_alt": "캠던 하이 스트리트에 있는 에트세테라 극장의 건물, 옥스퍼드 암스(자료 사진)",
+      "takeaway": null,
+      "paragraphs": [
+        "《The House of Pitman》은 대역 배우라면 누구나 알 만한 문제를 대부분 겪어 보지 못했을 장소에 놓는다. 한 사건으로 가족이 운영하는 스트립 클럽에서 무대에 오를 수 있는 사람이 단 한 명만 남는다. 리틀 피트먼은 한 번도 자신을 주연이라 생각해 본 적이 없지만, 이번에는 대신 나갈 사람이 없다. 루크 피트먼이 창작하고 출연하는 이 1인극은 12월 15일 오후 9시 캠던의 에트세테라 극장에서 공연된다. Oli Bates와 Josh McClure가 공동 연출을 맡았다.",
+        "이 설정은 광대에게 서로 충돌하는 두 가지 과제를 준다. 공연을 해내야 하지만, 그는 모두의 비위를 맞춰 관객을 자기편으로 만드는 데 익숙하다. 1인극의 인물을 만드는 배우에게는 의상을 얼마나 기이하게 할지 고민하는 것보다 더 실용적인 출발점이다. 간단한 과제를 정해 놓고 상상 속 관객 한 사람의 못마땅한 반응이 그 일을 하는 방식을 바꾸게 해 보자. 그 때문에 과제가 더 어려워진다면 인물이 왜 긴장하는지 설명하느라 장면을 멈추지 않고도 이야기를 진전시킬 수 있다.",
+        "극장 안내에 따르면 공연은 1시간이며 16세 이상 관객에게 권장한다. 내용 안내에는 관객 참여, 거친 언어, 성적인 장면이 포함된다."
+      ]
+    },
+    "zh-cn": {
+      "title": "卢克·皮特曼让家中的替补顶上一晚",
+      "description": "《皮特曼一家》是一场小丑独角戏，讲的是一个不情愿接班的家族演出继承人。12 月 15 日在卡姆登的 Etcetera Theatre 上演。",
+      "category": "演出前瞻",
+      "display_date": "2026年12月11日",
+      "image_alt": "卡姆登高街上的 Oxford Arms 酒吧，Etcetera Theatre 就在这里；资料照片",
+      "takeaway": null,
+      "paragraphs": [
+        "《皮特曼一家》（The House of Pitman）从任何替补演员都熟悉的难题讲起，却把它放进了一个多数人陌生的场合。一场意外让一家家族经营的脱衣舞俱乐部只剩一个人能上台。小皮特曼从不把自己当成主角，可这一回实在没人替他登场。卢克·皮特曼自创自演，奥利·贝茨与乔希·麦克卢尔联合执导。12 月 15 日英国当地时间晚上 9 点，独角戏将在卡姆登的 Etcetera Theatre 上演。",
+        "这个设定给小丑两件相互牵制的任务：他必须把节目演下去，却也习惯靠讨好在场的每个人来赢得观众。对正在塑造独角戏角色的人来说，这比先决定服装该有多怪更实用。给自己一个简单的任务，想象某位观众不买账，让这一反应改变你的做法。如果改变增加了任务的难度，场景就有了往下走的理由，不必停下来解释角色为什么紧张。",
+        "场馆标注演出时长一小时，并提供面向 16 岁及以上观众的指引。内容提示包括观众参与、粗俗用语及带有性意味的场景。"
+      ]
+    },
+    "ja": {
+      "title": "Luke Pitman、一夜限りで一家の代役に采配を委ねる",
+      "description": "家業のショーを継ぎたくない後継ぎを描く一人クラウン劇『The House of Pitman』が、12月15日にカムデンのエトセトラ劇場で上演されます。",
+      "category": "フリンジ公演プレビュー",
+      "display_date": "2026年12月11日",
+      "image_alt": "エトセトラ劇場が入る、カムデン・ハイ・ストリートのオックスフォード・アームズ（資料写真）",
+      "takeaway": null,
+      "paragraphs": [
+        "『The House of Pitman』は、代役なら誰もが身に覚えのある問題を、たいていの人には縁のない場所に持ち込みます。ある事件で、家族経営のストリップクラブで舞台に立てるのがただ一人に。リトル・ピットマンは自分が看板役者だと思ったことなどありませんが、今夜は代わりに出る人がいません。Luke Pitmanが作・出演を兼ねる一人芝居で、12月15日午後9時にカムデンのエトセトラ劇場で上演。共同演出はOli BatesとJosh McClureです。",
+        "この設定でクラウンは、相反する二つの仕事を抱えます。ショーを成功させなくてはなりませんが、普段はその場にいる全員の機嫌を取って客席を味方につけています。一人芝居の人物を作る俳優には、衣装をどこまで奇抜にするか考えるより実践的な出発点です。簡単な課題を決め、架空の観客一人の不満げな反応に合わせて、そのやり方を変えてみましょう。変更で課題が難しくなれば、人物がなぜ緊張しているかを説明するために芝居を止めなくても、先に進めます。",
+        "劇場の案内では上演時間は1時間で、対象年齢は16歳以上。観客の参加、強い言葉遣い、性的な場面が含まれるとの注意書きがあります。"
+      ]
+    },
+    "it": {
+      "title": "Luke Pitman mette la riserva di famiglia al comando per una sera",
+      "description": "The House of Pitman, uno spettacolo di clown per un solo interprete sull’erede riluttante di un numero di famiglia, è all’Etcetera Theatre di Camden il 15 dicembre.",
+      "category": "Anteprima fringe",
+      "display_date": "11 dicembre 2026",
+      "image_alt": "L’Oxford Arms su Camden High Street, sede dell’Etcetera Theatre, in una foto d’archivio",
+      "takeaway": null,
+      "paragraphs": [
+        "The House of Pitman parte da un problema che ogni sostituto riconoscerebbe, ma lo ambienta in un luogo che a pochi risulterà familiare. Dopo un incidente, solo un membro della famiglia che gestisce uno strip club è in grado di esibirsi. Little Pitman non si è mai considerato l’attrazione principale, ma per una volta non c’è nessun altro che possa andare in scena. Luke Pitman ha creato e interpreta lo spettacolo, in programma all’Etcetera Theatre di Camden alle 21:00 del 15 dicembre, con Oli Bates e Josh McClure accreditati alla co-regia.",
+        "La premessa affida al clown due compiti in conflitto: deve portare a termine il numero, ma è abituato a conquistare il pubblico accontentando tutti. Per chi costruisce un personaggio da interpretare in solitaria, è un punto di partenza più pratico che decidere quanto rendere bizzarro il costume. Datti un compito semplice e lascia che la disapprovazione di uno spettatore immaginario cambi il modo in cui lo svolgi. Se il cambiamento rende il compito più difficile, puoi far avanzare la scena senza fermarti a spiegare perché il personaggio è nervoso.",
+        "Il teatro indica una durata di un’ora e consiglia lo spettacolo dai sedici anni in su. Le avvertenze segnalano partecipazione del pubblico, linguaggio forte e scene di natura sessuale."
+      ]
+    },
+    "uk": {
+      "title": "Люк Пітмен на один вечір передає кермо сімейному дублерові",
+      "description": "The House of Pitman, сольна клоунська вистава про неохочого спадкоємця сімейного номера, відбудеться 15 грудня в Etcetera Theatre у Камдені.",
+      "category": "Анонс вистави",
+      "display_date": "11 грудня 2026 року",
+      "image_alt": "Паб Oxford Arms на Камден-Гай-стріт, де працює Etcetera Theatre. Архівне фото",
+      "takeaway": null,
+      "paragraphs": [
+        "The House of Pitman починається з проблеми, знайомої будь-якому дублерові, але розгортається в незвичному для більшості місці. Після одного випадку виступити в сімейному стрип-клубі може тільки один член родини. Малий Пітмен ніколи не вважав себе головною зіркою, та цього разу більше нікому вийти на сцену. Сольну виставу створив і виконує Люк Пітмен, співрежисери — Олі Бейтс і Джош Макклюр. Показ відбудеться 15 грудня о 21:00 за британським часом в Etcetera Theatre у Камдені.",
+        "Ця зав’язка ставить перед клоуном два суперечливі завдання. Він мусить виконати номер, але звик завойовувати зал, догоджаючи всім присутнім. Для тих, хто створює сольного персонажа, це практичніша відправна точка, ніж вирішувати, наскільки дивним має бути костюм. Дайте собі просте завдання й дозвольте уявному несхваленню одного глядача змінити спосіб, у який ви його виконуєте. Якщо зміна ускладнює справу, сцена вже має куди рухатися без пояснень, чому герой нервує.",
+        "За інформацією театру, вистава триває годину й розрахована на глядачів від 16 років. Серед застережень — участь глядачів, ненормативна лексика й сцени сексуального характеру."
+      ]
+    }
+  }
+}

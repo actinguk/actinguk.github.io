@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026.html",
+  "source_sha256": "e0b08ac405bfb0c33ce5f529c120ef917f9ed6f60622a4d9ce78c062c59ff191",
+  "translations": {
+    "de": {
+      "title": "Die Chimney Sweepers machen aus Shakespeares sieben Lebensaltern einen Theaterabend",
+      "description": "Ein junges Ensemble bringt am 17. Dezember Szenen, Monologe und etwas Musik ins Etcetera Theatre in Camden.",
+      "category": "Londoner Theater",
+      "display_date": "11. Dezember 2026",
+      "image_alt": "Redaktionelle Illustration einer leeren Bühne im Scheinwerferlicht",
+      "takeaway": null,
+      "paragraphs": [
+        "The Chimney Sweepers zeigen Brush Up Your Shakespeare am Donnerstag, dem 17. Dezember, im Etcetera Theatre in Camden. Das Haus kündigt ein einstündiges Programm mit Szenen und Monologen an, unterbrochen von einzelnen Musiknummern. Die Nachwuchsdarsteller haben die Auszüge um die sieben Lebensalter des Menschen angeordnet, die Jaques in Shakespeares As You Like It beschreibt.",
+        "Von einem Auszug zum nächsten zu wechseln, stellt besondere Anforderungen an das Spiel. In einem ganzen Stück kennt man die Lage einer Figur, bevor sie zu einer großen Rede ansetzt. Bei einer Auswahl bleiben den Darstellern nur Augenblicke, um klarzumachen, an wen sie sich wenden und was auf dem Spiel steht. Ein Wechsel darin, wem die nächste Zeile gilt, kann mehr leisten als eine lange Einführung.",
+        "Auch für alle, die einen Shakespeare-Monolog für ein Vorsprechen vorbereiten, kann der Abend nützlich sein. Achten Sie darauf, was die Darsteller bereits deutlich machen, bevor sie die Verse bewusst betonen. Wie viel von der Szene könnten Sie verstehen, ohne die Handlung zu kennen? Das Haus gibt die Spielzeit mit 21 bis 22 Uhr an; Karteninformationen stehen auf der offiziellen Seite."
+      ]
+    },
+    "fr": {
+      "title": "Les Chimney Sweepers consacrent une soirée aux sept âges de la vie selon Shakespeare",
+      "description": "Une jeune compagnie présente des scènes, des monologues et un peu de musique à l’Etcetera Theatre de Camden le 17 décembre.",
+      "category": "Théâtre à Londres",
+      "display_date": "11 décembre 2026",
+      "image_alt": "Illustration éditoriale d’une scène vide sous un projecteur",
+      "takeaway": null,
+      "paragraphs": [
+        "Les Chimney Sweepers présentent Brush Up Your Shakespeare à l’Etcetera Theatre de Camden le jeudi 17 décembre. Le théâtre annonce une heure de scènes et de monologues ponctués de quelques numéros musicaux. La jeune compagnie a construit le programme autour des sept âges de l’homme, le discours confié à Jaques dans As You Like It.",
+        "Passer d’un extrait à l’autre impose une difficulté particulière à l’interprète. Dans une pièce entière, on découvre la situation du personnage avant une grande tirade. Dans un florilège, il suffit de quelques instants pour faire comprendre à qui le personnage parle et ce qui se joue. Changer le destinataire de la réplique suivante peut en dire plus qu’une longue introduction.",
+        "Le programme peut aussi servir à qui prépare un monologue de Shakespeare pour une audition. Observez ce que chaque interprète rend clair avant de mettre le vers en relief, puis voyez quelle part de la scène vous pourriez suivre sans connaître l’intrigue. Le théâtre annonce une représentation de 21 h à 22 h ; consultez la page officielle pour la billetterie."
+      ]
+    },
+    "es": {
+      "title": "The Chimney Sweepers dedican una velada a las siete edades de Shakespeare",
+      "description": "Una compañía emergente lleva escenas, soliloquios y algo de música al Etcetera Theatre de Camden el 17 de diciembre.",
+      "category": "Teatro londinense",
+      "display_date": "11 de diciembre de 2026",
+      "image_alt": "Ilustración editorial de un escenario vacío iluminado por un foco",
+      "takeaway": null,
+      "paragraphs": [
+        "The Chimney Sweepers presentan Brush Up Your Shakespeare en el Etcetera Theatre de Camden el jueves 17 de diciembre. El teatro lo anuncia como un programa de una hora de escenas y soliloquios, con algún número musical. La compañía de intérpretes emergentes ha seleccionado el material en torno a las siete edades del ser humano, el discurso que Shakespeare pone en boca de Jaques en Como gustéis.",
+        "Pasar de un fragmento a otro plantea una exigencia particular al intérprete. En una obra completa conocemos las circunstancias de un personaje antes de que pronuncie un discurso importante. En una selección, solo hay unos instantes para establecer a quién se dirige y qué está en juego. Cambiar a quién va dirigida la siguiente frase puede ser más eficaz que una larga introducción.",
+        "Por eso el programa también puede servir a quien prepare un monólogo de Shakespeare para una audición. Fíjate en lo que cada intérprete deja claro antes de subrayar el verso y en cuánto puedes entender de la escena sin conocer la trama. El teatro anuncia la función de 21:00 a 22:00 (hora local); consulta su página oficial para informarte sobre las entradas."
+      ]
+    },
+    "ko": {
+      "title": "침니 스위퍼스가 셰익스피어의 인생 일곱 단계를 한 무대에 올린다",
+      "description": "신생 극단이 12월 17일 캠던의 에트세테라 극장에서 장면과 독백, 음악을 선보인다.",
+      "category": "런던 연극",
+      "display_date": "2026년 12월 11일",
+      "image_alt": "스포트라이트가 비치는 빈 무대를 그린 편집 삽화",
+      "takeaway": null,
+      "paragraphs": [
+        "침니 스위퍼스가 12월 17일 목요일 캠던 에트세테라 극장에서 《Brush Up Your Shakespeare》를 공연한다. 극장 안내에 따르면 여러 연극 장면과 독백에 간간이 뮤지컬 넘버를 곁들인 1시간짜리 프로그램이다. 신진 배우들로 구성된 극단은 《뜻대로 하세요》에서 제이퀴스가 들려주는 ‘인생의 일곱 단계’ 연설을 중심으로 공연을 구성했다.",
+        "여러 발췌 장면을 오가는 공연은 배우에게 특유의 과제를 준다. 연극 한 편을 볼 때는 중요한 독백에 이르기 전 인물의 사정을 알게 된다. 발췌 공연에서 배우에게 주어진 시간은 짧다. 누구에게 말을 하는지, 무엇이 걸려 있는지 몇 순간 안에 보여주어야 한다. 긴 소개보다 다음 대사를 누구에게 건네는지 바꾸는 편이 더 많은 것을 전달할 수도 있다.",
+        "이런 점에서 셰익스피어의 독백을 오디션용으로 준비하는 배우에게도 유용하다. 배우마다 운문의 리듬을 강조하기 전에 무엇부터 분명히 하는지, 줄거리를 모르는 상태에서도 장면을 얼마나 따라갈 수 있는지 살펴보자. 극장은 공연 시간을 오후 9시부터 10시까지로 안내한다. 입장권은 공식 페이지에서 확인할 수 있다."
+      ]
+    },
+    "zh-cn": {
+      "title": "The Chimney Sweepers 用一晚演绎莎士比亚的「人生七阶段」",
+      "description": "12 月 17 日，一家新晋剧团将在卡姆登的 Etcetera Theatre 带来片段、独白和一些音乐。",
+      "category": "伦敦剧场",
+      "display_date": "2026年12月11日",
+      "image_alt": "聚光灯下空舞台的编辑插图",
+      "takeaway": null,
+      "paragraphs": [
+        "12 月 17 日星期四，The Chimney Sweepers 将在卡姆登的 Etcetera Theatre 演出《温习莎士比亚》（Brush Up Your Shakespeare）。场馆介绍，这场一小时的节目由戏剧片段和独白组成，间或穿插音乐节目。这群新晋演员以莎士比亚《皆大欢喜》中杰奎斯的「人生七阶段」独白为线索选编了节目。",
+        "从一个选段直接跳到下一个，对表演有特别的要求。看整部戏时，观众通常在关键独白之前就了解了角色的处境。选段演出里，演员几乎只有片刻去交代自己在对谁说话，以及眼下有什么利害。改变下一句台词的接收对象，有时比一段长长的介绍更管用。",
+        "因此，这场演出也值得正在准备莎剧试镜独白的人留意。看看每位演员在着力呈现诗句之前，先让观众明白了什么；再想想，即使不知道故事情节，自己能跟上多少。场馆标注的演出时间为英国当地时间晚上 9 点至 10 点；票务详情请查看官方页面。"
+      ]
+    },
+    "ja": {
+      "title": "The Chimney Sweepers、シェイクスピアが描いた人生の七つの時期を一夜の舞台に",
+      "description": "新進の劇団が12月17日、カムデンのエトセトラ劇場で劇の一場面や独白、音楽を披露します。",
+      "category": "ロンドンの演劇",
+      "display_date": "2026年12月11日",
+      "image_alt": "スポットライトが当たる無人の舞台を描いた記事用イラスト",
+      "takeaway": null,
+      "paragraphs": [
+        "The Chimney Sweepersは12月17日（木）、カムデンのエトセトラ劇場で『Brush Up Your Shakespeare』を上演します。劇場の案内によると、いくつもの場面や独白を並べ、ところどころに歌を織り交ぜた1時間のプログラムです。新進俳優たちは『お気に召すまま』のジェイクイズが語る「人間の七つの時期」のせりふを軸に作品を選びました。",
+        "抜粋から抜粋へと移るには、俳優ならではの工夫が要ります。芝居一本を通して見るなら、重要な独白の前に人物の置かれた状況が分かります。抜粋では、誰に話しかけ、何がかかっているのかを、わずかな間に伝えなくてはなりません。長い前置きよりも、次のせりふを向ける相手を変える方が多くを伝えることがあります。",
+        "シェイクスピアのせりふをオーディション用に準備している人にも、そこが参考になります。演者が詩句の響きを際立たせる前に、まず何を伝えているかに注目し、筋を知らなくてもどこまで場面を追えるか確かめてみましょう。劇場の案内では午後9時から10時までの上演です。チケットの詳細は公式ページでご確認ください。"
+      ]
+    },
+    "it": {
+      "title": "I Chimney Sweepers dedicano una serata alle sette età di Shakespeare",
+      "description": "Una compagnia emergente porta scene, soliloqui e un po’ di musica all’Etcetera Theatre di Camden il 17 dicembre.",
+      "category": "Teatro a Londra",
+      "display_date": "11 dicembre 2026",
+      "image_alt": "Illustrazione editoriale di un palco vuoto illuminato da un riflettore",
+      "takeaway": null,
+      "paragraphs": [
+        "I Chimney Sweepers presentano Brush Up Your Shakespeare all’Etcetera Theatre di Camden giovedì 17 dicembre. Il teatro propone un programma di un’ora fatto di scene e soliloqui, con qualche numero musicale. La compagnia di interpreti emergenti ha scelto i brani attorno alle sette età dell’uomo, il discorso affidato a Jaques in Come vi piace.",
+        "Passare da un brano all’altro pone una sfida particolare a chi recita. In un’opera intera conosciamo le circostanze del personaggio prima che affronti un discorso importante. In una selezione, l’interprete ha solo pochi istanti per chiarire a chi si rivolge e che cosa è in gioco. Cambiare il destinatario della battuta successiva può essere più efficace di una lunga introduzione.",
+        "Per questo il programma può essere utile anche a chi prepara un monologo di Shakespeare per un’audizione. Osserva che cosa chiarisce ogni interprete prima di dare risalto al verso e quanto della scena riesci a seguire senza conoscere la trama. Il teatro indica le 21:00–22:00 (ora locale); per i biglietti consulta la pagina ufficiale."
+      ]
+    },
+    "uk": {
+      "title": "The Chimney Sweepers присвячують вечір семи вікам людини за Шекспіром",
+      "description": "17 грудня молода трупа представить сцени, монологи й трохи музики в камденському Etcetera Theatre.",
+      "category": "Лондонський театр",
+      "display_date": "11 грудня 2026 року",
+      "image_alt": "Редакційна ілюстрація порожньої сцени під софітом",
+      "takeaway": null,
+      "paragraphs": [
+        "У четвер, 17 грудня, трупа The Chimney Sweepers представить Brush Up Your Shakespeare в Etcetera Theatre у Камдені. Театр анонсує годинну програму зі сцен і монологів з окремими музичними номерами. Молоді виконавці дібрали матеріал навколо семи віків людини з монологу Жака в комедії «Як вам це сподобається».",
+        "Перехід від одного уривка до іншого ставить перед актором особливе завдання. У повній п’єсі ми встигаємо дізнатися про обставини героя до його головного монологу. У добірці в актора є лише кілька миттєвостей, щоб дати зрозуміти, до кого він звертається і що на кону. Зміна адресата наступної репліки часом працює краще за довгий вступ.",
+        "Тому програма стане в пригоді й тим, хто готує шекспірівський монолог до прослуховування. Простежте, що кожен виконавець встигає пояснити грою, перш ніж виділяти віршований текст, і скільки зі сцени ви зрозуміли б, не знаючи сюжету. Театр зазначає, що показ триватиме з 21:00 до 22:00 за британським часом. Подробиці щодо квитків — на офіційній сторінці."
+      ]
+    }
+  }
+}

@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "809770cc734725237dac586b9e03fbf0f6d2a3e6f6a3e73b28a65723cdfbce2c",
+      "hash": "43c38f0b2213a0bf2ba04baa464706f519a5ad5eda70f19b4866c1e6760ba0c4",
       "status": 200,
-      "at": "2026-12-10T22:33:45.854Z"
+      "at": "2026-12-11T03:00:09.105Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "f1d1c8aa20b40c2d6513124497565811327b959f48cd28bb0126d725bec4bd41",
+      "hash": "b80996fedf2f3a587f2d400e642083fe83c211028f3461893cefc8c2bfc976db",
       "status": 200,
-      "at": "2026-12-10T22:33:45.854Z"
+      "at": "2026-12-11T03:00:09.105Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "22ccc50cb9062e1a9ff60fc8f92f19f38e5b0f16a9c7ffa4b12e0e5a2ddc299d",
@@ -920,12 +920,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T21:30:02.532Z",
-      "service": "IndexNow",
-      "status": "queued",
-      "detail": 134
-    },
     {
       "at": "2026-12-09T23:27:10.553Z",
       "service": "live",
@@ -2311,6 +2305,15 @@
         "https://actinguk.com/london-fringe-theatre/calendar/",
         "https://actinguk.com/london-fringe-theatre/the-moth.html",
         "https://actinguk.com/casting-opportunities/"
+      ]
+    },
+    {
+      "at": "2026-12-11T03:00:09.105Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
       ]
     }
   ]

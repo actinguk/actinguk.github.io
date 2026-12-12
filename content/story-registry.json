@@ -2283,6 +2283,44 @@
       "subjectKey": "little-fish-where-the-lines-are-drawn-2027",
       "developmentKey": "remaining-performer-open-call-december-2026",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/antarctica-little-bulb-polka-theatre-december-2026.html",
+      "date": "2026-12-12",
+      "title": "Little Bulb sends Polka’s youngest audiences to Antarctica",
+      "description": "The Wimbledon production opens on 12th December, with clowning and puppetry for audiences aged three to seven.",
+      "category": "Family theatre",
+      "source": "https://polkatheatre.com/event/antarctica/",
+      "storyKey": "production:antarctica-little-bulb-polka-2026/wimbledon-december-opening",
+      "subjectKey": "production:antarctica-little-bulb-polka-2026",
+      "developmentKey": "wimbledon-december-opening",
+      "venue": "Polka Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/a-dickens-of-a-christmas-park-theatre-maybe-you-like-it-2026.html",
+      "date": "2026-12-12",
+      "title": "Park Theatre gives Dickens’s other Christmas stories a turn",
+      "description": "Maybe You Like It brings a multi-role adaptation of Dickens’s lesser-known festive tales to Park90 from 15th December.",
+      "category": "Fringe theatre",
+      "source": "https://parktheatre.co.uk/events/a-dickens-of-a-christmas/",
+      "storyKey": "production:dickens-of-a-christmas-park90-2026/park90-december-opening",
+      "subjectKey": "production:dickens-of-a-christmas-park90-2026",
+      "developmentKey": "park90-december-opening",
+      "venue": "Park Theatre (Park90)",
+      "status": "published"
+    },
+    {
+      "url": "/news/bfi-national-archive-preserves-rivals-disney-plus-uk.html",
+      "date": "2026-12-12",
+      "title": "Rivals leads a new intake of British streaming drama at the BFI archive",
+      "description": "A preservation agreement will bring more than 100 episodes from UK-made Disney+ productions into the BFI National Archive.",
+      "category": "Screen preservation",
+      "source": "https://core-cms.bfi.org.uk/media/46152/download",
+      "storyKey": "initiative:bfi-disney-uk-streaming-archive/december-2026-preservation-agreement",
+      "subjectKey": "initiative:bfi-disney-uk-streaming-archive",
+      "developmentKey": "december-2026-preservation-agreement",
+      "status": "published"
     }
   ],
   "removed": [

@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/news/six-outdoor-tour-tickets-2027.html",
+  "source_sha256": "e58e3102ae242b4359785542bba08a728b760399a9bf5caf56b28f7836e12aea",
+  "translations": {
+    "de": {
+      "title": "Six bringt seine Königinnen unter freien Himmel",
+      "description": "Der allgemeine Vorverkauf für die erste Freilufttournee begann am 26. November. Im Sommer 2027 feiert das Musical sein zehnjähriges Bestehen.",
+      "category": "Tourneetheater",
+      "display_date": "30. Dezember 2026",
+      "image_alt": "Schriftzug von SIX am Vaudeville Theatre 2025, kein Foto der Freilufttournee",
+      "takeaway": null,
+      "paragraphs": [
+        "Der allgemeine Kartenverkauf für die erste Freilufttournee von Six, dem Musical von Toby Marlow und Lucy Moss, begann am 26. November. Das Programm im Sommer 2027 feiert zehn Jahre Six. Zwischen 4. Juni und 8. August sind zehn Spielorte in Großbritannien vorgesehen.",
+        "Geplant ist eine vollständig inszenierte Fassung und keine Reihe konzertanter Ausschnitte. Darstellende aus den internationalen Ensembles werden von einer sechzehnköpfigen Band begleitet. Die erste Mitteilung nannte keine einzelnen Mitwirkenden. Zur Route gehören Scarborough, Oxford und Cardiff; den Abschluss bildet Hampton Court Palace.",
+        "Der Wechsel ins Freie ist interessant für eine Produktion, die schon jetzt stark mit den Mitteln der Popmusik arbeitet. Das Verhältnis zum Publikum verändert sich, wenn die Architektur des Theaters einer offenen Umgebung weicht. Die Handlung klar zu erzählen und zugleich die Energie eines großen Konzerts zu halten wird zu einer eigenen Aufgabe.",
+        "Wir sind gespannt, wie die Produktion mit diesem Maßstab umgeht. Die erste Ankündigung betraf die Tournee und den Verkaufsstart, nicht einen öffentlichen Castingaufruf."
+      ]
+    },
+    "fr": {
+      "title": "Six emmène ses reines en plein air",
+      "description": "La mise en vente générale a commencé le 26 novembre pour la première tournée en plein air de la comédie musicale, qui fêtera ses dix ans à l’été 2027.",
+      "category": "Théâtre en tournée",
+      "image_alt": "L’enseigne de SIX au Vaudeville Theatre en 2025, sans rapport avec la tournée en plein air",
+      "paragraphs": [
+        "La mise en vente générale a commencé le 26 novembre pour la première tournée en plein air de Six, la comédie musicale de Toby Marlow et Lucy Moss. Cette programmation de l’été 2027 marque le dixième anniversaire du spectacle et doit passer par dix lieux britanniques du 4 juin au 8 août.",
+        "La production prévoit un spectacle mis en scène dans son intégralité, pas une suite d’extraits en concert. Des interprètes des troupes internationales de la comédie musicale seront accompagnés de seize musiciens, même si la première annonce n’a nommé aucun interprète. L’itinéraire comprend Scarborough, Oxford et Cardiff et s’achève à Hampton Court Palace.",
+        "Le passage au plein air est intéressant pour une production dont le langage scénique emprunte déjà beaucoup à la musique populaire. Le rapport entre la personne qui chante et son public change quand l’architecture du théâtre cède la place à un espace ouvert. Préserver la clarté du récit au milieu de l’énergie d’un grand concert devient alors un défi à part entière.",
+        "Nous serons curieux de voir comment le spectacle négocie ce changement d’échelle. La première annonce portait sur la tournée et la mise en vente, pas sur un appel à candidatures."
+      ],
+      "takeaway": null,
+      "display_date": "30 novembre 2026"
+    },
+    "es": {
+      "title": "Six saca a sus reinas al aire libre",
+      "description": "La venta general comenzó el 26 de noviembre para la primera gira al aire libre del musical, que celebra su décimo aniversario en el verano de 2027.",
+      "category": "Teatro en gira",
+      "image_alt": "Cartel de SIX en el Vaudeville Theatre en 2025, no de la gira al aire libre",
+      "paragraphs": [
+        "La venta general para la primera gira al aire libre de Six, el musical de Toby Marlow y Lucy Moss, comenzó el 26 de noviembre. El programa del verano de 2027 celebra los diez años de la obra y prevé visitar diez lugares del Reino Unido entre el 4 de junio y el 8 de agosto.",
+        "Los productores preparan un montaje completo, no una sucesión de fragmentos en concierto. Una banda de dieciséis músicos acompañará a intérpretes de las compañías internacionales del musical, aunque el anuncio inicial no identificaba a ninguno por su nombre. El itinerario incluye Scarborough, Oxford y Cardiff, y termina en Hampton Court Palace.",
+        "El salto al aire libre es interesante en un espectáculo cuyo lenguaje teatral ya toma mucho de la música popular. La relación entre quien canta y el público cambia cuando la arquitectura de un teatro da paso a un espacio abierto. Mantener la claridad de la historia con la energía de un gran concierto supone un reto propio.",
+        "Nos interesa ver cómo afronta el montaje ese cambio de escala. El anuncio inicial se refería a la gira y a la venta de entradas, no a una convocatoria abierta de casting."
+      ],
+      "takeaway": null,
+      "display_date": "30 de noviembre de 2026"
+    },
+    "ko": {
+      "title": "《Six》, 왕비들을 야외 무대로 데려갈 준비",
+      "description": "10주년을 맞는 2027년 여름 첫 야외 순회 공연의 일반 예매가 11월 26일 시작됐다.",
+      "category": "순회 공연",
+      "display_date": "2026년 11월 30일",
+      "image_alt": "2025년 보드빌 시어터의 《SIX》 간판. 야외 순회 공연 사진은 아님.",
+      "takeaway": null,
+      "paragraphs": [
+        "토비 말로와 루시 모스의 뮤지컬 《Six》 첫 야외 순회 일반 예매가 11월 26일 시작됐다. 10주년을 기념하는 2027년 여름 프로그램은 6월 4일부터 8월 8일까지 영국의 열 곳에서 열릴 예정이다.",
+        "제작진은 콘서트 발췌를 잇는 대신 완전한 무대 공연을 준비한다. 해외 프로덕션의 공연자들에게 16인조 밴드가 함께하지만 최초 발표에는 개별 출연자의 이름이 없었다. 스카버러, 옥스퍼드, 카디프 등을 거쳐 햄프턴 코트 팰리스에서 마무리한다.",
+        "대중음악의 관습을 활용해 온 공연에 야외 전환은 흥미롭다. 극장 건물이 트인 공간으로 바뀌면 가수와 관객의 관계도 달라진다. 대형 콘서트의 에너지와 또렷한 이야기 전달을 동시에 유지해야 한다.",
+        "제작진이 규모의 변화를 어떻게 다룰지 주목된다. 최초 발표는 순회와 예매 일정에 관한 것으로 공개 캐스팅 공고가 아니었다."
+      ]
+    },
+    "zh-cn": {
+      "title": "《SIX》准备带六位王后走向户外",
+      "description": "这部音乐剧的首次户外巡演已于11月26日开启公开售票，2027年夏天将迎来十周年。",
+      "category": "剧场巡演",
+      "display_date": "2026年11月30日",
+      "image_alt": "2025年沃德维尔剧院的《SIX》招牌，并非户外巡演现场。",
+      "takeaway": null,
+      "paragraphs": [
+        "托比·马洛和露西·莫斯创作的音乐剧《SIX》首次户外巡演于11月26日开启公开售票。2027年夏季巡演为庆祝该剧十周年，计划在6月4日至8月8日期间走访英国十处场地。",
+        "制作方计划呈现完整舞台版，而不是用音乐会串起若干选段。来自该剧国际演出团队的表演者将由十六人乐队伴奏，但最初公告没有公布个人名单。行程包括斯卡伯勒、牛津、卡迪夫，最后一站为汉普顿宫。",
+        "这部戏的舞台语言本就大量借鉴流行音乐，转到室外是个有意思的变化。剧场的建筑换成开放场地，歌手与观众的关系也会改变。既要拿出大型音乐会的劲头，又要让故事始终清楚，是一项特别的挑战。",
+        "我们想看制作方怎样处理演出规模的变化。最初公告是巡演及售票安排，不是公开招募演员。"
+      ]
+    },
+    "ja": {
+      "title": "『Six』、王妃たちを屋外ステージへ",
+      "description": "10周年を記念する2027年夏の初の野外ツアー。一般発売は11月26日に始まった。",
+      "category": "巡演",
+      "display_date": "2026年11月30日",
+      "image_alt": "2025年のヴォードヴィル・シアターの『SIX』看板。野外ツアーの写真ではない。",
+      "takeaway": null,
+      "paragraphs": [
+        "トビー・マーロウとルーシー・モスのミュージカル『Six』の初の野外ツアーは、11月26日に一般発売が始まった。10周年を記念する2027年夏のプログラムは6月4日から8月8日まで、英国の10会場を巡る予定だ。",
+        "製作陣が準備するのはコンサート用の抜粋ではなく、全編を舞台化したもの。海外公演の出演者に16人編成のバンドが加わるが、当初の発表に個々の出演者名はなかった。スカーバラ、オックスフォード、カーディフなどを巡り、ハンプトン・コート宮殿で締めくくる。",
+        "ポピュラー音楽の作法を取り入れてきた作品が屋外に移るのは興味深い。劇場の建築が開けた場所に変わると、歌手と観客の関係も変わる。大規模なコンサートの勢いを損なわず、物語を明瞭に伝えることが課題となる。",
+        "規模の変化をどう扱うかに注目したい。当初の発表はツアーとチケット発売についてで、一般向けの出演募集ではなかった。"
+      ]
+    },
+    "it": {
+      "title": "Six prepara le sue regine per il teatro all’aperto",
+      "description": "La vendita generale è partita il 26 novembre per la prima tournée all’aperto del musical, che celebra il decennale nell’estate 2027.",
+      "category": "Teatro in tournée",
+      "display_date": "30 dicembre 2026",
+      "image_alt": "L’insegna di SIX al Vaudeville Theatre nel 2025, non la tournée all’aperto",
+      "takeaway": null,
+      "paragraphs": [
+        "La vendita generale dei biglietti per la prima tournée all’aperto di Six, il musical di Toby Marlow e Lucy Moss, è iniziata il 26 novembre. Il programma estivo del 2027 celebra dieci anni dello spettacolo e prevede dieci tappe in Gran Bretagna dal 4 giugno all’8 agosto.",
+        "I produttori progettano una messinscena completa, non una sequenza di estratti in concerto. Le interpreti delle compagnie internazionali saranno accompagnate da sedici musicisti; i singoli nomi non figuravano nel primo annuncio. Fra le tappe ci sono Scarborough, Oxford e Cardiff, con finale all’Hampton Court Palace.",
+        "All’aperto cambia il contesto di una produzione che già attinge alle convenzioni del pop. La relazione fra chi canta e chi ascolta cambia quando una sala lascia il posto a uno spazio aperto. La sfida è raccontare con chiarezza senza perdere l’energia di un grande concerto.",
+        "Ci interessa vedere come la produzione affronterà il cambio di scala. Il primo annuncio riguardava la tournée e la vendita dei biglietti, non un bando di casting aperto."
+      ]
+    },
+    "uk": {
+      "title": "«SIX» готується вивести своїх королев просто неба",
+      "description": "Відкритий продаж квитків на перший тур мюзиклу просто неба почався 26 листопада. Влітку 2027 року вистава відзначатиме десятиріччя.",
+      "category": "Театральні гастролі",
+      "display_date": "30 листопада 2026 року",
+      "image_alt": "Вивіска «SIX» на Vaudeville Theatre у 2025 році, не фото туру просто неба.",
+      "takeaway": null,
+      "paragraphs": [
+        "Квитки на перші гастролі просто неба мюзиклу «SIX» Тобі Марлоу й Люсі Мосс надійшли у відкритий продаж 26 листопада. Літня програма 2027 року відзначає десятиріччя вистави й має охопити десять британських майданчиків між 4 червня та 8 серпня.",
+        "Продюсери планують повноцінну сценічну версію, а не добірку концертних уривків. Виконавців із міжнародних труп мюзиклу супроводжуватиме ансамбль із шістнадцяти музикантів, хоча в першому оголошенні імен окремих артистів не було. Серед зупинок — Скарборо, Оксфорд і Кардіфф, а фінал заплановано в Гемптон-корті.",
+        "Перехід просто неба цікавий для постановки, сценічна мова якої вже багато запозичує в популярної музики. Коли відкритий простір заступає театральну архітектуру, зв’язок співака з публікою змінюється. Підтримати ясність оповіді разом з енергією великого концерту — особливий виклик.",
+        "Нам цікаво, як постановка впорається з такою зміною масштабу. Початкове оголошення стосувалося гастролей і початку продажу квитків, а не відкритого кастингу."
+      ]
+    }
+  }
+}

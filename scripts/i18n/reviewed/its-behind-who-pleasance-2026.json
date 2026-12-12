@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/its-behind-who-pleasance-2026.html",
+  "source_sha256": "7f004f62cf249a73a41c17cf6d5df07a7745dab999b6abe819fe6bbad056b219",
+  "translations": {
+    "de": {
+      "title": "It’s Behind Who! schickt den Doctor in die Welt der Panto",
+      "description": "Gallifrey Cabaret bringt eine inoffizielle queere Science-Fiction-Panto ans Pleasance in Holloway.",
+      "category": "Stückvorschau",
+      "display_date": "30. Dezember 2026",
+      "image_alt": "Die frühere Shillibeer’s Bar am Pleasance in Lower Holloway 2013",
+      "takeaway": null,
+      "paragraphs": [
+        "Science-Fiction und Panto liegen weniger weit auseinander, als es zunächst scheint. In beiden akzeptiert das Publikum überraschende Verwandlungen und erkennt die Regeln einer erfundenen Welt. Gallifrey Cabaret und Just Something Different verbinden beides in It’s Behind Who!, das ab 9. Dezember am Pleasance angekündigt war.",
+        "Die inoffizielle Produktion lässt sich von Doctor Who inspirieren und versetzt ihren Zeitreisenden in die besondere Welt der Panto. Das Theater nennt Carrot und Reece Connolly und beschreibt den Abend als Kabarett für Erwachsene mit Musik und Publikumsbeteiligung. Es grenzt die Produktion ausdrücklich von einer offiziellen BBC-Veranstaltung ab.",
+        "Uns interessiert, was in der Parodie aus Wiedererkennen und Erfinden entsteht. Ein körperliches oder stimmliches Detail kann an eine vertraute Figur erinnern. Doch die Komik muss auch für Menschen funktionieren, die die Originalserie nicht jahrelang verfolgt haben. Im Kabarett kann man zwischen der Figur und direkter Ansprache wechseln.",
+        "Die Spielserie in Holloway läuft bis 19. Dezember. Angekündigt sind 80 Minuten, mit Zutritt nur für Erwachsene. Das Theater informiert über Beteiligungsmöglichkeiten und Lichteffekte."
+      ]
+    },
+    "fr": {
+      "title": "It’s Behind Who! entraîne le Docteur au pays de la pantomime",
+      "description": "Gallifrey Cabaret présente à la Pleasance, à Holloway, une pantomime queer et non officielle de science-fiction.",
+      "category": "Avant-première théâtrale",
+      "image_alt": "L’ancien bar Shillibeer’s attenant à la Pleasance, à Lower Holloway, en 2013",
+      "paragraphs": [
+        "Le croisement de la science-fiction et de la pantomime est moins improbable qu’il n’y paraît. Toutes deux supposent un public prêt à accepter des transformations extravagantes et à reconnaître les règles d’un monde inventé. Gallifrey Cabaret et Just Something Different les réunissent dans It’s Behind Who!, annoncé à la Pleasance à partir du 9 décembre.",
+        "Cette production non officielle s’inspire de Doctor Who et fait entrer son voyageur temporel dans le monde singulier de la pantomime. Le théâtre cite Carrot et Reece Connolly parmi les interprètes et décrit un cabaret pour adultes avec musique et participation du public. Il distingue explicitement ce spectacle d’un événement officiel de la BBC.",
+        "Le rapport entre ce que le public reconnaît et ce que la parodie invente nous intéresse particulièrement. L’interprète peut évoquer un personnage familier par un geste ou un détail de la voix, mais la comédie doit aussi fonctionner pour qui n’a pas suivi la série d’origine pendant des années. Le cabaret donne la liberté de passer d’un personnage à une adresse directe à la salle.",
+        "L’étape de Holloway est programmée jusqu’au 19 décembre. Les représentations sont annoncées à 80 minutes et réservées aux adultes. Le lieu précise les modalités de participation et les effets lumineux."
+      ],
+      "takeaway": null,
+      "display_date": "30 novembre 2026"
+    },
+    "es": {
+      "title": "It’s Behind Who! lleva al Doctor al terreno de la pantomima",
+      "description": "Gallifrey Cabaret presenta en el Pleasance de Holloway una pantomima queer de ciencia ficción no oficial.",
+      "category": "Adelanto de una producción",
+      "image_alt": "El antiguo bar Shillibeer’s, anexo al Pleasance de Lower Holloway, en 2013",
+      "paragraphs": [
+        "El cruce entre ciencia ficción y pantomima no es tan improbable como parece. Ambas cuentan con que el público acepte transformaciones extravagantes y reconozca las reglas de un mundo inventado. Gallifrey Cabaret y Just Something Different unen esas tradiciones en It’s Behind Who!, anunciado en el Pleasance a partir del 9 de diciembre.",
+        "La producción no oficial se inspira en Doctor Who y coloca a su viajero temporal en el peculiar mundo de la pantomima. El teatro cita a Carrot y Reece Connolly entre los intérpretes y describe un cabaré para adultos con música y participación del público. También diferencia expresamente el espectáculo de un evento oficial de la BBC.",
+        "Nos interesa especialmente la relación entre lo reconocible y lo inventado en la parodia. Un intérprete puede evocar a un personaje familiar con un gesto o un rasgo de la voz, pero la comedia también debe funcionar para quien no lleva años siguiendo la serie original. El cabaré permite pasar con libertad del personaje al contacto directo con la sala.",
+        "La programación en Holloway se extiende hasta el 19 de diciembre. Las funciones se anuncian con una duración de 80 minutos y la entrada está restringida a personas adultas. El teatro ofrece más detalles sobre la participación y los efectos de iluminación."
+      ],
+      "takeaway": null,
+      "display_date": "30 de noviembre de 2026"
+    },
+    "ko": {
+      "title": "《It’s Behind Who!》, 닥터를 판토마임으로 보내다",
+      "description": "갤리프레이 카바레가 홀러웨이 플레전스에서 비공식 퀴어 SF 판토마임을 선보인다.",
+      "category": "공연 프리뷰",
+      "display_date": "2026년 11월 30일",
+      "image_alt": "2013년 로어 홀러웨이 플레전스에 붙어 있던 옛 실리비어스 바",
+      "takeaway": null,
+      "paragraphs": [
+        "SF와 판토마임의 만남은 얼핏 보는 것만큼 뜻밖이 아니다. 둘 다 과감한 변신을 받아들이고 창작 세계의 규칙을 알아차리는 관객을 필요로 한다. 갤리프레이 카바레와 저스트 섬싱 디퍼런트가 두 전통을 섞은 《It’s Behind Who!》는 플레전스에서 12월 9일부터로 안내됐다.",
+        "《닥터 후》에서 영감을 얻은 비공식 작품은 시간 여행자를 판토마임의 세계에 넣는다. 극장은 캐럿과 리스 코널리 등을 출연자로 들며 음악과 관객 참여가 있는 성인 카바레로 소개한다. BBC 공식 행사와는 별개라고 명시한다.",
+        "패러디에서 익숙함과 발명의 관계가 흥미롭다. 몸짓이나 목소리로 익숙한 인물을 떠올리게 하되, 원작을 오래 보지 않은 관객에게도 코미디가 통해야 한다. 카바레에는 캐릭터 연기와 관객과의 직접 교류를 오갈 자유가 있다.",
+        "홀러웨이 공연은 12월 19일까지다. 공지된 시간은 80분이고 성인만 입장한다. 참여와 조명 효과의 자세한 안내는 공연장에서 제공한다."
+      ]
+    },
+    "zh-cn": {
+      "title": "《It’s Behind Who!》让博士走进圣诞童话剧",
+      "description": "Gallifrey Cabaret 把一部非官方酷儿科幻圣诞童话剧带到霍洛韦的 Pleasance。",
+      "category": "制作前瞻",
+      "display_date": "2026年11月30日",
+      "image_alt": "2013年下霍洛韦 Pleasance 旁原来的 Shillibeer’s 酒吧。",
+      "takeaway": null,
+      "paragraphs": [
+        "科幻和圣诞童话剧的碰撞，并不像乍看那么不搭。两种形式都要观众接受夸张的变化，并认出虚构世界自有的规则。Gallifrey Cabaret 和 Just Something Different 把它们结合进《It’s Behind Who!》，这部戏曾定于12月9日起在 Pleasance 上演。",
+        "这是借鉴《神秘博士》的非官方作品，把其中的时间旅行者放进光怪陆离的圣诞童话剧世界。场馆公布的表演者包括 Carrot 和 Reece Connolly，节目是有音乐和观众参与的成人卡巴莱。场馆明确说明，这并非 BBC 官方活动。",
+        "我们尤其关注戏仿如何处理熟悉感与创新。演员可以通过一个动作或声音细节让人想起熟悉的角色，但没有追看原剧多年的观众也得能笑出来。卡巴莱给演员自由，可以来回切换角色塑造与直接和全场交流。",
+        "霍洛韦场次排至12月19日。公布的时长为八十分钟，只限成人入场。观众参与和灯光效果的进一步说明可见场馆页面。"
+      ]
+    },
+    "ja": {
+      "title": "『It’s Behind Who!』、ドクターをパントマイムの世界へ",
+      "description": "ギャリフレイ・キャバレーが非公式のクィアなSFパントマイムを、ホロウェイのプレザンスへ。",
+      "category": "公演プレビュー",
+      "display_date": "2026年11月30日",
+      "image_alt": "2013年、ロウアー・ホロウェイのプレザンスに併設されていた旧シリビアーズ・バー",
+      "takeaway": null,
+      "paragraphs": [
+        "SFとパントマイムの衝突は、一見するほど意外ではない。どちらも客席が奇抜な変身を受け入れ、架空世界のルールを読み取ることで成り立つ。ギャリフレイ・キャバレーとJust Something Differentの『It’s Behind Who!』は二つを組み合わせ、プレザンスで12月9日からと告知された。",
+        "『ドクター・フー』に着想を得た非公式作品で、時間旅行者をパントマイムの奇妙な世界に送り込む。会場はキャロットとリース・コノリーらを挙げ、音楽と観客参加を含む成人向けのキャバレーと紹介している。BBC公式イベントとは明確に区別している。",
+        "パロディーでは、なじみ深さと発明の関係が面白い。演者は身体や声の細部でおなじみの人物を思わせられるが、原作を長く追っていない人にも笑いが届かなければならない。キャバレーなら人物を演じることと客席に直接関わることを自由に行き来できる。",
+        "ホロウェイの公演は12月19日まで。案内上の上演時間は80分で、入場は成人限定。観客参加と照明効果の情報は会場が掲載している。"
+      ]
+    },
+    "it": {
+      "title": "It’s Behind Who! spedisce il Dottore nel mondo del panto",
+      "description": "Gallifrey Cabaret porta al Pleasance di Holloway un panto queer di fantascienza non ufficiale.",
+      "category": "Anteprima di spettacolo",
+      "display_date": "30 dicembre 2026",
+      "image_alt": "L’ex bar Shillibeer’s annesso al Pleasance di Lower Holloway nel 2013",
+      "takeaway": null,
+      "paragraphs": [
+        "Fantascienza e panto sono meno lontani di quanto sembri. Entrambi chiedono al pubblico di accettare trasformazioni stravaganti e riconoscere le regole di un universo inventato. Gallifrey Cabaret e Just Something Different li uniscono in It’s Behind Who!, annunciato al Pleasance dal 9 dicembre.",
+        "La produzione non ufficiale si ispira a Doctor Who e mette il suo viaggiatore nel tempo nel mondo peculiare del panto. Il teatro indica fra gli interpreti Carrot e Reece Connolly e descrive un cabaret per adulti, con musica e partecipazione del pubblico. Precisa che non è un evento ufficiale della BBC.",
+        "Ci interessa il rapporto fra riconoscimento e invenzione nella parodia. Un dettaglio fisico o vocale può evocare un personaggio noto, ma la comicità deve funzionare anche per chi non segue da anni la serie originale. Il cabaret dà la libertà di passare dal personaggio al rapporto diretto con la sala.",
+        "La tenitura a Holloway prosegue fino al 19 dicembre. La durata annunciata è di ottanta minuti e l’ingresso è riservato agli adulti. Il teatro dà ulteriori informazioni sulla partecipazione e sugli effetti di luce."
+      ]
+    },
+    "uk": {
+      "title": "«It’s Behind Who!» відправляє Доктора у світ різдвяної пантоміми",
+      "description": "Gallifrey Cabaret привозить неофіційну квір-пантоміму з науковою фантастикою до Pleasance у Голловеї.",
+      "category": "Передогляд постановки",
+      "display_date": "30 листопада 2026 року",
+      "image_alt": "Колишній бар Shillibeer’s при Pleasance у Нижньому Голловеї в 2013 році.",
+      "takeaway": null,
+      "paragraphs": [
+        "Зустріч наукової фантастики з різдвяною пантомімою не така неймовірна, як здається. Обидві форми просять публіку прийняти химерні перетворення й розпізнати правила вигаданого світу. Gallifrey Cabaret і Just Something Different зводять ці традиції в «It’s Behind Who!», заявленій у Pleasance з 9 грудня.",
+        "Неофіційна постановка надихається «Доктором Хто» й поміщає його мандрівника в часі до особливого світу пантоміми. Театр називає Carrot і Ріса Конноллі серед учасників і описує доросле кабаре з музикою та участю публіки. Це не офіційний захід BBC, на чому театр окремо наголошує.",
+        "Нас особливо цікавить зв’язок між упізнаванням і винахідливістю в пародії. Актор може нагадати знайомого героя рухом чи голосовою деталлю, але комедія має спрацювати й для тих, хто роками не стежив за серіалом. Кабаре дає змогу вільно переходити від гри персонажа до прямого спілкування із залою.",
+        "Покази в Голловеї заявлені до 19 грудня. Зазначена тривалість — вісімдесят хвилин, вхід лише для дорослих. Театр надає додаткові відомості про участь публіки й світлові ефекти."
+      ]
+    }
+  }
+}

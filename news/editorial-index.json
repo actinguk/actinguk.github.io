@@ -2851,14 +2851,14 @@
       "developmentKey": "southend-engagement-2026",
       "storyKey": "production:mousetrap-75-anniversary-tour/southend-engagement-2026",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Cliffs_Pavilion_-_geograph.org.uk_-_12321.jpg",
-        "source": "https://commons.wikimedia.org/wiki/File:Cliffs_Pavilion_-_geograph.org.uk_-_12321.jpg",
-        "credit": "Steven Muster · CC BY-SA 2.0 · contextual photograph",
-        "alt": "Cliffs Pavilion in Westcliff-on-Sea, the Southend tour venue",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/The_Palace_Theatre%2C_Westcliff_-_geograph.org.uk_-_1114218.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Palace_Theatre,_Westcliff_-_geograph.org.uk_-_1114218.jpg",
+        "credit": "Trevor Harris · Geograph · CC BY-SA 2.0 · archive venue photograph",
+        "alt": "The Palace Theatre on London Road in Westcliff-on-Sea, archive photograph from 2009",
         "license": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "width": 640,
-        "height": 480,
-        "kind": "contextual photograph"
+        "width": 425,
+        "height": 640,
+        "kind": "archive venue photograph"
       }
     },
     {

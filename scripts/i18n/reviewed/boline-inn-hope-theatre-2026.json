@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/boline-inn-hope-theatre-2026.html",
+  "source_sha256": "7a617654f8c86659defbc01012a7d06525826c2fc5913cea14c74ad1eb606146",
+  "translations": {
+    "de": {
+      "title": "The Boline Inn bietet Zuflucht mit beunruhigendem Unterton",
+      "description": "Die Liverpooler Truppe Meadow Report gibt mit einem Ensemblestück am Hope Theatre ihr Londoner Debüt.",
+      "category": "Stückvorschau",
+      "display_date": "30. Dezember 2026",
+      "image_alt": "Der Pub Hope & Anchor mit dem Hope Theatre im Obergeschoss",
+      "takeaway": null,
+      "paragraphs": [
+        "Ein Gasthaus ist eine nützliche dramatische Erfindung. Es lässt Fremde unter Umständen zusammentreffen, unter denen sie sich sonst kaum begegnet wären. In The Boline Inn, ab 2. Dezember am Hope Theatre in Islington angekündigt, bringt Janes Suche nach ihrem vermissten Onkel sie zu Frauen, deren Gastfreundschaft womöglich weniger eindeutig ist, als sie zunächst wirkt.",
+        "Die Produktion ist das Londoner Debüt von Meadow Report, einer in Liverpool gegründeten Theatertruppe ausschließlich aus Frauen. Cara Dougherty spielt Jane, Chloe Stokes Althea und Marley Craze Betty. Das Theater nennt unter den Darstellenden auch Eilis Mulholland, Grace Mia Harvey und Natasha Jobst.",
+        "Uns interessiert der Zusammenhang zwischen Gastfreundschaft und Unsicherheit. Eine beruhigend wirkende Geste kann etwas ganz anderes bedeuten, wenn das Publikum nicht weiß, was eine Figur weiß. Für ein Ensemble sind die sozialen Gewohnheiten eines gemeinsamen Raums genauso wichtig wie die Enthüllungen, die sie stören können.",
+        "Das Stück war vom 2. bis 13. Dezember mit rund 70 Minuten Spielzeit angekündigt. Das Theater beschränkte den Zutritt auf Erwachsene und veröffentlichte Inhaltshinweise, unter anderem zu Verweisen auf Gewalt gegen Frauen."
+      ]
+    },
+    "fr": {
+      "title": "The Boline Inn offre un refuge aux accents inquiétants",
+      "description": "La compagnie de Liverpool Meadow Report fait ses débuts londoniens avec une pièce de troupe au Hope Theatre.",
+      "category": "Avant-première théâtrale",
+      "image_alt": "Le pub Hope & Anchor, qui accueille le Hope Theatre à l’étage",
+      "paragraphs": [
+        "Une auberge est une invention dramatique utile : elle permet à des inconnus de se croiser dans des circonstances qui sembleraient autrement improbables. Dans The Boline Inn, annoncé au Hope Theatre d’Islington à partir du 2 décembre, Jane recherche son oncle disparu et rencontre des femmes dont l’hospitalité n’est peut-être pas aussi simple qu’elle en a l’air.",
+        "Ce spectacle marque les débuts à Londres de Meadow Report, compagnie de théâtre entièrement féminine née à Liverpool. Cara Dougherty joue Jane, Chloe Stokes incarne Althea et Marley Craze, Betty. Le théâtre cite aussi Eilis Mulholland, Grace Mia Harvey et Natasha Jobst parmi les interprètes.",
+        "Ce qui nous intéresse dans ce point de départ, c’est le rapport dramatique entre l’hospitalité et l’incertitude. Un geste apparemment rassurant peut changer de sens lorsque le public ignore ce que sait un personnage. Pour la troupe, installer les habitudes sociales d’un lieu partagé compte autant que les révélations individuelles qui risquent de les bousculer.",
+        "Le spectacle était programmé du 2 au 13 décembre, pour une durée d’environ 70 minutes. Le théâtre réservait l’entrée aux adultes et avait publié des avertissements, notamment sur les références aux violences faites aux femmes."
+      ],
+      "takeaway": null,
+      "display_date": "30 novembre 2026"
+    },
+    "es": {
+      "title": "The Boline Inn ofrece un refugio con un trasfondo inquietante",
+      "description": "La compañía de Liverpool Meadow Report debuta en Londres con una obra de reparto coral en el Hope Theatre.",
+      "category": "Adelanto de una producción",
+      "image_alt": "El pub Hope & Anchor, que alberga el Hope Theatre en la planta superior",
+      "paragraphs": [
+        "Una posada es un recurso teatral útil: permite que se encuentren desconocidos en circunstancias que de otro modo resultarían improbables. En The Boline Inn, anunciada en el Hope Theatre de Islington a partir del 2 de diciembre, Jane busca a su tío desaparecido y se cruza con unas mujeres cuya hospitalidad quizá no sea tan sencilla como parece.",
+        "El montaje marca el debut en Londres de Meadow Report, una compañía de teatro integrada por mujeres y fundada en Liverpool. Cara Dougherty interpreta a Jane, Chloe Stokes a Althea y Marley Craze a Betty. El teatro también cita a Eilis Mulholland, Grace Mia Harvey y Natasha Jobst entre las intérpretes.",
+        "Nos interesa la relación dramática entre hospitalidad e incertidumbre. Un gesto aparentemente tranquilizador puede adquirir otro sentido si el público no sabe qué sabe un personaje. Para un elenco, establecer las costumbres de un espacio compartido importa tanto como las revelaciones que puedan trastocarlas.",
+        "El montaje se programó del 2 al 13 de diciembre, con una duración aproximada de 70 minutos. El teatro restringió la entrada a personas adultas y publicó avisos de contenido, entre ellos referencias a la violencia contra las mujeres."
+      ],
+      "takeaway": null,
+      "display_date": "30 de noviembre de 2026"
+    },
+    "ko": {
+      "title": "《The Boline Inn》, 안식처에 깔린 불안",
+      "description": "리버풀 극단 메도 리포트가 호프 시어터에서 앙상블 연극으로 런던에 데뷔한다.",
+      "category": "공연 프리뷰",
+      "display_date": "2026년 11월 30일",
+      "image_alt": "위층에 호프 시어터가 있는 호프 앤드 앵커",
+      "takeaway": null,
+      "paragraphs": [
+        "여관은 낯선 사람들이 뜻밖의 상황에서 만나게 하는 유용한 극적 장치다. 12월 2일부터 이즐링턴 호프 시어터에서 공연하는 것으로 안내된 《The Boline Inn》에서 제인은 사라진 삼촌을 찾다가 환대의 뜻이 처음처럼 단순하지 않은 여성들을 만난다.",
+        "리버풀에서 창단한 여성 극단 메도 리포트의 런던 데뷔다. 카라 도허티가 제인, 클로이 스토크스가 앨시아, 말리 크레이즈가 베티를 맡는다. 극장은 에일리스 멀홀런드, 그레이스 미아 하비, 나타샤 욥스트도 출연자로 안내한다.",
+        "환대와 불확실함의 관계가 흥미롭다. 인물이 무엇을 아는지 관객이 확신하지 못하면 안심시키는 몸짓도 전혀 다른 뜻이 된다. 앙상블에게는 함께 쓰는 공간의 관습을 세우는 일이 그것을 흔들 폭로만큼 중요하다.",
+        "12월 2~13일 공연으로 안내됐으며 시간은 약 70분이다. 극장은 성인만 입장하도록 했으며 여성 대상 폭력 언급 등 내용 주의사항을 게시했다."
+      ]
+    },
+    "zh-cn": {
+      "title": "《博林旅馆》的庇护让人不安",
+      "description": "来自利物浦的 Meadow Report 携群像剧在 Hope Theatre 首次亮相伦敦。",
+      "category": "制作前瞻",
+      "display_date": "2026年11月30日",
+      "image_alt": "Hope & Anchor 酒馆，Hope Theatre 位于楼上。",
+      "takeaway": null,
+      "paragraphs": [
+        "旅馆是个好用的戏剧发明：原本不大可能碰面的人，有了相遇的理由。《博林旅馆》曾定于12月2日起在伊斯灵顿 Hope Theatre 上演。简为了寻找失踪的叔叔而结识一群女人，她们的好客并不像一开始那么直截了当。",
+        "这是在利物浦成立的全女性剧团 Meadow Report 首次到伦敦演出。卡拉·多尔蒂饰简，克洛伊·斯托克斯饰阿尔西娅，马利·克雷兹饰贝蒂。场馆公布的演员还包括艾莉丝·马尔霍兰、格蕾丝·米娅·哈维和娜塔莎·约布斯特。",
+        "我们感兴趣的是热情款待与不确定感的戏剧关系。如果观众不知道某个角色掌握了什么，一个看似安抚人的举动就可能另有意思。对群像表演来说，共用空间里的交往习惯要先站得住，和之后打破这些习惯的个人发现一样重要。",
+        "该剧曾排在12月2日至13日，时长约七十分钟。场馆只允许成人入场，并发布内容提示，包括提及针对女性的暴力。"
+      ]
+    },
+    "ja": {
+      "title": "『The Boline Inn』、隠れ家に漂う不穏さ",
+      "description": "リヴァプールのメドウ・レポートが、ホープ・シアターのアンサンブル劇でロンドンデビュー。",
+      "category": "公演プレビュー",
+      "display_date": "2026年11月30日",
+      "image_alt": "2階にホープ・シアターがあるホープ＆アンカー",
+      "takeaway": null,
+      "paragraphs": [
+        "宿屋は見知らぬ者同士を、普段ならありそうにない状況で出会わせる便利な仕掛けだ。イズリントンのホープ・シアターで12月2日からと告知された『The Boline Inn』では、行方不明の叔父を探すジェーンが、一見するほど素直に受け取れないもてなしをする女たちに出会う。",
+        "リヴァプールで発足した女性だけの劇団メドウ・レポートのロンドンデビュー。カーラ・ドハティがジェーン、クロエ・ストークスがアルシア、マーリー・クレイズがベティを演じる。会場はエイリシュ・マルホランド、グレース・ミア・ハーヴィー、ナターシャ・ヨブストも挙げている。",
+        "もてなしと不確かさの関係が興味深い。人物が何を知っているか客席にわからなければ、安心させるような仕草がまったく違って見える。その空間の習慣をアンサンブルが築くことは、それを揺さぶる告白と同じくらい大切だ。",
+        "12月2日から13日まで、約70分と案内された。劇場は成人限定とし、女性への暴力への言及など内容上の注意を掲載した。"
+      ]
+    },
+    "it": {
+      "title": "The Boline Inn offre un rifugio dai risvolti inquietanti",
+      "description": "La compagnia di Liverpool Meadow Report debutta a Londra con un dramma corale all’Hope Theatre.",
+      "category": "Anteprima di spettacolo",
+      "display_date": "30 dicembre 2026",
+      "image_alt": "Il pub Hope & Anchor, che ospita l’Hope Theatre al piano di sopra",
+      "takeaway": null,
+      "paragraphs": [
+        "Una locanda è un espediente teatrale utile: permette a sconosciuti di incontrarsi in circostanze altrimenti improbabili. In The Boline Inn, annunciato all’Hope Theatre di Islington dal 2 dicembre, la ricerca dello zio scomparso porta Jane fra donne la cui ospitalità potrebbe non essere così semplice come sembra.",
+        "La produzione segna il debutto londinese di Meadow Report, compagnia tutta femminile nata a Liverpool. Cara Dougherty interpreta Jane, Chloe Stokes è Althea e Marley Craze è Betty. Il teatro indica fra le interpreti anche Eilis Mulholland, Grace Mia Harvey e Natasha Jobst.",
+        "Ci interessa il rapporto fra ospitalità e incertezza. Un gesto che sembra rassicurante può cambiare significato se il pubblico non sa che cosa sappia un personaggio. Per l’ensemble, stabilire le abitudini sociali di uno spazio condiviso è importante quanto le rivelazioni che possono turbarle.",
+        "La produzione era annunciata dal 2 al 13 dicembre, con una durata di circa settanta minuti. Il teatro aveva riservato l’ingresso agli adulti e pubblicato avvertenze sui contenuti, fra cui riferimenti alla violenza contro le donne."
+      ]
+    },
+    "uk": {
+      "title": "«The Boline Inn» пропонує прихисток із тривожним підтекстом",
+      "description": "Ліверпульська трупа Meadow Report дебютує в Лондоні з ансамблевою драмою в Hope Theatre.",
+      "category": "Передогляд постановки",
+      "display_date": "30 листопада 2026 року",
+      "image_alt": "Паб Hope & Anchor, над яким працює Hope Theatre.",
+      "takeaway": null,
+      "paragraphs": [
+        "Заїзд — зручний драматичний винахід: він зводить незнайомців за обставин, які інакше видалися б неймовірними. У «The Boline Inn», заявленій в ізлінґтонському Hope Theatre з 2 грудня, пошуки зниклого дядька приводять Джейн до гурту жінок, чия гостинність може бути не такою простою, як здається спочатку.",
+        "Вистава знаменує лондонський дебют заснованої в Ліверпулі жіночої театральної трупи Meadow Report. Кара Догерті грає Джейн, Хлоя Стокс — Алтею, Марлі Крейз — Бетті. Театр також називає серед виконавиць Ейліш Малголланд, Ґрейс Мію Гарві й Наташу Йобст.",
+        "Нас цікавить сценічний зв’язок між гостинністю та невизначеністю. Нібито заспокійливий жест може набути зовсім іншого сенсу, коли глядачі не певні, що персонаж знає. Для ансамблю так само важливо вибудувати звички спільного простору, як і окремі відкриття, що їх можуть порушити.",
+        "Виставу заявили з 2 до 13 грудня, приблизна тривалість — сімдесят хвилин. Театр обмежив вхід дорослими й оприлюднив попередження, зокрема про згадки про насильство щодо жінок."
+      ]
+    }
+  }
+}

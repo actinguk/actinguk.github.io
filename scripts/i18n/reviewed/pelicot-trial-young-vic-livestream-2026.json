@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/news/pelicot-trial-young-vic-livestream-2026.html",
+  "source_sha256": "5c4bdcaab681464ac2456487a3c33a8f0b071fb19e13d041f1d8bacd116c32ad",
+  "translations": {
+    "de": {
+      "title": "Das Young Vic öffnet The Pelicot Trial einem weltweiten Publikum",
+      "description": "Die ausverkaufte dokumentarische Aufführung in der County Hall wurde am 30. November kostenlos übertragen. Die Aufzeichnung war bis 5. Dezember abrufbar.",
+      "category": "Theater und digitaler Zugang",
+      "display_date": "30. Dezember 2026",
+      "image_alt": "Das Young Vic an The Cut im Jahr 2012",
+      "takeaway": null,
+      "paragraphs": [
+        "The Pelicot Trial wurde am 30. November vom Young Vic in der Londoner County Hall präsentiert. Die ausverkaufte Vorstellung wurde ab 18 Uhr GMT international kostenlos gestreamt. Das Theater stellte die Aufzeichnung bis 5. Dezember um 23.59 Uhr GMT bereit.",
+        "Die dokumentarische Arbeit von Milo Rau und Servane Dècle beruht auf dem öffentlichen Verfahren im Fall Gisèle Pelicot. Sie wurde erstmals im Juni 2025 bei den Wiener Festwochen gezeigt. Für London kamen dreißig Darstellende und Menschen des öffentlichen Lebens zusammen. Juliet Stevenson, Adjoa Andoh und Brian Cox waren unter den angekündigten Teilnehmenden.",
+        "Wir sehen einen wichtigen Unterschied zwischen der Freiheit beim Deuten fiktiver Dramen und der Verantwortung, Aussagen wirklicher Menschen zu vermitteln. Hier geht es darum, das Material zu vermitteln, ohne seinen dokumentarischen Ursprung zu verdecken oder Leiden zur Gelegenheit für einen Theaterauftritt zu machen.",
+        "Das Young Vic nennt Rape Crisis, Women’s Aid und das Centre for Women’s Justice als gemeinnützige Partner. Die Onlinefassung war für Erwachsene bestimmt und behandelte sexualisierte Gewalt. Die Veranstaltungsseite bietet Hintergrund zur Produktion. Der vorgesehene Online-Zeitraum ist beendet."
+      ]
+    },
+    "fr": {
+      "title": "Le Young Vic ouvre The Pelicot Trial à un public mondial",
+      "description": "La représentation de théâtre documentaire, à guichets fermés au County Hall, a été diffusée gratuitement le 30 novembre ; l’enregistrement était accessible jusqu’au 5 décembre.",
+      "category": "Théâtre et accès numérique",
+      "image_alt": "Le théâtre Young Vic, sur The Cut, en 2012",
+      "paragraphs": [
+        "Le Young Vic a présenté The Pelicot Trial au County Hall de Londres le 30 novembre. La représentation, qui affichait complet, a été diffusée gratuitement dans le monde entier à partir de 18 h GMT. Le théâtre a mis l’enregistrement à disposition jusqu’au 5 décembre à 23 h 59 GMT.",
+        "Créée par Milo Rau et Servane Dècle, cette œuvre documentaire s’appuie sur les audiences publiques du procès dans l’affaire Gisèle Pelicot. Elle a été présentée pour la première fois au Festival de Vienne en juin 2025. La distribution londonienne réunit trente interprètes et personnalités publiques ; Juliet Stevenson, Adjoa Andoh et Brian Cox figuraient parmi les participants annoncés.",
+        "Il nous paraît important de distinguer la liberté d’interprétation de la fiction des responsabilités qu’implique la présentation de témoignages de personnes réelles. Ici, le travail de l’interprète consiste notamment à transmettre le matériau sans masquer son origine documentaire ni faire de la souffrance un prétexte à la démonstration scénique.",
+        "Le Young Vic cite Rape Crisis, Women’s Aid et le Centre for Women’s Justice comme associations partenaires. La diffusion en ligne était réservée aux adultes et abordait les violences sexuelles. La page du théâtre donne le contexte du spectacle ; la période de visionnage annoncée est terminée."
+      ],
+      "takeaway": null,
+      "display_date": "30 novembre 2026"
+    },
+    "es": {
+      "title": "El Young Vic abre The Pelicot Trial a un público mundial",
+      "description": "La función de teatro documental en County Hall, con todas las entradas vendidas, se retransmitió gratis el 30 de noviembre; la grabación estuvo disponible hasta el 5 de diciembre.",
+      "category": "Teatro y acceso digital",
+      "image_alt": "El teatro Young Vic en The Cut en 2012",
+      "paragraphs": [
+        "El Young Vic presentó The Pelicot Trial en el County Hall de Londres el 30 de noviembre. La función, con todas las entradas vendidas, se retransmitió gratis en todo el mundo desde las 18:00 GMT. El teatro ofreció la grabación hasta las 23:59 GMT del 5 de diciembre.",
+        "Creada por Milo Rau y Servane Dècle, la obra documental parte de las sesiones públicas del proceso en el caso de Gisèle Pelicot. Se presentó por primera vez en el Festival de Viena en junio de 2025. El elenco londinense reúne a treinta intérpretes y figuras públicas; entre los participantes anunciados figuraban Juliet Stevenson, Adjoa Andoh y Brian Cox.",
+        "Nos parece importante distinguir la libertad interpretativa de la ficción de las responsabilidades que conlleva presentar el testimonio de personas reales. Aquí, parte del trabajo consiste en transmitir el material sin ocultar su origen documental ni convertir el sufrimiento en una ocasión para el lucimiento teatral.",
+        "El Young Vic cita a Rape Crisis, Women’s Aid y el Centre for Women’s Justice como entidades benéficas colaboradoras. La emisión en línea era solo para adultos y trataba la violencia sexual. La página del teatro explica el contexto de la producción; el plazo de visionado anunciado ya terminó."
+      ],
+      "takeaway": null,
+      "display_date": "30 de noviembre de 2026"
+    },
+    "ko": {
+      "title": "영 빅, 《The Pelicot Trial》을 세계 관객에게 공개",
+      "description": "카운티 홀의 매진된 다큐멘터리 연극이 11월 30일 무료로 중계됐다. 녹화 영상은 12월 5일까지 제공됐다.",
+      "category": "연극과 디지털 접근",
+      "display_date": "2026년 11월 30일",
+      "image_alt": "2012년 더 컷의 영 빅 극장",
+      "takeaway": null,
+      "paragraphs": [
+        "영 빅은 11월 30일 런던 카운티 홀에서 《The Pelicot Trial》을 선보였다. 매진된 공연은 GMT 오후 6시부터 전 세계에 무료 중계됐다. 극장은 12월 5일 GMT 오후 11시 59분까지 녹화 영상을 제공했다.",
+        "밀로 라우와 세르반 데클이 창작한 다큐멘터리 연극은 지젤 펠리코 사건의 공개 재판 절차에 기반한다. 2025년 6월 빈 페스티벌에서 처음 선보였다. 런던 무대에는 배우와 공인 30명이 함께하며 줄리엣 스티븐슨, 아조아 안도, 브라이언 콕스 등이 발표된 참여자였다.",
+        "허구 극의 해석 자유와 실존 인물의 증언을 전달하는 책임은 다르다. 배우에게는 다큐멘터리라는 출처를 흐리거나 고통을 볼거리로 바꾸지 않고 재료를 전하는 과제가 있다.",
+        "영 빅은 Rape Crisis, Women’s Aid, Centre for Women’s Justice를 자선 협력 기관으로 밝혔다. 온라인 공연은 성인만 볼 수 있었고 성폭력을 다뤘다. 공연 배경은 극장 안내에 남아 있으며 온라인 관람 기간은 종료됐다."
+      ]
+    },
+    "zh-cn": {
+      "title": "Young Vic 将《佩利科审判》带给全球观众",
+      "description": "11月30日，郡政厅这场售罄的纪实剧演出免费直播；录影开放至12月5日。",
+      "category": "剧场与数字可及性",
+      "display_date": "2026年11月30日",
+      "image_alt": "位于 The Cut 的 Young Vic 剧院，摄于2012年。",
+      "takeaway": null,
+      "paragraphs": [
+        "Young Vic 于11月30日在伦敦郡政厅呈献《佩利科审判》。这场演出门票售罄，从格林尼治时间晚上6点向全球免费直播。剧院提供的录影开放至12月5日格林尼治时间晚上11点59分。",
+        "这部纪实作品由米洛·劳和塞尔瓦娜·代克勒创作，取材于吉赛尔·佩利科案的公开审理，于2025年6月首次在维也纳艺术节演出。伦敦制作汇集三十位表演者及公众人物，已公布参与者包括朱丽叶·史蒂文森、阿乔阿·安多和布莱恩·考克斯。",
+        "我们认为，虚构戏剧的诠释自由与呈现真人证言的责任之间有一个重要区别。这里，演员要传达这些材料，又不能模糊它们的纪实来源，更不能把别人的痛苦变成展示演技的机会。",
+        "Young Vic 将 Rape Crisis、Women’s Aid 和 Centre for Women’s Justice 列为慈善合作伙伴。线上节目只向成人开放，涉及性暴力。剧院活动页有作品背景；预定的线上观看时段已经结束。"
+      ]
+    },
+    "ja": {
+      "title": "ヤング・ヴィック、『The Pelicot Trial』を世界に配信",
+      "description": "カウンティ・ホールの完売したドキュメンタリー演劇を11月30日に無料配信。録画の公開は12月5日までだった。",
+      "category": "演劇とデジタル鑑賞",
+      "display_date": "2026年11月30日",
+      "image_alt": "2012年、ザ・カットにあるヤング・ヴィック",
+      "takeaway": null,
+      "paragraphs": [
+        "ヤング・ヴィックは11月30日、ロンドンのカウンティ・ホールで『The Pelicot Trial』を上演した。完売公演はGMT18時から世界に無料配信され、劇場は12月5日GMT23時59分まで録画を公開した。",
+        "ミロ・ラウとセルヴァーヌ・デクルが手がけたドキュメンタリー演劇は、ジゼル・ペリコの事件の公開裁判に基づく。2025年6月にウィーン・フェスティバルで初めて上演された。ロンドンの出演者は俳優や公人30人で、ジュリエット・スティーヴンソン、アジョア・アンドー、ブライアン・コックスらが発表されていた。",
+        "フィクションの解釈の自由と、実在の人の証言を舞台に載せる責任は異なる。俳優の仕事は資料の出どころを曖昧にせず、苦しみを見せ場にすることなく伝えることでもある。",
+        "ヤング・ヴィックはRape Crisis、Women’s Aid、Centre for Women’s Justiceを協力慈善団体として挙げた。オンライン配信は成人限定で性暴力を扱った。作品の背景は劇場の案内にあり、オンライン視聴期間は終了している。"
+      ]
+    },
+    "it": {
+      "title": "Lo Young Vic apre The Pelicot Trial a un pubblico internazionale",
+      "description": "La recita documentaria esaurita alla County Hall è stata trasmessa gratis il 30 novembre. La registrazione è rimasta disponibile fino al 5 dicembre.",
+      "category": "Teatro e accesso digitale",
+      "display_date": "30 dicembre 2026",
+      "image_alt": "Il teatro Young Vic su The Cut nel 2012",
+      "takeaway": null,
+      "paragraphs": [
+        "Lo Young Vic ha presentato The Pelicot Trial alla London County Hall il 30 novembre. La recita esaurita è stata trasmessa gratuitamente a livello internazionale dalle 18 GMT. Il teatro ha reso disponibile una registrazione fino alle 23.59 GMT del 5 dicembre.",
+        "Il lavoro documentario di Milo Rau e Servane Dècle attinge al procedimento pubblico nel caso di Gisèle Pelicot. È stato presentato per la prima volta al festival di Vienna nel giugno 2025. A Londra la compagnia riunisce trenta interpreti e figure pubbliche; Juliet Stevenson, Adjoa Andoh e Brian Cox erano fra i nomi annunciati.",
+        "Ci sembra importante distinguere la libertà interpretativa della finzione dalla responsabilità di portare in scena la testimonianza di persone reali. Il compito comprende comunicare il materiale senza nasconderne l’origine documentaria o trasformare la sofferenza in un’occasione per esibirsi.",
+        "Lo Young Vic indica come partner benefici Rape Crisis, Women’s Aid e Centre for Women’s Justice. La trasmissione online era riservata agli adulti e affrontava la violenza sessuale. La pagina del teatro offre il contesto della produzione; il periodo di visione online è terminato."
+      ]
+    },
+    "uk": {
+      "title": "Young Vic відкрив «Суд над Пеліко» для глядачів у всьому світі",
+      "description": "Документальну виставу в County Hall, на яку розкупили квитки, безплатно транслювали 30 листопада. Запис був доступний до 5 грудня.",
+      "category": "Театр і цифрова доступність",
+      "display_date": "30 листопада 2026 року",
+      "image_alt": "Театр Young Vic на вулиці The Cut у 2012 році.",
+      "takeaway": null,
+      "paragraphs": [
+        "Young Vic представив «Суд над Пеліко» в лондонському County Hall 30 листопада. Усі квитки продали, а виставу безплатно транслювали в різних країнах із 18:00 за Гринвічем. Театр залишив запис доступним до 23:59 за Гринвічем 5 грудня.",
+        "Документальна робота Міло Рау й Серван Декль спирається на відкритий судовий розгляд справи Жизель Пеліко. Уперше її представили на Віденському фестивалі в червні 2025 року. Лондонський склад об’єднав тридцятьох виконавців і публічних діячів. Серед оголошених учасників — Джульєт Стівенсон, Аджоа Андо й Браян Кокс.",
+        "Ми бачимо важливу різницю між свободою тлумачення вигаданої драми й відповідальністю за представлення свідчень реальних людей. Тут завдання актора — донести матеріал, не затуляючи його документального походження й не перетворюючи чуже страждання на можливість театрального самопоказу.",
+        "Young Vic називає благодійними партнерами Rape Crisis, Women’s Aid і Centre for Women’s Justice. Онлайн-показ був тільки для дорослих і стосувався сексуального насильства. Сторінка події містить довідку про постановку; запланований період онлайн-перегляду завершився."
+      ]
+    }
+  }
+}

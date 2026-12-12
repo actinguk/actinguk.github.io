@@ -2,34 +2,34 @@
   "version": 1,
   "indexnow": {
     "https://actinguk.com/news/casting-fees-appeal.html": {
-      "hash": "ae1cc07fc2c6ffccdef5b0a220323e3bdb9e92d06dff6a85cb344f25aaaeecb5",
+      "hash": "a43f592074aedb3b38049edf002f84b62a173c1bf2c953c70b8b1fd681f42769",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/bradford-venue-closure.html": {
-      "hash": "efdd61c6375f79d1026bb62e3d84a11256b5fe514ce2a3bd3f4ab31cca845709",
+      "hash": "b9f63688951eff84d754d480ffae9c38e0948774ef9b8316b80f2d110c4779b6",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/uk-screen-statistics.html": {
-      "hash": "b9fe4d8ae1a8c8fc34c226c920f9645b0e7569d92d740996c33c0afcedd41154",
+      "hash": "d46f2e1c4d99221d9525124272bed35945572dd2fc0d396924a53708c1c69de5",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/i-can-see-the-sun.html": {
-      "hash": "2438ed632f2583aaf01f504cc3fb4e7157a06d0fc8661d11b538678a802df9a2",
+      "hash": "6f4398855f818004098934e4fa1aaa96baa4bed03c03df391aa9cd51d8c7eddb",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/dogstar.html": {
-      "hash": "10cf0651f3000b3242f5f8b3d81a6317a1378ec2577f196549ffa07a0a80f9c8",
+      "hash": "79db63674e95950da8838dbc7df86312c713a3d1baf7542728b75d81d91e2382",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/the-moth.html": {
-      "hash": "0fb41e915bcf37d563489b70697311d663797db8a65f8c21c1269eed5e689e0a",
+      "hash": "1545fd79b698f57f5499591d63ae006cc1cd2633ce901f1167d15e3002286dd9",
       "status": 200,
-      "at": "2026-12-10T22:33:45.854Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/barbara-broccoli-nfts-president.html": {
       "hash": "fe5b362f4ebaf078687223e6a5db54467886b09b3c7a8b7c7d1fe26cddec4dae",
@@ -42,39 +42,39 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/news/old-vic-rupert-goold-first-season.html": {
-      "hash": "ed5b773d1ed12712afdc598e4a4671ca664be54a63466974d75f236f18d819dd",
+      "hash": "e70172f3b38037b25390a3113b489c01a068b7170a225686f909acad876124cb",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/horrible-things-frankie-thompson.html": {
-      "hash": "d4079a7f1efbcdd5f513095d0817cb9d9a4f98bb4a585e7edc26d2330b7189cf",
+      "hash": "8965ce5ba7315baaeb3229128f92b3b9b6c82436408106ac75c8f3789ec71fc8",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/relative-motion-southwark-playhouse.html": {
-      "hash": "bfca96f3e05eda2acc0f6fc55d125ca4072001001f2f673d8c0079bd1f46e194",
+      "hash": "d0026c3c58c47089d1d4b377c1c2e0c534a0b31d2aeb109beb4a31956ffd5b1b",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/lover-girl-temi-wilkey.html": {
-      "hash": "88b645ed0a080c9b62f236bc822f29f6ba368a40337bee6bdb92b1887550ed21",
+      "hash": "2b5d38984de52bf825a0c054b15714957c7d513ddb2a2fc79645d83b6faa81f7",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "b78f0f39c0417987a0f8b9a2a97bedb55b94c0416be0636c311682e2d39517d8",
+      "hash": "92bf3577bfe10ea14d53da71c0174d78d7eefe0531edc18d851d746c48e234ff",
       "status": 200,
-      "at": "2026-12-12T13:41:20.102Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "f54af573ebd31f03fd83f175b12b676b74cc7be9b74310094c9c86f6a18798d8",
+      "hash": "9200653aaf552ba710e71c1704f9ed48a1115b2a5fba2d9eb8b00209d4b5c97a",
       "status": 200,
-      "at": "2026-12-12T13:41:20.102Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "b45ccf68486630425b78cf933cd1f8978391a19782a3a6e69d2620b0fc2099b8",
+      "hash": "eb4223e9b7dcb57413dd0e68417296ea75a5bd06fff038b0d3e8c614afef3105",
       "status": 200,
-      "at": "2026-12-12T13:41:20.102Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "7424e0f192db91753ddc24d75427acf688daad992374cfeeeb3e1d1c22b214dd",
+      "hash": "7d2850618622c297f2a0175f27805f1e0aaed2343352fcb681982ca35f692bda",
       "status": 200,
-      "at": "2026-12-12T13:41:20.102Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "7ac64e91d14fcd490408157437c65c6686373271b001655844fa840bb39f127a",
@@ -92,9 +92,9 @@
       "at": "2026-12-12T09:42:27.552Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
-      "hash": "22ccc50cb9062e1a9ff60fc8f92f19f38e5b0f16a9c7ffa4b12e0e5a2ddc299d",
+      "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/bfi-discovery-feature-funding-december-deadline-2026.html": {
       "hash": "eff8175530803331f7f97b4a0e16f25b060db37ebdce32e00c78650ea2addf80",
@@ -847,9 +847,9 @@
       "at": "2026-12-12T21:27:11.021Z"
     },
     "https://actinguk.com/london-fringe-theatre/roleplay-soho-theatre.html": {
-      "hash": "a398a9ec37fe9e2d1235ca3a8e6e6e546347bd5ac830441b51a976c31e96c68a",
+      "hash": "d17bf8ef0282c63304f79e64c2ea8d104f9e6d8e09256807e15ac26cf3ad4081",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/to-sir-with-love-matt-henry.html": {
       "hash": "6be4abe936e173d62c6e7571e44063feddf4a9a6477701bcbfe631e400b07d03",
@@ -857,9 +857,9 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/news/rambert-its-a-sin-trailer.html": {
-      "hash": "6a48186afc12527a72850b17a4e2cc22bb155c65e007c3c4cdcaa1978c7d2ddb",
+      "hash": "3a624795992f556de86be6bed7b744c36062cfafc62d95a42f99b3cc3a2d5e00",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/cranford-orange-tree.html": {
       "hash": "4d365c61eb756ef307d77967291af57690ee79476fa3fa25208c0ea6125fde8a",
@@ -872,19 +872,19 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/london-fringe-theatre/doublespeak-golden-goose.html": {
-      "hash": "54aadbbf6deba4770788dcc54100739f410a8ab0d52aa2de5bd07878fb687eae",
+      "hash": "7b9c1b8ab6ff1808bca23a4f29ab0d808109a7937294d0f0a4a99d5e18361321",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/edinburgh-fringe-registration-fees-2027.html": {
-      "hash": "b6b87e6b2a361e41dd5faad599b13efc2e0a205a47e77499be3d7439ecf54b03",
+      "hash": "f1fa74f3737acd2c59d1edf98720cb703c1f583461b8c8986b1444c2680c5d81",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/attention-bush-theatre.html": {
-      "hash": "b7280c36b3203b9dcbc08d27c0ce6fffb2316f1c9dcb22e439b4f8a2c8085a77",
+      "hash": "0f9247237b70952476704f25635a02ebb06dc8011948f4fc4679ef097fcb3722",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/national-theatre-nationwide-funding.html": {
       "hash": "35c401e3e03b99c40ecf98a66680af999885478e61754378a226e3904b337444",
@@ -892,14 +892,14 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/news/yard-company-musical-national-tour.html": {
-      "hash": "ccc70ce0ad774d782f41860a36630af3f130c86cfd7e3ee51ca80db0e35ed611",
+      "hash": "ce5ee69a30be6ef940bd436f0f3acdd531f25ba8278dd8fe68695aafdc225582",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/london-fringe-theatre/the-cafe-etcetera.html": {
-      "hash": "0602d27f1c044bb7ff5c5803610f51d4c53fbbbd23157a33c44529a0e67d1b10",
+      "hash": "b3f7170ac0bb0f7cac770a57ac492913b2080614a5cc2305eea3999e3c6644cb",
       "status": 200,
-      "at": "2026-12-10T20:41:28.283Z"
+      "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/news/equity-stephen-fry-digital-replica-campaign-video.html": {
       "hash": "6671bd9ea1ab4ff8c60cc1845a4a63c3bcf972a56e208ebc5bd10a62d9938b96",
@@ -1020,12 +1020,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:29:27.803Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/barbican-theatre-open-lab-2027-applications.html"
-    },
     {
       "at": "2026-12-09T23:29:27.808Z",
       "service": "live",
@@ -2533,6 +2527,35 @@
         "https://actinguk.com/london-fringe-theatre/master-builder-arcola-ibsen.html",
         "https://actinguk.com/london-fringe-theatre/wits-end-circle-star.html",
         "https://actinguk.com/news/understanding-acting-contract-digital-likeness.html"
+      ]
+    },
+    {
+      "at": "2026-12-12T23:16:59.931Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/roleplay-soho-theatre.html",
+        "https://actinguk.com/news/rambert-its-a-sin-trailer.html",
+        "https://actinguk.com/news/yard-company-musical-national-tour.html",
+        "https://actinguk.com/news/edinburgh-fringe-registration-fees-2027.html",
+        "https://actinguk.com/london-fringe-theatre/doublespeak-golden-goose.html",
+        "https://actinguk.com/london-fringe-theatre/attention-bush-theatre.html",
+        "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html",
+        "https://actinguk.com/london-fringe-theatre/relative-motion-southwark-playhouse.html",
+        "https://actinguk.com/news/old-vic-rupert-goold-first-season.html",
+        "https://actinguk.com/london-fringe-theatre/the-cafe-etcetera.html",
+        "https://actinguk.com/london-fringe-theatre/horrible-things-frankie-thompson.html",
+        "https://actinguk.com/london-fringe-theatre/lover-girl-temi-wilkey.html",
+        "https://actinguk.com/london-fringe-theatre/i-can-see-the-sun.html",
+        "https://actinguk.com/london-fringe-theatre/dogstar.html",
+        "https://actinguk.com/news/bradford-venue-closure.html",
+        "https://actinguk.com/london-fringe-theatre/the-moth.html",
+        "https://actinguk.com/news/uk-screen-statistics.html",
+        "https://actinguk.com/news/casting-fees-appeal.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/"
       ]
     }
   ]

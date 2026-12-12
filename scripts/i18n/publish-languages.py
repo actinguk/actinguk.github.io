@@ -12,6 +12,8 @@ from inventory import ORIGIN, inventory
 from article_locale import render as render_article
 from language_navigation import localized_destination, localize_anchors, avail_page
 from static_locale import render as render_static
+from archive_locale import ARCHIVE_ROUTES, render as render_archive
+from privacy_locale import ROUTE as PRIVACY_ROUTE, ASSET as PRIVACY_ASSET, checked_copy as privacy_copy, apply_display as apply_privacy_display
 from legacy_essay_locale import APPROVED as LEGACY_ESSAYS, validate_essay, clean_locale as clean_essay_locale
 from jobs_locale import render as render_jobs
 from home_locale import render as render_home
@@ -159,6 +161,7 @@ def apply(site, source):
         else:
             print(f"Not publishing stale or unavailable translation: {route}",flush=True)
     article_pages={}
+    privacy_labels={}
     for pack_file in sorted((HERE/"reviewed").glob("*.json")):
         try:
             if pack_file.is_symlink() or pack_file.stat().st_size>500000:
@@ -197,7 +200,15 @@ def apply(site, source):
                     ready=render_jobs(raw,pack)
                 else:
                     ready=render_static(raw,pack,LOCALES[locale]["lang"])
+                if route == PRIVACY_ROUTE:
+                    if kind != "static":
+                        raise ValueError("privacy requires a reviewed static pack")
                 ready=clean_essay_locale(ready,route) if legacy_essay else re.sub(r'<script\b[^>]*>[\s\S]*?</script>','',ready)
+                if route == PRIVACY_ROUTE:
+                    copy=privacy_copy(source,raw,locale)
+                    prepared=prepare_locale(raw,route,locale,source,prebuilt=ready)
+                    apply_privacy_display(localize_anchors(prepared,route,locale,set(rows)),locale,copy)
+                    privacy_labels[locale]=copy
                 article_pages.setdefault(route,{})[locale]=ready
                 availability.setdefault(route,set()).add(locale)
                 routes.add(route)
@@ -261,6 +272,34 @@ def apply(site, source):
             routes.add(JOURNAL_ROUTE)
         except (OSError, ValueError, TypeError, AttributeError, KeyError) as err:
             print(f"Journal translation held: {file.name}: {err}",flush=True)
+    # Archive equivalence depends on every current card, not just translated chrome.
+    archive_data=None
+    archive_files=sorted((HERE/"archive-reviewed").glob("archive-*.json"))
+    for file in archive_files:
+        try:
+            if file.is_symlink() or file.stat().st_size>500000:
+                raise ValueError("unexpected archive pack file")
+            pack=json.loads(file.read_text(encoding="utf-8"))
+            route,locale=pack["route"],pack["locale"]
+            if route not in ARCHIVE_ROUTES or route not in rows or locale not in LOCALES or locale in availability.get(route,set()):
+                raise ValueError("duplicate or noncanonical archive pack")
+            if archive_data is None:
+                entries=json.loads((source/"news/editorial-index.json").read_text(encoding="utf-8"))["articles"]
+                index={r["url"]:r for r in entries}
+                if len(index)!=len(entries):
+                    raise ValueError("duplicate canonical archive article")
+                pins=json.loads((HERE/"archive-card-metadata-pins.json").read_text(encoding="utf-8"))
+                archive_data=(index,pins)
+            index,pins=archive_data
+            categories=json.loads((HERE/f"archive-categories.{locale}.json").read_text(encoding="utf-8"))
+            current=(source/rows[route]).read_text(encoding="utf-8")
+            ready=render_archive(current,route,locale,pack,categories,index,article_pages,
+                lambda k:(source/rows[k]).read_text(encoding="utf-8"),pins,LOCALES[locale]["lang"])
+            article_pages.setdefault(route,{})[locale]=ready
+            availability.setdefault(route,set()).add(locale)
+            routes.add(route)
+        except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
+            print(f"Archive translation held: {file.name}: {err}",flush=True)
     updates={}
     # The homepage edition is edited during assembly; never evaluate its raw, pre-newsroom source.
     home_path=site/rows["/"] if "/" in rows else None
@@ -297,6 +336,8 @@ def apply(site, source):
             title=re.search(r"<h1>([^<]+)</h1>",page,re.S)
             names[locale][route]=unescape(title[1]) if title else route
             page=localize_anchors(page,route,locale,set(rows))
+            if route == PRIVACY_ROUTE:
+                page=apply_privacy_display(page,locale,privacy_labels[locale])
             updates[path]=add_control(page,route,locale,routes,set(rows),availability=availability)
     for locale, info in LOCALES.items():
         ready_routes=set(names[locale])
@@ -314,6 +355,11 @@ def apply(site, source):
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(html,encoding="utf-8")
     for name in ("language-chip.css","language-chip.js","actor-calendar-locale.js","coaches-locale.js","coaches-locale.css"):
+        shutil.copyfile(HERE/name,site/"assets"/name)
+    if privacy_labels:
+        shutil.copyfile(HERE/PRIVACY_ASSET,site/"assets"/PRIVACY_ASSET)
+    if any(route in routes for route in ARCHIVE_ROUTES):
+        name="editorial-archive-locale.js"
         shutil.copyfile(HERE/name,site/"assets"/name)
     print(f"Added language control to {len(rows)} English pages; published {sum(len(v) for v in availability.values())} approved translations.")
     return routes

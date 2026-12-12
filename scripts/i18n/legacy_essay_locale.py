@@ -23,6 +23,22 @@ PHOTO_ROUTES = {
     ),
 }
 APPROVED.update({route: entry[0] for route, entry in PHOTO_ROUTES.items()})
+# Exact no-content-wrapper Fringe articles; the locale may change only image alt.
+FRINGE_ROUTES = {'/london-fringe-theatre/master-builder-arcola-ibsen.html': ('2f267d848ad0c321e6aa27c7dc7fd7ca9bb3e588359ee35552d6a457a15642e3',
+                                                             {'class': 'newsroom-lead',
+                                                              'decoding': 'async',
+                                                              'height': '540',
+                                                              'loading': 'eager',
+                                                              'src': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Arcola_Theatre_auditorium%2C_Dalston_%2833788145784%29.jpg/960px-Arcola_Theatre_auditorium%2C_Dalston_%2833788145784%29.jpg',
+                                                              'width': '960'}),
+ '/london-fringe-theatre/sirocco-finborough-coward.html': ('edc2f43e851695f2e21c82188b101207e783dac80576cacc5945f1abdf7cad3d',
+                                                           {'height': '672',
+                                                            'loading': 'eager',
+                                                            'src': 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Finborough_Theatre%2C_near_Earl%27s_Court%2C_London.JPG/500px-Finborough_Theatre%2C_near_Earl%27s_Court%2C_London.JPG',
+                                                            'width': '500'})}
+APPROVED.update({route: entry[0] for route, entry in FRINGE_ROUTES.items()})
+LIKENESS_ROUTE = '/news/understanding-acting-contract-digital-likeness.html'
+LIKENESS_PHOTO = ('/assets/editorial/archive/muscle-shoals-sound-studio-peter-k-burian-2025.webp', 'cb0f555942b0321361686bf8443db7fd9cef99f21f1a7f78c07003ea17a2b3bd', "1280", "869")
 AUDIO_PATH = '/assets/article-audio.js'
 AUDIO_SHA256 = '3d9de5fc738e212f8d7d4a8497ee23208683d42436b6a927a011fa264b1111d7'
 SCRIPT_OPENINGS = ('<script type="application/ld+json">',
@@ -101,7 +117,14 @@ class EssayMarkup(HTMLParser):
 
 def validate_markup(source, route=None):
     p = EssayMarkup(source)
-    if route in PHOTO_ROUTES:
+    if route in FRINGE_ROUTES:
+        _, expected_attrs = FRINGE_ROUTES[route]
+        if p.content_classes or p.og_count != 0 or len(p.photos) != 1:
+            raise ValueError('Unexpected Fringe archival photo article shape')
+        photo = dict(p.photos[0])
+        if not (photo.pop('alt', '') or '').strip() or photo != expected_attrs:
+            raise ValueError('Unexpected Fringe archival photo or missing alt')
+    elif route in PHOTO_ROUTES:
         _, expected_src, expected_width, expected_height = PHOTO_ROUTES[route]
         if p.content_classes != [['content']] or p.og_count != 0 or len(p.photos) != 1:
             raise ValueError('Unexpected corrected archival photo article shape')
@@ -110,6 +133,12 @@ def validate_markup(source, route=None):
             raise ValueError('Unexpected corrected archival photo or missing alt')
     elif p.essay_count != 1 or p.og_count != 1 or source.count(OG_LOCALE) != 1:
         raise ValueError('Unexpected legacy essay container/metadata')
+    if route == LIKENESS_ROUTE:
+        expected_src, _, expected_width, expected_height = LIKENESS_PHOTO
+        if (len(p.photos) != 1 or p.photos[0].get('src') != expected_src or
+                (p.photos[0].get('width'), p.photos[0].get('height')) != (expected_width, expected_height) or
+                not p.photos[0].get('alt', '').strip()):
+            raise ValueError('Unexpected audited likeness contextual photo')
     if tuple(p[0] for p in p.scripts) != SCRIPT_OPENINGS or len(SCRIPT_BLOCK.findall(source)) != 3:
         raise ValueError('Incomplete legacy essay script set')
 
@@ -123,6 +152,12 @@ def validate_essay(source, route, source_root):
     if (asset.is_symlink() or not asset.is_file() or asset.stat().st_size > 8192 or
             hashlib.sha256(asset.read_bytes()).hexdigest() != AUDIO_SHA256):
         raise ValueError('Audited inert audio asset changed')
+    if route == LIKENESS_ROUTE:
+        relpath, expected_sha, _, _ = LIKENESS_PHOTO
+        photo = source_root / relpath.lstrip('/')
+        if (photo.is_symlink() or not photo.is_file() or photo.stat().st_size > 350000 or
+                hashlib.sha256(photo.read_bytes()).hexdigest() != expected_sha):
+            raise ValueError('Audited likeness photo asset bytes changed')
     validate_markup(source, route)
 
 

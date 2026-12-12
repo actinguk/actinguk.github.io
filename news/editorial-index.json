@@ -44,7 +44,7 @@
     },
     {
       "title": "The UK screen sector in numbers",
-      "description": "A briefing on the BFI’s latest quarterly figures.",
+      "description": "The BFI’s 10 November 2026 release puts UK cinema box office at £897.3 million for January–September 2026, up 20% on the same period in 2025.",
       "url": "/news/uk-screen-statistics.html",
       "date": "2026-11-13",
       "category": "Screen news",
@@ -865,7 +865,7 @@
     },
     {
       "title": "The Master Builder: ambition begins to look like fear",
-      "description": "Greg Hicks stars in David Edgar’s version of Ibsen at the Arcola, where the older artist’s dread of being replaced remains painfully current.",
+      "description": "Greg Hicks starred in David Edgar’s version of Ibsen at the Arcola, where the older artist’s dread of being replaced remains painfully current.",
       "url": "/london-fringe-theatre/master-builder-arcola-ibsen.html",
       "date": "2026-11-17",
       "category": "Preview",
@@ -955,19 +955,19 @@
       "date": "2026-11-18",
       "category": "Working practice",
       "editorialType": "Original analysis / evergreen commentary",
-      "imageStatus": "Image pending",
+      "imageStatus": "Contextual photograph",
       "audioStatus": "Narration pending",
       "subjectKey": "event:understanding-acting-contract-digital-likeness",
       "developmentKey": "essay",
       "storyKey": "event:understanding-acting-contract-digital-likeness/essay",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Legal_Contract_%26_Signature_-_Warm_Tones.jpg/1280px-Legal_Contract_%26_Signature_-_Warm_Tones.jpg",
-        "alt": "Pen and paperwork in a photograph of contract documents",
-        "source": "https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg",
-        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "src": "/assets/editorial/archive/muscle-shoals-sound-studio-peter-k-burian-2025.webp",
+        "alt": "Mixing console and recording equipment at Muscle Shoals Sound Studio",
+        "source": "https://commons.wikimedia.org/wiki/File:Muscle_Shoals_Sound_Studio,_recording_booth,_2025.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
         "width": 1280,
-        "height": 960,
-        "credit": "Blogtrepreneur · CC BY 2.0 · contextual photograph",
+        "height": 869,
+        "credit": "Peter K Burian · CC BY 4.0 · contextual photograph, resized",
         "kind": "contextual photograph"
       }
     },
@@ -1757,7 +1757,7 @@
     },
     {
       "title": "WhatsOnStage Awards close nominations ahead of December shortlist",
-      "description": "Public nominations for the 27th awards closed at noon on 24th November; the shortlist is due on 10th December.",
+      "description": "Public nominations for the 27th awards closed at noon on 24th November 2026; WhatsOnStage published the shortlist on 10th December 2026.",
       "url": "/news/whatsonstage-awards-2027-nominations-close.html",
       "date": "2026-11-24",
       "category": "Theatre awards",

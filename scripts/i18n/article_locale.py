@@ -11,7 +11,7 @@ LOCALES=("de","fr","es","ko","zh-cn","ja","it","uk")
 ORIGIN="https://actinguk.com"
 LANGS={"zh-cn":"zh-CN",**{k:k for k in LOCALES if k!="zh-cn"}}
 CONTENT=re.compile(r'(<div class="content">)((?:\s*<p>[^<]+</p>)+)(?=\s*<(?:aside class="actor-takeaway"|div class="sources"))',re.S)
-TAKEAWAY=re.compile(r'(<aside class="actor-takeaway"><h2>)([^<]+)(</h2><p>)([^<]+)(</p></aside>)')
+TAKEAWAY=re.compile(r'(<aside class="actor-takeaway">\s*<h2>)([^<]+)(</h2>\s*<p>)([^<]+)(</p>\s*</aside>)')
 FIELDS={
 "de":("Zum Inhalt springen","Hauptnavigation","Brotkrümelnavigation","Startseite","Branchennews","Londons freie Theaterszene","Journal","Redaktion von Acting UK","Bildquelle","Lizenz","Quellen und weitere Informationen","Primärquelle","Weitere Informationen","Was das für Schauspielschaffende bedeutet"),
 "fr":("Aller au contenu","Navigation principale","Fil d’Ariane","Accueil","Actualité du secteur","Théâtre indépendant à Londres","Journal","La rédaction d’Acting UK","Source de l’image","Licence","Sources et compléments d’information","Source principale","Complément d’information","Ce que cela signifie pour les comédiens"),

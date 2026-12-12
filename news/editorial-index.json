@@ -4739,13 +4739,14 @@
       "developmentKey": "december-2026-preservation-agreement",
       "storyKey": "initiative:bfi-disney-uk-streaming-archive/december-2026-preservation-agreement",
       "image": {
-        "src": "https://actinguk.com/news/bfi-national-archive-preserves-rivals-disney-plus-uk-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/bfi-national-archive-preserves-rivals-disney-plus-uk.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/BFI_Southbank_2025-08-21.jpg",
+        "alt": "BFI Southbank on London’s South Bank, photographed in 2025",
+        "credit": "2025 archive photograph of BFI Southbank, venue for the Rivals series-two preview: Ewan Munro / Wikimedia Commons (CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3753,
+        "height": 2118,
+        "kind": "contextual photograph"
       }
     },
     {

@@ -34,3 +34,23 @@ class ArticleTest(unittest.TestCase):
         out=render(self.source,self.route,test,"de")
         self.assertIn("&lt;script&gt;not executable",out)
         self.assertNotIn("<script>not executable",out)
+
+    def test_indented_takeaway_is_extracted_and_localized(self):
+        import hashlib
+        snippet = ('\n  <aside class="actor-takeaway">\n    '
+                   '<h2>What this means for actors</h2>\n    '
+                   '<p>Test the formatted takeaway.</p>\n  </aside>')
+        source=self.source.replace('<div class="sources">',snippet+'<div class="sources">',1)
+        self.assertNotEqual(source,self.source)
+        self.assertEqual(extract(source,self.route)['takeaway'],'Test the formatted takeaway.')
+        pack=deepcopy(self.pack)
+        pack['source_sha256']=hashlib.sha256(source.encode()).hexdigest()
+        for locale in LOCALES:
+            pack['translations'][locale]['takeaway']='Fully localized test takeaway.'
+        result=render(source,self.route,pack,'de')
+        self.assertEqual(extract(result,self.route)['takeaway'],'Fully localized test takeaway.')
+        self.assertIn('Was das für Schauspielschaffende bedeutet',result)
+        self.assertNotIn('Test the formatted takeaway.',result)
+        pack['translations']['de']['takeaway']=None
+        with self.assertRaisesRegex(ValueError,"structure"):
+            render(source,self.route,pack,'de')

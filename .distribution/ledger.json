@@ -67,14 +67,14 @@
       "at": "2026-12-11T12:42:42.587Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "506b8e2c55c3f3608aed49ee5aa3e390c1933f6c7bd44777746e93d2ea83e8e1",
+      "hash": "bbaafc851a92dbe328a25aa62210d9846994f19409201ba963a4479045b9676b",
       "status": 200,
-      "at": "2026-12-11T12:42:42.587Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "afae2d8c75ab5b12b5001fa6a0aca9751b9e7dce3382986acc53b05642e13dac",
+      "hash": "8a925ad5054ecccba72cf301b6ce387948e8d7e2eea696459889fe0cb9cc9281",
       "status": 200,
-      "at": "2026-12-11T12:42:42.587Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "bc4f81b017b33e1d5da3900a9717aa899617f5494c6111ae03cc430e6ba1ba39",
+      "hash": "fba6d74eb3990eb4e898ec3d178ae73cc37ec0a5f16dd8c2e88e53ec2ea4be4d",
       "status": 200,
-      "at": "2026-12-11T12:42:42.587Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "a21dd4643f1e3d94b73bba29cb5307f0d78bf8993bbebfc60489636f53378db4",
+      "hash": "90100e68394123f894d025ae1e489f7d79a836efd6e7f1e56f2bdb430571d836",
       "status": 200,
-      "at": "2026-12-11T09:11:13.792Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "22ccc50cb9062e1a9ff60fc8f92f19f38e5b0f16a9c7ffa4b12e0e5a2ddc299d",
@@ -187,9 +187,9 @@
       "at": "2026-12-10T12:49:59.788Z"
     },
     "https://actinguk.com/news/tair-rafiq-syd-hedgehog-performer-open-call-2027.html": {
-      "hash": "98439f10cfb1e4239574c27470ec60f68f359d0cf10f53ab54e823e91fd58d83",
+      "hash": "7d847f0b77356fab5f1caea1d8f627ef620a897817de38635b750692b62ea257",
       "status": 200,
-      "at": "2026-12-10T12:49:59.788Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/news/future-takes-bfi-film4-five-shorts-2026.html": {
       "hash": "d6affdaef9d2f5187897b1f3ab318bfd145b69d85b75057c47fb2d2f8661c38c",
@@ -902,24 +902,24 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/news/equity-stephen-fry-digital-replica-campaign-video.html": {
-      "hash": "6490ee9b0b6e0e4ec9829cfcc9d13e0e022e9c83d51a0aa1308b0469dde09489",
+      "hash": "6671bd9ea1ab4ff8c60cc1845a4a63c3bcf972a56e208ebc5bd10a62d9938b96",
       "status": 200,
-      "at": "2026-12-11T12:42:42.587Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/london-fringe-theatre/no-apologies-emma-frankland-brixton-house-2026.html": {
-      "hash": "cb17ac2776cbd7f5378437d9481af2c234aa7cd935c3efbb5eec810550242076",
+      "hash": "6446b305a5ccb2f7ba8e98a2d2d8a83ef756894e96532db821be3f3d6b07a948",
       "status": 200,
-      "at": "2026-12-11T12:42:42.587Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026.html": {
-      "hash": "e0b08ac405bfb0c33ce5f529c120ef917f9ed6f60622a4d9ce78c062c59ff191",
+      "hash": "ce9481482c4364d14bf42d5dc66713d95712a921cc13de779986fc8c7f84230c",
       "status": 200,
-      "at": "2026-12-11T12:42:42.587Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/news/bread-roses-emerging-theatre-artist-attachment-2027.html": {
-      "hash": "d3344b6d3609d6f62e40370092bfbbc4f94a0e9a66b7bbaeb540974eb2765ed6",
+      "hash": "926605e9af3fbf93399102402116657748aead4a3c0333cb9a903c051e0eca22",
       "status": 200,
-      "at": "2026-12-11T12:42:42.587Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/news/once-upon-a-time-in-harlem-bfi-southbank-december-2026.html": {
       "hash": "2fd2ad2baec18fc0ea234a1f889cb6e3c90ab0d4a772d11d3e32b3697a580327",
@@ -927,9 +927,9 @@
       "at": "2026-12-11T12:42:42.587Z"
     },
     "https://actinguk.com/london-fringe-theatre/50-ways-leave-brain-worm-camden-2026.html": {
-      "hash": "651fd5d2c1cbb9d7d8d22474bc162bece5e2bc02bcdf82f642b4a06d6e933eae",
+      "hash": "51cb9526eda386d6397841194358faeb58c63c7ba96a4a504ed139735eadea21",
       "status": 200,
-      "at": "2026-12-11T12:42:42.587Z"
+      "at": "2026-12-12T01:57:42.807Z"
     },
     "https://actinguk.com/london-fringe-theatre/house-of-pitman-etcetera-camden-2026.html": {
       "hash": "76baca279d22b90688ef0b081c767cb74288900cd9f632648e175b32835e54e8",
@@ -970,12 +970,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:27:10.828Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/dick-whittington-adults-only-guest-nights-kings-head.html"
-    },
     {
       "at": "2026-12-09T23:27:56.286Z",
       "service": "live",
@@ -2382,6 +2376,23 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-12T01:57:42.806Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/no-apologies-emma-frankland-brixton-house-2026.html",
+        "https://actinguk.com/news/equity-stephen-fry-digital-replica-campaign-video.html",
+        "https://actinguk.com/news/bread-roses-emerging-theatre-artist-attachment-2027.html",
+        "https://actinguk.com/london-fringe-theatre/brush-up-your-shakespeare-chimney-sweepers-camden-2026.html",
+        "https://actinguk.com/news/tair-rafiq-syd-hedgehog-performer-open-call-2027.html",
+        "https://actinguk.com/london-fringe-theatre/50-ways-leave-brain-worm-camden-2026.html",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/news/"
+      ]
     }
   ]
 }

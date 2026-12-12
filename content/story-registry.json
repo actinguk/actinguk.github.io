@@ -2370,6 +2370,32 @@
       "subjectKey": "production:legend-of-georgia-mcbride-sohoplace-2027",
       "developmentKey": "december-2026-company-casting",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/nine-night-kiln-theatre-january-extension-2027.html",
+      "date": "2026-12-12",
+      "title": "Nine Night takes Kiln Theatre into January",
+      "description": "Amit Sharma’s new production of Natasha Gordon’s family drama runs to 9th January, with two access performances still ahead in December.",
+      "category": "London theatre",
+      "source": "https://kilntheatre.com/whats-on/nine-night/",
+      "storyKey": "theatre:nine-night-kiln-2026/january-extension-and-december-access",
+      "subjectKey": "theatre:nine-night-kiln-2026",
+      "developmentKey": "january-extension-and-december-access",
+      "venue": "Kiln Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/taylor-mac-holiday-sauce-walthamstow-2026.html",
+      "date": "2026-12-12",
+      "title": "Taylor Mac brings a different kind of Christmas cabaret to Walthamstow",
+      "description": "Holiday Sauce makes its UK stage premiere at Soho Theatre Walthamstow, with a live band and familiar songs heard from a different angle.",
+      "category": "Cabaret",
+      "source": "https://sohotheatre.com/events/taylor-mac-holiday-sauce/",
+      "storyKey": "production:taylor-mac-holiday-sauce-2026/uk-premiere-walthamstow",
+      "subjectKey": "production:taylor-mac-holiday-sauce-2026",
+      "developmentKey": "uk-premiere-walthamstow",
+      "venue": "Soho Theatre Walthamstow",
+      "status": "published"
     }
   ],
   "removed": [

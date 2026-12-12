@@ -4834,6 +4834,56 @@
         "height": 3076,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/nine-night-kiln-theatre-january-extension-2027.html",
+      "date": "2026-12-12",
+      "title": "Nine Night takes Kiln Theatre into January",
+      "description": "Amit Sharma’s new production of Natasha Gordon’s family drama runs to 9th January, with two access performances still ahead in December.",
+      "category": "London theatre",
+      "source": "https://kilntheatre.com/whats-on/nine-night/",
+      "subjectKey": "theatre:nine-night-kiln-2026",
+      "developmentKey": "january-extension-and-december-access",
+      "storyKey": "theatre:nine-night-kiln-2026/january-extension-and-december-access",
+      "venue": "Kiln Theatre",
+      "endDate": "2027-01-09",
+      "actorTakeaway": "Watch how the presence of a new arrival changes what a family member can say out loud, without changing what they want.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kiln_Theatre.jpg",
+        "alt": "Kiln Theatre entrance on Kilburn High Road, 2019 archive venue photograph",
+        "credit": "QueensOfTheHighRoad / Wikimedia Commons (2019 archive venue photograph, CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Kiln_Theatre.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1927,
+        "height": 2569,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/taylor-mac-holiday-sauce-walthamstow-2026.html",
+      "date": "2026-12-12",
+      "title": "Taylor Mac brings a different kind of Christmas cabaret to Walthamstow",
+      "description": "Holiday Sauce makes its UK stage premiere at Soho Theatre Walthamstow, with a live band and familiar songs heard from a different angle.",
+      "category": "Cabaret",
+      "source": "https://sohotheatre.com/events/taylor-mac-holiday-sauce/",
+      "subjectKey": "production:taylor-mac-holiday-sauce-2026",
+      "developmentKey": "uk-premiere-walthamstow",
+      "storyKey": "production:taylor-mac-holiday-sauce-2026/uk-premiere-walthamstow",
+      "venue": "Soho Theatre Walthamstow",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
+      "actorTakeaway": "Listen for the point at which a familiar song changes meaning. Was it the arrangement, a change of address, or simply the performer letting a line land?",
+      "fringePickNote": "A chance to watch how direct address and live arrangement change what an audience hears in a well-known song.",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Granada_Cinema_Walthamstow_10_01_2026.jpg/960px-Granada_Cinema_Walthamstow_10_01_2026.jpg",
+        "alt": "The restored auditorium at Soho Theatre Walthamstow, photographed in January 2026",
+        "credit": "Venue photograph: Diomedes1962 / Wikimedia Commons (CC0 1.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Granada_Cinema_Walthamstow_10_01_2026.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 960,
+        "height": 720,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

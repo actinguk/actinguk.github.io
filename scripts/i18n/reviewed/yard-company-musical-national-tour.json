@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "route": "/news/yard-company-musical-national-tour.html",
+  "source_sha256": "ce5ee69a30be6ef940bd436f0f3acdd531f25ba8278dd8fe68695aafdc225582",
+  "translations": {
+    "de": {
+      "title": "The Yard macht Platz für Sondheim",
+      "description": "Jay Miller inszeniert Company, das erste Musical des Theaters in Hackney Wick, vor einem Gastspiel am Theatr Clwyd und einer UK-Tour.",
+      "category": "Theaterproduktion",
+      "display_date": "15. November 2026",
+      "image_alt": "The Yard Theatre in Hackney Wick vor dem Umbau",
+      "takeaway": null,
+      "paragraphs": [
+        "Für sein erstes Musical wählt das Yard Theatre ein Stück, in dem ein Gespräch schwieriger ist als eine Tanznummer. Stephen Sondheims und George Furths Company eröffnet im Mai 2027 in Hackney Wick unter der Regie des künstlerischen Leiters Jay Miller.",
+        "Die am 13. November angekündigte Produktion entsteht mit English Touring Theatre und Theatr Clwyd als assoziiertem Partner. Sie läuft vom 27. Mai bis 10. Juli 2027 in London und vom 9. bis 18. September in Mold, bevor sie auf landesweite Tour geht. Weitere Termine stehen noch aus.",
+        "Company begleitet Bobby bei Begegnungen mit Freunden und Geliebten, deren Gewissheit in Beziehungen sein eigenes Zögern umso deutlicher macht. Sondheims Musik ist bekanntlich anspruchsvoll, doch die dramatische Aufgabe ist es ebenso. Gesprächsverlegenheit, musikalische Präzision und emotionale Offenheit müssen sich wie Teile desselben Lebens anfühlen.",
+        "Màth Roberts übernimmt musikalische Leitung, Arrangements und Orchestrierung, Malik Nashad Sharpe die Choreografie, Heather Basten das Casting. Die erste Ankündigung nannte keine Besetzung und bat nicht um unaufgeforderte Vorsprechen. Es ist eine Produktion zum Beobachten, keine offene Castingausschreibung.",
+        "Der öffentliche Vorverkauf war ab 12 Uhr am 19. November angekündigt. Die Zusammenarbeit ist für Musicaldarstellende jenseits des West End interessant. Eine Produktion aus einem unabhängigen Londoner Theater auf regionaler Bühne erinnert daran, wie weit die Musicalwelt über die Shaftesbury Avenue hinausreicht."
+      ]
+    },
+    "fr": {
+      "title": "Le Yard fait une place à Sondheim",
+      "description": "Jay Miller mettra en scène Company, première comédie musicale du théâtre de Hackney Wick, avant un passage au Theatr Clwyd et une tournée nationale.",
+      "category": "Production théâtrale",
+      "display_date": "15 novembre 2026",
+      "image_alt": "Le Yard Theatre de Hackney Wick avant les travaux",
+      "takeaway": null,
+      "paragraphs": [
+        "Pour sa première comédie musicale, le Yard Theatre a choisi une œuvre où la difficulté n’est pas un passage dansé, mais une conversation. Company de Stephen Sondheim et George Furth ouvrira en mai à Hackney Wick, sous la direction du directeur artistique Jay Miller.",
+        "Annoncée le 13 novembre, la production réunit le Yard et English Touring Theatre avec Theatr Clwyd comme partenaire associé. Elle se jouera à Londres du 27 mai au 10 juillet 2027, puis à Mold du 9 au 18 septembre avant de partir en tournée nationale. D’autres dates de tournée restent à annoncer.",
+        "Company suit Bobby dans ses rencontres avec amis et amants : les certitudes des autres couples font ressortir son indécision. La partition de Sondheim est exigeante, mais le défi de jeu l’est autant. L’interprète doit faire des maladresses de conversation, de la précision musicale et de l’intimité dévoilée les moments d’une même vie.",
+        "Màth Roberts signe la direction musicale, les arrangements et les orchestrations, Malik Nashad Sharpe la chorégraphie et Heather Basten le casting. L’annonce initiale ne nommait pas la distribution et n’invitait pas à envoyer des auditions spontanées. C’est une production à suivre, pas un appel à casting.",
+        "L’ouverture des réservations au public avait été annoncée pour le 19 novembre à midi. Pour qui s’intéresse à la comédie musicale hors du West End, ce partenariat mérite attention. Un spectacle né dans un théâtre indépendant de Londres qui rejoint une scène régionale rappelle que ce paysage dépasse largement les rues autour de Shaftesbury Avenue."
+      ]
+    },
+    "es": {
+      "title": "The Yard hace sitio a Sondheim",
+      "description": "Jay Miller dirigirá Company, el primer musical del teatro de Hackney Wick, antes de su paso por Theatr Clwyd y una gira nacional.",
+      "category": "Producción teatral",
+      "display_date": "15 de noviembre de 2026",
+      "image_alt": "The Yard Theatre en Hackney Wick antes de las obras",
+      "takeaway": null,
+      "paragraphs": [
+        "Para su primer musical, The Yard Theatre ha elegido una obra en la que lo más difícil no es un paso de baile, sino una conversación. Company, de Stephen Sondheim y George Furth, llegará a Hackney Wick en mayo bajo la dirección del director artístico Jay Miller.",
+        "La producción, anunciada el 13 de noviembre, es una colaboración entre The Yard y English Touring Theatre con Theatr Clwyd como socio asociado. Se representa en Londres del 27 de mayo al 10 de julio de 2027 y en Mold del 9 al 18 de septiembre, antes de una gira nacional. Quedan fechas de gira por anunciar.",
+        "Company sigue a Bobby en sus encuentros con amigos y amantes. La seguridad de los demás en sus relaciones resalta su indecisión. La partitura de Sondheim es exigente, pero tanto como el reto dramático. El intérprete debe integrar la incomodidad de la conversación, la precisión musical y la revelación emocional como partes de una misma vida.",
+        "Màth Roberts firma la dirección musical, los arreglos y las orquestaciones, Malik Nashad Sharpe la coreografía y Heather Basten el casting. El anuncio inicial no identificaba al reparto ni invitaba a enviar audiciones por iniciativa propia. Es una producción que seguir, no una convocatoria abierta.",
+        "La venta al público se anunció a partir del mediodía del 19 de noviembre. La colaboración interesa a quienes siguen el teatro musical fuera del West End: una producción que nace en un teatro independiente londinense y pasa a una sala regional recuerda que este mundo va mucho más allá de Shaftesbury Avenue."
+      ]
+    },
+    "ko": {
+      "title": "더 야드, 손드하임을 맞이하다",
+      "description": "제이 밀러가 해크니 윅 극장의 첫 뮤지컬 《Company》를 연출한다. 시어터 클루이드 이전과 전국 순회가 이어진다.",
+      "category": "연극 제작",
+      "display_date": "2026년 11월 15일",
+      "image_alt": "재개발 전 해크니 윅의 더 야드 시어터",
+      "takeaway": null,
+      "paragraphs": [
+        "더 야드 첫 뮤지컬에서 가장 어려운 것은 댄스가 아니라 대화다. 스티븐 손드하임과 조지 퍼스의 《Company》가 내년 5월 해크니 윅에서 야드 예술감독 제이 밀러 연출로 개막한다.",
+        "11월 13일 발표된 이 공연은 더 야드와 잉글리시 투어링 시어터가 협업하고 시어터 클루이드가 협력 파트너로 참여한다. 런던 2027년 5월 27일~7월 10일, 몰드 9월 9~18일에 이어 전국을 돈다. 추가 순회 일정은 아직 발표되지 않았다.",
+        "바비는 친구와 연인을 차례로 만난다. 남이 관계에서 보이는 확신이 그의 우유부단함을 더 뚜렷하게 한다. 손드하임의 음악은 어렵기로 유명하지만 연기도 만만찮다. 대화의 어색함, 음악의 정밀함, 감정의 고백이 같은 삶의 일부처럼 이어져야 한다.",
+        "마흐 로버츠가 음악감독·편곡·오케스트레이션, 말리크 나샤드 샤프가 안무, 헤더 배스턴이 캐스팅을 맡았다. 초기 발표에는 출연자 명단이나 요청하지 않은 오디션 지원을 받는다는 말이 없었다. 지켜볼 제작이지 공개 캐스팅 공고가 아니다.",
+        "일반 예매는 11월 19일 정오부터로 발표됐다. 웨스트엔드 밖 뮤지컬에 관심 있는 배우라면 협업을 주목할 만하다. 런던 독립 극장에서 출발해 지역 무대로 옮기는 작품은 뮤지컬 지형이 샤프츠베리 애비뉴보다 넓음을 보여 준다."
+      ]
+    },
+    "zh-cn": {
+      "title": "The Yard 为桑德海姆腾出舞台",
+      "description": "杰伊·米勒将执导哈克尼威克这家剧场的首部音乐剧《Company》，随后移师 Theatr Clwyd 并开展全国巡演。",
+      "category": "剧场制作",
+      "display_date": "2026年11月15日",
+      "image_alt": "改建前哈克尼威克的 The Yard Theatre。",
+      "takeaway": null,
+      "paragraphs": [
+        "The Yard Theatre 为首部音乐剧选了一部戏，其中最难应付的不是一段舞蹈，而是一场谈话。斯蒂芬·桑德海姆和乔治·弗思的《Company》将于明年五月在哈克尼威克开演，由剧场艺术总监杰伊·米勒执导。",
+        "11月13日公布的制作由 The Yard 和 English Touring Theatre 合作，Theatr Clwyd 为协作伙伴。伦敦演出排在2027年5月27日至7月10日，随后于9月9日至18日在莫尔德上演，再展开全国巡演。其他巡演日期尚未公布。",
+        "《Company》跟随鲍比与朋友、恋人一连串的交往。别人的关系似乎很确定，反衬出他的犹豫越来越明显。桑德海姆的曲谱出了名地难，戏剧上的挑战也不小。表演者必须让谈话里的尴尬、音乐的精确和袒露情感的变化都像来自同一个人的生活。",
+        "Màth Roberts 负责音乐指导、编曲和配器，Malik Nashad Sharpe 编舞，Heather Basten 负责选角。最初公告没有公布演员名单，也没有邀请自行投递试镜。有理由关注这部制作，但它不是公开选角通知。",
+        "公众订票公布自11月19日中午开始。对关注西区以外音乐剧的表演者来说，这次合作值得留意。一部戏在伦敦独立剧场起步，然后走上地区舞台，提醒我们音乐剧的版图远比沙夫茨伯里大道周边宽广。"
+      ]
+    },
+    "ja": {
+      "title": "ヤード、ソンドハイムを迎える",
+      "description": "ハックニー・ウィックの劇場初のミュージカル『Company』をジェイ・ミラーが演出。シアター・クルイドへの移転と全国巡演が続く。",
+      "category": "演劇制作",
+      "display_date": "2026年11月15日",
+      "image_alt": "再開発前のハックニー・ウィックのヤード・シアター",
+      "takeaway": null,
+      "paragraphs": [
+        "ヤード・シアターが最初のミュージカルに選んだのは、ダンスの間奏より会話が難しい作品だ。スティーヴン・ソンドハイムとジョージ・ファースの『Company』が来年5月、芸術監督ジェイ・ミラーの演出でハックニー・ウィックに登場する。",
+        "11月13日発表の公演はヤードとイングリッシュ・ツーリング・シアターの協働で、シアター・クルイドが連携パートナー。ロンドンは2027年5月27日から7月10日、モールドは9月9日から18日。その後、全国を巡る。追加の日程は未発表だ。",
+        "ボビーが友人や恋人に会うたび、他人の関係における確信が彼の迷いを際立たせる。ソンドハイムの音楽は難しいことで知られるが、芝居の難度も高い。会話の気まずさも、音楽の精密さも、本音を漏らす瞬間も、同じ人生としてつながらなければならない。",
+        "Màth Robertsが音楽監督、編曲、オーケストレーション、マリク・ナシャド・シャープが振付、ヘザー・バステンがキャスティングを担当。当初の発表には出演者名も、求められていない応募を受け付ける案内もなかった。今後を追う企画で、一般向け出演募集ではない。",
+        "一般発売は11月19日正午からと告知された。ウエストエンド以外のミュージカルに関心がある出演者にはこの連携が注目に値する。ロンドンの独立劇場に始まり地方へ向かう舞台は、ミュージカルの世界がシャフツベリー・アベニュー周辺に収まらないことを思い出させる。"
+      ]
+    },
+    "it": {
+      "title": "The Yard fa spazio a Sondheim",
+      "description": "Jay Miller dirigerà Company, il primo musical del teatro di Hackney Wick, prima del trasferimento al Theatr Clwyd e di una tournée nazionale.",
+      "category": "Produzione teatrale",
+      "display_date": "15 novembre 2026",
+      "image_alt": "The Yard Theatre a Hackney Wick prima della riqualificazione",
+      "takeaway": null,
+      "paragraphs": [
+        "Per il suo primo musical, The Yard Theatre sceglie un’opera in cui è più difficile affrontare una conversazione che un intermezzo di danza. Company di Stephen Sondheim e George Furth aprirà a Hackney Wick a maggio 2027, per la regia del direttore artistico Jay Miller.",
+        "La produzione, annunciata il 13 novembre, nasce con English Touring Theatre e con Theatr Clwyd come partner associato. È a Londra dal 27 maggio al 10 luglio 2027, poi a Mold dal 9 al 18 settembre, prima della tournée nazionale. Altre date devono ancora essere annunciate.",
+        "Company segue Bobby nei suoi incontri con amici e amanti, mentre le certezze degli altri rendono sempre più evidente la sua indecisione. La partitura di Sondheim è notoriamente impegnativa, ma non meno della prova teatrale. Imbarazzo nella conversazione, precisione musicale e apertura emotiva devono sembrare parti della stessa vita.",
+        "Màth Roberts cura direzione musicale, arrangiamenti e orchestrazioni; Malik Nashad Sharpe firma la coreografia e Heather Basten il casting. L’annuncio iniziale non indicava il cast né invitava a inviare provini non richiesti. È una produzione da seguire, non una chiamata aperta.",
+        "La vendita al pubblico era annunciata da mezzogiorno del 19 novembre. La collaborazione interessa chi guarda al musical oltre il West End. Una produzione nata in un teatro indipendente londinese e trasferita su una scena regionale ricorda che questo mondo va ben oltre Shaftesbury Avenue."
+      ]
+    },
+    "uk": {
+      "title": "The Yard звільняє сцену для Сондгайма",
+      "description": "Джей Міллер поставить перший мюзикл театру в Гакні-Віку, «Company». Далі вистава переїде до Theatr Clwyd і вирушить у національний тур.",
+      "category": "Театральна постановка",
+      "display_date": "15 листопада 2026 року",
+      "image_alt": "The Yard Theatre у Гакні-Віку до перебудови.",
+      "takeaway": null,
+      "paragraphs": [
+        "Для першого мюзиклу The Yard Theatre обрав роботу, у якій найважче впоратися не з танцювальним номером, а з розмовою. «Company» Стівена Сондгайма і Джорджа Ферта відкриється в Гакні-Віку наступного травня. Режисує художній керівник театру Джей Міллер.",
+        "Постановку оголосили 13 листопада. Це співпраця The Yard і English Touring Theatre за партнерства Theatr Clwyd. У Лондоні покази заявлені з 27 травня до 10 липня 2027 року, у Молді — з 9 до 18 вересня, після чого передбачено національні гастролі. Решту дат туру ще оголосять.",
+        "«Company» веде Боббі через зустрічі з друзями й коханцями. Певність чужих стосунків робить його нерішучість дедалі помітнішою. Партитура Сондгайма славиться складністю, але й драматична задача чимала. Виконавцеві треба зробити так, щоб незручні розмови, музична точність і емоційна відвертість здавалися частинами одного життя.",
+        "Мат Робертс відповідає за музичне керівництво, аранжування й оркестрування. Хореографія Маліка Нашада Шарпа, кастинг Гезер Бастен. У першому оголошенні не назвали акторського складу й не запросили подаватися на прослуховування. За постановкою варто стежити, але це не відкритий кастинг.",
+        "Публічне бронювання було оголошено з полудня 19 листопада. Виконавцям, які цікавляться музичним театром за межами Вест-Енду, варто звернути увагу на партнерство. Постановка, що починається в незалежному лондонському театрі й прямує на регіональну сцену, нагадує, що музичний театр не обмежується вулицями довкола Шафтсбері-авеню."
+      ]
+    }
+  }
+}

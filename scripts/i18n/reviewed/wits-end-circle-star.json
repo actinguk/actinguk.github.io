@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/wits-end-circle-star.html",
+  "source_sha256": "df1fbf6e7396319e699f2a6bec270ce288236182bf5d9262191271b07010d5bc",
+  "translations": {
+    "de": {
+      "title": "Wits End: eine Beerdigung mit überraschend vielen offenen Rechnungen",
+      "description": "Estée Stimlers Familienkomödie bringt Trauer und Verantwortung in einen Saal mit 55 Plätzen.",
+      "category": "Presseschau",
+      "display_date": "16. November 2026",
+      "image_alt": "Der Horseshoe Pub in Hampstead, fotografiert vor der Eröffnung des Circle & Star Theatre im Obergeschoss",
+      "takeaway": null,
+      "paragraphs": [
+        "Bei kaum einer Gelegenheit benimmt sich eine Familie so ungern wie bei einer Beerdigung. In Estée Stimlers Wits End treffen drei Geschwister zusammen, um ihren Vater Marvin Becker zu begraben. Eines hat ihn gepflegt, eines gezahlt, das dritte hat zu beidem viel zu sagen. Der online gebuchte Rabbiner entpuppt sich als Komiker im Nebenberuf.",
+        "Steve Furst inszenierte die erste Spielserie im Circle & Star Theatre in Hampstead. Heather Jeffery vergab am 12. November in London Pub Theatres vier Sterne und mochte besonders Sue Kelvin als aufdringliche Tante Phyllis. Sie lobte die Nutzung der kleinen Bühne und den Einsatz des Ensembles, wünschte sich aber mehr Abwechslung im Dialogtempo.",
+        "Farce gilt oft als Beschleunigung, doch ihre größte Stärke kann der plötzliche Wegfall allen Lärms sein. Stille nach einer unbedachten Bemerkung gibt dem Publikum Zeit, den Schaden zu begreifen, bevor die nächste Figur ihn zu beheben versucht. Hier ist das Publikum die Trauergemeinde. Wie die Spielenden mit dieser gemeinsamen Stille umgehen, ist daher besonders interessant.",
+        "Die Vorstellungen waren vom 9. bis 22. November 2026 angekündigt, die letzte für 15 Uhr am 22. November. Die Spielserie ist beendet."
+      ]
+    },
+    "fr": {
+      "title": "Wits End : des funérailles et quelques comptes de trop à régler",
+      "description": "La comédie familiale d’Estée Stimler réunit deuil et devoir dans une salle de 55 places.",
+      "category": "Revue de presse",
+      "display_date": "16 novembre 2026",
+      "image_alt": "Le pub Horseshoe à Hampstead avant que le Circle & Star Theatre ne s’installe à l’étage",
+      "takeaway": null,
+      "paragraphs": [
+        "Rares sont les moments où une famille est moins disposée à bien se tenir qu’à des funérailles. Dans Wits End d’Estée Stimler, trois frères et sœurs enterrent leur père, Marvin Becker. L’un a pris soin de lui, un autre a payé, le troisième a beaucoup à dire sur les deux. Le rabbin recruté en ligne mène aussi une carrière d’humoriste.",
+        "Steve Furst a mis en scène la première série au Circle & Star Theatre à Hampstead. Dans London Pub Theatres, le 12 novembre, Heather Jeffery donne quatre étoiles et apprécie particulièrement la tante Phyllis, qui se mêle de tout, jouée par Sue Kelvin. Jeffery salue l’usage du petit plateau et l’engagement de la troupe, mais aurait aimé plus de variation dans le débit.",
+        "On réduit souvent la farce à une accélération, alors que sa meilleure ressource peut être le silence soudain. Après une remarque malheureuse, il laisse au public le temps de mesurer les dégâts avant que quelqu’un tente de les réparer. Ici, le public tient le rôle de l’assemblée funéraire, ce qui rend particulièrement intéressant le partage de ce silence.",
+        "La série était annoncée du 9 au 22 novembre 2026, avec une dernière représentation le 22 à 15 h. Elle est terminée."
+      ]
+    },
+    "es": {
+      "title": "Wits End: un funeral con demasiados asuntos pendientes",
+      "description": "La comedia familiar de Estée Stimler pone el duelo y la obligación en una sala de 55 localidades.",
+      "category": "Resumen de críticas",
+      "display_date": "16 de noviembre de 2026",
+      "image_alt": "El pub Horseshoe en Hampstead antes de que abriera Circle & Star Theatre arriba",
+      "takeaway": null,
+      "paragraphs": [
+        "Pocas veces está una familia menos dispuesta a comportarse que en un funeral. Wits End, de Estée Stimler, reúne a tres hermanos para enterrar a su padre, Marvin Becker. Uno se ha ocupado de cuidarlo, otro de aportar el dinero, y el tercero tiene mucho que decir de ambos. El rabino contratado por internet tiene otra carrera como humorista.",
+        "Steve Furst dirigió la primera temporada en Circle & Star Theatre, Hampstead. Heather Jeffery, que escribe en London Pub Theatres el 12 de noviembre, le da cuatro estrellas y disfruta especialmente de la entrometida tía Phyllis de Sue Kelvin. Aprecia el uso del escenario pequeño y el compromiso del elenco, pero habría querido más variación en la velocidad del diálogo.",
+        "A menudo se confunde la farsa con la aceleración, cuando su mejor recurso puede ser la súbita ausencia de ruido. El silencio tras un comentario inoportuno deja que el público mida el daño antes de que alguien intente repararlo. Aquí los espectadores forman el cortejo fúnebre, lo que hace especialmente interesante cómo se maneja ese silencio compartido.",
+        "La temporada se anunció del 9 al 22 de noviembre de 2026, con la última función el día 22 a las 15:00. Ya terminó."
+      ]
+    },
+    "ko": {
+      "title": "《Wits End》, 미해결 문제가 너무 많은 장례식",
+      "description": "에스테 스팀러의 가족 코미디가 55석 공간에 슬픔과 의무를 놓는다.",
+      "category": "리뷰 모음",
+      "display_date": "2026년 11월 16일",
+      "image_alt": "위층 서클 앤 스타 시어터가 열리기 전 햄프스테드의 호스슈 펍",
+      "takeaway": null,
+      "paragraphs": [
+        "장례식만큼 가족이 얌전히 굴기 어려운 자리도 드물다. 에스테 스팀러의 《Wits End》에서 삼남매가 아버지 마빈 베커의 장례에 모인다. 한 명은 돌보고 한 명은 돈을 댔고 나머지 한 명은 양쪽에 할 말이 많다. 온라인으로 고용한 랍비의 부업은 코미디다.",
+        "스티브 퍼스트가 햄프스테드 서클 앤 스타 시어터의 첫 공연을 연출했다. 11월 12일 런던 펍 시어터스의 헤더 제프리는 별 네 개를 주고 수 켈빈의 참견 많은 필리스 이모를 특히 즐겼다. 작은 무대 활용과 앙상블의 헌신을 좋게 봤지만 대사 속도에 변화가 더 있기를 바랐다.",
+        "소극은 속도만 빠르게 하는 것으로 오해되지만 소음이 갑자기 사라지는 게 더 유용할 수 있다. 어긋난 말 뒤의 침묵은 다음 인물이 수습하기 전에 관객이 피해를 느낄 틈이다. 여기선 관객도 장례 참석자라 공동의 침묵을 다루는 것이 특히 흥미로운 연기 과제다.",
+        "일정은 2026년 11월 9~22일, 마지막 회차는 22일 오후 3시로 안내됐다. 공연은 종료됐다."
+      ]
+    },
+    "zh-cn": {
+      "title": "《Wits End》：一场心事还没了结的葬礼",
+      "description": "埃丝蒂·斯蒂姆勒的家庭喜剧，把悲痛和责任放进一间仅五十五座的剧场。",
+      "category": "评论综述",
+      "display_date": "2026年11月16日",
+      "image_alt": "汉普斯特德的 Horseshoe 酒馆，摄于楼上开设 Circle & Star Theatre 之前。",
+      "takeaway": null,
+      "paragraphs": [
+        "一家人最难规矩行事的场合，葬礼算得上。《Wits End》里，三兄妹回来安葬父亲马文·贝克。一个出力照顾，一个出钱；第三个对这两样都有不少话。上网约来的拉比，原来还有一份喜剧工作。",
+        "史蒂夫·弗斯特执导了它在汉普斯特德 Circle & Star Theatre 的首轮演出。希瑟·杰弗里在11月12日为 London Pub Theatres 写评论，给出四星，特别喜欢苏·凯尔文那位爱插手的菲利斯姨妈。评论肯定小舞台的用法和整组演员的投入，同时希望对白快慢能更多变。",
+        "闹剧常被误当成不断加速，其实骤然安静也可能是最好用的手段。一句不合时宜的话之后留一刻沉默，观众就来得及体会它的损害，再看下一个人冲出来补救。这里的观众被安排成葬礼会众，使得怎样共同维持这份寂静，成为尤其有意思的表演难题。",
+        "演出曾排在2026年11月9日至22日，最后一场原定11月22日下午3点。演出档期已结束。"
+      ]
+    },
+    "ja": {
+      "title": "『Wits End』、片づかないことだらけの葬儀",
+      "description": "エステー・スティムラーの家族喜劇が、55席の部屋に悲嘆と義務を置く。",
+      "category": "批評まとめ",
+      "display_date": "2026年11月16日",
+      "image_alt": "2階にサークル＆スター・シアターが開く前のハムステッドのホースシュー・パブ",
+      "takeaway": null,
+      "paragraphs": [
+        "葬儀ほど家族が行儀よくできない場も少ない。エステー・スティムラーの『Wits End』では父マーヴィン・ベッカーを葬るため三人きょうだいが集まる。一人は世話をし、一人は金を出し、三人目はどちらにも言いたいことが山ほど。ネットで頼んだラビにはコメディーの副業がある。",
+        "ハムステッドのサークル＆スター・シアターの初演出をスティーヴ・ファーストが担当。11月12日付のLondon Pub Theatresでヘザー・ジェフリーは星4つを付け、特にスー・ケルヴィンのおせっかいなフィリスおばを楽しんだ。小さな舞台の使い方と一座の熱を評価する一方、台詞の速度にはもっと変化がほしいとした。",
+        "ファルスは速度を上げる芝居と誤解されがちだが、音が急になくなることがむしろ有効な場合がある。失言の後の沈黙が、次の人が取り繕う前に観客に傷を感じさせる。ここでは客席が葬儀の参列者で、その沈黙を扱うこと自体が面白い演技の課題だ。",
+        "2026年11月9〜22日と告知され、最終回は22日15時の予定だった。公演は終了している。"
+      ]
+    },
+    "it": {
+      "title": "Wits End: un funerale con troppe questioni irrisolte",
+      "description": "La commedia familiare di Estée Stimler mette lutto e responsabilità in una sala da 55 posti.",
+      "category": "Rassegna di recensioni",
+      "display_date": "16 novembre 2026",
+      "image_alt": "Il pub Horseshoe a Hampstead, fotografato prima che al piano di sopra aprisse il Circle & Star Theatre",
+      "takeaway": null,
+      "paragraphs": [
+        "Poche occasioni inducono una famiglia a comportarsi peggio di un funerale. In Wits End di Estée Stimler tre fratelli si ritrovano per seppellire il padre Marvin Becker. Uno lo ha accudito, un altro ha pagato e la terza ha parecchio da dire su entrambi. Il rabbino ingaggiato online fa anche il comico.",
+        "Steve Furst ha diretto la prima serie di repliche al Circle & Star Theatre di Hampstead. Nella recensione del 12 novembre per London Pub Theatres, Heather Jeffery assegna quattro stelle e apprezza soprattutto la zia Phyllis impicciona di Sue Kelvin. Loda l’uso della piccola scena e l’impegno del cast, ma vorrebbe più variazioni nel ritmo del dialogo.",
+        "La farsa viene spesso associata all’accelerazione, ma la sua risorsa più efficace può essere il silenzio improvviso. Dopo una battuta inopportuna, il pubblico ha il tempo di misurarne il danno prima che un altro personaggio intervenga. Qui gli spettatori sono i partecipanti al funerale: gestire quel silenzio condiviso è una sfida di recitazione particolare.",
+        "Le repliche erano in programma dal 9 al 22 novembre 2026, con l’ultima alle 15 del 22 novembre. La serie è terminata."
+      ]
+    },
+    "uk": {
+      "title": "«Wits End»: похорон із надто багатьма незавершеними справами",
+      "description": "Сімейна комедія Есте Стімлер поміщає горе й обов’язок у залу на п’ятдесят п’ять місць.",
+      "category": "Огляд рецензій",
+      "display_date": "16 листопада 2026 року",
+      "image_alt": "Паб Horseshoe у Гемпстеді до відкриття Circle & Star Theatre нагорі.",
+      "takeaway": null,
+      "paragraphs": [
+        "Похорон — чи не остання нагода, коли родині хочеться поводитися як слід. «Wits End» Есте Стімлер зводить трьох дітей разом, щоб поховати їхнього батька Марвіна Бекера. Хтось доглядав, хтось платив, а третій має що сказати про обох. У рабина, якого знайшли онлайн, виявляється друга кар’єра в комедії.",
+        "Стів Ферст поставив перші покази п’єси в Circle & Star Theatre у Гемпстеді. Гезер Джеффері в London Pub Theatres 12 листопада дає чотири зірки й особливо хвалить схильну втручатися тітку Філліс у виконанні Сью Келвін. Джеффері цінує використання малої сцени і відданість ансамблю, хоча хотіла б різноманітнішого темпу діалогів.",
+        "Фарс часто плутають із прискоренням, хоча найбільш корисним засобом може бути раптова відсутність шуму. Тиша після недоречної репліки дає публіці час осягнути шкоду, перш ніж хтось кинеться її виправляти. Тут глядачі грають учасників похорону, тож керування спільною тишею стає особливо цікавим акторським завданням.",
+        "Виставу було заявлено з 9 до 22 листопада 2026 року, останній показ — 22 листопада о 15:00. Покази завершилися."
+      ]
+    }
+  }
+}

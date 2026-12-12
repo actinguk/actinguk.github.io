@@ -8,7 +8,21 @@ import re
 APPROVED = json.loads(Path(__file__).with_name('legacy_essay_routes.json').read_text(encoding='utf-8'))
 CORRECTED_PHOTO_ROUTE = '/news/bfi-innovation-fund-ethical-screen-technology-2026.html'
 CORRECTED_PHOTO_SHA256 = 'cae784eed8cbecee8ca134093ca75f7e744eabd083fbe1b27e33909a8039cdfb'
-APPROVED[CORRECTED_PHOTO_ROUTE] = CORRECTED_PHOTO_SHA256
+LEAR_ROUTE = '/london-fringe-theatre/lear-ian-mckellen-yard.html'
+LEAR_SHA256 = '06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615'
+PHOTO_ROUTES = {
+    CORRECTED_PHOTO_ROUTE: (
+        CORRECTED_PHOTO_SHA256,
+        'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/BFI_Southbank_2025-08-21.jpg/960px-BFI_Southbank_2025-08-21.jpg',
+        '960', '542',
+    ),
+    LEAR_ROUTE: (
+        LEAR_SHA256,
+        'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/McKellenRichmnd040219-7_%2846275369454%29_%28cropped%29.jpg/960px-McKellenRichmnd040219-7_%2846275369454%29_%28cropped%29.jpg',
+        '960', '942',
+    ),
+}
+APPROVED.update({route: entry[0] for route, entry in PHOTO_ROUTES.items()})
 AUDIO_PATH = '/assets/article-audio.js'
 AUDIO_SHA256 = '3d9de5fc738e212f8d7d4a8497ee23208683d42436b6a927a011fa264b1111d7'
 SCRIPT_OPENINGS = ('<script type="application/ld+json">',
@@ -87,11 +101,12 @@ class EssayMarkup(HTMLParser):
 
 def validate_markup(source, route=None):
     p = EssayMarkup(source)
-    if route == CORRECTED_PHOTO_ROUTE:
+    if route in PHOTO_ROUTES:
+        _, expected_src, expected_width, expected_height = PHOTO_ROUTES[route]
         if p.content_classes != [['content']] or p.og_count != 0 or len(p.photos) != 1:
             raise ValueError('Unexpected corrected archival photo article shape')
         img = p.photos[0]
-        if img.get('src') != 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/BFI_Southbank_2025-08-21.jpg/960px-BFI_Southbank_2025-08-21.jpg' or (img.get('width'),img.get('height')) != ('960','542') or not img.get('alt','').strip():
+        if img.get('src') != expected_src or (img.get('width'),img.get('height')) != (expected_width,expected_height) or not img.get('alt','').strip():
             raise ValueError('Unexpected corrected archival photo or missing alt')
     elif p.essay_count != 1 or p.og_count != 1 or source.count(OG_LOCALE) != 1:
         raise ValueError('Unexpected legacy essay container/metadata')

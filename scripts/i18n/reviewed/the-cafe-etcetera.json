@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/the-cafe-etcetera.html",
+  "source_sha256": "b3f7170ac0bb0f7cac770a57ac492913b2080614a5cc2305eea3999e3c6644cb",
+  "translations": {
+    "de": {
+      "title": "The Café: ein kleiner Zufluchtsort in einer rastlosen Stadt",
+      "description": "Roccia Zhangs mehrsprachiges Stück war im Rahmen des Voila! Theatre Festival für den 16. und 17. November am Etcetera Theatre angekündigt.",
+      "category": "Vorschau",
+      "display_date": "15. November 2026",
+      "image_alt": "Das Oxford Arms an der Camden High Street mit dem Etcetera Theatre im Obergeschoss",
+      "takeaway": null,
+      "paragraphs": [
+        "Ein Café ist einer der wenigen Orte in London, an denen man für den Preis eines Getränks ein wenig Wärme bekommt. Roccia Zhangs neues Stück The Café nutzt diese bescheidene Vereinbarung für eine Geschichte über Zugehörigkeit. Es war am 16. und 17. November am Etcetera Theatre im Rahmen des Voila! Theatre Festival angekündigt.",
+        "Vier Menschen begegnen sich in einer Stadt, in der ihre Lebensumstände immer unsicherer werden. Geld, Aufenthaltsstatus und Zukunftssorgen mischen sich ins Alltagsgespräch. Siyao Wu führt Regie; Gus Teodosio, Max Torin, Nana Kim und Parnian Tasaodi spielen. Das Theater nennt Englisch, Farsi, Koreanisch und Portugiesisch.",
+        "Für Darstellende zeigt mehrsprachiges Theater, dass man eine Szene verstehen kann, ohne jedes Wort zu verstehen. Gesten, Zögern und die Reaktion auf eine Replik vermitteln etwas, das eine Übersetzung allein nicht leisten kann. Bei Menschen, die vorübergehend beieinander Zuflucht finden, sind diese kleinen Momente besonders wichtig. Das Augenmerk liegt auf dem Ensemble, nicht auf der Redegewandtheit einer einzelnen Figur.",
+        "Das Festival listete 30 Minuten und drei Vorstellungen: am 16. November um 17 Uhr, am 17. November um 13 und 17 Uhr. Die Eintrittspreise waren mit 12 Pfund beziehungsweise ermäßigt 10 Pfund angegeben. Es gab Hinweise auf Vertreibung und seelische Belastung, derbe Sprache und laute Geräusche. Dies ist eine archivierte Vorschau anhand des Programms, keine Kritik."
+      ]
+    },
+    "fr": {
+      "title": "The Café : un peu de répit dans une ville qui ne s’arrête guère",
+      "description": "La pièce multilingue de Roccia Zhang était annoncée à l’Etcetera Theatre les 16 et 17 novembre dans le cadre du festival Voila!.",
+      "category": "Présentation de production",
+      "display_date": "15 novembre 2026",
+      "image_alt": "L’Oxford Arms sur Camden High Street, dont l’étage abrite l’Etcetera Theatre",
+      "takeaway": null,
+      "paragraphs": [
+        "Un café est l’un des rares lieux à Londres où le prix d’une boisson permet de louer un peu de chaleur. The Café, nouvelle pièce de Roccia Zhang annoncée à l’Etcetera Theatre les 16 et 17 novembre pour le festival Voila!, part de ce modeste échange pour parler d’appartenance.",
+        "Quatre personnes se rencontrent dans une ville où leur situation se précarise. L’argent, le statut migratoire et l’incertitude se mêlent à la conversation ordinaire. Siyao Wu met en scène Gus Teodosio, Max Torin, Nana Kim et Parnian Tasaodi. L’anglais, le farsi, le coréen et le portugais figurent parmi les langues annoncées.",
+        "Pour les interprètes, le théâtre multilingue rappelle qu’on peut comprendre une scène sans comprendre chaque mot. Le geste, l’hésitation et la manière d’accueillir une réplique transmettent ce que la traduction seule ne donne pas. Dans cette histoire de refuge provisoire trouvé auprès des autres, ces petits échanges peuvent compter beaucoup. La prémisse invite à regarder l’ensemble plutôt que l’éloquence d’un personnage.",
+        "Le festival indiquait trente minutes et trois représentations : le 16 novembre à 17 h et le 17 à 13 h et 17 h. Le plein tarif annoncé était de 12 £, le réduit de 10 £. Les avertissements portaient sur le déplacement, la détresse émotionnelle, un langage cru et des bruits forts. C’est une présentation d’archives fondée sur le programme publié, pas une critique."
+      ]
+    },
+    "es": {
+      "title": "The Café: un pequeño refugio en una ciudad que apenas se detiene",
+      "description": "La obra multilingüe de Roccia Zhang se anunció en Etcetera Theatre los días 16 y 17 de noviembre, en el festival Voila!.",
+      "category": "Previa de producción",
+      "display_date": "15 de noviembre de 2026",
+      "image_alt": "El Oxford Arms en Camden High Street, sede del Etcetera Theatre en la planta superior",
+      "takeaway": null,
+      "paragraphs": [
+        "Una cafetería es uno de los pocos lugares de Londres donde puedes comprar un rato de calor por el precio de una bebida. The Café, la nueva obra de Roccia Zhang anunciada en Etcetera Theatre los días 16 y 17 de noviembre para el festival Voila!, parte de ese intercambio modesto para hablar de pertenencia.",
+        "Cuatro personas se encuentran en una ciudad donde sus circunstancias se hacen más precarias. El dinero, la situación migratoria y la incertidumbre se mezclan con la conversación cotidiana. Siyao Wu dirige a Gus Teodosio, Max Torin, Nana Kim y Parnian Tasaodi. Se anuncian inglés, farsi, coreano y portugués entre las lenguas de la obra.",
+        "El teatro multilingüe recuerda que entender una escena no equivale siempre a entender cada palabra. El gesto, la vacilación y la manera de recibir una réplica pueden transmitir lo que una traducción por sí sola no da. En esta historia de refugio provisional en compañía ajena, esos pequeños intercambios pueden importar mucho. La premisa invita a fijarse en el conjunto en vez de en la elocuencia de un personaje.",
+        "El festival indicaba treinta minutos y tres funciones: el 16 de noviembre a las 17:00 y el 17 a las 13:00 y las 17:00. Las entradas ordinarias figuraban a 12 £ y las reducidas a 10 £. Se avisaba de referencias al desplazamiento y la angustia emocional, lenguaje fuerte y ruidos intensos. Es una previa de archivo basada en el programa publicado, no una crítica."
+      ]
+    },
+    "ko": {
+      "title": "《The Café》, 좀처럼 앉지 않는 도시의 작은 피난처",
+      "description": "로치아 장의 다국어 연극은 Voila! 시어터 페스티벌 기간인 11월 16일과 17일 엣세터라 시어터에 편성됐다.",
+      "category": "프리뷰",
+      "display_date": "2026년 11월 15일",
+      "image_alt": "위층에 엣세터라 시어터가 있는 캠던 하이 스트리트의 옥스퍼드 암스",
+      "takeaway": null,
+      "paragraphs": [
+        "카페는 런던에서 음료 한 잔 값으로 잠깐의 따뜻함을 빌리는 몇 안 되는 장소다. Voila! 시어터 페스티벌의 일부로 11월 16일과 17일 엣세터라 시어터에 편성된 로치아 장의 신작 《The Café》는 그 작은 거래를 소속에 관한 이야기의 배경으로 삼는다.",
+        "불안한 처지로 몰리는 네 사람이 도시에서 만난다. 돈과 이민 신분, 미래의 불확실성이 일상 대화에 놓인다. 우쓰야오가 연출하고 구스 테오도지오, 맥스 토린, 나나 김, 파르니안 타사오디가 출연한다. 극장 안내에는 영어, 페르시아어, 한국어, 포르투갈어가 포함된다.",
+        "다국어 공연은 장면을 이해하는 것과 한 단어도 빠짐없이 알아듣는 것이 다르다고 일깨운다. 몸짓, 망설임, 대사를 받아들이는 태도는 번역만으로 전달할 수 없는 정보를 준다. 서로에게 잠시 피난처를 찾는 이야기에서 그런 작은 교환이 중요하다. 한 인물의 말솜씨보다 앙상블에 주목하게 한다.",
+        "축제는 30분으로 안내했고 11월 16일 오후 5시, 17일 오후 1시와 5시 총 세 회차였다. 일반 표 £12, 할인 £10으로 공지됐다. 강제 이주와 정신적 고통에 대한 언급, 거친 언어와 큰 소리에 대한 안내가 있었다. 공개 프로그램에 근거한 기록용 프리뷰로 리뷰는 아니다."
+      ]
+    },
+    "zh-cn": {
+      "title": "《咖啡馆》：在难得安静的城市里找个小小的避风港",
+      "description": "Roccia Zhang 的多语剧作曾列于11月16日及17日在 Etcetera Theatre 演出，是 Voila! 戏剧节的一部分。",
+      "category": "前瞻",
+      "display_date": "2026年11月15日",
+      "image_alt": "卡姆登高街的 Oxford Arms 酒馆，Etcetera Theatre 位于楼上。",
+      "takeaway": null,
+      "paragraphs": [
+        "在伦敦，咖啡馆是少数能让人用一杯饮料的钱换片刻暖意的地方。Roccia Zhang 的新剧《咖啡馆》以这笔小交易为场景讲归属感，曾列于11月16日与17日在 Etcetera Theatre 上演，属于 Voila! 戏剧节。",
+        "四个人在这座让他们的处境越来越不安稳的城市相遇。日常交谈旁边，是金钱、移民身份以及对未来的不确定。Siyao Wu 执导，演员有 Gus Teodosio、Max Torin、Nana Kim 和 Parnian Tasaodi。场馆列出的演出语言包括英语、波斯语、韩语和葡萄牙语。",
+        "对演员来说，多语戏剧提醒我们，理解场景不一定等于理解每个词。动作、犹豫和演员接一句台词的方式，都能传递翻译单独给不了的东西。一部讲人们在彼此陪伴中暂避风雨的作品，或许尤其需要这些细小交流。设定让注意力落在整组演员身上，而非某个角色特别会说。",
+        "艺术节列明时长为三十分钟，共三场：11月16日下午5点，11月17日下午1点和5点。全价12英镑，优惠价10英镑。艺术节说明，节目提及流离失所和心理痛苦，并有粗俗用语、响亮声响。这是根据公开日程整理的存档前瞻，不是评论。"
+      ]
+    },
+    "ja": {
+      "title": "『The Café』、止まらない街の小さな避難所",
+      "description": "ロッチャ・チャンの多言語劇はVoila! Theatre Festivalの11月16日と17日にエトセトラ・シアターでと告知された。",
+      "category": "プレビュー",
+      "display_date": "2026年11月15日",
+      "image_alt": "カムデン・ハイ・ストリートのオックスフォード・アームズ。2階にエトセトラ・シアター。",
+      "takeaway": null,
+      "paragraphs": [
+        "カフェは飲み物一杯でつかの間のぬくもりを借りられるロンドンの数少ない場所だ。Voila! Theatre Festivalの一環として11月16日と17日にエトセトラ・シアターと告知されたロッチャ・チャンの新作『The Café』は、そのささやかな取引を居場所の物語に使う。",
+        "不安定な暮らしに追い込まれていく4人が街で出会う。金、在留資格、将来の不安が何気ない会話の隣にある。シーヤオ・ウーが演出し、ガス・テオドジオ、マックス・トーリン、ナナ・キム、パルニアン・タサオディが出演。会場は英語、ペルシャ語、韓国語、ポルトガル語を挙げた。",
+        "多言語の舞台は、場面を理解することと一語ずつわかることが同じではないと思い出させる。身振り、ためらい、台詞を受け取る仕方は翻訳だけでは伝わらない。互いのそばに束の間の避難所を見つける話ではそうした小さな応酬が重要になる。一人の雄弁さよりアンサンブルに目を向けたい。",
+        "フェスティバルの案内では30分の3公演で、11月16日17時、17日13時と17時。通常12ポンド、割引10ポンドと掲載された。住む場所を追われることや精神的苦痛への言及、強い言葉、大きな音についても注意を出していた。公開プログラムに基づく記録用プレビューであり、観劇評ではない。"
+      ]
+    },
+    "it": {
+      "title": "The Café: un piccolo riparo in una città sempre in movimento",
+      "description": "La pièce multilingue di Roccia Zhang era in programma all’Etcetera Theatre il 16 e 17 novembre per il Voila! Theatre Festival.",
+      "category": "Anteprima",
+      "display_date": "15 novembre 2026",
+      "image_alt": "L’Oxford Arms su Camden High Street, al cui piano superiore si trova l’Etcetera Theatre",
+      "takeaway": null,
+      "paragraphs": [
+        "Un caffè è uno dei pochi posti a Londra in cui si può comprare un po’ di calore al prezzo di una bevanda. The Café, nuovo lavoro di Roccia Zhang, era in programma all’Etcetera Theatre il 16 e 17 novembre per il Voila! Theatre Festival. Fa di questo piccolo scambio la cornice di una storia sull’appartenenza.",
+        "Quattro persone si incontrano in una città in cui le loro condizioni diventano sempre più precarie. Soldi, status migratorio e incertezza sul futuro entrano nella conversazione quotidiana. Dirige Siyao Wu; recitano Gus Teodosio, Max Torin, Nana Kim e Parnian Tasaodi. Tra le lingue indicate dal teatro ci sono inglese, farsi, coreano e portoghese.",
+        "Per chi recita, il teatro multilingue ricorda che capire una scena non significa cogliere ogni parola. Gesti, esitazioni e il modo di accogliere una battuta comunicano ciò che la sola traduzione non può dare. In una storia di persone che trovano riparo temporaneo nella reciproca compagnia, questi scambi contano. La premessa invita a guardare il gruppo, non l’eloquenza di un singolo.",
+        "Il festival indicava 30 minuti e tre repliche: il 16 novembre alle 17 e il 17 alle 13 e alle 17. I biglietti erano indicati a 12 sterline interi e 10 ridotti. Il festival segnalava riferimenti allo sradicamento e al disagio emotivo, linguaggio forte e rumori forti. È un’anteprima d’archivio basata sul programma, non una recensione."
+      ]
+    },
+    "uk": {
+      "title": "«The Café»: невеликий прихисток у місті, яке рідко зупиняється",
+      "description": "Багатомовну п’єсу Roccia Zhang заявили в Etcetera Theatre на 16 і 17 листопада під час театрального фестивалю Voila!.",
+      "category": "Передогляд",
+      "display_date": "15 листопада 2026 року",
+      "image_alt": "Паб Oxford Arms на Камден-Гай-стріт, над яким працює Etcetera Theatre.",
+      "takeaway": null,
+      "paragraphs": [
+        "Кав’ярня — одне з небагатьох місць у Лондоні, де за ціну напою можна на якийсь час отримати трохи тепла. Ця скромна угода стає тлом історії про належність у новій п’єсі Roccia Zhang «The Café», заявленій на 16 і 17 листопада в Etcetera Theatre в межах Voila! Theatre Festival.",
+        "Четверо людей зустрічаються в місті, де їхнє становище стає дедалі непевнішим. Гроші, імміграційний статус і невизначеність майбутнього сусідять зі звичайною розмовою. Постановку режисує Siyao Wu, у складі Gus Teodosio, Max Torin, Nana Kim та Parnian Tasaodi. Серед мов майданчик називає англійську, фарсі, корейську і португальську.",
+        "Для акторів багатомовний театр нагадує, що зрозуміти сцену не завжди означає зрозуміти кожне слово. Жест, вагання й спосіб, у який виконавець приймає репліку, несуть інформацію, якої сам переклад не дасть. В історії про тимчасовий прихисток у товаристві одне одного ці малі обміни можуть важити особливо багато. Задум скеровує увагу на ансамбль, а не на красномовство одного персонажа.",
+        "Фестиваль заявив тривалість тридцять хвилин і три покази: о 17:00 16 листопада, о 13:00 й 17:00 17 листопада. Повна ціна квитка — 12 фунтів, пільгова — 10. У програмі попереджали про згадки про вимушене переміщення й емоційні страждання, ненормативну лексику та гучні звуки. Це архівний передогляд на основі оприлюдненої програми, не рецензія."
+      ]
+    }
+  }
+}

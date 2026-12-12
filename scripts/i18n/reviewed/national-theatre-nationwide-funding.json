@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/news/national-theatre-nationwide-funding.html",
+  "source_sha256": "35c401e3e03b99c40ecf98a66680af999885478e61754378a226e3904b337444",
+  "translations": {
+    "de": {
+      "title": "Das National Theatre nimmt seinen Namen ernst",
+      "description": "Ein vierjähriges Programm mit bis zu 15 Millionen Pfund soll mehr als 100.000 junge Menschen in England mit Theater und kreativer Bildung erreichen.",
+      "category": "Theaterförderung",
+      "display_date": "15. November 2026",
+      "image_alt": "Außenansicht des National Theatre an Londons South Bank",
+      "takeaway": null,
+      "paragraphs": [
+        "Das National Theatre gibt seinem Namen mehr geografisches Gewicht. Kulturministerin Lisa Nandy kündigte am 13. November staatliche Unterstützung von bis zu 15 Millionen Pfund für National Theatre Nationwide an. Die vierjährige Initiative soll mehr als 100.000 junge Menschen in England erreichen.",
+        "Zwölf regionale Theaterpartner bieten Aufführungen, Workshops und Einblicke in kreative Berufe. Geplant sind Gastspiele für 400 Schulen, subventionierte Karten für zehn Pfund und ein Musiktheaterprogramm, in dem junge Menschen vor Ort Werke mitentwickeln und aufführen. Eine mobile Weiterbildungsreihe soll Orte ohne eigenes Theater erreichen.",
+        "Für Schauspielende ist mehr als die Besucherzahl interessant. Schultourneen verlangen, einen Raum zu fesseln, der mit Theater wenig vertraut sein kann, oft ohne den Komfort eines herkömmlichen Saals. Workshops und Beteiligungsprojekte verlangen wiederum andere Fähigkeiten, vom Zuhören und Improvisieren bis zum Anpassen von Material an verschiedene Gruppen.",
+        "Die Ankündigung ist kein Casting und nennt keine Zahl bezahlter Engagements. Wer Erfahrung mit jungem Publikum, Vermittlung oder Theater in Gemeinden hat, kann das Programm und seine Partner verfolgen, sobald Einzelprojekte bekannt werden. Die Förderung kann mehr Menschen fürs Theater gewinnen; wie daraus dauerhafte Arbeit für die Beteiligten entsteht, bleibt offen."
+      ]
+    },
+    "fr": {
+      "title": "Le National Theatre prend son nom au sérieux",
+      "description": "Un programme de quatre ans soutenu à hauteur de 15 millions de livres au maximum vise à faire découvrir le théâtre et les métiers de la création à plus de 100 000 jeunes en Angleterre.",
+      "category": "Financement du théâtre",
+      "display_date": "15 novembre 2026",
+      "image_alt": "Extérieur du National Theatre sur la rive sud de Londres",
+      "takeaway": null,
+      "paragraphs": [
+        "Le National Theatre va donner un peu plus de portée géographique à son nom. Le 13 novembre, la ministre de la Culture Lisa Nandy a annoncé un soutien public pouvant atteindre 15 millions de livres pour National Theatre Nationwide. Sur quatre ans, l’initiative vise à toucher plus de 100 000 jeunes en Angleterre.",
+        "Le programme réunit douze partenaires régionaux et propose des spectacles, des ateliers et une découverte des métiers créatifs. Les projets comprennent des tournées dans 400 écoles, des places subventionnées à 10 £ et un volet de théâtre musical où les jeunes créeront et joueront au sein de leur communauté. Une tournée de découverte des métiers doit aller dans des lieux dépourvus de théâtre.",
+        "Pour les comédiens, l’intérêt ne se limite pas au nombre de spectateurs visé. Jouer dans des écoles suppose de tenir une salle parfois peu familière du théâtre, sans le confort d’un auditorium classique. Les ateliers et projets participatifs demandent d’autres aptitudes : écouter, improviser et adapter le matériau à chaque groupe.",
+        "L’annonce n’est pas un appel à casting et ne dit pas combien d’engagements rémunérés en découleront. Les artistes expérimentés dans les spectacles jeunesse, l’animation d’ateliers ou la création communautaire ont cependant de bonnes raisons de suivre le programme et ses partenaires au fil des annonces. Le financement ouvre la possibilité d’élargir le public ; reste à voir ce que cela donne comme travail durable pour les artistes."
+      ]
+    },
+    "es": {
+      "title": "El National Theatre se toma en serio su nombre",
+      "description": "Un programa de cuatro años, respaldado con hasta 15 millones de libras, busca acercar el teatro y la formación creativa a más de 100.000 jóvenes de Inglaterra.",
+      "category": "Financiación teatral",
+      "display_date": "15 de noviembre de 2026",
+      "image_alt": "Exterior de National Theatre, en la orilla sur de Londres",
+      "takeaway": null,
+      "paragraphs": [
+        "El National Theatre se propone dar más alcance geográfico a su nombre. El 13 de noviembre, la ministra de Cultura Lisa Nandy anunció hasta 15 millones de libras de apoyo público para National Theatre Nationwide. La iniciativa de cuatro años busca llegar a más de 100.000 jóvenes de Inglaterra.",
+        "El programa une a doce socios regionales con funciones, talleres y oportunidades de explorar profesiones creativas. Prevé giras por 400 colegios, entradas subvencionadas de 10 £ y una línea de teatro musical en la que jóvenes crearán y actuarán en sus comunidades. Una gira de formación pretende llegar a lugares sin teatro propio.",
+        "Para el intérprete, lo interesante no es solo el número de espectadores. Ir de gira a colegios exige sostener la atención de una sala que quizá conozca poco el teatro y carezca de las comodidades de un auditorio. Los talleres y proyectos participativos requieren otras capacidades, desde escuchar e improvisar hasta adaptar el material a distintos grupos.",
+        "No es una convocatoria de casting y no indica cuántas contrataciones remuneradas habrá. A quienes tengan experiencia con públicos jóvenes, talleres o teatro comunitario les interesa seguir el programa y a sus socios a medida que se anuncien proyectos. La financiación permite ampliar el público; la prueba será cómo se traduce en trabajo sostenido para quienes hacen teatro."
+      ]
+    },
+    "ko": {
+      "title": "내셔널 시어터, 이름처럼 전국을 향해",
+      "description": "최대 £1,500만 지원을 받는 4년 프로그램은 잉글랜드 청소년 10만 명 이상에게 연극과 창작 훈련을 전하는 것이 목표다.",
+      "category": "연극 지원금",
+      "display_date": "2026년 11월 15일",
+      "image_alt": "런던 사우스뱅크의 내셔널 시어터 외관",
+      "takeaway": null,
+      "paragraphs": [
+        "내셔널 시어터가 이름에 지역의 의미를 더한다. 리사 낸디 문화장관은 11월 13일 잉글랜드 청소년 10만 명 이상에게 닿을 4년 계획 내셔널 시어터 네이션와이드에 정부가 최대 £1,500만을 지원한다고 발표했다.",
+        "지역 극장 파트너 12곳이 공연과 워크숍, 창작 진로 탐색 기회를 함께 만든다. 400개 학교를 위한 순회, 보조금을 적용한 £10 표, 청소년이 지역사회에서 새 작품을 함께 만들고 공연하는 음악극 프로젝트가 포함된다. 자체 극장이 없는 곳을 찾아가는 기술 프로그램도 계획됐다.",
+        "배우에게는 관객 수만이 중요하지 않다. 학교 순회에는 보통 극장 시설의 도움 없이도 연극에 익숙하지 않을 청중의 주의를 잡는 능력이 필요하다. 워크숍과 참여 프로젝트는 듣기, 즉흥, 그룹별 재료 조정 등 다른 능력을 요구한다.",
+        "발표는 캐스팅 공고가 아니며 유급 배우 계약이 얼마나 생길지도 명시하지 않는다. 어린이·청소년극, 진행, 지역 공연에 경험 있는 배우라면 개별 프로젝트가 발표될 때 프로그램과 지역 파트너를 지켜볼 이유가 있다. 지원은 관객층을 넓힐 기회다. 그 야심이 연극을 만드는 사람의 지속적인 일로 이어질지가 과제다."
+      ]
+    },
+    "zh-cn": {
+      "title": "英国国家剧院认真对待“国家”二字",
+      "description": "四年计划获最高1500万英镑支持，目标是在英格兰为超过十万名年轻人带去戏剧和创意培训。",
+      "category": "剧场资助",
+      "display_date": "2026年11月15日",
+      "image_alt": "伦敦南岸的英国国家剧院外观。",
+      "takeaway": null,
+      "paragraphs": [
+        "英国国家剧院打算给自己的名字增加一点地理分量。11月13日，文化大臣莉萨·南迪宣布，政府将为 National Theatre Nationwide 提供最高1500万英镑支持。这项四年计划意在覆盖英格兰超过十万名年轻人。",
+        "计划联动十二家地区剧场伙伴，将带来演出、工作坊和探索创意职业的机会。项目规划包括为四百所学校送去巡演、提供有补贴的10英镑门票，以及让年轻人在本地社区参与创作和演出的音乐剧场项目。技能巡回活动意在走进没有自家剧院的地方。",
+        "对演员来说，有意思的不只是观众数量目标。到学校巡演需要特别的表演能力：面对也许不熟悉戏剧的一屋观众，在不具备常规剧场条件时，也要稳住整个房间。工作坊和参与性项目则需要另一套技能，从倾听到即兴，再到针对不同团体调整材料。",
+        "这项公告不是选角通知，也未说明能带来多少带薪演出机会。但有青少年剧场、带领活动或社区表演经验的演员，可以留意计划及其地区伙伴陆续发布的项目。资助给拓宽戏剧观众带来机会；真正的问题是，如何把愿望转化成戏剧从业者持续的工作。"
+      ]
+    },
+    "ja": {
+      "title": "ナショナル・シアター、その名のとおり全国へ",
+      "description": "最大1,500万ポンドの支援を受ける4年の事業が、イングランドの若者10万人超に演劇と創作の訓練を届けることを目指す。",
+      "category": "演劇助成",
+      "display_date": "2026年11月15日",
+      "image_alt": "ロンドンのサウス・バンクにあるナショナル・シアター外観",
+      "takeaway": null,
+      "paragraphs": [
+        "ナショナル・シアターが名称に地域の広がりを加える。リサ・ナンディ文化相は11月13日、イングランドの若者10万人超に届ける4年間のNational Theatre Nationwideに、政府が最大1,500万ポンドを支援すると発表した。",
+        "地域の劇場12団体が連携し、公演、ワークショップ、創作分野の仕事を知る機会を作る。400校への巡演、補助付き10ポンドのチケット、若者が地元で新作を共同創作して演じる音楽劇部門を計画している。自前の劇場を持たない地域へ技術の出張プログラムを届ける予定もある。",
+        "演者には動員目標だけが見どころではない。学校巡回は、普通の客席の設備がなくても、演劇に不慣れかもしれない集団の注意を保つ力がいる。ワークショップや参加型企画では傾聴、即興、集団に合わせた素材の調整など、別の技術が求められる。",
+        "これは出演者募集ではなく、有給の仕事の件数も示していない。ただし若年層向け演劇、進行、地域での公演を経験した俳優は、個々の企画の発表に合わせ事業と地域パートナーを追う理由がある。助成は観劇層を広げる機会だが、その構想が作り手の継続した仕事にどうつながるかが実際の課題となる。"
+      ]
+    },
+    "it": {
+      "title": "Il National Theatre prende sul serio il proprio nome",
+      "description": "Un programma di quattro anni, finanziato fino a 15 milioni di sterline, mira a raggiungere oltre 100.000 giovani in Inghilterra con teatro e formazione creativa.",
+      "category": "Finanziamenti teatrali",
+      "display_date": "15 novembre 2026",
+      "image_alt": "L’esterno del National Theatre sulla South Bank di Londra",
+      "takeaway": null,
+      "paragraphs": [
+        "Il nome del National Theatre sta per acquistare un significato più geografico. Il 13 novembre la ministra della Cultura Lisa Nandy ha annunciato un sostegno pubblico fino a 15 milioni di sterline per National Theatre Nationwide, iniziativa quadriennale che mira a raggiungere più di 100.000 giovani in Inghilterra.",
+        "Il programma riunisce dodici partner teatrali regionali con spettacoli, laboratori e occasioni per esplorare le professioni creative. Prevede tournée per 400 scuole, biglietti agevolati a dieci sterline e un filone di teatro musicale in cui i giovani ideeranno e interpreteranno nuovi lavori nelle loro comunità. Una rassegna itinerante di formazione mira a raggiungere località prive di un teatro.",
+        "Per gli attori non conta solo l’obiettivo numerico. Le tournée scolastiche richiedono di coinvolgere una sala poco abituata al teatro, spesso senza le comodità di un auditorium. Laboratori e partecipazione richiedono altre competenze: ascoltare, improvvisare e adattare il materiale a gruppi diversi.",
+        "L’annuncio non è un casting e non indica quanti ingaggi retribuiti ne deriveranno. Chi ha esperienza con pubblici giovani, conduzione di laboratori o teatro di comunità può seguire il programma e i partner man mano che escono i progetti. Si può ampliare il pubblico teatrale; resta da vedere come l’ambizione diventerà lavoro duraturo per chi fa teatro."
+      ]
+    },
+    "uk": {
+      "title": "National Theatre серйозно ставиться до слова «національний»",
+      "description": "Чотирирічна програма з підтримкою до 15 мільйонів фунтів має принести театр і творче навчання понад 100 тисячам молодих людей по всій Англії.",
+      "category": "Фінансування театру",
+      "display_date": "15 листопада 2026 року",
+      "image_alt": "Зовнішній вигляд National Theatre на південному березі Темзи в Лондоні.",
+      "takeaway": null,
+      "paragraphs": [
+        "National Theatre збирається додати трохи географії до своєї назви. 13 листопада міністерка культури Ліза Нанді оголосила урядову підтримку до п’ятнадцяти мільйонів фунтів для National Theatre Nationwide. Чотирирічна ініціатива має охопити понад сто тисяч молодих людей по всій Англії.",
+        "Програма об’єднує дванадцять регіональних театральних партнерів. Передбачені вистави, майстерні й знайомство з творчими професіями. Серед планів — гастрольні виступи для чотирьохсот шкіл, субсидовані квитки по десять фунтів і напрям музичного театру, де молоді люди допоможуть створювати й виконувати нові роботи у своїх громадах. Виїзна програма розвитку навичок має дістатися місць без власного театру.",
+        "Для акторів цікава не тільки цільова цифра відвідуваності. Виступи у школах потребують уміння втримати увагу зали, яка може мало знатися на театрі, часто без умов звичного глядацького простору. Майстерні й партисипативні проєкти вимагають інших навичок: від слухання до імпровізації й пристосування матеріалу до різних груп.",
+        "Оголошення не є кастингом і не визначає кількості оплачуваних робіт для виконавців. Та акторам із досвідом театру для молоді, фасилітації або виступів у громадах варто стежити за програмою та регіональними партнерами в міру появи окремих проєктів. Фінансування дає змогу розширити театральну публіку; практичне питання — чи стане це тривалою роботою для людей, які творять театр."
+      ]
+    }
+  }
+}

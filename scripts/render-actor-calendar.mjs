@@ -16,6 +16,7 @@ const ids=new Set();
 const rows=input.entries.toSorted((a,b)=>a.date.localeCompare(b.date)||a.title.localeCompare(b.title));
 for (const r of rows) {
  if (ids.has(r.id)||!/^[a-z0-9-]+$/.test(r.id)||!valid(r.date)||!(r.type in labels)||
+     (r.previousDate&&(!valid(r.previousDate)||r.previousDate===r.date||!valid(r.revisionDate)||!Number.isInteger(r.sequence)||r.sequence<1))||
      (r.end&&(!valid(r.end)||r.end<r.date))||(r.time&&(!/^([01]\d|2[0-3]):[0-5]\d$/.test(r.time)||r.end))||
      new URL(r.source).protocol!=='https:'||!r.title||!r.summary||!r.whatToDo||!r.whatItIs||!r.whyItMatters||!r.howToApply) throw Error('Invalid calendar entry: '+r.id);
  ids.add(r.id);
@@ -68,7 +69,9 @@ const nextHeading=r=>actionHeadings[r.id]??
 for (const [day,items] of byDate) {
  const label=ordinalDateLabel(day), headline=items.length===1?items[0].title:'Actor briefing: '+label;
  const content=items.map(r=>`<section class="calendar-brief calendar-date-brief" id="${r.id}"><p class="calendar-badge">${labels[r.type]}${details(r)?' · '+details(r):''}</p><h2>${e(r.title)}</h2>${art(r)}<div class="calendar-brief-section"><h3>At a glance</h3><p>${e(r.whatItIs)}</p></div><div class="calendar-brief-section"><h3>Why it might interest you</h3><p>${e(r.whyItMatters)}</p></div><div class="calendar-brief-section"><h3>${nextHeading(r)}</h3><p>${e(r.howToApply)}</p><p>${link(r.source,r.type==='extras'?'Check the official casting call':'Official details and next steps')}</p></div></section>`).join('');
- put(dayFile(day),page(headline,items[0].summary,dayURL(day),`<article>${hero(headline,label)}<div class="calendar-briefs">${content}<p><a href="${root}#month-${day.slice(0,7)}">Back to the calendar</a></p></div></article>`));
+ const moved=rows.filter(r=>r.previousDate===day).map(r=>
+  `<p id="${r.id}"><a href="${dayURL(r.date)}#${r.id}">${e(r.title)}: see ${ordinalDateLabel(r.date)}</a></p>`).join('');
+ put(dayFile(day),page(headline,items[0].summary,dayURL(day),`<article>${hero(headline,label)}<div class="calendar-briefs">${content}${moved}<p><a href="${root}#month-${day.slice(0,7)}">Back to the calendar</a></p></div></article>`));
 }
 const spot=hero('When should you apply to Spotlight?','There is no single submission date for every actor. The route you are using determines what to do next.')+`<article class="calendar-briefs"><section class="calendar-brief"><h2>Joining as a Performer</h2><p>Spotlight sets eligibility criteria based on qualifying work, training or an eligible recommendation. Its standard Performer information does not set a single annual intake. Check the route that applies to you and prepare your evidence, rather than waiting for an imagined opening day.</p><p>${link('https://www.spotlight.com/memberships/performers/','Spotlight Performer membership')}</p></section><section class="calendar-brief"><h2>In your final year of training</h2><p>The Graduate scheme is different. Spotlight says it opens in September and has a January deadline, with access through eligible courses. We haven’t confirmed an exact day for the current intake. Ask your course lead for the date and instructions; don’t assume it means the end of January.</p><p>${link('https://app.spotlight.com/help-and-faqs/graduates-faqs/','Spotlight Graduate membership FAQs')}</p></section><section class="calendar-brief"><h2>Self-tapes, the Prize and help with costs</h2><p>Submitting for a specific job means following that brief’s own deadline. The Spotlight Prize is a separate school-nominated scheme, not the Graduate membership application. Spotlight’s industry resources currently describe the bursary as open all year for eligible performers; read the current terms before relying on it.</p><p>${link('https://www.spotlight.com/spotlight-prize/','Spotlight Prize')} · ${link('https://www.spotlight.com/industry-resources/','Spotlight bursary and industry resources')}</p></section></article>`;
 put('spotlight.html',page('When should you apply to Spotlight?','Spotlight Performer and Graduate membership, the bursary and role deadlines are separate.',root+'spotlight.html',spot));
@@ -106,7 +109,8 @@ const utc=(day,time)=>{
  const offset=(ukHour-localHour+24)%24;
  return new Date(+instant-offset*3600000).toISOString().replace(/[-:]/g,'').replace('.000','');
 };
-const events=rows.flatMap(r=>['BEGIN:VEVENT','UID:'+r.id+'@actinguk.com','DTSTAMP:'+ymd(input.checked)+'T000000Z',
+const events=rows.flatMap(r=>['BEGIN:VEVENT','UID:'+r.id+'@actinguk.com','DTSTAMP:'+ymd(r.revisionDate||input.checked)+'T000000Z',
+ ...(r.sequence?['SEQUENCE:'+r.sequence]:[]),
  r.time?'DTSTART:'+utc(r.date,r.time):'DTSTART;VALUE=DATE:'+ymd(r.date),
  ...(!r.time?['DTEND;VALUE=DATE:'+ymd(plus(r.end||r.date,1))]:[]),
  'SUMMARY:'+esc(r.title),'DESCRIPTION:'+esc(r.summary+' '+r.whatToDo+' Official information: '+r.source),'URL:'+base+dayURL(r.date)+'#'+r.id,'END:VEVENT']);

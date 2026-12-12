@@ -125,19 +125,6 @@ URL:https://actinguk.com/guides/actor-calendar/2026-12-19.html#christmas-ma
  rket-extras
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-04-4@actinguk.com
-DTSTAMP:20261206T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Camden Fringe begins taking applications
-DESCRIPTION:The London festival says show applications begin on 4th January
- \; a closing date is not listed here. Have a short pitch\, a likely runnin
- g time and a realistic venue budget ready. Check the new participation gui
- dance before committing to any fee or venue. Official information: https:/
- /camdenfringe.com/
-URL:https://actinguk.com/guides/actor-calendar/2027-01-04.html#2027-01-04-4
-END:VEVENT
-BEGIN:VEVENT
 UID:syd-tour@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART:20270104T120000Z
@@ -203,6 +190,20 @@ DESCRIPTION:Proforca’s new-work programme asks for theatre company propos
  submit an individual CV as an audition request. Official information: http
  s://www.thelionandunicorntheatre.com/here42027
 URL:https://actinguk.com/guides/actor-calendar/2027-01-10.html#here4
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-4@actinguk.com
+DTSTAMP:20261212T000000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Camden Fringe begins taking applications
+DESCRIPTION:The London festival says show applications begin on 11th Januar
+ y\; a closing date is not listed here. Have a short pitch\, a likely runni
+ ng time and a realistic venue budget ready. Check the new participation gu
+ idance before committing to any fee or venue. Official information: https:
+ //camdenfringe.com/take-part/
+URL:https://actinguk.com/guides/actor-calendar/2027-01-11.html#2027-01-04-4
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-6@actinguk.com

@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "5e53833ffd275a85c1b5fb57137bd169990c794331d9d345f075bd7ad8dcbed8",
-    "data": "8c48860e10b97a4afcdeb28a7859d7f3e6162d7a4038ef9997f99f2ea214b391"
+    "html": "d24f9c81b2d9485c139931463a0097f4048bfcfe1b2209a61a7e28cd0262759e",
+    "data": "d402af066e2d35634a544a1509e64f31c1b924cdeee45d05bfa8a880e5507e51"
   },
   "ui": {
     "eyebrow": "Le journal des comédiens / Les dates à retenir",
@@ -68,7 +68,7 @@
     },
     "2027-01-04-4": {
       "title": "Camden Fringe ouvre ses candidatures",
-      "summary": "Le festival londonien annonce que les candidatures de spectacles ouvrent le 4 janvier ; aucune date de clôture n’est indiquée ici."
+      "summary": "Le festival londonien annonce que les candidatures de spectacles ouvrent le 11 janvier ; aucune date de clôture n’est indiquée ici."
     },
     "2027-01-07-5": {
       "title": "BAFTA Film Awards : présélection",

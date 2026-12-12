@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "5e53833ffd275a85c1b5fb57137bd169990c794331d9d345f075bd7ad8dcbed8",
-    "data": "8c48860e10b97a4afcdeb28a7859d7f3e6162d7a4038ef9997f99f2ea214b391"
+    "html": "d24f9c81b2d9485c139931463a0097f4048bfcfe1b2209a61a7e28cd0262759e",
+    "data": "d402af066e2d35634a544a1509e64f31c1b924cdeee45d05bfa8a880e5507e51"
   },
   "ui": {
     "eyebrow": "El periódico de los actores / Fechas clave",
@@ -68,7 +68,7 @@
     },
     "2027-01-04-4": {
       "title": "Camden Fringe abre la convocatoria",
-      "summary": "El festival londinense indica que el 4 de enero empieza a aceptar propuestas de espectáculos. Aquí no se indica una fecha de cierre."
+      "summary": "El festival londinense indica que el 11 de enero empieza a aceptar propuestas de espectáculos. Aquí no se indica una fecha de cierre."
     },
     "2027-01-07-5": {
       "title": "Lista preliminar de los premios de cine BAFTA",

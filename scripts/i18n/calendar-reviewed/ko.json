@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "5e53833ffd275a85c1b5fb57137bd169990c794331d9d345f075bd7ad8dcbed8",
-    "data": "8c48860e10b97a4afcdeb28a7859d7f3e6162d7a4038ef9997f99f2ea214b391"
+    "html": "d24f9c81b2d9485c139931463a0097f4048bfcfe1b2209a61a7e28cd0262759e",
+    "data": "d402af066e2d35634a544a1509e64f31c1b924cdeee45d05bfa8a880e5507e51"
   },
   "ui": {
     "eyebrow": "배우 신문 / 주요 일정",
@@ -68,7 +68,7 @@
     },
     "2027-01-04-4": {
       "title": "Camden Fringe 공연 지원 접수 시작",
-      "summary": "런던에서 열리는 이 축제는 1월 4일에 공연 지원 접수를 시작한다고 밝혔습니다. 이 캘린더에는 마감일이 명시되어 있지 않습니다."
+      "summary": "런던에서 열리는 이 축제는 1월 11일에 공연 지원 접수를 시작한다고 밝혔습니다. 이 캘린더에는 마감일이 명시되어 있지 않습니다."
     },
     "2027-01-07-5": {
       "title": "BAFTA 영화상 1차 후보 명단",

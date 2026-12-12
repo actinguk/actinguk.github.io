@@ -62,19 +62,19 @@
       "at": "2026-12-10T20:41:28.283Z"
     },
     "https://actinguk.com/": {
-      "hash": "4c89574b9a6478c9ab3692455f35c75194393bcc3e2a76a452a39d54402cad64",
+      "hash": "b78f0f39c0417987a0f8b9a2a97bedb55b94c0416be0636c311682e2d39517d8",
       "status": 200,
-      "at": "2026-12-12T09:42:27.552Z"
+      "at": "2026-12-12T13:41:20.102Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "6ffb5457d26b176a379dee4fa73b18f93b739775906671012a24b5ea4386a1fb",
+      "hash": "f54af573ebd31f03fd83f175b12b676b74cc7be9b74310094c9c86f6a18798d8",
       "status": 200,
-      "at": "2026-12-12T09:42:27.552Z"
+      "at": "2026-12-12T13:41:20.102Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "8a925ad5054ecccba72cf301b6ce387948e8d7e2eea696459889fe0cb9cc9281",
+      "hash": "b45ccf68486630425b78cf933cd1f8978391a19782a3a6e69d2620b0fc2099b8",
       "status": 200,
-      "at": "2026-12-12T01:57:42.807Z"
+      "at": "2026-12-12T13:41:20.102Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "fba6d74eb3990eb4e898ec3d178ae73cc37ec0a5f16dd8c2e88e53ec2ea4be4d",
+      "hash": "7424e0f192db91753ddc24d75427acf688daad992374cfeeeb3e1d1c22b214dd",
       "status": 200,
-      "at": "2026-12-12T01:57:42.807Z"
+      "at": "2026-12-12T13:41:20.102Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "7ac64e91d14fcd490408157437c65c6686373271b001655844fa840bb39f127a",
@@ -955,50 +955,61 @@
       "hash": "337d119f9409378e6bc0cdf78815b2cc6adc5c15356876161ef5d6c07b95c49e",
       "status": 200,
       "at": "2026-12-12T09:42:27.552Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/father-christmas-pins-and-needles-lyric-hammersmith-2026.html": {
+      "hash": "c7150b33d6aa2a345f3d9c941c75c6f6fe9aa2e1dcc5e8ada7ca4d92da09e530",
+      "status": 200,
+      "at": "2026-12-12T13:41:20.102Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/a-dickens-of-a-christmas-park-theatre-maybe-you-like-it-2026.html": {
+      "hash": "33372e1a217e9d266e93ff357d84a451cc25ed24bc9b1508a735aa89d9f49837",
+      "status": 200,
+      "at": "2026-12-12T13:41:20.102Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/antarctica-little-bulb-polka-theatre-december-2026.html": {
+      "hash": "cac007aa82ec89ba323c2d6d216a0c649624b10e2e41a6a5d50e22965e20d84e",
+      "status": 200,
+      "at": "2026-12-12T13:41:20.102Z"
+    },
+    "https://actinguk.com/news/absent-friends-pitlochry-martin-quinn-hannah-donaldson-2027.html": {
+      "hash": "77dccbc02f3aee90161bbd5ceb6e54faee873ea3586374970b1e4c227d6eca3b",
+      "status": 200,
+      "at": "2026-12-12T13:41:20.102Z"
+    },
+    "https://actinguk.com/news/nicholas-farrell-death-of-a-salesman-york-citizens-2027.html": {
+      "hash": "6ed115a3a753a2eb49a19d3ee472207f8e075e9cf8ed22896cede8a6a5381270",
+      "status": 200,
+      "at": "2026-12-12T13:41:20.102Z"
+    },
+    "https://actinguk.com/news/bfi-national-archive-preserves-rivals-disney-plus-uk.html": {
+      "hash": "13f7a731bf0f65128835d0c427a2f8f0fdc928bb526f68fbbd8d4ca299aee69c",
+      "status": 200,
+      "at": "2026-12-12T13:41:20.102Z"
+    },
+    "https://actinguk.com/news/calam-lynch-monet-x-change-georgia-mcbride-sohoplace.html": {
+      "hash": "84d9a7eae1f622565dd8493249d269985607740e1c3486abc264e002ef246b8d",
+      "status": 200,
+      "at": "2026-12-12T13:41:20.102Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "cfb1e0c2d41f04a715ac9cce64f0211edab8d3b5dd9414b2c650c2ca97b942ce",
+      "hash": "e4c2dbb8b34d747cf645d4b5858fb666b899cf52ba89e47575e39af732f3c7b7",
       "status": 204,
-      "at": "2026-12-12T09:42:28.783Z"
+      "at": "2026-12-12T13:41:20.965Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "405a46270084625dca9478c60b3dde8259853f97403a88538ca2cdb72202ccce",
+      "hash": "9fb611e23bb07d770a44e97ba3d84ffab020dda58a2553bfd84e442f90297776",
       "status": 204,
-      "at": "2026-12-12T09:42:29.885Z"
+      "at": "2026-12-12T13:41:22.031Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "cadc03c397e9c8cd4d7a6b17d00fcbf8c34de2ac652b91341ec0df04722a04a6",
+      "hash": "efc69db254e6c433da45ca8d886b9d3b8e5021e97bfe21ba85a6ac355f56fa8d",
       "status": 204,
-      "at": "2026-12-11T12:42:45.346Z"
+      "at": "2026-12-12T13:41:22.791Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:27:56.429Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/cockpit-theatre-in-the-pound-december-scratch-night.html"
-    },
-    {
-      "at": "2026-12-09T23:27:56.537Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/disney-princess-concert-first-uk-ireland-tour-cast.html"
-    },
-    {
-      "at": "2026-12-09T23:27:56.581Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/ding-dong-merrily-diane-walthamstow-december-2026.html"
-    },
-    {
-      "at": "2026-12-09T23:28:42.018Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/equity-personality-rights-briefing-december-2026.html"
-    },
     {
       "at": "2026-12-09T23:28:42.020Z",
       "service": "live",
@@ -2403,6 +2414,42 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-12T13:41:20.102Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/father-christmas-pins-and-needles-lyric-hammersmith-2026.html",
+        "https://actinguk.com/london-fringe-theatre/a-dickens-of-a-christmas-park-theatre-maybe-you-like-it-2026.html",
+        "https://actinguk.com/london-fringe-theatre/antarctica-little-bulb-polka-theatre-december-2026.html",
+        "https://actinguk.com/news/absent-friends-pitlochry-martin-quinn-hannah-donaldson-2027.html",
+        "https://actinguk.com/news/nicholas-farrell-death-of-a-salesman-york-citizens-2027.html",
+        "https://actinguk.com/news/bfi-national-archive-preserves-rivals-disney-plus-uk.html",
+        "https://actinguk.com/news/calam-lynch-monet-x-change-georgia-mcbride-sohoplace.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-12T13:41:20.965Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-12T13:41:22.031Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-12T13:41:22.790Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

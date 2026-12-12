@@ -12,6 +12,7 @@ from inventory import ORIGIN, inventory
 from article_locale import render as render_article
 from language_navigation import localized_destination, localize_anchors, avail_page
 from static_locale import render as render_static
+from legacy_essay_locale import APPROVED as LEGACY_ESSAYS, validate_essay, clean_locale as clean_essay_locale
 from jobs_locale import render as render_jobs
 from home_locale import render as render_home
 from coaches_locale import ROUTE as COACHES_ROUTE, render as render_coaches
@@ -185,14 +186,18 @@ def apply(site, source):
                 if route not in rows or locale not in LOCALES or locale in availability.get(route,set()) or pack.get("reviewed") is not True:
                     raise ValueError("unreviewed, duplicate or noncanonical route")
                 raw=(source/rows[route]).read_text(encoding="utf-8")
-                scripts=re.findall(r'<script\b([^>]*)>',raw,re.I)
-                if any(not (re.search(r'\btype="application/ld\+json"',m) or re.search(r'\bsrc="/assets/analytics\.js"',m)) for m in scripts):
-                    raise ValueError("dynamic markup requires a dedicated localization adapter")
+                legacy_essay=kind=="static" and route in LEGACY_ESSAYS
+                if legacy_essay:
+                    validate_essay(raw,route,source)
+                else:
+                    scripts=re.findall(r'<script\b([^>]*)>',raw,re.I)
+                    if any(not (re.search(r'\btype="application/ld\+json"',m) or re.search(r'\bsrc="/assets/analytics\.js"',m)) for m in scripts):
+                        raise ValueError("dynamic markup requires a dedicated localization adapter")
                 if kind=="jobs":
                     ready=render_jobs(raw,pack)
                 else:
                     ready=render_static(raw,pack,LOCALES[locale]["lang"])
-                ready=re.sub(r'<script\b[^>]*>[\s\S]*?</script>','',ready)
+                ready=clean_essay_locale(ready,route) if legacy_essay else re.sub(r'<script\b[^>]*>[\s\S]*?</script>','',ready)
                 article_pages.setdefault(route,{})[locale]=ready
                 availability.setdefault(route,set()).add(locale)
                 routes.add(route)

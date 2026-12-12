@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/news/elsinore-us-release-uk-january-2027.html",
+  "source_sha256": "384c169ab463085f680f28a30f713380254aa9a3ba968631dfa9dbcd5c17f188",
+  "translations": {
+    "de": {
+      "title": "Elsinore startet im US-Kino vor der britischen Veröffentlichung im Januar",
+      "description": "Simon Stones Film über Ian Charleson kam am 20. November in ausgewählte US-Kinos. Die britische Veröffentlichung ist für den 29. Januar angesetzt.",
+      "category": "Kinostart",
+      "display_date": "22. Dezember 2026",
+      "image_alt": "Billie Piper aus der Elsinore-Besetzung beim TIFF 2026, kein Filmstill",
+      "takeaway": null,
+      "paragraphs": [
+        "Elsinore hat eine weitere Station seines Veröffentlichungskalenders erreicht. Das BFI nennt den 20. November 2026 als Start in ausgewählten US-Kinos über Focus Features. STUDIOCANAL soll den Film am 29. Januar 2027 im Vereinigten Königreich veröffentlichen. Die Europapremiere eröffnete am 7. Oktober das siebzigste BFI London Film Festival.",
+        "Unter der Regie von Simon Stone und nach einem Drehbuch von Stephen Beresford erzählt Elsinore von Ian Charlesons Vorbereitung auf Hamlet am National Theatre angesichts einer schweren Krankheit. Der Film bringt ein sehr konkretes Stück britischer Theatergeschichte ins Kino. Im Mittelpunkt steht die Vorbereitung eines Auftritts.",
+        "Für das britische Festivalpublikum ist die gestaffelte Veröffentlichung wichtig: Eine Galavorführung ist kein landesweiter Kinostart. Der US-Termin gilt für einen begrenzten Start und ist nicht der Beginn des regulären britischen Kinoprogramms. Das BFI nennt den Januartermin für die geplante britische Veröffentlichung.",
+        "Mit den Nominierungen liegt der Film an der Schnittstelle von Theatergeschichte, Kinovertrieb und zeitgenössischem Schauspiel. Unser Urteil gilt erst dem Film selbst. Hier geht es um den angekündigten Veröffentlichungsplan, nicht um Einnahmen oder Publikumsreaktionen."
+      ]
+    },
+    "fr": {
+      "title": "Elsinore arrive dans les cinémas américains avant le Royaume-Uni en janvier",
+      "description": "Le film de Simon Stone sur Ian Charleson est sorti dans certaines salles américaines le 20 novembre ; la sortie britannique est prévue le 29 janvier.",
+      "category": "Sortie cinéma",
+      "display_date": "22 novembre 2026",
+      "image_alt": "Billie Piper, au casting d’Elsinore, au TIFF 2026 ; ce n’est pas une image du film",
+      "takeaway": null,
+      "paragraphs": [
+        "Elsinore a franchi une étape du calendrier de sortie. L’annonce du BFI indique une sortie américaine limitée, par Focus Features, le 20 novembre 2026 ; STUDIOCANAL doit sortir le film au Royaume-Uni le 29 janvier 2027. La première européenne a ouvert le 70e Festival du film de Londres du BFI le 7 octobre.",
+        "Réalisé par Simon Stone et écrit par Stephen Beresford, Elsinore met en scène la préparation d’Ian Charleson pour Hamlet au National Theatre alors qu’il était gravement malade. Le film fait entrer un épisode précis du théâtre britannique au cinéma en plaçant la préparation du rôle au cœur du récit.",
+        "Ce calendrier échelonné importe au public britannique : un gala de festival n’est pas une sortie nationale. La date américaine concerne une sortie limitée, et ne marque pas le début des projections générales au Royaume-Uni. Le BFI cite janvier comme sortie britannique prévue.",
+        "Avec les nominations qui attirent aussi l’attention, le film se situe au croisement de la mémoire du théâtre, de la distribution et de l’interprétation contemporaine. Nous réservons notre jugement à l’œuvre. Il est ici question du calendrier annoncé, et non des résultats en salles ou des réactions du public."
+      ]
+    },
+    "es": {
+      "title": "Elsinore llega a cines de EE. UU. antes de su estreno británico en enero",
+      "description": "La película de Simon Stone sobre Ian Charleson llegó a algunas salas estadounidenses el 20 de noviembre; su estreno británico está previsto para el 29 de enero.",
+      "category": "Estreno cinematográfico",
+      "display_date": "22 de noviembre de 2026",
+      "image_alt": "Billie Piper, del reparto de Elsinore, en TIFF 2026; no es un fotograma",
+      "takeaway": null,
+      "paragraphs": [
+        "Elsinore ha alcanzado otra etapa de su calendario de estreno. El anuncio oficial del BFI indica un estreno limitado en EE. UU. a través de Focus Features el 20 de noviembre de 2026; STUDIOCANAL prevé estrenarla en el Reino Unido el 29 de enero de 2027. Su estreno europeo abrió el 70.º BFI London Film Festival el 7 de octubre.",
+        "Dirigida por Simon Stone a partir de un guion de Stephen Beresford, Elsinore dramatiza la preparación de Ian Charleson para Hamlet en National Theatre mientras afrontaba una enfermedad grave. Lleva a la pantalla un episodio muy concreto del teatro británico y pone en el centro la preparación de un papel.",
+        "El estreno escalonado importa al público británico: una gala de festival no es un estreno nacional. La salida estadounidense es limitada y no marca el inicio de la programación general en el Reino Unido. El BFI señala enero como la salida británica prevista.",
+        "Ahora que las nominaciones también atraen atención, la película se cruza con la memoria teatral, la distribución y la interpretación contemporánea. Reservamos el juicio crítico para la obra. La noticia es el calendario anunciado, no la taquilla ni la reacción del público."
+      ]
+    },
+    "ko": {
+      "title": "《Elsinore》, 1월 영국 개봉 앞두고 미국 일부 극장에",
+      "description": "사이먼 스톤의 이언 찰슨 영화가 11월 20일 미국 일부 극장에서 개봉했다. 영국 예정일은 1월 29일이다.",
+      "category": "영화 개봉",
+      "display_date": "2026년 11월 22일",
+      "image_alt": "TIFF 2026에 참석한 《Elsinore》 출연자 빌리 파이퍼. 영화 스틸이 아님.",
+      "takeaway": null,
+      "paragraphs": [
+        "《Elsinore》가 개봉 일정의 또 다른 단계에 들어섰다. BFI 공식 발표에 따르면 포커스 피처스가 2026년 11월 20일 미국 일부 극장에 개봉했으며 스튜디오카날이 2027년 1월 29일 영국 전역에서 개봉할 예정이다. 10월 7일에는 제70회 BFI 런던 영화제 개막작으로 유럽 초연됐다.",
+        "사이먼 스톤이 연출하고 스티븐 베리스퍼드가 각본을 썼다. 배우 이언 찰슨이 심각한 질병을 겪으면서 내셔널 시어터의 《햄릿》을 준비한 일을 극화한다. 영국 연극사의 구체적인 한 대목을 가져와 연기 준비를 이야기 중심에 둔다.",
+        "개봉 시점의 차이는 영화제를 지켜본 영국 관객에게 중요하다. 갈라 상영과 전국 개봉은 다르다. 미국 날짜는 제한 개봉이며 영국 일반 상영의 시작으로 착각해서는 안 된다. BFI에 따르면 영국 개봉 계획은 1월이다.",
+        "시상식 후보 지명도 주목받으며 연극의 기억, 영화 배급, 현대 연기의 교차점에 놓였다. 작품 평가는 영화 자체를 볼 때까지 미룬다. 기사는 발표된 개봉 일정에 관한 것이지 흥행이나 관객 반응에 관한 것이 아니다."
+      ]
+    },
+    "zh-cn": {
+      "title": "《Elsinore》先在美国部分影院上映，英国排在一月",
+      "description": "西蒙·斯通关于伊恩·查尔森的电影于11月20日进入美国指定影院，英国上映安排在1月29日。",
+      "category": "电影发行",
+      "display_date": "2026年11月22日",
+      "image_alt": "《Elsinore》演员比莉·派珀出席2026年多伦多国际电影节，并非电影剧照。",
+      "takeaway": null,
+      "paragraphs": [
+        "《Elsinore》的发行来到新的节点。英国电影协会公告称，该片经焦点影业于2026年11月20日在美国部分影院上映；STUDIOCANAL 计划于2027年1月29日在全英国发行。影片此前于10月7日为第七十届英国电影协会伦敦电影节揭幕，作欧洲首映。",
+        "西蒙·斯通执导，斯蒂芬·贝雷斯福德编剧。《Elsinore》呈现演员伊恩·查尔森在身患重病时如何为英国国家剧院版《哈姆雷特》做准备。它把一段具体的英国剧场历史搬上银幕，把准备表演本身放在叙事中心。",
+        "对关注电影节的英国观众来说，分批发行意味深长：一次盛大放映并不是全国院线上映。美国日期只适用于有限发行，英国观众不应把它当成本地普遍放映的起点。英国电影协会把一月的日期列为英国发行计划。",
+        "随着奖项提名也引起关注，这部片坐落在剧场记忆、电影发行与当代表演的交界。批评判断要留给作品本身。这里报道的是公布的发行日程，不是票房结果或观众反应。"
+      ]
+    },
+    "ja": {
+      "title": "『Elsinore』、1月の英国公開に先立ち米国で限定公開",
+      "description": "イアン・チャールソンを描くサイモン・ストーン作品が11月20日に米国の一部劇場で公開。英国は1月29日の予定。",
+      "category": "映画公開",
+      "display_date": "2026年11月22日",
+      "image_alt": "TIFF 2026に出席した『Elsinore』出演者ビリー・パイパー。映画の場面写真ではない。",
+      "takeaway": null,
+      "paragraphs": [
+        "『Elsinore』の公開日程が一段進んだ。BFIの公式発表ではフォーカス・フィーチャーズが2026年11月20日に米国の一部劇場で公開し、STUDIOCANALが2027年1月29日に英国全土で公開する予定。10月7日に第70回BFIロンドン映画祭のオープニング作品として欧州初上映された。",
+        "サイモン・ストーンが監督、スティーヴン・ベレスフォードが脚本を担当。俳優イアン・チャールソンが重い病と向き合いながらナショナル・シアターで『ハムレット』を準備したことを描く。英国演劇史の具体的な一節を映画に移し、演じる準備を中心に置く。",
+        "段階的な日程は映画祭を追う英国の観客に重要だ。ガラ上映と全国公開は別。米国の日付は限定公開であり、英国の一般上映開始ではない。BFIは1月の日付を英国公開予定として案内している。",
+        "賞のノミネートも注目され、演劇の記憶、映画配給、現代の演技が交差する作品になった。批評的判断は作品そのものを観るまで保留したい。ここで伝えるのは発表された日程であって、興行成績や観客の反応ではない。"
+      ]
+    },
+    "it": {
+      "title": "Elsinore esce negli Stati Uniti prima del debutto britannico di gennaio",
+      "description": "Il film di Simon Stone su Ian Charleson è arrivato in alcune sale statunitensi il 20 novembre; l’uscita britannica è fissata per il 29 gennaio.",
+      "category": "Uscita al cinema",
+      "display_date": "22 dicembre 2026",
+      "image_alt": "Billie Piper, del cast di Elsinore, al TIFF 2026, non un fotogramma del film",
+      "takeaway": null,
+      "paragraphs": [
+        "Elsinore è arrivato a un’altra tappa del calendario delle uscite. Il BFI indica il 20 novembre 2026 per la distribuzione in alcune sale statunitensi tramite Focus Features. STUDIOCANAL dovrebbe distribuirlo in tutto il Regno Unito il 29 gennaio 2027. La prima europea ha inaugurato il settantesimo BFI London Film Festival il 7 ottobre.",
+        "Diretto da Simon Stone su sceneggiatura di Stephen Beresford, Elsinore racconta la preparazione di Ian Charleson per Amleto al National Theatre mentre affrontava una grave malattia. Porta al cinema un episodio preciso della storia teatrale britannica e mette al centro il lavoro di preparazione di un ruolo.",
+        "L’uscita scaglionata conta per chi ha seguito il festival: una proiezione di gala non è l’apertura della programmazione nazionale. La data statunitense riguarda un numero limitato di sale e non segna l’inizio delle proiezioni ordinarie britanniche. Il BFI indica gennaio come uscita prevista nel Regno Unito.",
+        "Con le candidature ai premi, il film mette insieme memoria del teatro, distribuzione cinematografica e interpretazione contemporanea. Per un giudizio aspettiamo di vedere il film. Qui riportiamo il calendario annunciato, non gli incassi o la risposta del pubblico."
+      ]
+    },
+    "uk": {
+      "title": "«Elsinore» виходить в окремих кінотеатрах США перед січневим виходом у британський прокат",
+      "description": "Фільм Саймона Стоуна про Ієна Чарлсона вийшов в окремих кінотеатрах США 20 листопада; британський прокат заплановано на 29 січня.",
+      "category": "Кінопрокат",
+      "display_date": "22 листопада 2026 року",
+      "image_alt": "Акторка «Elsinore» Біллі Пайпер на TIFF 2026 року, не кадр із фільму.",
+      "takeaway": null,
+      "paragraphs": [
+        "У графіку прокату «Elsinore» настав іще один етап. Офіційне повідомлення BFI вказує обмежений вихід у США за участі Focus Features 20 листопада 2026 року, а STUDIOCANAL має випустити фільм по всій Великій Британії 29 січня 2027 року. Європейська прем’єра відкрила сімдесятий Лондонський кінофестиваль BFI 7 жовтня.",
+        "«Elsinore» Саймона Стоуна за сценарієм Стівена Бересфорда показує підготовку Ієна Чарлсона до ролі Гамлета в National Theatre, поки актор боровся з тяжкою хворобою. Фільм переносить на екран дуже конкретний епізод британського театру й ставить у центр саму підготовку до виступу.",
+        "Поетапний випуск важливий для британських глядачів, які стежили за фестивалем: урочистий показ не дорівнює загальнонаціональному прокату. Американська дата стосується обмеженого прокату, а не початку звичайних місцевих показів у Британії. BFI називає січневу дату запланованим британським випуском.",
+        "Тепер, коли увагу привертають і номінації, фільм опиняється на перетині театральної пам’яті, кінопрокату й сучасного виконання. Критичне судження залишимо для самої роботи. Тут ідеться про оголошений графік прокату, а не про касові результати чи відгуки глядачів."
+      ]
+    }
+  }
+}

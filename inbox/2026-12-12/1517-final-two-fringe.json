@@ -1,0 +1,60 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "nine-night-kiln-theatre-january-extension-2027",
+    "date": "2026-12-12",
+    "title": "Nine Night takes Kiln Theatre into January",
+    "description": "Amit Sharma’s new production of Natasha Gordon’s family drama runs to 9 January, with two access performances still ahead in December.",
+    "category": "London theatre",
+    "subjectKey": "theatre:nine-night-kiln-2026",
+    "developmentKey": "january-extension-and-december-access",
+    "source": "https://kilntheatre.com/whats-on/nine-night/",
+    "venue": "Kiln Theatre",
+    "endDate": "2027-01-09",
+    "paragraphs": [
+      "Kiln Theatre’s production of Nine Night has performances in Kilburn through to Saturday 9 January 2027. The theatre’s booking calendar lists January matinees and evenings, with two more December access performances before the New Year. Amit Sharma directs this new staging of Natasha Gordon’s debut play, which follows a family gathering for a traditional Jamaican wake after the death of Gloria.",
+      "A wake gives the characters a reason to keep welcoming people into the house, even as the gathering makes it harder to keep old disagreements private. The casting includes Llewella Gideon as Auntie Maggie, Estella Daniels as Trudy and Sonya Cassidy as Sophie. For actors interested in ensemble work, the useful question is what changes when another person comes into the room. In a family play, who is listening can matter as much as who has the next line.",
+      "Kiln lists an audio-described performance at 7.30pm on Thursday 17 December, preceded by a touch tour, and a captioned performance at 7.30pm on Tuesday 22 December. The show runs for 95 minutes without an interval, and the venue gives a ticket price range of £15 to £45. Check the booking calendar for the performance and access arrangements you need. This is a performance listing, not a casting call."
+    ],
+    "actorTakeaway": "Watch how the presence of a new arrival changes what a family member can say out loud, without changing what they want.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kiln_Theatre.jpg",
+      "alt": "Kiln Theatre entrance on Kilburn High Road, 2019 archive venue photograph",
+      "credit": "QueensOfTheHighRoad / Wikimedia Commons (2019 archive venue photograph, CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiln_Theatre.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 1927,
+      "height": 2569
+    }
+  },
+  {
+    "section": "london-fringe-theatre",
+    "slug": "taylor-mac-holiday-sauce-walthamstow-2026",
+    "date": "2026-12-12",
+    "title": "Taylor Mac brings a different kind of Christmas cabaret to Walthamstow",
+    "description": "Holiday Sauce makes its UK stage premiere at Soho Theatre Walthamstow, with a live band and familiar songs heard from a different angle.",
+    "category": "Cabaret",
+    "source": "https://sohotheatre.com/events/taylor-mac-holiday-sauce/",
+    "subjectKey": "production:taylor-mac-holiday-sauce-2026",
+    "developmentKey": "uk-premiere-walthamstow",
+    "venue": "Soho Theatre Walthamstow",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-23",
+    "paragraphs": [
+      "The Christmas songbook arrives with so much emotional instruction that it is easy to forget performers can change what the songs mean. Taylor Mac’s Holiday Sauce, which makes its UK premiere at Soho Theatre Walthamstow from 17 to 23 December, puts that possibility at the centre of a festive cabaret. The show brings together live music and burlesque and treats chosen family as something to celebrate, rather than assuming everyone has the same reasons for going home.",
+      "Soho Theatre and Pomegranate Arts present the run in the Walthamstow auditorium. Mac is joined by designer Machine Dazzle and a band, with Matt Ray credited as musical director, arranger and pianist. The venue lists a running time of two hours and recommends the show for audiences aged 16 and over. Check Soho Theatre’s own listing for current availability and prices.",
+      "For actors who work with music, the interesting question is what happens before a familiar number starts. How much does the performer need to establish about who is singing and who is listening before an audience hears an old lyric afresh? Cabaret can make that relationship unusually legible because the listener is often addressed directly. It is worth noticing which moments depend on the arrangement and which on the performer’s decision to let the room sit with a line. This is a ticketed performance, not a casting opportunity."
+    ],
+    "actorTakeaway": "Listen for the point at which a familiar song changes meaning. Was it the arrangement, a change of address, or simply the performer letting a line land?",
+    "fringePickNote": "A chance to watch how direct address and live arrangement change what an audience hears in a well-known song.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Granada_Cinema_Walthamstow_10_01_2026.jpg/960px-Granada_Cinema_Walthamstow_10_01_2026.jpg",
+      "alt": "The restored auditorium at Soho Theatre Walthamstow, photographed in January 2026",
+      "credit": "Venue photograph: Diomedes1962 / Wikimedia Commons (CC0 1.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Granada_Cinema_Walthamstow_10_01_2026.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 960,
+      "height": 720
+    }
+  }
+]

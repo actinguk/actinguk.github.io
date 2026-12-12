@@ -2321,6 +2321,30 @@
       "subjectKey": "initiative:bfi-disney-uk-streaming-archive",
       "developmentKey": "december-2026-preservation-agreement",
       "status": "published"
+    },
+    {
+      "url": "/news/nicholas-farrell-death-of-a-salesman-york-citizens-2027.html",
+      "date": "2026-12-12",
+      "title": "Nicholas Farrell will play Willy Loman in a York and Glasgow co-production",
+      "description": "York Theatre Royal and Citizens Theatre name the full cast for Dominic Hill’s revival of Death of a Salesman, opening in March.",
+      "category": "Regional theatre",
+      "source": "https://www.yorktheatreroyal.co.uk/latest/york-theatre-royal-and-citizens-theatre-announce-full-casting-for-revival-of-arthur-millers-death-of-a-salesman/",
+      "storyKey": "production:death-of-a-salesman-york-citizens-2027/december-2026-full-casting",
+      "subjectKey": "production:death-of-a-salesman-york-citizens-2027",
+      "developmentKey": "december-2026-full-casting",
+      "status": "published"
+    },
+    {
+      "url": "/news/absent-friends-pitlochry-martin-quinn-hannah-donaldson-2027.html",
+      "date": "2026-12-12",
+      "title": "Martin Quinn and Hannah Donaldson join Pitlochry’s Absent Friends",
+      "description": "Owen Horsley sets Alan Ayckbourn’s comedy in 1980s Scotland for the opening production of Alan Cumming’s second season.",
+      "category": "Regional theatre",
+      "source": "https://www.pitlochryfestivaltheatre.com/absent-friends-cast-announcement/",
+      "storyKey": "production:absent-friends-pitlochry-2027/december-2026-full-casting",
+      "subjectKey": "production:absent-friends-pitlochry-2027",
+      "developmentKey": "december-2026-full-casting",
+      "status": "published"
     }
   ],
   "removed": [

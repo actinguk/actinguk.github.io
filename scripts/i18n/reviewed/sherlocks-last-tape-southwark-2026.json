@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/sherlocks-last-tape-southwark-2026.html",
+  "source_sha256": "d0fcb0e3ce662d394fecec704bd8b15ad21964b38b8314212f003aac75c0b813",
+  "translations": {
+    "de": {
+      "title": "Sherlock Holmes entdeckt die verstörenden Möglichkeiten von Tonaufnahmen",
+      "description": "Rosanna Mallinsons Psychothriller war ab 10. Dezember in The Little am Southwark Playhouse Borough angekündigt.",
+      "category": "Stückvorschau",
+      "display_date": "2. Dezember 2026",
+      "image_alt": "Southwark Playhouse Borough am Newington Causeway",
+      "takeaway": null,
+      "paragraphs": [
+        "Crag Pit Studios bringt Sherlock’s Last Tape vom 10. Dezember bis 9. Januar ans Southwark Playhouse Borough. Rosanna Mallinson schrieb und inszenierte das Stück, das die Welt des Detektivs in die Zeit analoger Aufnahmen und einer aufkommenden Internetkultur versetzt. Simon Gleave spielt Sherlock.",
+        "Die Handlung beginnt in den ersten Jahren dieses Jahrhunderts mit einem Vortrag an einer Polizeiakademie. Ein Redner stellt Material aus früheren Ermittlungen vor, darunter eine rätselhafte Aufnahme aus Undershaw, Arthur Conan Doyles ehemaligem Wohnhaus. Zwei vermisste Jungen und die Verbreitung der Aufnahme im Internet geben dem Rätsel seine verstörende Gegenwartsnähe.",
+        "Richard Durning verantwortet Komposition und Sounddesign, Clancy Flynn Bühne und Licht, Flo Wiedenbach Video. Uns interessiert, wie jemand im Zusammenspiel mit Aufnahmen Autorität gewinnt und das Publikum trotzdem daran zweifeln lässt, was es hört. Im Krimi versprechen Beweise meist Klarheit. Hier scheint das Medium selbst Teil des Problems zu sein.",
+        "Die Produktion spielt in The Little ohne Pause. Eine Vorstellung mit Untertiteln ist für den 6. Januar um 19.30 Uhr angesetzt. Das Theater empfiehlt sie ab 14 Jahren und weist auf intensive Ton- und Lichteffekte hin."
+      ]
+    },
+    "fr": {
+      "title": "Sherlock Holmes face aux possibilités inquiétantes du son enregistré",
+      "description": "Le thriller psychologique de Rosanna Mallinson était annoncé à partir du 10 décembre dans The Little au Southwark Playhouse Borough.",
+      "category": "Présentation de production",
+      "display_date": "2 décembre 2026",
+      "image_alt": "Le Southwark Playhouse Borough sur Newington Causeway",
+      "takeaway": null,
+      "paragraphs": [
+        "Crag Pit Studios présente Sherlock’s Last Tape au Southwark Playhouse Borough du 10 décembre au 9 janvier. Écrite et mise en scène par Rosanna Mallinson, la pièce situe l’univers du détective à l’époque des enregistrements analogiques et d’un Internet naissant. Simon Gleave joue Sherlock.",
+        "L’action commence par une conférence dans une école de police au début de ce siècle. L’orateur présente des éléments d’enquêtes passées, dont un mystérieux enregistrement découvert à Undershaw, l’ancienne demeure d’Arthur Conan Doyle. La disparition de deux garçons et la circulation de l’enregistrement en ligne donnent au mystère sa dimension contemporaine et troublante.",
+        "Richard Durning signe la composition et le son, Clancy Flynn le décor et les lumières, et Flo Wiedenbach la vidéo. Nous aimerions voir comment un interprète peut s’imposer face à un enregistrement tout en laissant le public douter de ce qu’il entend. Dans un récit policier, une preuve promet d’éclaircir les choses ; ici, le support lui-même semble faire partie du problème.",
+        "La pièce se joue sans entracte dans The Little. Une représentation surtitrée est prévue le 6 janvier à 19 h 30. Le théâtre la conseille à partir de 14 ans et signale des effets sonores et lumineux intenses."
+      ]
+    },
+    "es": {
+      "title": "Sherlock Holmes se enfrenta a las inquietantes posibilidades del sonido grabado",
+      "description": "El thriller psicológico de Rosanna Mallinson se anunció a partir del 10 de diciembre en The Little, en Southwark Playhouse Borough.",
+      "category": "Previa de producción",
+      "display_date": "2 de diciembre de 2026",
+      "image_alt": "Southwark Playhouse Borough en Newington Causeway",
+      "takeaway": null,
+      "paragraphs": [
+        "Crag Pit Studios presenta Sherlock’s Last Tape en Southwark Playhouse Borough del 10 de diciembre al 9 de enero. Escrita y dirigida por Rosanna Mallinson, sitúa el mundo del detective en una época de grabaciones analógicas y de cultura de internet incipiente. Simon Gleave interpreta a Sherlock.",
+        "La acción empieza con una conferencia en una academia de policía a principios de este siglo. El ponente presenta material de investigaciones anteriores, entre él una grabación misteriosa descubierta en Undershaw, antigua residencia de Arthur Conan Doyle. La desaparición de dos muchachos y la circulación de la grabación en internet le dan al misterio una dimensión contemporánea e inquietante.",
+        "Richard Durning firma la composición y el diseño sonoro, Clancy Flynn la escenografía y la iluminación, y Flo Wiedenbach el vídeo. Nos interesa cómo un actor que trabaja con material grabado puede transmitir autoridad sin impedir que el público dude de lo que oye. En la ficción detectivesca, las pruebas suelen prometer claridad; aquí el propio medio parece formar parte del problema.",
+        "La obra se representa sin intermedio en The Little. Hay una función con subtítulos programada para el 6 de enero a las 19:30. El teatro recomienda la obra a partir de los 14 años y advierte de efectos sonoros y lumínicos intensos."
+      ]
+    },
+    "ko": {
+      "title": "셜록 홈스가 마주한 녹음의 불길한 가능성",
+      "description": "로재나 맬린슨의 심리 스릴러는 사우스워크 플레이하우스 버러의 더 리틀에서 12월 10일부터로 안내됐다.",
+      "category": "공연 프리뷰",
+      "display_date": "2026년 12월 2일",
+      "image_alt": "뉴잉턴 코즈웨이의 사우스워크 플레이하우스 버러",
+      "takeaway": null,
+      "paragraphs": [
+        "크래그 핏 스튜디오스의 《Sherlock’s Last Tape》가 12월 10일부터 1월 9일까지 사우스워크 플레이하우스 버러에서 공연한다. 로재나 맬린슨이 쓰고 연출했으며, 탐정의 세계를 아날로그 녹음과 초기 인터넷 문화가 공존하는 시대에 놓았다. 사이먼 글리브가 셜록이다.",
+        "21세기 초 경찰학교 강의에서 시작한다. 발표자는 과거 수사 자료를 보여 주며 아서 코넌 도일의 옛집 언더쇼에서 발견한 수수께끼의 녹음도 소개한다. 실종된 소년 둘과 인터넷에 퍼진 녹음이 미스터리에 불안한 현대적 얼굴을 준다.",
+        "리처드 더닝이 작곡·음향, 클랜시 플린이 무대·조명, 플로 비덴바흐가 영상을 맡는다. 녹음과 함께 작업하는 배우가 권위를 세우면서도 관객에게 들리는 것을 의심할 여지를 어떻게 남길지 궁금하다. 탐정물의 증거는 대개 명확함을 약속하지만 여기서는 매체 자체가 문제의 일부다.",
+        "더 리틀에서 중간 휴식 없이 진행된다. 자막 회차는 1월 6일 오후 7시 30분 예정이다. 극장은 14세 이상을 권장하며 강한 음향·조명 효과를 안내한다."
+      ]
+    },
+    "zh-cn": {
+      "title": "福尔摩斯遇上让人不安的录音可能性",
+      "description": "罗莎娜·马林森的心理惊悚剧在 Southwark Playhouse Borough 的 The Little 原定于12月10日开演。",
+      "category": "制作前瞻",
+      "display_date": "2026年12月2日",
+      "image_alt": "纽因顿堤道上的 Southwark Playhouse Borough。",
+      "takeaway": null,
+      "paragraphs": [
+        "Crag Pit Studios 将《Sherlock’s Last Tape》带到 Southwark Playhouse Borough，排期从12月10日至1月9日。罗莎娜·马林森编剧并执导，把这位侦探的世界放进模拟录音和互联网文化刚兴起的年代。西蒙·格利夫饰演福尔摩斯。",
+        "开场是本世纪初一所警校的讲座。讲者展示过去调查中的一些资料，包括在阿瑟·柯南·道尔旧居安德肖发现的一卷神秘录音。两个男孩失踪，录音又在网上流传，让这个谜有了令人不安的当代意味。",
+        "理查德·德宁作曲并设计声音，克兰西·弗林设计布景和灯光，弗洛·维登巴赫制作视频。我们想看，演员怎样一边与录制素材一起工作，一边建立可信度，同时允许观众怀疑自己的耳朵。侦探故事中的证据通常帮助澄清真相；这里，媒介本身似乎就是问题的一部分。",
+        "演出在 The Little 上演，不设中场休息。1月6日晚上7点半安排有字幕场。场馆建议14岁及以上观看，提醒剧中有较强的声音和灯光效果。"
+      ]
+    },
+    "ja": {
+      "title": "シャーロック・ホームズが出会う録音の不穏な可能性",
+      "description": "ロザンナ・マリンソンの心理スリラーは、サザーク・プレイハウス・バラのザ・リトルで12月10日からと告知された。",
+      "category": "公演プレビュー",
+      "display_date": "2026年12月2日",
+      "image_alt": "ニューイントン・コーズウェイのサザーク・プレイハウス・バラ",
+      "takeaway": null,
+      "paragraphs": [
+        "クラッグ・ピット・スタジオズの『Sherlock’s Last Tape』は、サザーク・プレイハウス・バラで12月10日から1月9日まで。ロザンナ・マリンソンが書いて演出し、探偵の世界をアナログ録音と黎明期のインターネット文化が交わる時代に置く。シャーロック役はサイモン・グリーヴ。",
+        "物語は今世紀初頭の警察学校の講義から始まる。講師は昔の捜査資料を示し、アーサー・コナン・ドイルの旧宅アンダーショーで見つかった謎の録音も紹介する。行方不明の少年二人と、ネットに拡散した録音が怪事件に現代的な不気味さを与える。",
+        "リチャード・ダーニングが作曲と音響、クランシー・フリンが舞台と照明、フロ・ヴィーデンバッハが映像を担当。録音と共演する俳優が権威を示しながら、観客に聞こえたものを疑う余地をどう残すかが気になる。探偵ものでは証拠が真相を明らかにするはずだが、ここでは媒体そのものが問題の一部らしい。",
+        "ザ・リトルで休憩なし。字幕付き公演は1月6日19時30分を予定。会場は14歳以上を推奨し、強い音と照明効果について注意を出している。"
+      ]
+    },
+    "it": {
+      "title": "Sherlock Holmes incontra le possibilità inquietanti del suono registrato",
+      "description": "Il thriller psicologico di Rosanna Mallinson era annunciato dal 10 dicembre al The Little del Southwark Playhouse Borough.",
+      "category": "Anteprima di spettacolo",
+      "display_date": "2 dicembre 2026",
+      "image_alt": "Il Southwark Playhouse Borough su Newington Causeway",
+      "takeaway": null,
+      "paragraphs": [
+        "Crag Pit Studios porta Sherlock’s Last Tape al Southwark Playhouse Borough dal 10 dicembre al 9 gennaio. Scritto e diretto da Rosanna Mallinson, il lavoro colloca il mondo del detective nell’epoca delle registrazioni analogiche e della nascente cultura di internet. Simon Gleave interpreta Sherlock.",
+        "L’azione comincia nei primi anni di questo secolo con una lezione in un’accademia di polizia. Un relatore presenta materiale di precedenti indagini, tra cui una misteriosa registrazione scoperta a Undershaw, un tempo dimora di Arthur Conan Doyle. Due ragazzi scomparsi e la circolazione online della registrazione danno al mistero una dimensione contemporanea inquietante.",
+        "Richard Durning cura composizione e suono, Clancy Flynn scene e luci e Flo Wiedenbach il video. Ci incuriosisce come un interprete possa mantenere autorevolezza accanto al materiale registrato lasciando al pubblico spazio per dubitare di quello che sente. Nel giallo la prova di solito promette chiarezza; qui è il mezzo stesso a sembrare parte del problema.",
+        "La produzione va in scena al The Little senza intervallo. Una recita con sottotitoli è prevista per il 6 gennaio alle 19.30. Il teatro la consiglia dai quattordici anni e avverte che ci sono effetti sonori e luminosi intensi."
+      ]
+    },
+    "uk": {
+      "title": "Шерлок Голмс стикається з тривожними можливостями звукозапису",
+      "description": "Психологічний трилер Розанни Маллінсон заявили з 10 грудня в залі The Little театру Southwark Playhouse Borough.",
+      "category": "Передогляд постановки",
+      "display_date": "2 грудня 2026 року",
+      "image_alt": "Southwark Playhouse Borough на Ньюінґтон-Козвей.",
+      "takeaway": null,
+      "paragraphs": [
+        "Crag Pit Studios привозить «Sherlock’s Last Tape» до Southwark Playhouse Borough з 10 грудня до 9 січня. Розанна Маллінсон написала й поставила виставу, помістивши світ детектива в епоху аналогових записів і зародження інтернет-культури. Шерлока грає Саймон Ґлів.",
+        "Дія починається з лекції в поліцейській академії на початку цього століття. Лектор представляє матеріали давніших розслідувань, зокрема загадковий запис, знайдений в Андершоу, колишньому домі Артура Конан Дойла. Двоє зниклих хлопців і поширення запису в інтернеті надають загадці тривожного сучасного виміру.",
+        "Річард Дернінґ відповідає за музику та звукове оформлення, Кленсі Флінн — за сценографію і світло, Фло Віденбах — за відео. Нам цікаво, як актор, працюючи поруч із записом, може викликати довіру, водночас залишаючи глядачам простір для сумніву в почутому. У детективі доказ зазвичай обіцяє ясність, тут же частиною проблеми, схоже, є сам носій.",
+        "У The Little вистава йде без антракту. На 6 січня о 19:30 заплановано показ із субтитрами. Театр радить виставу глядачам від чотирнадцяти років і попереджає про інтенсивні звукові та світлові ефекти."
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/news/seagull-globe-cast-2027.html",
+  "source_sha256": "a99591a3bf238966205932c7e4a321b1902789a2150ba0885fe3b419bd3077a7",
+  "translations": {
+    "de": {
+      "title": "Michelle Terry führt Tschechows unruhige Gesellschaft am Globe an",
+      "description": "Caroline Steinbeis inszeniert Die Möwe mit Angus Imrie, Margot Escourbiac und Edward Hogg im Ensemble.",
+      "category": "Theaternachrichten",
+      "display_date": "2. Dezember 2026",
+      "image_alt": "Publikum in Shakespeare’s Globe vor einer Aufführung von Troilus und Cressida 2009",
+      "takeaway": null,
+      "paragraphs": [
+        "Shakespeare’s Globe hat das Ensemble für Anton Tschechows Die Möwe angekündigt. Michelle Terry spielt Arkadina im Sam Wanamaker Playhouse. Die Produktion ist vom 15. Januar bis 10. April 2027 angesetzt. Regisseurin Caroline Steinbeis und Übersetzer Rory Mullarkey arbeiten nach Drei Schwestern erneut zusammen.",
+        "Angus Imrie spielt Konstantin, Margot Escourbiac Nina und Edward Hogg Trigorin. Anushka Chakravarti spielt Mascha, Richard Cant Sorin und Richard Katz Dorn. Becky Paris verantwortet das Casting.",
+        "Für Menschen, die sich für den Schauspielberuf interessieren, ist Tschechows Stück besonders aufschlussreich. Die Figuren vergleichen sich ständig mit dem scheinbaren Erfolg der anderen. Künstlerische Experimente, der Wunsch nach Anerkennung und die Demütigungen unerwiderter Zuneigung teilen sich denselben häuslichen Raum. Uns interessiert, wie diese widerstreitenden Ambitionen in der vergleichsweise intimen Spielstätte des Globe wirken könnten.",
+        "Oli Townsend verantwortet die Ausstattung, Azusa Ono die Gestaltung mit Kerzenlicht und Oliver Vibrans die Musik. Statt einer großen Schau künstlerischer Verzweiflung kann die Architektur eine Begegnung aus nächster Nähe mit Menschen ermöglichen, deren Ehrgeiz ihr Verständnis füreinander immer wieder überholt."
+      ]
+    },
+    "fr": {
+      "title": "Michelle Terry mène la réunion inquiète de Tchekhov au Globe",
+      "description": "Caroline Steinbeis met en scène La Mouette avec notamment Angus Imrie, Margot Escourbiac et Edward Hogg.",
+      "category": "Actualités du théâtre",
+      "display_date": "2 décembre 2026",
+      "image_alt": "Le public du Shakespeare’s Globe avant une représentation de Troïlus et Cressida en 2009",
+      "takeaway": null,
+      "paragraphs": [
+        "Le Shakespeare’s Globe a annoncé la distribution de La Mouette d’Anton Tchekhov. Michelle Terry joue Arkadina au Sam Wanamaker Playhouse. Prévue du 15 janvier au 10 avril 2027, la production réunit la metteuse en scène Caroline Steinbeis et le traducteur Rory Mullarkey après leur collaboration sur Les Trois Sœurs.",
+        "Angus Imrie joue Konstantin, Margot Escourbiac Nina et Edward Hogg Trigorine. Anushka Chakravarti joue Macha, Richard Cant Sorine et Richard Katz Dorn. Becky Paris dirige le casting.",
+        "La pièce est révélatrice pour qui s’intéresse au métier. Ses personnages comparent sans cesse ce qu’ils ont accompli aux succès apparents des autres. L’expérimentation artistique, la soif de reconnaissance et l’humiliation d’une affection sans retour occupent le même espace domestique. Nous aimerions voir comment ces ambitions concurrentes se perçoivent dans l’intimité du théâtre intérieur du Globe.",
+        "Oli Townsend conçoit le décor, Azusa Ono l’éclairage à la bougie et Oliver Vibrans la musique. Plutôt qu’un grand spectacle du désespoir artistique, l’architecture permet de rencontrer de près des gens dont les ambitions dépassent sans cesse leur compréhension mutuelle."
+      ]
+    },
+    "es": {
+      "title": "Michelle Terry encabeza la incómoda reunión de Chéjov en el Globe",
+      "description": "Caroline Steinbeis dirige La gaviota, con Angus Imrie, Margot Escourbiac y Edward Hogg entre el reparto.",
+      "category": "Noticias de teatro",
+      "display_date": "2 de diciembre de 2026",
+      "image_alt": "El público de Shakespeare’s Globe antes de una función de Troilo y Crésida en 2009",
+      "takeaway": null,
+      "paragraphs": [
+        "Shakespeare’s Globe ha anunciado el reparto de La gaviota de Antón Chéjov, con Michelle Terry como Arkádina en Sam Wanamaker Playhouse. La producción, programada del 15 de enero al 10 de abril de 2027, vuelve a reunir a Caroline Steinbeis como directora y a Rory Mullarkey como traductor tras su colaboración en Las tres hermanas.",
+        "Angus Imrie interpreta a Konstantín, Margot Escourbiac a Nina y Edward Hogg a Trigorin. Anushka Chakravarti hace de Masha, Richard Cant de Sorin y Richard Katz de Dorn. Becky Paris dirige el casting.",
+        "La obra dice mucho sobre la profesión. Los personajes comparan siempre sus logros con el éxito aparente de los demás. La experimentación artística, el deseo de reconocimiento y la humillación del afecto no correspondido comparten el espacio doméstico. Nos interesa cómo se perciben esas ambiciones enfrentadas en la intimidad del teatro interior del Globe.",
+        "Oli Townsend firma el diseño escénico, Azusa Ono la iluminación con velas y Oliver Vibrans la composición. En vez de un gran espectáculo sobre la desesperación artística, la arquitectura ofrece un encuentro cercano con personas cuyas ambiciones desbordan constantemente lo que unas comprenden de otras."
+      ]
+    },
+    "ko": {
+      "title": "미셸 테리, 글로브에서 체호프의 불편한 모임을 이끌다",
+      "description": "캐럴라인 스타인바이스가 연출한 《갈매기》에 앵거스 임리, 마르고 에스쿠르비아크, 에드워드 호그 등이 출연한다.",
+      "category": "연극 뉴스",
+      "display_date": "2026년 12월 2일",
+      "image_alt": "2009년 《트로일러스와 크레시다》 공연 전 셰익스피어스 글로브의 관객",
+      "takeaway": null,
+      "paragraphs": [
+        "셰익스피어스 글로브가 샘 워너메이커 플레이하우스에서 공연하는 안톤 체호프의 《갈매기》 출연진을 발표했다. 미셸 테리가 아르카디나를 맡는다. 2027년 1월 15일~4월 10일 공연 예정이며, 《세 자매》를 함께한 캐럴라인 스타인바이스 연출과 로리 멀라키 번역이 다시 만난다.",
+        "앵거스 임리가 콘스탄틴, 마르고 에스쿠르비아크가 니나, 에드워드 호그가 트리고린을 연기한다. 아누슈카 차크라바르티는 마샤, 리처드 캔트는 소린, 리처드 카츠는 도른이다. 베키 패리스가 캐스팅을 맡는다.",
+        "배우의 직업에 관심 있는 사람에게 체호프의 희곡은 특히 많은 것을 보여 준다. 인물들은 자기 성취를 다른 사람의 겉으로 보이는 성공과 끊임없이 비교한다. 예술적 실험과 인정 욕구, 보답받지 못한 사랑의 굴욕이 같은 가정 공간을 차지한다. 글로브 실내 극장의 비교적 가까운 자리에서 그 야심들이 어떻게 읽힐지 궁금하다.",
+        "올리 타운젠드가 디자인, 오노 아즈사가 촛불 조명 디자인, 올리버 비브런스가 작곡을 맡는다. 공간은 예술적 절망을 거대한 장관으로 펼치기보다, 서로를 이해하는 속도보다 야심이 빠른 사람들을 가까이 만날 가능성을 준다."
+      ]
+    },
+    "zh-cn": {
+      "title": "米歇尔·特里领衔环球剧院版契诃夫《海鸥》",
+      "description": "卡罗琳·斯坦拜斯执导，安格斯·伊姆里、玛戈·埃斯库尔比亚克和爱德华·霍格等加盟。",
+      "category": "戏剧资讯",
+      "display_date": "2026年12月2日",
+      "image_alt": "2009年《特洛伊罗斯与克瑞西达》演出前，莎士比亚环球剧院内的观众。",
+      "takeaway": null,
+      "paragraphs": [
+        "莎士比亚环球剧院公布契诃夫《海鸥》阵容，米歇尔·特里将在萨姆·沃纳梅克剧场饰演阿尔卡季娜。演出排在2027年1月15日至4月10日，是导演卡罗琳·斯坦拜斯与译者罗里·马拉基继《三姐妹》后的再度合作。",
+        "安格斯·伊姆里饰康斯坦丁，玛戈·埃斯库尔比亚克饰妮娜，爱德华·霍格饰特里果林。阿努什卡·查克拉瓦蒂饰玛莎，理查德·坎特饰索林，理查德·卡茨饰多恩。贝基·帕里斯担任选角导演。",
+        "契诃夫的这出戏，对想了解表演这个行当的人尤其有启发。人物总把自己的成就跟旁人看起来的成功相比。艺术实验、对认可的渴望，以及感情得不到回应的屈辱，全都挤在同一个家庭空间里。我们想看，这些相互碰撞的志向，会怎样在环球剧院相对亲密的室内剧场里被观众感受到。",
+        "奥利·汤森德负责制作设计，大野梓负责烛光设计，奥利弗·维布兰斯作曲。这里不一定要把艺术家的绝望做成大场面；场地反而让观众能近距离看见一群人，他们的抱负一次次跑在对彼此的理解前面。"
+      ]
+    },
+    "ja": {
+      "title": "ミシェル・テリー、グローブでチェーホフの気まずい集いを率いる",
+      "description": "キャロライン・スタインバイス演出の『かもめ』にアンガス・イムリー、マルゴ・エスクルビアック、エドワード・ホッグらが出演。",
+      "category": "演劇ニュース",
+      "display_date": "2026年12月2日",
+      "image_alt": "2009年の『トロイラスとクレシダ』開演前、シェイクスピアズ・グローブの観客",
+      "takeaway": null,
+      "paragraphs": [
+        "シェイクスピアズ・グローブがサム・ワナメイカー・プレイハウスで上演するアントン・チェーホフの『かもめ』の出演者を発表。ミシェル・テリーがアルカージナを演じる。2027年1月15日から4月10日までの予定で、『三人姉妹』で組んだ演出のキャロライン・スタインバイスと翻訳のローリー・マラーキーが再び手を組む。",
+        "アンガス・イムリーがコンスタンチン、マルゴ・エスクルビアックがニーナ、エドワード・ホッグがトリゴーリンを演じる。アヌシュカ・チャクラヴァルティはマーシャ、リチャード・カントはソーリン、リチャード・カッツはドールン。キャスティングはベッキー・パリス。",
+        "俳優という職業に関心がある人にチェーホフの戯曲はとりわけ示唆に富む。人物は自分の達成を他人の見かけ上の成功と比べ続ける。芸術の実験、認められたい気持ち、報われない恋の屈辱が同じ家庭空間にある。グローブの比較的親密な屋内劇場で、その野心のぶつかり合いがどう伝わるかが気になる。",
+        "デザインはオリ・タウンゼント、ろうそくの照明デザインはAzusa Ono、作曲はオリヴァー・ヴァイブランズ。芸術家の絶望を大がかりに見せるのではなく、互いを理解するより先に野心が走る人たちに間近で会える空間だ。"
+      ]
+    },
+    "it": {
+      "title": "Michelle Terry guida l’inquieta compagnia di Čechov al Globe",
+      "description": "Caroline Steinbeis dirige Il gabbiano, con Angus Imrie, Margot Escourbiac ed Edward Hogg fra gli interpreti.",
+      "category": "Notizie di teatro",
+      "display_date": "2 dicembre 2026",
+      "image_alt": "Il pubblico nello Shakespeare’s Globe prima di una recita di Troilo e Cressida nel 2009",
+      "takeaway": null,
+      "paragraphs": [
+        "Lo Shakespeare’s Globe ha annunciato il cast del Gabbiano di Anton Čechov, con Michelle Terry come Arkadina al Sam Wanamaker Playhouse. La produzione, in programma dal 15 gennaio al 10 aprile 2027, riunisce la regista Caroline Steinbeis e il traduttore Rory Mullarkey dopo Tre sorelle.",
+        "Angus Imrie è Konstantin, Margot Escourbiac è Nina ed Edward Hogg è Trigorin. Anushka Chakravarti interpreta Maša, Richard Cant Sorin e Richard Katz Dorn. Il casting è di Becky Paris.",
+        "Il dramma dice molto a chi si interessa al mestiere di attore. I personaggi confrontano di continuo i propri risultati con il successo apparente degli altri. Sperimentazione artistica, desiderio di riconoscimento e umiliazioni dell’affetto non ricambiato convivono nello stesso spazio domestico. Ci interessa come queste ambizioni in conflitto possano emergere nella sala relativamente intima del Globe.",
+        "Oli Townsend firma l’allestimento, Azusa Ono il disegno della luce a candela e Oliver Vibrans la musica. Più che un grande spettacolo sulla disperazione artistica, l’architettura può offrire un incontro ravvicinato con persone la cui ambizione supera di continuo la capacità di capirsi."
+      ]
+    },
+    "uk": {
+      "title": "Мішель Террі очолює неспокійне чеховське товариство в Globe",
+      "description": "Керолайн Стайнбайс ставить «Чайку». Серед акторів — Анґус Імрі, Марґо Ескурб’як та Едвард Гоґґ.",
+      "category": "Театральні новини",
+      "display_date": "2 грудня 2026 року",
+      "image_alt": "Глядачі в Shakespeare’s Globe перед виставою «Троїл і Крессіда» 2009 року.",
+      "takeaway": null,
+      "paragraphs": [
+        "Shakespeare’s Globe оголосив трупу «Чайки» Антона Чехова. У Sam Wanamaker Playhouse Аркадіну гратиме Мішель Террі. Вистава заявлена з 15 січня до 10 квітня 2027 року. Режисерка Керолайн Стайнбайс і перекладач Рорі Малларкі знову працюють разом після «Трьох сестер».",
+        "Анґус Імрі грає Константіна, Марґо Ескурб’як — Ніну, Едвард Гоґґ — Трігоріна. Анушка Чакраварті грає Машу, Річард Кант — Соріна, Річард Кац — Дорна. За кастинг відповідає Беккі Періс.",
+        "Чеховська п’єса особливо промовиста для тих, хто цікавиться акторським ремеслом. Її персонажі безперестанку порівнюють власні здобутки з позірним успіхом інших. Творчий експеримент, жага визнання й приниження від нерозділених почуттів уживаються в одному домашньому просторі. Цікаво, як ці суперечливі прагнення відчуватимуться в порівняно камерному критому театрі Globe.",
+        "Олі Таунсенд відповідає за оформлення постановки, Адзуcа Оно — за світло свічок, Олівер Вайбранс пише музику. Архітектура дає змогу не перетворювати розпач митців на грандіозне видовище, а зблизька зустрітися з людьми, чиї амбіції раз по раз випереджають їхнє розуміння одне одного."
+      ]
+    }
+  }
+}

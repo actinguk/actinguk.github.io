@@ -2345,6 +2345,19 @@
       "subjectKey": "production:absent-friends-pitlochry-2027",
       "developmentKey": "december-2026-full-casting",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/father-christmas-pins-and-needles-lyric-hammersmith-2026.html",
+      "date": "2026-12-12",
+      "title": "The Lyric gives Father Christmas a working day of his own",
+      "description": "Pins and Needles’ adaptation of Raymond Briggs plays the Hammersmith studio through 27th December, with puppeteers and musicians alongside Santa.",
+      "category": "Family theatre",
+      "source": "https://lyric.co.uk/shows/raymond-briggs-father-christmas-2026/",
+      "storyKey": "production:raymond-briggs-father-christmas-lyric-2026/hammersmith-studio-december-run",
+      "subjectKey": "production:raymond-briggs-father-christmas-lyric-2026",
+      "developmentKey": "hammersmith-studio-december-run",
+      "venue": "Lyric Hammersmith Theatre (Studio)",
+      "status": "published"
     }
   ],
   "removed": [

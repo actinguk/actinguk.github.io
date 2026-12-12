@@ -2358,6 +2358,18 @@
       "developmentKey": "hammersmith-studio-december-run",
       "venue": "Lyric Hammersmith Theatre (Studio)",
       "status": "published"
+    },
+    {
+      "url": "/news/calam-lynch-monet-x-change-georgia-mcbride-sohoplace.html",
+      "date": "2026-12-12",
+      "title": "Calam Lynch joins Monét X Change in The Legend of Georgia McBride",
+      "description": "Stevie Walker-Webb’s West End production of Matthew López’s comedy confirms its company ahead of February previews at @sohoplace.",
+      "category": "West End casting",
+      "source": "https://sohoplace.org/shows/the-legend-of-georgia-mcbride/",
+      "storyKey": "production:legend-of-georgia-mcbride-sohoplace-2027/december-2026-company-casting",
+      "subjectKey": "production:legend-of-georgia-mcbride-sohoplace-2027",
+      "developmentKey": "december-2026-company-casting",
+      "status": "published"
     }
   ],
   "removed": [

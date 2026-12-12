@@ -1,0 +1,13 @@
+/* Keep the original one-column controls within the existing mobile inset. */
+@media (max-width: 650px) {
+  .coach-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .coach-controls label,
+  .coach-controls input,
+  .coach-controls select,
+  .coach-controls button {
+    min-width: 0;
+    max-width: 100%;
+  }
+}

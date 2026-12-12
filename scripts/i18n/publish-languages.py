@@ -14,6 +14,7 @@ from language_navigation import localized_destination, localize_anchors, avail_p
 from static_locale import render as render_static
 from jobs_locale import render as render_jobs
 from home_locale import render as render_home
+from coaches_locale import ROUTE as COACHES_ROUTE, render as render_coaches
 
 HERE = Path(__file__).resolve().parent
 LOCALES = json.loads((HERE / "locales.json").read_text())
@@ -220,6 +221,23 @@ def apply(site, source):
             print(f"Translation held: {pack_path.name}: {reason[1] if reason else err}",flush=True)
         except (OSError, ValueError, TypeError, KeyError, subprocess.TimeoutExpired) as err:
             print(f"Translation held: {pack_path.name}: {err}",flush=True)
+    # The coach directory has an isolated, review-locked filter. Profile links
+    # remain in the reader's locale, even where the normal availability notice is needed.
+    for file in sorted((HERE/"coaches-reviewed").glob("*.json")):
+        try:
+            if file.is_symlink() or file.stat().st_size>500000:
+                raise ValueError("unexpected coach translation pack file")
+            pack=json.loads(file.read_text(encoding="utf-8"))
+            locale=pack["locale"]
+            if COACHES_ROUTE not in rows or locale not in LOCALES or locale in availability.get(COACHES_ROUTE,set()):
+                raise ValueError("duplicate or noncanonical coach translation pack")
+            ready=render_coaches((source/rows[COACHES_ROUTE]).read_text(encoding="utf-8"),
+                (source/"assets/coaches.js").read_text(encoding="utf-8"), pack, LOCALES[locale]["lang"])
+            article_pages.setdefault(COACHES_ROUTE,{})[locale]=ready
+            availability.setdefault(COACHES_ROUTE,set()).add(locale)
+            routes.add(COACHES_ROUTE)
+        except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
+            print(f"Coach translation held: {file.name}: {err}",flush=True)
     updates={}
     # The homepage edition is edited during assembly; never evaluate its raw, pre-newsroom source.
     home_path=site/rows["/"] if "/" in rows else None
@@ -272,7 +290,7 @@ def apply(site, source):
     for path,html in updates.items():
         path.parent.mkdir(parents=True,exist_ok=True)
         path.write_text(html,encoding="utf-8")
-    for name in ("language-chip.css","language-chip.js","actor-calendar-locale.js"):
+    for name in ("language-chip.css","language-chip.js","actor-calendar-locale.js","coaches-locale.js","coaches-locale.css"):
         shutil.copyfile(HERE/name,site/"assets"/name)
     print(f"Added language control to {len(rows)} English pages; published {sum(len(v) for v in availability.values())} approved translations.")
     return routes

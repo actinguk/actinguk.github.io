@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/so-this-is-what-happened-omnibus-december-2026.html",
+  "source_sha256": "80aefc45348176025f8067b0d52aaa8c9a68f986734350cdff4cd75ec8f4737d",
+  "translations": {
+    "de": {
+      "title": "Sechs wahre Geschichten bekommen am Omnibus Theatre einen eigenen Abend",
+      "description": "Die Reihe mit live erzählten Geschichten kehrt am 11. Dezember nach Clapham zurück. Sechs Menschen erzählen jeweils aus ihrem eigenen Leben.",
+      "category": "Vorschau freie Theaterszene",
+      "display_date": "10. Dezember 2026",
+      "image_alt": "Das Gebäude der Old Clapham Library, heute Omnibus Theatre, von der gegenüberliegenden Straßenseite",
+      "takeaway": null,
+      "paragraphs": [
+        "Wer auf der Bühne eine wahre Geschichte erzählt, muss meist irgendwann entscheiden, wie viel sich weglassen lässt. Das Omnibus Theatre gibt am 11. Dezember sechs Erzählenden den Raum für diese Entscheidungen. Bei der regelmäßigen Reihe So, This Is What Happened in Clapham erzählt jede Person eine wahre Geschichte. Der Veranstaltungsort gibt 19 Uhr als Beginn und 13 Pfund als Eintritt an, ermäßigt 11 Pfund.",
+        "Im Dezember sind unter anderem Ruth Dupree, die in Malerei, Bildhauerei und Film arbeitet, und Jeff Turner dabei, der nach einer langen Laufbahn als technischer Ausbilder zur Schauspielerei kam. Das Theater nennt außerdem Assiya Shalabayeva, Martha McBrier, Patrick Baron und Mark Bailey. Gerade diese Vielfalt macht den Reiz aus: Warum sollten eine Kunstschaffende, ein ehemaliger Jurist und eine Person aus der Psychotherapie alle auf dieselbe Weise in ihre Geschichte einsteigen?",
+        "Wer ein Solo entwickelt, kann hier auf die Auswahl der Details achten, nicht auf den Feinschliff. Wie lange wartet jemand, bis das Detail kommt, das die Geschichte erzählenswert macht? Wann lässt sich ein echtes Gespräch auf einen einzigen Satz verkürzen, ohne dass es seine Wirkung verliert? Dafür muss man nicht so tun, als wären diese Erzählungen Theatermonologe. Im Gegenteil: Weil die Geschichten den Erzählenden selbst gehören, bekommt ihre Entscheidung, was sie erzählen und was sie für sich behalten, ein anderes Gewicht."
+      ]
+    },
+    "fr": {
+      "title": "Une soirée pour six histoires vraies à l’Omnibus Theatre",
+      "description": "Les soirées de récits en public de Clapham reprennent le 11 décembre : six personnes racontent des histoires tirées de leur propre vie.",
+      "category": "À voir sur la scène indépendante",
+      "image_alt": "L’ancienne bibliothèque de Clapham, aujourd’hui Omnibus Theatre, vue depuis le côté opposé de la rue",
+      "paragraphs": [
+        "Quand quelqu’un raconte une histoire vraie sur scène, il arrive généralement un moment où il lui faut décider de ce qu’il peut taire. Le 11 décembre, l’Omnibus Theatre donne à six personnes la place de faire ces choix. Lors de sa soirée régulière de Clapham, So, This Is What Happened, chaque personne est invitée à raconter une histoire vraie. Le théâtre annonce un début à 19 h et des places à 13 £, ou 11 £ au tarif réduit.",
+        "En décembre, on retrouve Ruth Dupree, dont le travail embrasse la peinture, la sculpture et le cinéma, ainsi que Jeff Turner, venu au métier de comédien après une longue carrière de formateur technique. Le théâtre annonce également Assiya Shalabayeva, Martha McBrier, Patrick Baron et Mark Bailey. Cette diversité fait partie de l’intérêt de la soirée : il n’y a aucune raison qu’un artiste, un ancien juriste et un psychothérapeute amorcent leur récit de la même façon.",
+        "Pour les comédiens qui préparent un seul-en-scène, c’est l’occasion d’écouter comment les récits sont construits plutôt que d’en admirer le fini. Combien de temps faut-il attendre pour entendre le détail qui fait que l’histoire mérite d’être racontée ? Quand peut-on réduire une conversation réelle à une seule phrase sans lui ôter sa force ? Nul besoin de faire passer ces récits pour des monologues de théâtre. Le fait qu’ils appartiennent à ceux qui les racontent donne au contraire un autre poids à ce qu’ils choisissent de dire ou de taire."
+      ],
+      "display_date": "10 décembre 2026",
+      "takeaway": null
+    },
+    "es": {
+      "title": "Seis historias reales tienen su propia noche en el Omnibus Theatre",
+      "description": "El ciclo de narración en vivo de Clapham vuelve el 11 de diciembre, con seis personas que cuentan historias de sus propias vidas.",
+      "category": "Propuesta de teatro independiente",
+      "image_alt": "El edificio de la antigua biblioteca de Clapham, hoy Omnibus Theatre, visto desde la otra acera",
+      "paragraphs": [
+        "Cuando alguien cuenta una historia real en un escenario, suele llegar un momento en que tiene que decidir qué puede dejar fuera. El 11 de diciembre, el Omnibus Theatre da a seis narradores el espacio para tomar esas decisiones. En So, This Is What Happened, su cita habitual en Clapham, cada participante cuenta una historia real. El teatro anuncia que la función empieza a las 19:00 y que las entradas cuestan 13 libras, u 11 con tarifa reducida.",
+        "El programa de diciembre reúne a Ruth Dupree, que trabaja en pintura, escultura y cine, y a Jeff Turner, que llegó a la interpretación tras una larga carrera como formador técnico. El teatro también anuncia a Assiya Shalabayeva, Martha McBrier, Patrick Baron y Mark Bailey. Esa diversidad es parte del atractivo: no hay ningún motivo para esperar que una persona del mundo del arte, alguien que dejó la abogacía y un profesional de la psicoterapia comiencen un relato de la misma manera.",
+        "Para quien esté preparando una pieza en solitario, es una oportunidad de escuchar cómo se construyen los relatos, más allá de lo pulidos que estén. ¿Cuánto tarda quien narra en dar el detalle que hace que la historia merezca contarse? ¿Cuándo se puede reducir una conversación real a una sola frase sin que pierda fuerza? No hace falta fingir que estos relatos son monólogos de una obra teatral. Más bien al contrario: el hecho de que sean experiencias propias da otro peso a las decisiones sobre qué contar y qué reservarse."
+      ],
+      "display_date": "10 de diciembre de 2026",
+      "takeaway": null
+    },
+    "ko": {
+      "title": "옴니버스 시어터에서 여섯 편의 실화가 저마다 목소리를 얻는 밤",
+      "description": "클래펌의 라이브 스토리텔링 시리즈가 12월 11일 돌아온다. 여섯 명이 자신의 삶에서 겪은 이야기를 들려준다.",
+      "category": "프린지 공연 미리보기",
+      "display_date": "2026년 12월 10일",
+      "image_alt": "길 건너편에서 바라본 옛 클래펌 도서관 건물. 현재 옴니버스 시어터로 쓰인다.",
+      "takeaway": null,
+      "paragraphs": [
+        "누군가 무대에서 실화를 들려줄 때면 보통 얼마만큼 생략해도 되는지 결정해야 하는 순간이 온다. 옴니버스 시어터는 12월 11일 여섯 명의 이야기꾼에게 그런 선택을 할 무대를 내준다. 클래펌에서 정기적으로 열리는 《소, 디스 이즈 왓 해픈드》는 참가자 각자에게 실제로 있었던 일을 들려달라고 한다. 극장 안내에 따르면 오후 7시에 시작하며 티켓은 13파운드, 할인가는 11파운드다.",
+        "12월 출연진에는 회화·조각·영화를 넘나들며 활동하는 루스 듀프리와, 기술 교육 담당자로 오래 일한 뒤 연기를 시작한 제프 터너가 포함된다. 극장은 아시야 샬라바예바, 마사 맥브라이어, 패트릭 배런, 마크 베일리도 소개한다. 이처럼 다양한 이력이 매력의 일부다. 예술가와 전직 변호사, 심리치료사가 같은 방식으로 이야기의 첫머리에 도달하리라고 예상할 이유는 없다.",
+        "1인극을 만드는 배우라면 이야기가 얼마나 매끄러운가보다 무엇을 덜어냈는지에 귀 기울여 볼 기회다. 이 이야기를 들려줄 만하게 만드는 세부를 말하기까지 화자는 얼마나 기다리는가? 실제 대화의 힘을 잃지 않으면서 언제 한 줄로 줄일 수 있는가? 이 이야기를 희곡의 독백인 양 여길 필요는 없다. 오히려 화자의 실제 경험이라는 사실이 무엇을 말하고 무엇을 남겨둘지에 대한 선택에 다른 무게를 준다."
+      ]
+    },
+    "zh-cn": {
+      "title": "六个真实故事在 Omnibus 剧院拥有自己的夜晚",
+      "description": "克拉珀姆的现场讲故事系列于12月11日回归，六位讲述者将分享真实的亲身经历。",
+      "category": "艺穗剧场预告",
+      "display_date": "2026年12月10日",
+      "image_alt": "从街对面看旧克拉珀姆图书馆，如今的 Omnibus 剧院",
+      "takeaway": null,
+      "paragraphs": [
+        "有人在台上讲真实故事时，往往得在某一刻决定：哪些可以不说？12月11日，Omnibus 剧院把做这些取舍的空间交给六位讲述者。剧院在克拉珀姆定期举办的《So, This Is What Happened》请每一位上台讲一个真实故事。剧院公布的开场时间为晚上7点，票价13英镑，优惠票11英镑。",
+        "十二月场的阵容包括露丝·杜普里和杰夫·特纳。杜普里的工作横跨绘画、雕塑和电影；特纳在长期担任技术培训师之后才开始表演。剧院列出的其他讲述者还有阿西娅·沙拉巴耶娃、玛莎·麦克布赖尔、帕特里克·巴伦和马克·贝利。不同的背景本身就很有意思：艺术家、曾经的律师和心理治疗师，未必会用同一种方式开讲。",
+        "对正在创作独角戏的演员来说，这一晚可以听的是讲述者怎么取舍，而不只是讲得有多流畅。对方等多久才说出那个让故事值得讲的细节？一段真实的对话，什么时候能缩成一句而不失力量？要听这些，并不用把亲身经历当成戏剧独白。恰恰因为事情是讲述者亲历的，说什么、不说什么，才有另一层分量。"
+      ]
+    },
+    "ja": {
+      "title": "実話六つがそれぞれ語られる一夜、オムニバス・シアターで",
+      "description": "クラパムのライブ・ストーリーテリング企画が12月11日に再び開催され、六人が自分の人生から物語を語る。",
+      "category": "フリンジ公演プレビュー",
+      "display_date": "2026年12月10日",
+      "image_alt": "通りの向こうから見た旧クラパム図書館。現在はオムニバス・シアター。",
+      "takeaway": null,
+      "paragraphs": [
+        "舞台上で実話を語るとき、どこまで省いても話が伝わるかを決める瞬間がたいてい訪れる。12月11日、オムニバス・シアターは六人の語り手に、その選択をする場を提供する。クラパムで定期的に開かれる『ソー、ディス・イズ・ホワット・ハプンド』では、一人ひとりが実際にあった話をする。劇場の案内では19時開演で、チケットは13ポンド、割引料金は11ポンド。",
+        "12月の顔ぶれには、絵画、彫刻、映画にまたがって活動するルース・デュプリーと、技術研修の仕事を長く続けた後で演技を始めたジェフ・ターナーがいる。アシヤ・シャラバエワ、マーサ・マクブライア、パトリック・バロン、マーク・ベイリーも劇場の案内に名を連ねる。背景のさまざまさも魅力の一つだ。芸術家と元弁護士と心理療法士が、同じように話の始まりにたどり着くとは限らない。",
+        "一人芝居を作る俳優にとっては、語りの洗練よりも、何を残し何を省くかに耳を傾ける機会だ。語る価値が生まれる細部を明かすまで、語り手はどれだけ間を取るのか。実際の会話は、いつなら力を失わずに一行に縮められるのか。これらを戯曲の独白に見立てる必要はない。むしろ語り手自身の経験であることが、何を明かし、何を伏せるかという選択に異なる重みを与える。"
+      ]
+    },
+    "it": {
+      "title": "Sei storie vere hanno una serata tutta loro all’Omnibus Theatre",
+      "description": "L’11 dicembre torna a Clapham la rassegna di narrazione dal vivo: sei persone raccontano episodi della propria vita.",
+      "category": "Anteprima fringe",
+      "display_date": "10 dicembre 2026",
+      "image_alt": "Il vecchio edificio della biblioteca di Clapham, oggi sede dell’Omnibus Theatre, visto dal lato opposto della strada",
+      "takeaway": null,
+      "paragraphs": [
+        "Quando si racconta una storia vera sul palco, di solito arriva un momento in cui bisogna decidere quanto si può lasciare fuori. L’11 dicembre l’Omnibus Theatre dà a sei narratori lo spazio per fare queste scelte. La rassegna di Clapham So, This Is What Happened chiede a ciascuno di raccontare una storia vera. Il teatro indica l’inizio alle 19 e biglietti a 13 sterline, o 11 con riduzione.",
+        "A dicembre partecipano, tra gli altri, Ruth Dupree, che lavora tra pittura, scultura e cinema, e Jeff Turner, arrivato alla recitazione dopo una lunga carriera come formatore tecnico. Il teatro indica anche Assiya Shalabayeva, Martha McBrier, Patrick Baron e Mark Bailey. La varietà è parte del richiamo: non c’è motivo di aspettarsi che un’artista, un ex avvocato e uno psicoterapeuta inizino una storia nello stesso modo.",
+        "Per chi sta sviluppando uno spettacolo solista, è un’occasione per ascoltare come vengono selezionati i dettagli, più che cercare la rifinitura. Quanto aspetta chi parla prima di svelare il particolare che rende la storia degna di essere raccontata? Quando si può ridurre una conversazione vera a una sola battuta senza privarla della sua forza? Non serve fingere che questi racconti siano monologhi di un testo teatrale. Proprio perché appartengono a chi li racconta, scegliere che cosa dire e che cosa tenere per sé assume un peso diverso."
+      ]
+    },
+    "uk": {
+      "title": "Шість правдивих історій отримають власний вечір у Omnibus Theatre",
+      "description": "11 грудня до Клапема повертається серія живих оповідей: шестеро учасників розкажуть історії з власного життя.",
+      "category": "Анонс фринджу",
+      "display_date": "10 грудня 2026 року",
+      "image_alt": "Колишня будівля бібліотеки Клапема, нині Omnibus Theatre, з протилежного боку вулиці",
+      "takeaway": null,
+      "paragraphs": [
+        "Коли людина розповідає на сцені правдиву історію, зазвичай настає мить, коли вона мусить вирішити, скільки можна опустити. 11 грудня Omnibus Theatre дає шістьом оповідачам простір для цього вибору. На регулярному вечорі So, This Is What Happened у Клапемі кожен учасник розповідає одну правдиву історію. За інформацією театру, початок о 19:00, квитки коштують £13, пільгові — £11.",
+        "У грудневій програмі виступають Рут Дюпрі, яка працює з живописом, скульптурою та кіно, і Джефф Тернер, який прийшов до акторства після тривалої кар’єри технічного інструктора. Театр також називає Ассію Шалабаєву, Марту Макбрієр, Патріка Барона й Марка Бейлі. Різний досвід — частина принадності цього вечора: немає підстав чекати, що мисткиня, колишній юрист і психотерапевт розпочнуть історію однаково.",
+        "Актори, які працюють над сольним твором, можуть тут прислухатися до того, що оповідачі відсікають, а не лише до вправності розповіді. Скільки часу минає, перш ніж прозвучить деталь, заради якої й варто розповідати цю історію? Коли справжню розмову можна звести до однієї репліки, не втративши її сили? Для цього не треба вдавати, що перед нами монологи з п’єси. Навпаки, саме те, що історії належать оповідачам, надає іншої ваги рішенню, що сказати, а що залишити при собі."
+      ]
+    }
+  }
+}

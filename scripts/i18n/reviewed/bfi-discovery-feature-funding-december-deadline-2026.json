@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/news/bfi-discovery-feature-funding-december-deadline-2026.html",
+  "source_sha256": "eff8175530803331f7f97b4a0e16f25b060db37ebdce32e00c78650ea2addf80",
+  "translations": {
+    "de": {
+      "title": "Die BFI-Förderfrist im Dezember gilt für Produzierende, nicht für Castingbewerbungen",
+      "description": "Discovery-Anträge für Langfilmdebüts sind bis 16. Dezember um 17 Uhr möglich. Für Impact-Projekte gibt es eine separate Förderung mit laufender Antragstellung.",
+      "category": "Filmproduktion",
+      "display_date": "10. Dezember 2026",
+      "image_alt": "Der Eingang zum BFI Southbank in London",
+      "takeaway": null,
+      "paragraphs": [
+        "Produzierende, die mit Regieführenden an deren erstem Langfilm arbeiten, können sich bis 16. Dezember um 17 Uhr für die dritte Runde der Discovery-Förderung des BFI bewerben. Die Runde läuft seit 12. November und fördert eigenständige Real- und Animationslangfilme. Bei Produktionsbudgets zwischen 1 Million und 3,5 Millionen Pfund sind Förderbeträge bis zu 1 Million Pfund möglich.",
+        "Der geplante erste Hauptdrehtag muss mindestens 20 Wochen nach der Antragsfrist liegen. Diese Zeitspanne ist aufschlussreich: Eine Frist markiert einen Schritt im Finanzierungsverfahren der Produzierenden, nicht die Zusage der Finanzierung und auch keine Suche nach Darstellenden. Auf der Förderseite werden weder ein konkreter Film noch eine Castingverantwortliche oder ein Bewerbungsweg für Schauspielende genannt.",
+        "Für das separate Impact-Programm des BFI können Anträge laufend eingereicht werden. Für erfahrene Regieführende und solche mit ihrem ersten Film gelten unterschiedliche Budgetvorgaben. Schauspielende, die einen eigenen Langfilm entwickeln, sollten die Richtlinien mit ihrer Produktion durchgehen, statt die beiden Programme für austauschbar zu halten. Für alle anderen kommen erst später die relevanten Hinweise: eine veröffentlichte Förderzusage, eine namentlich benannte Produktion oder ein offizieller Castingaufruf."
+      ]
+    },
+    "fr": {
+      "title": "L’échéance de décembre du BFI concerne les producteurs, pas les candidats à un casting",
+      "description": "Les demandes de financement Discovery pour un premier long métrage doivent être déposées d’ici au 16 décembre à 17 h. Le dispositif distinct Impact accepte des demandes en continu.",
+      "category": "Production audiovisuelle",
+      "image_alt": "L’entrée du BFI Southbank, à Londres",
+      "paragraphs": [
+        "Les producteurs qui travaillent avec des réalisateurs sur leur premier long métrage ont jusqu’au 16 décembre à 17 h pour déposer un dossier au troisième appel à projets Discovery du BFI. L’appel a ouvert le 12 novembre et concerne les longs métrages originaux en prises de vues réelles ou en animation. Les aides peuvent atteindre un million de livres pour des projets dont le budget de production est compris entre un million et 3,5 millions de livres.",
+        "Le premier jour de tournage principal envisagé doit se situer au moins 20 semaines après la date de clôture. Ce délai mérite qu’on s’y attarde : la clôture des candidatures est une étape dans la recherche de financement du producteur. Elle ne signifie ni que le film est financé, ni que des comédiens sont recherchés. La page du dispositif ne mentionne aucun film, aucun responsable de casting et aucune procédure de candidature pour les interprètes.",
+        "Le dispositif distinct Impact du BFI accepte des dossiers en continu et applique des conditions budgétaires différentes aux réalisateurs confirmés et à ceux qui débutent. Les comédiens qui développent leur propre long métrage feraient bien de lire les conditions avec leur producteur, plutôt que de supposer que les deux dispositifs sont interchangeables. Pour les autres, le signal utile vient plus tard : l’annonce publique d’une aide, le nom d’une production ou une annonce officielle de casting."
+      ],
+      "display_date": "10 décembre 2026",
+      "takeaway": null
+    },
+    "es": {
+      "title": "El plazo de financiación del BFI en diciembre es para productores, no para aspirantes a un casting",
+      "description": "El plazo de las ayudas Discovery para primeros largometrajes acaba el 16 de diciembre a las 17:00. Los proyectos Impact cuentan con una vía distinta, abierta de forma continua.",
+      "category": "Producción audiovisual",
+      "image_alt": "La entrada del BFI Southbank, en Londres",
+      "paragraphs": [
+        "Los productores que trabajan con directores en su primer largometraje tienen hasta las 17:00 del 16 de diciembre para presentar una solicitud a la tercera ronda de las ayudas Discovery del BFI. La ronda se abrió el 12 de noviembre y abarca largometrajes originales de imagen real y de animación. Las ayudas pueden alcanzar un millón de libras para proyectos con presupuestos de producción de entre un millón y 3,5 millones de libras.",
+        "La fecha propuesta para el primer día de rodaje principal debe ser al menos 20 semanas posterior al cierre. Conviene reparar en ese plazo: el cierre de solicitudes es un paso del proceso de financiación del productor, no un anuncio de que la película tenga ya financiación ni de que se estén buscando intérpretes. La página de las ayudas no identifica ninguna película, ningún responsable de casting ni ninguna vía de inscripción para intérpretes.",
+        "La vía Impact del BFI es independiente, acepta solicitudes de forma continua y aplica requisitos presupuestarios distintos a directores con experiencia y a debutantes. Quienes interpreten y desarrollen su propio largometraje deberían consultar las bases con su productor en vez de dar por hecho que las dos vías son equivalentes. Para el resto, la señal útil llegará más adelante: una ayuda anunciada públicamente, una producción identificada o una convocatoria oficial de casting."
+      ],
+      "display_date": "10 de diciembre de 2026",
+      "takeaway": null
+    },
+    "ko": {
+      "title": "BFI의 12월 지원 마감은 제작자를 위한 것, 배우 지원과는 별개",
+      "description": "장편 데뷔 감독을 위한 디스커버리 지원은 12월 16일 오후 5시에 마감한다. 임팩트 프로젝트를 위한 별도 상시 접수 경로도 있다.",
+      "category": "영상 제작",
+      "display_date": "2026년 12월 10일",
+      "image_alt": "런던 BFI 사우스뱅크 입구",
+      "takeaway": null,
+      "paragraphs": [
+        "장편 데뷔 감독과 함께 작업하는 제작자는 12월 16일 오후 5시까지 BFI 디스커버리 지원 3차 모집에 신청할 수 있다. 이 차수는 11월 12일에 접수를 시작했으며 오리지널 실사·애니메이션 장편을 대상으로 한다. 제작비가 100만~350만 파운드인 프로젝트에는 최대 100만 파운드를 지원할 수 있다.",
+        "본 촬영 시작 예정일은 접수 마감일로부터 적어도 20주 뒤여야 한다. 이 시차는 눈여겨볼 만하다. 지원 마감은 제작자의 자금 조달 절차일 뿐, 영화의 제작비가 확보됐거나 배우를 구한다는 발표가 아니다. 지원 안내에는 작품명이나 캐스팅 디렉터, 배우가 지원할 경로가 나와 있지 않다.",
+        "BFI의 별도 임팩트 지원은 상시 신청을 받으며 경력 감독과 데뷔 감독에게 다른 예산 요건을 적용한다. 직접 장편을 개발 중인 배우라면 두 지원이 서로 대체 가능하다고 생각하기보다 제작자와 함께 안내를 읽어야 한다. 그 밖의 배우에게 의미 있는 신호는 이후에 나온다. 지원 선정의 공개 발표, 작품명이 공개된 제작 소식, 또는 공식 캐스팅 공고가 그것이다."
+      ]
+    },
+    "zh-cn": {
+      "title": "BFI 十二月资助截止日期面向制片人，并非演员报名期限",
+      "description": "面向长片首作导演的 Discovery 资助将于12月16日下午5点截止，Impact 项目另有滚动申请渠道。",
+      "category": "影视制作",
+      "display_date": "2026年12月10日",
+      "image_alt": "伦敦 BFI Southbank 的入口",
+      "takeaway": null,
+      "paragraphs": [
+        "与首次执导长片的导演合作的制片人，可在12月16日下午5点前申请英国电影协会第三轮 Discovery 资助。本轮于11月12日开放，涵盖原创真人和动画长片。制作预算为100万至350万英镑的项目，最高可获100万英镑资助。",
+        "拟定的正式拍摄首日必须在申请截止至少20周之后。这个时间差值得注意：申请截止日期是制片人筹资流程中的节点，不代表影片已经获得投资，也不意味着制作方正在招募演员。资助页面并未列出具体影片、选角导演或演员提交资料的渠道。",
+        "BFI 另设 Impact 渠道，滚动接受申请，并对有经验的导演和长片新人提出不同的预算要求。正在开发自己长片的演员应和制片人一起查看指南，不要以为两个渠道可以互换。对其他人来说，更有用的信号在之后才会出现，例如公开公布资助结果、出现明确的制作项目，或发布正式选角简章。"
+      ]
+    },
+    "ja": {
+      "title": "BFIの12月の助成締切は製作者向け、出演応募とは別",
+      "description": "長編デビュー監督を対象とするディスカバリー助成は12月16日17時締切。インパクト作品には別の随時受付枠がある。",
+      "category": "映像制作",
+      "display_date": "2026年12月10日",
+      "image_alt": "ロンドンのBFIサウスバンク入口",
+      "takeaway": null,
+      "paragraphs": [
+        "長編デビュー監督と組むプロデューサーは、12月16日17時までにBFIディスカバリー助成の第3回募集に応募できる。受け付けは11月12日に始まり、オリジナルの実写・アニメーション長編が対象。製作予算100万〜350万ポンドの企画には、最大100万ポンドが支給される可能性がある。",
+        "主要撮影の開始予定日は、応募締切から少なくとも20週間後でなくてはならない。この間隔は押さえておきたい。締切は製作者の資金調達手続きの一段階であり、作品の資金確保や出演者募集が発表されたわけではない。助成案内に作品名やキャスティング担当者、俳優が応募できる窓口は掲載されていない。",
+        "BFIの別枠であるインパクト助成は随時応募を受け付け、経験のある監督とデビュー監督には異なる予算要件が適用される。自分の長編を企画中の俳優は、二つの枠を同じように使えると考えず、製作者と一緒に要項を読みたい。それ以外の俳優にとって注目すべきなのは、その後に出る採択発表、作品名のある制作発表、あるいは公式な出演者募集だ。"
+      ]
+    },
+    "it": {
+      "title": "La scadenza BFI di dicembre riguarda i produttori, non chi si candida ai casting",
+      "description": "Per i lungometraggi d’esordio le domande Discovery scadono alle 17 del 16 dicembre. Per i progetti Impact c’è un canale separato, aperto a ciclo continuo.",
+      "category": "Produzione audiovisiva",
+      "display_date": "10 dicembre 2026",
+      "image_alt": "L’ingresso del BFI Southbank a Londra",
+      "takeaway": null,
+      "paragraphs": [
+        "I produttori che lavorano con registi al loro primo lungometraggio hanno tempo fino alle 17 del 16 dicembre per presentare domanda alla terza tornata del fondo Discovery del BFI. La tornata si è aperta il 12 novembre e riguarda lungometraggi originali, sia dal vivo sia d’animazione. Per progetti con un budget di produzione tra 1 e 3,5 milioni di sterline, il sostegno può arrivare a 1 milione di sterline.",
+        "Il primo giorno previsto di riprese principali deve cadere almeno 20 settimane dopo la scadenza. È un intervallo significativo: la scadenza è una tappa nella ricerca di finanziamenti da parte del produttore, non un annuncio che il film abbia ottenuto fondi o che si cerchino interpreti. La pagina del fondo non indica alcun film, responsabile del casting o canale di candidatura per attori.",
+        "Impact, il canale separato del BFI, accetta domande a ciclo continuo e applica requisiti di budget diversi a registi esperti ed esordienti. Chi recita e sta sviluppando un proprio lungometraggio dovrebbe leggere le linee guida con il produttore, anziché pensare che i due canali siano intercambiabili. Per gli altri, il segnale utile arriva più avanti: un contributo reso pubblico, una produzione identificata o un annuncio di casting ufficiale."
+      ]
+    },
+    "uk": {
+      "title": "Грудневий дедлайн фінансування BFI стосується продюсерів, а не учасників кастингу",
+      "description": "Прийом заявок на фінансування Discovery для дебютних повнометражних робіт режисерів завершується 16 грудня о 17:00. Для проєктів Impact є окремий шлях подання заявок без фіксованого дедлайну.",
+      "category": "Екранне виробництво",
+      "display_date": "10 грудня 2026 року",
+      "image_alt": "Вхід до BFI Southbank у Лондоні",
+      "takeaway": null,
+      "paragraphs": [
+        "Продюсери, які працюють із режисерами дебютних повнометражних фільмів, можуть податися на третій раунд фінансування Discovery від BFI до 17:00 16 грудня. Раунд відкрився 12 листопада й охоплює оригінальні ігрові та анімаційні повнометражні фільми. Проєкти з виробничим бюджетом від £1 млн до £3,5 млн можуть отримати до £1 млн.",
+        "Запропонований перший день основних зйомок має припадати не раніше ніж через 20 тижнів після дедлайну. Ця пауза важлива: кінцевий термін подання заявок позначає етап залучення фінансування продюсером, а не означає, що фільм уже профінансовано чи для нього шукають акторів. На сторінці фінансування немає назви конкретного фільму, імені кастинг-директора чи способу подати акторську заявку.",
+        "Окремий напрям BFI Impact приймає заявки на постійній основі й передбачає різні бюджетні вимоги для досвідчених режисерів і дебютантів. Актори, які розробляють свій повнометражний фільм, можуть прочитати умови разом із продюсером, а не вважати ці напрями взаємозамінними. Для решти корисний сигнал з’явиться пізніше: публічне оголошення про фінансування, назва конкретного проєкту або офіційне оголошення про кастинг."
+      ]
+    }
+  }
+}

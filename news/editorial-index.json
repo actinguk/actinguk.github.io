@@ -2088,7 +2088,7 @@
     },
     {
       "title": "It’s a Wonderful Life goes on air at Jermyn Street Theatre",
-      "description": "Jessica Lazar’s radio-on-stage production runs from 19th November to 3rd January, with six multi-roling performers.",
+      "description": "Jessica Lazar’s radio-on-stage production opened on 19th November and is billed through 10th January 2027, with six multi-roling performers.",
       "url": "/london-fringe-theatre/its-a-wonderful-life-jermyn-street-2026.html",
       "date": "2026-11-25",
       "category": "Production preview",
@@ -2104,7 +2104,7 @@
       "storyKey": "production:its-a-wonderful-life-jermyn-2026/radio-stage-run",
       "venue": "Jermyn Street Theatre",
       "startDate": "2026-11-19",
-      "endDate": "2027-01-03",
+      "endDate": "2027-01-10",
       "image": {
         "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Jermyn_Street_Theatre.JPG",
         "alt": "Jermyn Street Theatre entrance in 2008; archive venue photograph",
@@ -2466,7 +2466,7 @@
       "storyKey": "production:private-jones-southwark-elephant-2026/london-preview",
       "venue": "Southwark Playhouse Elephant",
       "startDate": "2026-12-14",
-      "endDate": "2027-01-30",
+      "endDate": "2027-02-13",
       "image": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Rose_Ayling-Ellis_at_BAFTAs_2026.jpg/960px-Rose_Ayling-Ellis_at_BAFTAs_2026.jpg",
         "alt": "Rose Ayling-Ellis at the 2026 TV BAFTAs, not the stage production",
@@ -4035,7 +4035,7 @@
       "developmentKey": "soho-december-run",
       "storyKey": "production:megasquirt-fully-loaded/soho-december-run",
       "venue": "Soho Theatre",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-02",
       "endDate": "2026-12-23",
       "image": {
         "src": "https://actinguk.com/assets/editorial/2026-12-09/megasquirt-fully-loaded-soho-walthamstow.webp",

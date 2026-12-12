@@ -16,6 +16,7 @@ from archive_locale import ARCHIVE_ROUTES, render as render_archive
 from privacy_locale import ROUTE as PRIVACY_ROUTE, ASSET as PRIVACY_ASSET, checked_copy as privacy_copy, apply_display as apply_privacy_display
 from legacy_essay_locale import APPROVED as LEGACY_ESSAYS, validate_essay, clean_locale as clean_essay_locale
 from jobs_locale import render as render_jobs
+from fringe_calendar_locale import ROUTE as FRINGE_CALENDAR_ROUTE, render as render_fringe_calendar
 from home_locale import render as render_home
 from coaches_locale import ROUTE as COACHES_ROUTE, render as render_coaches
 from journal_locale import ROUTE as JOURNAL_ROUTE, render as render_journal
@@ -168,7 +169,7 @@ def apply(site, source):
                 raise ValueError("unexpected translation pack file")
             pack=json.loads(pack_file.read_text(encoding="utf-8"))
             route=pack["route"]
-            if route not in rows or route in routes:
+            if route not in rows or route in routes or route==FRINGE_CALENDAR_ROUTE:
                 raise ValueError("noncanonical or duplicate route")
             raw=(source/rows[route]).read_text(encoding="utf-8")
             ready={locale:render_article(raw,route,pack,locale) for locale in LOCALES}
@@ -186,7 +187,7 @@ def apply(site, source):
                     raise ValueError("unexpected translation pack file")
                 pack=json.loads(file.read_text(encoding="utf-8"))
                 route,locale=pack["route"],pack["locale"]
-                if route not in rows or locale not in LOCALES or locale in availability.get(route,set()) or pack.get("reviewed") is not True:
+                if route not in rows or route==FRINGE_CALENDAR_ROUTE or locale not in LOCALES or locale in availability.get(route,set()) or pack.get("reviewed") is not True:
                     raise ValueError("unreviewed, duplicate or noncanonical route")
                 raw=(source/rows[route]).read_text(encoding="utf-8")
                 legacy_essay=kind=="static" and route in LEGACY_ESSAYS
@@ -272,6 +273,36 @@ def apply(site, source):
             routes.add(JOURNAL_ROUTE)
         except (OSError, ValueError, TypeError, AttributeError, KeyError) as err:
             print(f"Journal translation held: {file.name}: {err}",flush=True)
+    # This rolling schedule is not a static pack or the UK Actor Calendar.
+    # Card metadata comes only from article locale HTML which passed the exact-source
+    # validators above, never from ad hoc translated index excerpts.
+    fringe_packs=sorted((HERE/"fringe-calendar-reviewed").glob("*.json"))
+    if FRINGE_CALENDAR_ROUTE in rows and fringe_packs:
+        try:
+            data=subprocess.check_output([
+                "node",str(HERE/"fringe-schedule-data.mjs"),str(source/"news/editorial-index.json")
+            ],text=True,stderr=subprocess.PIPE,timeout=30)
+            model=json.loads(data)
+        except (OSError,ValueError,subprocess.SubprocessError) as err:
+            print(f"Fringe calendar translations held: {err}",flush=True)
+            model=None
+        if model is not None:
+            for file in fringe_packs:
+                try:
+                    if file.is_symlink() or file.stat().st_size>50000:
+                        raise ValueError("unexpected Fringe calendar translation pack")
+                    pack=json.loads(file.read_text(encoding="utf-8"))
+                    locale=pack["locale"]
+                    if locale not in LOCALES or locale in availability.get(FRINGE_CALENDAR_ROUTE,set()):
+                        raise ValueError("duplicate or noncanonical Fringe calendar pack")
+                    ready_articles={route:translations[locale] for route,translations in article_pages.items()
+                       if route.startswith("/london-fringe-theatre/") and locale in translations}
+                    ready=render_fringe_calendar(model,pack,locale,LOCALES[locale]["lang"],ready_articles)
+                    article_pages.setdefault(FRINGE_CALENDAR_ROUTE,{})[locale]=ready
+                    availability.setdefault(FRINGE_CALENDAR_ROUTE,set()).add(locale)
+                    routes.add(FRINGE_CALENDAR_ROUTE)
+                except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
+                    print(f"Fringe calendar translation held: {file.name}: {err}",flush=True)
     # Archive equivalence depends on every current card, not just translated chrome.
     archive_data=None
     archive_files=sorted((HERE/"archive-reviewed").glob("archive-*.json"))

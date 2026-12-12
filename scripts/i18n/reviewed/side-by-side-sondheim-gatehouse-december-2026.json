@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/side-by-side-sondheim-gatehouse-december-2026.html",
+  "source_sha256": "e610b63c5b1d2d4bc39ed57d2be705a0c7a663c940b6c77722b3064ca2a9f1ca",
+  "translations": {
+    "de": {
+      "title": "Vier Darstellende widmen sich in Highgate Sondheims frühem Werk",
+      "description": "Die Inszenierung zum 50. Jubiläum von Side by Side by Sondheim war ab 10. Dezember im Upstairs at the Gatehouse angekündigt.",
+      "category": "Stückvorschau",
+      "display_date": "5. Dezember 2026",
+      "image_alt": "The Gatehouse in Highgate mit Eingang zum Theater im Obergeschoss, Archivfoto",
+      "takeaway": null,
+      "paragraphs": [
+        "Fünfzig Jahre nach dem Londoner Debüt von Side by Side by Sondheim kehrt die Revue als Produktion von Chromolume ins Upstairs at the Gatehouse zurück. Die Spielserie in Highgate war vom 10. Dezember bis 17. Januar angesetzt. Das Theater beschreibt ein Quartett, das singt, tanzt und Klavier spielt, mit Stücken unter anderem aus Company, Follies und West Side Story.",
+        "Eine Revue verlangt Darstellenden anderes ab als die Musicals, aus denen sie schöpft. Im Original kann die Szene den Anlass zum Singen liefern. Hier bleiben womöglich nur ein paar Takte, um klarzumachen, wer mit wem spricht und was auf dem Spiel steht. Das nächste Lied kann schon eine ganz andere Aufmerksamkeit verlangen.",
+        "Das ist ein Grund, dieses Material in einem kleinen Raum zu sehen. Sondheims Figuren können etwas sagen, während Form oder Tempo der Zeile anderes andeuten. Wer jede Nummer als Glanzstück behandelt, kann ausgerechnet die Verlegenheit, Eitelkeit oder Selbsttäuschung glattbügeln, die sie dramatisch machen.",
+        "Wir würden darauf hören, wie die Darstellenden einander den Abend übergeben. Ein rascher Perspektivwechsel braucht keinen hektischen Stimmungswechsel. Der Übergang kann spielerisch so viel leisten wie das Lied. Das Theater nennt zwei Stunden und zwanzig Minuten einschließlich Pause."
+      ]
+    },
+    "fr": {
+      "title": "Quatre interprètes parcourent les premières œuvres de Sondheim à Highgate",
+      "description": "La production du cinquantenaire de Side by Side by Sondheim était annoncée à partir du 10 décembre à Upstairs at the Gatehouse.",
+      "category": "Présentation de production",
+      "display_date": "5 décembre 2026",
+      "image_alt": "The Gatehouse à Highgate et l’entrée du théâtre à l’étage, photographie d’archives",
+      "takeaway": null,
+      "paragraphs": [
+        "Cinquante ans après son arrivée à Londres, Side by Side by Sondheim revient dans une production de Chromolume à Upstairs at the Gatehouse. Les dates annoncées à Highgate vont du 10 décembre au 17 janvier. Le théâtre présente un quatuor qui chante, danse et joue du piano sur des morceaux tirés notamment de Company, Follies et West Side Story.",
+        "Une revue ne demande pas aux interprètes la même chose que les comédies musicales auxquelles elle emprunte. Dans les spectacles d’origine, une scène peut donner une raison de chanter. Ici, quelques mesures peuvent suffire à poser qui parle, à qui et avec quel enjeu. La chanson suivante peut exiger une tout autre attention.",
+        "C’est une bonne raison de découvrir ce répertoire dans une petite salle. Les personnages de Sondheim peuvent dire une chose alors que la forme ou la vitesse d’une phrase en suggère une autre. En traitant chaque numéro comme une occasion de briller, on risque de gommer précisément la gêne, la vanité ou les illusions qui font le drame.",
+        "Nous écouterions la manière dont les interprètes se passent le relais au fil de la soirée. Un changement rapide de point de vue n’exige pas un changement d’humeur précipité. La transition peut demander autant de jeu que la chanson. Le théâtre indique une durée de deux heures vingt, entracte compris."
+      ]
+    },
+    "es": {
+      "title": "Cuatro intérpretes recorren el primer repertorio de Sondheim en Highgate",
+      "description": "La puesta en escena del cincuentenario de Side by Side by Sondheim se anunció a partir del 10 de diciembre en Upstairs at the Gatehouse.",
+      "category": "Previa de producción",
+      "display_date": "5 de diciembre de 2026",
+      "image_alt": "The Gatehouse en Highgate y la entrada al teatro de la planta superior, fotografía de archivo",
+      "takeaway": null,
+      "paragraphs": [
+        "Cincuenta años después de su llegada a Londres, Side by Side by Sondheim vuelve con una producción de Chromolume en Upstairs at the Gatehouse. Las fechas anunciadas en Highgate van del 10 de diciembre al 17 de enero. El teatro describe un cuarteto que canta, baila y toca el piano, con temas de espectáculos como Company, Follies y West Side Story.",
+        "Una revista musical exige a los intérpretes algo distinto de los musicales de los que toma sus canciones. En las obras originales, una escena puede dar un motivo para cantar. Aquí quizá solo haya unos compases para establecer quién habla, a quién y qué está en juego. La siguiente canción puede pedir un tipo de atención completamente distinto.",
+        "Es una buena razón para ver este material en una sala pequeña. Los personajes de Sondheim pueden decir una cosa mientras la forma o el ritmo de una frase sugieren otra. Quien trata cada número como una ocasión para lucirse corre el riesgo de borrar la vergüenza, la vanidad o el autoengaño que le dan su fuerza dramática.",
+        "Nos fijaríamos en cómo los intérpretes se pasan el relevo durante la velada. Cambiar rápido de punto de vista no obliga a cambiar de ánimo de forma precipitada. La transición puede requerir tanto trabajo interpretativo como la canción. El teatro indica una duración de dos horas y veinte minutos, con intermedio."
+      ]
+    },
+    "ko": {
+      "title": "하이게이트에서 네 사람이 들려주는 손드하임 초기 작품",
+      "description": "《Side by Side by Sondheim》 50주년 공연은 업스테어스 앳 더 게이트하우스에서 12월 10일부터로 안내됐다.",
+      "category": "공연 프리뷰",
+      "display_date": "2026년 12월 5일",
+      "image_alt": "하이게이트의 게이트하우스와 위층 극장 입구 자료 사진",
+      "takeaway": null,
+      "paragraphs": [
+        "《Side by Side by Sondheim》이 처음 런던에 온 지 50년, 크로뮬룸의 프로덕션으로 업스테어스 앳 더 게이트하우스에 돌아온다. 하이게이트 공연 일정은 12월 10일부터 1월 17일까지다. 공연장은 네 사람이 노래와 춤, 피아노를 맡아 《Company》, 《Follies》, 《West Side Story》 등의 곡을 들려준다고 소개한다.",
+        "레뷰는 곡을 가져온 뮤지컬과 다른 것을 요구한다. 원작에서는 한 장면이 노래할 이유를 줄 수 있다. 여기서는 불과 몇 마디로 누가 누구에게 무엇을 걸고 말하는지 정해야 하고, 다음 곡은 전혀 다른 집중을 요구할 수 있다.",
+        "그래서 작은 극장이 알맞다. 손드하임의 인물은 말과 문장의 모양이나 속도가 서로 다른 것을 드러낼 수 있다. 모든 곡을 기교를 뽐낼 기회로 다루면 극을 만드는 당혹감과 허영, 자기기만이 오히려 사라질 수 있다.",
+        "배우들이 어떻게 저녁의 주도권을 넘기는지 듣고 싶다. 관점은 빠르게 바뀌어도 분위기까지 정신없이 바뀔 필요는 없다. 전환도 노래만큼 많은 연기를 해낼 수 있다. 공연장 안내 시간은 중간 휴식 포함 2시간 20분이다."
+      ]
+    },
+    "zh-cn": {
+      "title": "四位演员在海格特演绎桑德海姆早期作品",
+      "description": "《Side by Side by Sondheim》五十周年版原定从12月10日起在 Upstairs at the Gatehouse 上演。",
+      "category": "制作前瞻",
+      "display_date": "2026年12月5日",
+      "image_alt": "海格特的 Gatehouse 及楼上剧院入口，场馆档案照片。",
+      "takeaway": null,
+      "paragraphs": [
+        "《Side by Side by Sondheim》首次登上伦敦舞台五十年后，由 Chromolume 制作的新版回到 Upstairs at the Gatehouse。海格特场次原定从12月10日持续至1月17日。场馆介绍，这场演出由四位能唱、能跳、也能弹钢琴的表演者担纲，选曲来自《伙伴们》《富丽秀》和《西区故事》等音乐剧。",
+        "歌舞选段秀对演员的要求，有别于它取材的原版音乐剧。在原作里，一场戏能给人物开口唱歌的理由。在这里，演员也许只有几个小节来交代谁在说话、在对谁说、眼下有什么利害关系。下一首歌又可能要求另一种注意力。",
+        "这恰是值得在小剧场听这些作品的理由。桑德海姆的人物嘴上说的意思，可能跟台词的形状或快慢透出的意思不同。如果把每首歌都唱成炫技节目，反而容易抹掉让它有戏的尴尬、虚荣或自欺。",
+        "我们会留心几位表演者怎样把一晚的节奏交给彼此。视角变得快，不意味着情绪也得急转弯；转场能承担的表演作用并不比歌曲少。场馆列出的时长为两小时二十分钟，含中场休息。"
+      ]
+    },
+    "ja": {
+      "title": "ハイゲートで4人が歌うソンドハイム初期の曲",
+      "description": "『Side by Side by Sondheim』の50周年公演は、アップステアーズ・アット・ザ・ゲートハウスで12月10日からと告知された。",
+      "category": "公演プレビュー",
+      "display_date": "2026年12月5日",
+      "image_alt": "ハイゲートのゲートハウスと2階の劇場入口（資料写真）",
+      "takeaway": null,
+      "paragraphs": [
+        "『Side by Side by Sondheim』が初めてロンドンに登場して50年。クロモルームによるレビューがアップステアーズ・アット・ザ・ゲートハウスに戻る。ハイゲートでの日程は12月10日から1月17日。会場は4人が歌い、踊り、ピアノを弾き、『Company』『Follies』『West Side Story』などの曲を取り上げると紹介している。",
+        "レビューは曲を借りてきた元のミュージカルとは違う力を俳優に求める。原作なら場面そのものが歌う理由を作るが、ここでは数小節で誰が誰に何を懸けて話すかを示さなければならない。次の曲ではまるで違う集中が要ることもある。",
+        "小さな劇場で聴く理由がそこにある。ソンドハイムの人物は口では一つのことを言いながら、フレーズの形や速さで別のことを匂わせる。どの曲も歌唱力の見せ場として扱うと、芝居を生む気まずさや虚栄、自己欺瞞をならしてしまいかねない。",
+        "出演者が一夜の流れをどう受け渡すかに耳を傾けたい。視点がすばやく変わっても、雰囲気まで慌ただしく変える必要はない。転換も曲と同じくらい演技を担える。会場の案内では休憩を含めて2時間20分。"
+      ]
+    },
+    "it": {
+      "title": "Quattro interpreti affrontano il primo repertorio di Sondheim a Highgate",
+      "description": "La messinscena per il cinquantenario di Side by Side by Sondheim era annunciata dal 10 dicembre all’Upstairs at the Gatehouse.",
+      "category": "Anteprima di spettacolo",
+      "display_date": "5 dicembre 2026",
+      "image_alt": "The Gatehouse a Highgate e l’ingresso del teatro al piano di sopra, in una foto d’archivio",
+      "takeaway": null,
+      "paragraphs": [
+        "Cinquant’anni dopo il debutto londinese di Side by Side by Sondheim, la rivista torna all’Upstairs at the Gatehouse in una produzione di Chromolume. La tenitura a Highgate era in programma dal 10 dicembre al 17 gennaio. Il teatro descrive quattro interpreti che cantano, ballano e suonano il pianoforte, con brani fra l’altro da Company, Follies e West Side Story.",
+        "Una rivista chiede agli interpreti qualcosa di diverso dai musical da cui attinge. Negli originali, una scena può fornire una ragione per cantare. Qui bastano magari poche battute musicali per stabilire chi sta parlando, a chi e che cosa c’è in gioco. Il brano seguente può richiedere un altro tipo di attenzione.",
+        "È un buon motivo per vedere questo materiale in una sala piccola. I personaggi di Sondheim possono dire una cosa mentre l’andamento o la velocità della battuta ne suggerisce un’altra. Chi tratta ogni numero come una vetrina rischia di appianare proprio l’imbarazzo, la vanità o l’autoinganno che lo rendono drammatico.",
+        "Ascolteremmo come gli interpreti si passano il testimone. Un rapido cambio di punto di vista non impone un brusco cambio di atmosfera. Il passaggio può contare quanto il brano, sul piano della recitazione. Il teatro indica due ore e venti minuti, intervallo compreso."
+      ]
+    },
+    "uk": {
+      "title": "Четверо виконавців звертаються до ранніх творів Сондгайма в Гайґейті",
+      "description": "Постановку до п’ятдесятиріччя «Side by Side by Sondheim» заявили з 10 грудня в Upstairs at the Gatehouse.",
+      "category": "Передогляд постановки",
+      "display_date": "5 грудня 2026 року",
+      "image_alt": "The Gatehouse у Гайґейті та вхід до театру нагорі, архівне фото.",
+      "takeaway": null,
+      "paragraphs": [
+        "Через п’ятдесят років після лондонської прем’єри «Side by Side by Sondheim» ревю повертається в постановці Chromolume в Upstairs at the Gatehouse. Покази в Гайґейті запланували з 10 грудня до 17 січня. Театр представляє четвірку виконавців, які співають, танцюють і грають на фортепіано. У програмі, зокрема, номери з «Company», «Follies» і «West Side Story».",
+        "Ревю ставить перед акторами інше завдання, ніж мюзикли, з яких воно бере матеріал. В оригіналі сцена може пояснити, чому персонаж починає співати. Тут у виконавця іноді лише кілька тактів, щоб показати, хто говорить, до кого і що стоїть на кону. Наступна пісня може вимагати зовсім іншої уваги.",
+        "Це вагома причина дивитися такий матеріал у невеликій залі. Персонажі Сондгайма можуть говорити одне, тоді як форма чи темп репліки підказують інше. Співак, який сприймає кожен номер як нагоду продемонструвати голос, ризикує згладити саме ті ніяковість, марнославство чи самообман, які роблять його драматичним.",
+        "Ми б прислухалися до того, як виконавці передають вечір з рук у руки. Швидка зміна точки зору не обов’язково потребує різкого стрибка настрою. Перехід може виконати стільки ж акторської роботи, скільки сама пісня. Театр вказує тривалість дві години двадцять хвилин разом з антрактом."
+      ]
+    }
+  }
+}

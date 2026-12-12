@@ -15,6 +15,7 @@ from static_locale import render as render_static
 from jobs_locale import render as render_jobs
 from home_locale import render as render_home
 from coaches_locale import ROUTE as COACHES_ROUTE, render as render_coaches
+from journal_locale import ROUTE as JOURNAL_ROUTE, render as render_journal
 
 HERE = Path(__file__).resolve().parent
 LOCALES = json.loads((HERE / "locales.json").read_text())
@@ -238,6 +239,23 @@ def apply(site, source):
             routes.add(COACHES_ROUTE)
         except (OSError,ValueError,TypeError,AttributeError,KeyError) as err:
             print(f"Coach translation held: {file.name}: {err}",flush=True)
+    # The journal keeps a localized count/filter and routes its card links
+    # through the usual true-edition or noindex availability navigation.
+    for file in sorted((HERE/"journal-reviewed").glob("*.json")):
+        try:
+            if file.is_symlink() or file.stat().st_size > 500000:
+                raise ValueError("unexpected journal translation pack")
+            pack=json.loads(file.read_text(encoding="utf-8"))
+            locale=pack["locale"]
+            if JOURNAL_ROUTE not in rows or locale not in LOCALES or locale in availability.get(JOURNAL_ROUTE,set()):
+                raise ValueError("duplicate or noncanonical journal translation pack")
+            ready=render_journal((source/rows[JOURNAL_ROUTE]).read_text(encoding="utf-8"),
+                (source/"assets/journal.js").read_text(encoding="utf-8"), pack, LOCALES[locale]["lang"])
+            article_pages.setdefault(JOURNAL_ROUTE,{})[locale]=ready
+            availability.setdefault(JOURNAL_ROUTE,set()).add(locale)
+            routes.add(JOURNAL_ROUTE)
+        except (OSError, ValueError, TypeError, AttributeError, KeyError) as err:
+            print(f"Journal translation held: {file.name}: {err}",flush=True)
     updates={}
     # The homepage edition is edited during assembly; never evaluate its raw, pre-newsroom source.
     home_path=site/rows["/"] if "/" in rows else None

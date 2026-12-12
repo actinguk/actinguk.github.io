@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "it",
   "reviewed": true,
-  "source_sha256": "a21dd4643f1e3d94b73bba29cb5307f0d78bf8993bbebfc60489636f53378db4",
+  "source_sha256": "90100e68394123f894d025ae1e489f7d79a836efd6e7f1e56f2bdb430571d836",
   "translations": {
     "14e01c03d40a26653cb8": "Casting e lavoro nel teatro nel Regno Unito | Acting UK",
     "0735384a5adec10b02de": "Casting e offerte di lavoro nel settore teatrale britannico verificati, con scadenze e link diretti per candidarsi.",
@@ -23,7 +23,6 @@
     "0f48ced20245f207e932": "Organizzati con il calendario per chi recita nel Regno Unito",
     "946c2f831cbaaed738aa": "per consultare le scadenze confermate dei festival e del settore.",
     "2b89ef7442de071c356b": "Annunci di Acting UK verificati il:",
-    "12d83091c5f11c319a7a": "11 dicembre 2026",
     "18d9c1ddbf3e2fa32088": "Reallynice apre un casting retribuito di teatro fisico per SeeSaw",
     "261d7305022073b5ae0c": "Il ruolo freelance in uno spettacolo di circo sensoriale prevede un compenso di £175 al giorno. Le candidature chiudono alle 10 di sera del 13 dicembre, ora britannica; le audizioni si svolgono in forma di laboratorio a Londra.",
     "8bf22e7bf5574a87cd6f": "Scadenza: 13 dicembre 2026",
@@ -125,6 +124,7 @@
     "ba3819b57f667314824d": "Affianca il team di contabilità di produzione. È necessario avere il diritto di lavorare nel Regno Unito.",
     "4a29018f51fff3fa7195": "Candidati entro le 9 del mattino dell’11 gennaio 2027.",
     "3cd1d6ea2c12ccea8d70": "Politica editoriale",
-    "2b5c3d26721ae9c350cf": "Contatti"
+    "2b5c3d26721ae9c350cf": "Contatti",
+    "19b2669bb20f3f458d5e": "12 dicembre 2026"
   }
 }

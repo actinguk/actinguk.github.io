@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/news/rsc-bear-and-the-piano-wordless-premiere.html",
+  "source_sha256": "0cb4a9e498f6fdde662c083935e304e0b0cb321e357dd25967d7d244712aaa1f",
+  "translations": {
+    "de": {
+      "title": "Der klavierspielende Bär der RSC debütiert wortlos auf der Bühne",
+      "description": "Toby Olié und Tom Brady adaptieren David Litchfields Bilderbuch für die RSC und das Regent’s Park Open Air Theatre.",
+      "category": "Theaterproduktion",
+      "display_date": "9. Dezember 2026",
+      "image_alt": "The Other Place, die Spielstätte der RSC in Stratford-upon-Avon",
+      "takeaway": null,
+      "paragraphs": [
+        "Die neue Bühnenfassung von The Bear and the Piano der Royal Shakespeare Company startet am 11. Dezember im The Other Place in Stratford-upon-Avon und läuft bis 10. Januar. Die Uraufführung ist eine Koproduktion mit dem Regent’s Park Open Air Theatre und adaptiert David Litchfields Bilderbuch für ein Publikum ab drei Jahren. Toby Olié und Tom Brady erzählen die Geschichte ohne Dialog, stattdessen mit Puppenspiel und Musik.",
+        "Das rückt eine überraschend konkrete Frage ins Zentrum: Wie zeigt man, dass ein Bär zuhört? Eine Puppe kann sich nicht auf jene winzigen Veränderungen im Gesicht verlassen, die eine Kamera bei einem Menschen einfängt. Ein Wechsel der Blickrichtung, ein Zögern vor der Berührung einer Taste oder eine kleine Tempoänderung können die Arbeit des Dialogs übernehmen. Interessant ist, wie die Darstellenden Neugier sichtbar machen, bevor die Musik das Gefühl vorgibt.",
+        "Laut RSC herrscht in allen Vorstellungen dieser Produktion eine entspannte Atmosphäre. So heißt das Haus hier sein jüngstes Publikum willkommen; das ist keine Zusage, dass alle RSC-Vorstellungen unter denselben Bedingungen stattfinden. Termine und Hinweise zur Barrierefreiheit stehen auf der Produktionsseite der Kompanie."
+      ]
+    },
+    "fr": {
+      "title": "L’ours pianiste de la RSC fait ses débuts sur scène sans un mot",
+      "description": "Toby Olié et Tom Brady adaptent l’album de David Litchfield pour la RSC et le Regent’s Park Open Air Theatre.",
+      "category": "Production théâtrale",
+      "image_alt": "The Other Place, la salle de la RSC à Stratford-upon-Avon",
+      "paragraphs": [
+        "La nouvelle version scénique de The Bear and the Piano par la Royal Shakespeare Company ouvre à The Other Place, à Stratford-upon-Avon, le 11 décembre et se joue jusqu’au 10 janvier. Cette première mondiale, coproduite avec le Regent’s Park Open Air Theatre, adapte l’album de David Litchfield pour le public à partir de trois ans. La version de Toby Olié et Tom Brady raconte l’histoire sans dialogue, à l’aide de marionnettes et de musique.",
+        "Ce choix place une question étonnamment précise au cœur du spectacle : comment montrer qu’un ours écoute ? Une marionnette ne peut pas compter sur les infimes variations d’expression qu’une caméra peut lire sur un visage. Un changement dans la direction du regard, une pause avant de toucher une touche ou une légère variation de tempo peuvent tenir lieu de dialogue. Nous observerions comment les interprètes rendent la curiosité visible avant que la musique en indique la couleur émotionnelle.",
+        "La RSC indique que toutes les représentations se dérouleront dans une ambiance détendue. C’est l’une des façons dont cette production accueille ses plus jeunes spectateurs, et non la promesse que toutes les représentations de la RSC suivent la même formule. Consultez la page du spectacle pour les horaires et les détails d’accessibilité."
+      ],
+      "display_date": "9 décembre 2026",
+      "takeaway": null
+    },
+    "es": {
+      "title": "El oso pianista de la RSC debuta en escena sin decir una palabra",
+      "description": "Toby Olié y Tom Brady adaptan el álbum ilustrado de David Litchfield para la RSC y el Regent’s Park Open Air Theatre.",
+      "category": "Producción teatral",
+      "image_alt": "The Other Place, la sala de la RSC en Stratford-upon-Avon",
+      "paragraphs": [
+        "La nueva versión teatral de The Bear and the Piano de la Royal Shakespeare Company se estrena en The Other Place, en Stratford-upon-Avon, el 11 de diciembre y se representa hasta el 10 de enero. Este estreno mundial, en coproducción con el Regent’s Park Open Air Theatre, adapta el álbum ilustrado de David Litchfield para público a partir de los tres años. En la versión de Toby Olié y Tom Brady, los títeres y la música cuentan la historia sin diálogo.",
+        "Eso coloca una pregunta sorprendentemente concreta en el centro del espectáculo: ¿cómo se muestra que un oso está escuchando? Un títere no puede confiar en los cambios de expresión casi imperceptibles que una cámara detecta en un rostro. Cambiar la dirección de su atención, hacer una pausa antes de pulsar una tecla o variar ligeramente el tempo puede cumplir la función que normalmente tiene el diálogo. Vale la pena observar cómo se hace visible la curiosidad antes de que la música dé una pista emocional.",
+        "La RSC anuncia que todas las funciones se desarrollarán en un ambiente distendido. Es parte de la manera en que esta producción recibe a los más pequeños, no una promesa de que todas las funciones de la RSC sean iguales. Consulta la página del espectáculo para ver los horarios y la información de accesibilidad."
+      ],
+      "display_date": "9 de diciembre de 2026",
+      "takeaway": null
+    },
+    "ko": {
+      "title": "RSC의 피아노 치는 곰, 한마디 없이 첫 무대에 오르다",
+      "description": "토비 올리에와 톰 브레이디가 RSC와 리전츠 파크 오픈 에어 시어터를 위해 데이비드 리치필드의 그림책을 각색한다.",
+      "category": "연극 제작",
+      "display_date": "2026년 12월 9일",
+      "image_alt": "스트랫퍼드어폰에이번의 RSC 공연장 디 아더 플레이스",
+      "takeaway": null,
+      "paragraphs": [
+        "로열 셰익스피어 컴퍼니의 새 무대 각색 《곰과 피아노》가 12월 11일 스트랫퍼드어폰에이번의 디 아더 플레이스에서 개막해 1월 10일까지 이어진다. 리전츠 파크 오픈 에어 시어터와 공동 제작한 세계 초연으로, 데이비드 리치필드의 그림책을 3세 이상 관객을 위해 각색했다. 토비 올리에와 톰 브레이디의 버전은 대사 대신 인형극과 음악으로 이야기를 들려준다.",
+        "뜻밖에도 공연 한가운데 놓이는 질문은 아주 구체적이다. 곰이 귀 기울이고 있다는 것을 어떻게 보여줄까? 인형은 카메라가 배우의 얼굴에서 읽어낼 수 있는 미세한 표정 변화에 기대지 못한다. 시선의 이동, 건반에 손을 대기 전의 멈춤, 아주 작은 속도 변화가 보통 대사가 하는 일을 대신할 수 있다. 음악이 감정의 단서를 주기 전 공연자들이 호기심을 어떻게 눈에 보이게 하는지 눈여겨볼 만하다.",
+        "RSC는 이 작품의 모든 회차를 편안한 분위기에서 진행한다고 안내한다. 가장 어린 관객을 맞이하는 이 작품의 방식이지 RSC의 모든 공연이 똑같이 진행된다는 뜻은 아니다. 시간표와 접근성 안내는 단체의 작품 페이지를 확인하자."
+      ]
+    },
+    "zh-cn": {
+      "title": "皇家莎士比亚剧团的钢琴熊一言不发地登上舞台",
+      "description": "托比·奥利耶与汤姆·布雷迪为皇家莎士比亚剧团和摄政公园露天剧院改编大卫·利奇菲尔德的绘本。",
+      "category": "剧场制作",
+      "display_date": "2026年12月9日",
+      "image_alt": "皇家莎士比亚剧团在埃文河畔斯特拉特福的场馆 The Other Place",
+      "takeaway": null,
+      "paragraphs": [
+        "皇家莎士比亚剧团的舞台新版《The Bear and the Piano》12月11日在埃文河畔斯特拉特福的 The Other Place 开演，演至1月10日。作品与摄政公园露天剧院联合制作，是大卫·利奇菲尔德绘本改编版的全球首演，面向3岁及以上观众。托比·奥利耶和汤姆·布雷迪的版本没有台词，以偶戏和音乐讲故事。",
+        "这样一来，一个出奇具体的问题成了制作的核心：怎么让观众看出一只熊在听？偶不能靠镜头从演员脸上捕捉到的细微表情变化。把视线转向别处、碰琴键之前停一下，或者稍稍改变节奏，都可能起到台词一般会承担的作用。我们会留意，在音乐给出情绪提示以前，演员怎样让好奇心变得看得见。",
+        "皇家莎士比亚剧团表示，本剧每一场都会提供较为宽松的观演环境。这是这部制作欢迎最年幼观众的方式，并不意味着该团每部作品都这样安排。请查阅剧团的演出页面，了解场次和无障碍安排。"
+      ]
+    },
+    "ja": {
+      "title": "RSCのピアノを弾くクマ、一言も発さず舞台デビュー",
+      "description": "トビー・オリエとトム・ブレイディが、RSCとリージェンツ・パーク野外劇場のためにデイヴィッド・リッチフィールドの絵本を舞台化。",
+      "category": "演劇公演",
+      "display_date": "2026年12月9日",
+      "image_alt": "ストラトフォード・アポン・エイヴォンにあるRSCの劇場、ジ・アザー・プレイス",
+      "takeaway": null,
+      "paragraphs": [
+        "ロイヤル・シェイクスピア・カンパニーの新たな舞台版『クマとピアノ』は、ストラトフォード・アポン・エイヴォンのジ・アザー・プレイスで12月11日に開幕し、1月10日まで上演される。リージェンツ・パーク野外劇場との共同制作による世界初演で、デイヴィッド・リッチフィールドの絵本を3歳以上の観客向けに脚色した。トビー・オリエとトム・ブレイディの舞台では、台詞ではなく人形劇と音楽で物語が進む。",
+        "この舞台の中心には、意外に具体的な問いがある。クマが耳を澄ませていると、どうやって見せるのか。人形には、カメラが俳優の顔から読み取れる微細な表情の変化は頼れない。視線の移動、鍵盤に触れる前の間、わずかなテンポの変化が、普通なら台詞が担う仕事をする。音楽が感情の手がかりを与える前に、演じ手が好奇心をどう見えるものにするかに注目したい。",
+        "RSCはこの作品のすべての公演を、くつろいだ雰囲気で行うと案内している。この作品が幼い観客を迎えるための工夫であり、RSCの全作品が同じように上演されるという意味ではない。日程と鑑賞サポートの詳細は、劇団の作品ページを確認したい。"
+      ]
+    },
+    "it": {
+      "title": "L’orso pianista della RSC debutta sul palco senza dire una parola",
+      "description": "Toby Olié e Tom Brady adattano l’albo illustrato di David Litchfield per la RSC e il Regent’s Park Open Air Theatre.",
+      "category": "Produzione teatrale",
+      "display_date": "9 dicembre 2026",
+      "image_alt": "The Other Place, la sala della RSC a Stratford-upon-Avon",
+      "takeaway": null,
+      "paragraphs": [
+        "La Royal Shakespeare Company presenta la nuova versione teatrale di The Bear and the Piano dall’11 dicembre al 10 gennaio al The Other Place di Stratford-upon-Avon. La prima mondiale, coprodotta con il Regent’s Park Open Air Theatre, adatta l’albo illustrato di David Litchfield per un pubblico dai tre anni in su. Toby Olié e Tom Brady raccontano la storia senza dialoghi, con pupazzi e musica.",
+        "Al centro della produzione c’è allora una domanda sorprendentemente concreta: come si mostra che un orso sta ascoltando? Un pupazzo non può contare sulle minime variazioni di espressione che una telecamera coglie sul volto di un interprete. Uno spostamento dello sguardo, un attimo di esitazione prima di toccare un tasto o un piccolo cambio di ritmo possono fare il lavoro del dialogo. Vale la pena vedere come gli interpreti rendono visibile la curiosità prima che la musica suggerisca l’emozione.",
+        "La RSC indica che tutte le repliche di questo spettacolo si svolgono in un ambiente rilassato. È il modo in cui questa produzione accoglie il pubblico più giovane, non una promessa che tutte le recite della RSC funzionino così. Il calendario e le informazioni sull’accessibilità sono sulla pagina ufficiale dello spettacolo."
+      ]
+    },
+    "uk": {
+      "title": "Ведмідь-піаніст Королівської шекспірівської трупи виходить на сцену без жодного слова",
+      "description": "Тобі Оліє і Том Брейді адаптують ілюстровану книжку Девіда Літчфілда для Королівської шекспірівської трупи й театру просто неба в Риджентс-парку.",
+      "category": "Театральна постановка",
+      "display_date": "9 грудня 2026 року",
+      "image_alt": "The Other Place, майданчик Королівської шекспірівської трупи в Стретфорді-на-Ейвоні",
+      "takeaway": null,
+      "paragraphs": [
+        "Нова сценічна версія The Bear and the Piano від Королівської шекспірівської трупи (RSC) відкривається 11 грудня в The Other Place у Стретфорді-на-Ейвоні й триває до 10 січня. Це світова прем’єра спільної роботи з Regent’s Park Open Air Theatre за книжкою Девіда Літчфілда для глядачів від трьох років. У версії Тобі Оліє і Тома Брейді немає діалогів: історію розповідають ляльки й музика.",
+        "У центрі вистави опиняється напрочуд конкретне питання: як показати, що ведмідь слухає? Лялька не може спертися на найменші зміни виразу обличчя, які камера вловлює в актора. Зміна напрямку погляду, пауза перед дотиком до клавіші чи невелика зміна темпу можуть виконати роботу, яку зазвичай бере на себе діалог. Ми б придивилися, як виконавці роблять цікавість видимою, перш ніж музика підказує емоцію.",
+        "RSC зазначає, що всі покази цієї вистави відбудуться в невимушеній атмосфері. Так саме ця постановка зустрічає наймолодших глядачів; це не означає, що всі вистави RSC мають таку саму організацію. Розклад і умови доступності дивіться на сторінці постановки."
+      ]
+    }
+  }
+}

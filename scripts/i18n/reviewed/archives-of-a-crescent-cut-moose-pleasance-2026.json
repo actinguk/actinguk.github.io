@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/archives-of-a-crescent-cut-moose-pleasance-2026.html",
+  "source_sha256": "5210887db2457918d65f809ea82f9054b8b910c21558c3f0d15914e7eb1e9168",
+  "translations": {
+    "de": {
+      "title": "Cut Moose blickt unter die Dielen von Hilldrop Crescent",
+      "description": "Puppen, Stop-Motion und winzige Kameras teilen sich die Bühne in Archives of a Crescent. Die Pleasance-Vorschau beruht auf Erinnerungen von Anwohnenden aus Nordlondon.",
+      "category": "Vorschau freie Theaterszene",
+      "display_date": "10. Dezember 2026",
+      "image_alt": "Hilldrop Crescent in Nordlondon, von der Leighton Road aus gesehen",
+      "takeaway": null,
+      "paragraphs": [
+        "Eine Straße kann vom Bürgersteig aus eine Geschichte erzählen und von darunter eine ganz andere. Für Archives of a Crescent nimmt Cut Moose Hilldrop Crescent zum Ausgangspunkt und stellt Erinnerungen von Anwohnenden neben das seltener dokumentierte Leben von Ratten und Füchsen. Das Stück läuft vom 17. bis 19. Dezember im Pleasance London Studio, am Samstag mit zwei Vorstellungen.",
+        "Die Kompanie verdichtet siebzig Jahre auf eine Stunde und arbeitet mit Puppen, Stop-Motion-Animation und kleinen Kameras. Die Beschreibung des Hauses verspricht keinen sauber chronologischen Rundgang. Vielmehr entsteht ein Ort aus einzelnen Erinnerungsstücken. Mit jedem Perspektivwechsel wird deutlicher, wer dort lebt und wie mit dem Ort umgegangen wird. Die Produktion entstand mit Unterstützung des National Lottery Heritage Fund.",
+        "Die Wahl der Mittel wirft eine Frage für die Spielpraxis auf. Puppe und führende Hand können gleichzeitig sichtbar sein, während eine Nahaufnahme die kleinste Bewegung isoliert und zur wichtigsten Sache im Raum macht. Hier kommt es für Darstellende nicht immer darauf an, den Blick auf sich zu ziehen. Manchmal geben sie ihn an ein Modell, eine Linse oder eine Handlung im anderen Maßstab weiter. Das macht die Produktion für Menschen interessant, die sich mit gemeinsam entwickeltem und visuellem Theater beschäftigen, nicht nur für Fans der Ortsgeschichte."
+      ]
+    },
+    "fr": {
+      "title": "Cut Moose regarde sous le plancher de Hilldrop Crescent",
+      "description": "Marionnettes, animation image par image et petites caméras se partagent la scène dans Archives of a Crescent, une avant-première au Pleasance nourrie des souvenirs d’habitants du nord de Londres.",
+      "category": "À voir sur la scène indépendante",
+      "image_alt": "Hilldrop Crescent dans le nord de Londres, vu depuis Leighton Road",
+      "paragraphs": [
+        "Une rue peut raconter une histoire depuis son trottoir, et une tout autre depuis les dessous. Dans Archives of a Crescent, la compagnie Cut Moose part de Hilldrop Crescent et rapproche les souvenirs des habitants des vies, moins documentées, des rats et des renards. Le spectacle se joue au Pleasance London Studio du 17 au 19 décembre, avec deux représentations le samedi.",
+        "La compagnie condense soixante-dix ans en une heure, à l’aide de marionnettes, d’animation image par image et de petites caméras. Le théâtre ne promet pas une visite bien ordonnée dans le temps. Il évoque plutôt un lieu dont les souvenirs se recomposent par fragments : à mesure que changent les points de vue, on distingue mieux qui y vit et comment on en prend soin. La production a été développée avec le soutien du National Lottery Heritage Fund.",
+        "Ce choix d’outils soulève une bonne question de jeu. La marionnette et la main qui l’anime peuvent apparaître ensemble, alors qu’un gros plan peut isoler un mouvement minuscule et en faire la chose la plus importante de la salle. Le travail de l’interprète n’est pas toujours de capter le regard : il peut consister à le céder à une maquette, à un objectif ou à un autre ordre de grandeur. Voilà pourquoi le spectacle mérite l’attention des comédiens qui s’intéressent à la création collective et au théâtre visuel, au-delà de l’intérêt pour l’histoire du quartier."
+      ],
+      "display_date": "10 décembre 2026",
+      "takeaway": null
+    },
+    "es": {
+      "title": "Cut Moose mira bajo las tablas de Hilldrop Crescent",
+      "description": "Títeres, animación fotograma a fotograma y pequeñas cámaras comparten escenario en Archives of a Crescent, un preestreno en el Pleasance basado en recuerdos de vecinos del norte de Londres.",
+      "category": "Propuesta de teatro independiente",
+      "image_alt": "Hilldrop Crescent, en el norte de Londres, visto desde Leighton Road",
+      "paragraphs": [
+        "Una calle puede contar una historia desde la acera y otra muy distinta desde debajo de ella. En Archives of a Crescent, Cut Moose parte de Hilldrop Crescent y pone los recuerdos de sus vecinos junto a las vidas, menos documentadas, de las ratas y los zorros. La pieza se representa en el Pleasance London Studio del 17 al 19 de diciembre, con dos funciones el sábado.",
+        "La compañía condensa setenta años en una hora mediante títeres, animación fotograma a fotograma y pequeñas cámaras. La descripción del teatro no promete un recorrido cronológico ordenado. Sugiere más bien un lugar que se recuerda a retazos, donde, al cambiar los puntos de vista, se distingue quién vive allí y de qué manera se cuida la calle. La producción se desarrolló con el apoyo del National Lottery Heritage Fund.",
+        "La elección de estas herramientas plantea una pregunta de interpretación. Un títere y la mano que lo maneja pueden verse al mismo tiempo; un primer plano, en cambio, puede aislar un movimiento diminuto y convertirlo en lo más importante de la sala. Aquí el trabajo del intérprete no siempre es atraer la mirada; puede ser cederla a una maqueta, a un objetivo o a otra escala de acción. Por eso merece la atención de quienes se interesan por la creación colectiva y el teatro visual, y no solo como una incursión en la historia local."
+      ],
+      "display_date": "10 de diciembre de 2026",
+      "takeaway": null
+    },
+    "ko": {
+      "title": "컷 무스, 힐드롭 크레센트의 마룻장 아래를 들여다보다",
+      "description": "북런던 주민들의 기억을 엮은 플레전스의 프리뷰 《아카이브스 오브 어 크레센트》에서 인형극, 스톱모션, 소형 카메라가 한 무대에 오른다.",
+      "category": "프린지 공연 미리보기",
+      "display_date": "2026년 12월 10일",
+      "image_alt": "레이턴 로드에서 바라본 북런던 힐드롭 크레센트",
+      "takeaway": null,
+      "paragraphs": [
+        "거리 위에서 보는 이야기와 그 아래에서 보는 이야기는 사뭇 다를 수 있다. 컷 무스는 《아카이브스 오브 어 크레센트》에서 힐드롭 크레센트를 출발점으로 주민들의 기억을 기록이 드문 쥐와 여우의 삶과 나란히 놓는다. 공연은 12월 17~19일 플레전스 런던 스튜디오에서 열리며 토요일에는 두 회차가 있다.",
+        "단체는 인형극과 스톱모션 애니메이션, 작은 카메라로 70년을 한 시간에 담는다. 공연장이 단정한 연대기 여행을 약속하는 것은 아니다. 여러 시점이 바뀔 때마다 그곳에 사는 이들과 그곳을 돌보는 방식의 변화가 드러나는, 조각난 기억 속 장소를 제시한다. 이 작품의 개발에는 내셔널 로터리 헤리티지 펀드가 지원했다.",
+        "이런 도구의 선택은 연기에도 질문을 던진다. 인형과 그것을 다루는 손이 함께 보일 때도 있지만, 클로즈업은 아주 작은 움직임 하나를 떼어내 가장 중요한 순간으로 만들 수 있다. 이런 작품에서는 공연자가 항상 이목을 끌 필요가 없다. 모형이나 렌즈, 또는 다른 크기로 펼쳐지는 행동에 시선을 넘겨주는 일도 있다. 그래서 이 작품은 동네 역사 나들이에 그치지 않고 공동 창작이나 시각 연극에 관심 있는 배우가 볼 만한 공연이다."
+      ]
+    },
+    "zh-cn": {
+      "title": "Cut Moose 探看希尔德罗普新月街的地板之下",
+      "description": "《Archives of a Crescent》在 Pleasance 预演，以伦敦北部居民的记忆为线索，让偶戏、定格动画和微型摄像机同台。",
+      "category": "艺穗剧场预告",
+      "display_date": "2026年12月10日",
+      "image_alt": "从莱顿路望向伦敦北部的希尔德罗普新月街",
+      "takeaway": null,
+      "paragraphs": [
+        "一条街从人行道上看是一个故事，从地下看却很可能是另一个。《Archives of a Crescent》以希尔德罗普新月街为起点，Cut Moose 把居民的记忆与少有记录的鼠狐生活并置。演出于12月17日至19日在 Pleasance London Studio 上演，星期六有两场。",
+        "剧团借助偶戏、定格动画和小型摄像机，把七十年压缩到一小时。场馆的介绍并不承诺按时间顺序整齐地走一遍，而是让人从记忆碎片里认出这个地方。视角一换，哪些人住在那里、地方如何被照料，这些变化便逐渐清晰。制作的开发获得了英国国家彩票遗产基金支持。",
+        "这些工具也提出一个表演问题：偶和操偶的手可能同时可见，而特写能把一个极微小的动作单独挑出来，使它成为房间里最要紧的东西。在这样的作品里，表演者不总需要把目光拉到自己身上；有时要把注意力让给模型、镜头，或者另一种尺度上的动作。对关心集体创作和视觉剧场的演员来说，这比单纯了解地方史更值得一看。"
+      ]
+    },
+    "ja": {
+      "title": "Cut Mooseがヒルドロップ・クレセントの床下をのぞく",
+      "description": "北ロンドンの住人の記憶をもとにしたプレザンスの先行公演『アーカイヴズ・オブ・ア・クレセント』では、人形、ストップモーション、小型カメラが同じ舞台に並ぶ。",
+      "category": "フリンジ公演プレビュー",
+      "display_date": "2026年12月10日",
+      "image_alt": "レイトン・ロードから見た北ロンドンのヒルドロップ・クレセント",
+      "takeaway": null,
+      "paragraphs": [
+        "舗道から見える通りの話と、その下から見える話はまるで違うかもしれない。Cut Mooseの『アーカイヴズ・オブ・ア・クレセント』はヒルドロップ・クレセントを出発点に、住人の記憶と、記録に残りにくいネズミやキツネの暮らしを並べる。12月17日から19日までプレザンス・ロンドン・スタジオで上演され、土曜日には2公演がある。",
+        "人形劇、ストップモーション・アニメーション、小さなカメラを使い、70年を1時間に凝縮する。会場の説明からは、整然とした年代順の案内ではなく、いくつもの断片から思い出される場所が浮かぶ。視点が変わるごとに、住む人や場所の手入れの仕方がどう変わったかが見えてくる。作品の開発はナショナル・ロッタリー・ヘリテージ・ファンドの支援を受けた。",
+        "道具の選び方は、演じるうえでも面白い問いを投げかける。人形と操る手が同時に見えていても、クローズアップでごく小さな動作を切り出し、それを場の中心にできる。こうした作品で、演じ手の仕事はいつも自分に注目を集めることではない。模型やレンズ、別のスケールの動きに視線を渡す役目もある。地域の歴史を知る催しとしてだけでなく、集団創作や視覚演劇に関心のある俳優にも見る価値がある。"
+      ]
+    },
+    "it": {
+      "title": "Cut Moose guarda sotto le assi di Hilldrop Crescent",
+      "description": "Pupazzi, stop motion e piccole telecamere condividono la scena in Archives of a Crescent, un’anteprima al Pleasance costruita sui ricordi degli abitanti di North London.",
+      "category": "Anteprima fringe",
+      "display_date": "10 dicembre 2026",
+      "image_alt": "Hilldrop Crescent, a North London, vista da Leighton Road",
+      "takeaway": null,
+      "paragraphs": [
+        "Una strada può raccontare una storia dal marciapiede e tutt’altra da sotto. Per Archives of a Crescent, Cut Moose parte da Hilldrop Crescent e affianca ai ricordi degli abitanti le vite meno documentate di ratti e volpi. Lo spettacolo è al Pleasance London Studio dal 17 al 19 dicembre, con due repliche il sabato.",
+        "La compagnia comprime settant’anni in un’ora, usando pupazzi, animazione in stop motion e piccole telecamere. La descrizione del teatro non promette un percorso ordinato e cronologico. Suggerisce invece un luogo ricordato per frammenti: con il cambiare dei punti di vista emergono le trasformazioni di chi ci vive e di come ci si prende cura del posto. La produzione è stata sviluppata con il sostegno del National Lottery Heritage Fund.",
+        "La scelta degli strumenti pone una domanda utile a chi recita. Si possono vedere insieme il pupazzo e la mano che lo muove, mentre un primo piano può isolare il gesto più piccolo e farne la cosa più importante nella stanza. Qui il compito dell’interprete non è sempre attirare l’attenzione: può essere cederla a un modello, a un obiettivo o a un’azione su un’altra scala. È un motivo per vedere lo spettacolo se interessa il teatro visivo o di creazione collettiva, non solo la storia locale."
+      ]
+    },
+    "uk": {
+      "title": "Cut Moose зазирає під підлогу Гіллдроп-Кресент",
+      "description": "У передпоказі Archives of a Crescent у Pleasance ляльки, покадрова анімація й малі камери оживляють спогади мешканців північного Лондона.",
+      "category": "Анонс фринджу",
+      "display_date": "10 грудня 2026 року",
+      "image_alt": "Гіллдроп-Кресент у північному Лондоні, вигляд із Лейтон-Роуд",
+      "takeaway": null,
+      "paragraphs": [
+        "Вулиця може розповісти одну історію з тротуару, а з-під нього — зовсім іншу. В Archives of a Crescent трупа Cut Moose відштовхується від Гіллдроп-Кресент і зіставляє спогади мешканців із життям щурів та лисиць, про яке залишилося менше свідчень. Вистава йде у Pleasance London Studio з 17 до 19 грудня, у суботу буде два покази.",
+        "Трупа вміщує сімдесят років в одну годину, використовуючи ляльок, покадрову анімацію та малі камери. В описі театру немає обіцянки послідовної хронологічної екскурсії. Натомість місце згадується уривками, і з кожною зміною погляду чіткіше видно, хто там жив і як про це місце дбали. Постановку розробили за підтримки National Lottery Heritage Fund.",
+        "Вибір цих засобів ставить цікаве виконавське питання. Ляльку й руку ляльковода можна бачити водночас, але крупний план здатен відокремити найдрібніший рух і зробити його найважливішим у залі. У такій виставі виконавцеві не завжди потрібно перетягувати увагу на себе: іноді треба передати її моделі, об’єктиву або дії в іншому масштабі. Тим, хто цікавиться колективним створенням вистав і візуальним театром, варто придивитися до цієї роботи не лише як до місцевої історії."
+      ]
+    }
+  }
+}

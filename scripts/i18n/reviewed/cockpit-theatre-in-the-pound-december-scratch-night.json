@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/cockpit-theatre-in-the-pound-december-scratch-night.html",
+  "source_sha256": "f35b72af237b7b4efef79dcdfebcd2b5758eeff01c788bb2a7b096522a7c7fd5",
+  "translations": {
+    "de": {
+      "title": "Das Cockpit gibt unfertigen Arbeiten Raum zum Ausprobieren",
+      "description": "Theatre in the Pound kehrt am 21. Dezember nach Marylebone zurück. Das nächste Bewerbungsfenster soll im Januar öffnen.",
+      "category": "Werkstattabend",
+      "display_date": "9. Dezember 2026",
+      "image_alt": "Das Cockpit Theatre an der Samford Street in Marylebone",
+      "takeaway": null,
+      "paragraphs": [
+        "Die Dezemberausgabe von Theatre in the Pound am Cockpit beginnt am 21. Dezember um 19 Uhr. Das Haus in Marylebone beschreibt den gemeinnützigen Werkstattabend als Gelegenheit für Einzelne und Gruppen, rund zehn bis fünfzehn Minuten neues Material auszuprobieren. Man sieht Arbeiten im Entstehen, nicht fertige Stücke, die sich einem Urteil stellen.",
+        "Wer selbst etwas entwickelt, kann die kurze Dauer als hilfreiche Grenze nutzen. In einem Ausschnitt lässt sich eine Sache gezielt testen: ob das Publikum eine Beziehung versteht, ob ein Tonwechsel ankommt oder ob die Geschichte die zusätzliche Vorgeschichte braucht. Wer alle guten Stellen hineinpackt, bekommt oft weniger klare Antworten. Wir würden uns eine solche Frage vornehmen und darauf achten, was sich bei mehreren Beiträgen im Raum beobachten lässt.",
+        "Der Besuch des Dezemberprogramms ist etwas anderes als die Bewerbung um einen Auftritt. Laut der Serienseite von Theatre in the Pound ist die Bewerbung derzeit geschlossen und öffnet wieder am 4. Januar 2027. Das Cockpit informiert über den Einlass zum Dezemberabend und die nächste Bewerbungsrunde."
+      ]
+    },
+    "fr": {
+      "title": "Au Cockpit, les œuvres en chantier se testent devant un public",
+      "description": "Theatre in the Pound revient à Marylebone le 21 décembre. La prochaine période de candidature doit s’ouvrir en janvier.",
+      "category": "Soirée de créations en chantier",
+      "display_date": "9 décembre 2026",
+      "image_alt": "Le Cockpit Theatre sur Samford Street, à Marylebone",
+      "takeaway": null,
+      "paragraphs": [
+        "L’édition de décembre de Theatre in the Pound se tient au Cockpit le 21 décembre à 19 h. Le théâtre de Marylebone décrit cette soirée sans but lucratif comme un espace où des artistes et des groupes peuvent tester une dizaine à un quart d’heure de création. On y voit des œuvres prendre forme, plutôt que des pièces achevées qui attendent un verdict.",
+        "Si vous créez un spectacle, cette durée est une contrainte utile. Un court extrait peut tester une seule chose : le public comprend-il une relation, un changement de ton fait-il effet, ou le récit a-t-il besoin du passé que vous avez imaginé pour ses personnages ? En accumulant tous les bons passages, on rend souvent ces questions plus difficiles à trancher. Nous viendrions avec une question de ce genre en tête, pour voir ce qui se dégage de plusieurs propositions dans la salle.",
+        "Assister au programme de décembre et candidater pour y jouer sont deux démarches distinctes. La page de Theatre in the Pound indique que les candidatures sont fermées et rouvriront le 4 janvier 2027. Consultez le Cockpit pour connaître les modalités d’entrée en décembre et la procédure de candidature à la prochaine session."
+      ]
+    },
+    "es": {
+      "title": "The Cockpit da espacio a las obras en proceso para probar ideas",
+      "description": "Theatre in the Pound vuelve a Marylebone el 21 de diciembre. La próxima convocatoria está prevista para enero.",
+      "category": "Noche de obras en proceso",
+      "display_date": "9 de diciembre de 2026",
+      "image_alt": "The Cockpit Theatre, en Samford Street, Marylebone",
+      "takeaway": null,
+      "paragraphs": [
+        "La edición de diciembre de Theatre in the Pound se celebra en The Cockpit a las 19:00 del 21 de diciembre. El teatro de Marylebone la describe como una noche sin ánimo de lucro para que intérpretes y grupos prueben unos diez o quince minutos de material nuevo. Es una ocasión para ver cómo toman forma las piezas, no una competición de obras acabadas a la espera de un veredicto.",
+        "Si estás creando una obra, ese límite de tiempo puede ser útil. Un fragmento breve permite probar algo concreto: si el público entiende una relación, si funciona un cambio de tono o si la historia necesita los antecedentes que le has escrito. Incluir todos los buenos momentos suele complicar esas preguntas. Nosotros iríamos con una de ellas en mente para ver qué se aprecia al comparar varias piezas en la sala.",
+        "Asistir al programa de diciembre no es lo mismo que solicitar actuar. La página de Theatre in the Pound indica que la convocatoria está cerrada y volverá a abrir el 4 de enero de 2027. Consulta The Cockpit para saber cómo acceder a la sesión de diciembre y conocer las instrucciones de la próxima convocatoria."
+      ]
+    },
+    "ko": {
+      "title": "더 콕핏, 미완성 작품을 시험할 무대를 내주다",
+      "description": "《시어터 인 더 파운드》가 12월 21일 메릴본에서 열리며, 다음 작품 신청은 1월에 열릴 예정이다.",
+      "category": "창작 시연회",
+      "display_date": "2026년 12월 9일",
+      "image_alt": "메릴본 샘퍼드 스트리트의 더 콕핏 시어터",
+      "takeaway": null,
+      "paragraphs": [
+        "더 콕핏의 12월 《시어터 인 더 파운드》는 12월 21일 오후 7시에 열린다. 메릴본의 공연장은 개인과 단체가 새 작품을 약 10~15분씩 시험해 볼 수 있는 비영리 창작 시연회라고 소개한다. 완성된 연극을 모아 판정을 내리는 자리가 아니라, 작품이 형태를 갖춰 가는 모습을 보는 저녁이다.",
+        "작품을 만드는 사람에게 짧은 상연 시간은 유용한 제약이다. 짧은 발췌로 한 가지를 또렷하게 시험할 수 있다. 관객이 인물의 관계를 이해하는지, 분위기 전환이 먹히는지, 주변에 덧붙인 배경 이야기가 꼭 필요한지 같은 문제다. 좋은 부분을 전부 넣어 버리면 오히려 답하기 어렵다. 질문 하나를 염두에 두고 여러 작품에서 무엇이 눈에 띄는지 살펴볼 만하다.",
+        "12월 프로그램을 관람하는 것과 공연 참가를 신청하는 것은 별개다. 공연장 시리즈 안내에 따르면 현재 신청은 마감됐으며 2027년 1월 4일에 다시 열린다. 12월 행사 입장 방법과 다음 신청 절차는 더 콕핏에서 확인하자."
+      ]
+    },
+    "zh-cn": {
+      "title": "The Cockpit 给未完成作品一个试演的空间",
+      "description": "《Theatre in the Pound》12月21日回到马里波恩，下一轮申请预计于一月开放。",
+      "category": "新作试演晚会",
+      "display_date": "2026年12月9日",
+      "image_alt": "马里波恩萨姆福德街的 The Cockpit 剧院",
+      "takeaway": null,
+      "paragraphs": [
+        "The Cockpit 剧院十二月的《Theatre in the Pound》将于12月21日晚上7点举行。马里波恩的这家场馆把它描述为非营利新作试演之夜，个人或团队可以带来约十至十五分钟的新作品试验。这一晚让观众看到作品逐步成形，而不是让几部成品争一个评判结果。",
+        "对正在创作的人来说，这个时长是有用的限制。一小段可以把一个问题试得很清楚：观众看懂两个人的关系了吗？语气的转变有效吗？故事需要你写下的那段背景吗？把所有好片段都放进去，反而更难回答这些问题。不妨带着其中一个问题去看看，在现场几段作品里会注意到什么。",
+        "观看十二月的节目，与申请参加表演是两回事。场馆的《Theatre in the Pound》系列页面写明，目前不接受申请，将于2027年1月4日重新开放。十二月场的入场方式和下一轮申请说明，请查阅 The Cockpit 官网。"
+      ]
+    },
+    "ja": {
+      "title": "コックピット、未完成の作品を試せる場を提供",
+      "description": "『シアター・イン・ザ・パウンド』が12月21日にメリルボーンで開催。次の出演申し込みは1月に再開予定。",
+      "category": "制作途中の作品の試演会",
+      "display_date": "2026年12月9日",
+      "image_alt": "メリルボーンのサムフォード・ストリートにあるコックピット・シアター",
+      "takeaway": null,
+      "paragraphs": [
+        "コックピットの12月の『シアター・イン・ザ・パウンド』は12月21日19時に開演する。メリルボーンの会場によれば、個人やグループが新作をおよそ10〜15分ずつ試せる非営利の試演会だ。仕上がった演劇を並べて評価する場ではなく、作品が形になっていく途中を観る一夜である。",
+        "作品を作る人には、上演時間の短さが役に立つ。短い抜粋なら、客席が人物関係を理解するか、トーンの切り替えが伝わるか、周囲に書き足した背景説明が本当に必要かといった、一つの問いを絞って試せる。いいところをすべて詰め込むと、かえって答えは見つけにくい。問いを一つ持って行き、何本かの発表を観ながら気づくことを拾いたい。",
+        "12月のプログラムを観ることと、出演を申し込むことは別だ。会場の企画ページでは応募はいったん締め切られており、2027年1月4日に再開される。12月の入場方法と次回の応募手順はコックピットの案内で確認したい。"
+      ]
+    },
+    "it": {
+      "title": "Il Cockpit dà ai lavori in corso uno spazio per sperimentare",
+      "description": "Theatre in the Pound torna a Marylebone il 21 dicembre. La prossima finestra per candidarsi dovrebbe aprire a gennaio.",
+      "category": "Serata di lavori in corso",
+      "display_date": "9 dicembre 2026",
+      "image_alt": "Il Cockpit Theatre su Samford Street, a Marylebone",
+      "takeaway": null,
+      "paragraphs": [
+        "L’appuntamento di dicembre di Theatre in the Pound al Cockpit è il 21 dicembre alle 19. Il teatro di Marylebone la descrive come una serata senza scopo di lucro in cui singoli e gruppi possono provare da dieci a quindici minuti circa di nuovo materiale. Si vedono lavori che prendono forma, non spettacoli finiti in gara per un verdetto.",
+        "Per chi sta creando un lavoro, la durata è un vincolo utile. Un breve estratto consente di verificare con chiarezza una cosa: se il pubblico comprende una relazione, se funziona un cambio di tono o se la storia ha davvero bisogno degli antefatti scritti intorno. Inserire tutte le parti riuscite tende a rendere più difficili le risposte. Noi andremmo con una di queste domande in mente, per vedere che cosa emerge in più pezzi nell’arco della serata.",
+        "Assistere al programma di dicembre è distinto dal candidarsi per esibirsi. La pagina della rassegna Theatre in the Pound indica che le domande sono al momento chiuse e riapriranno il 4 gennaio 2027. Consultate il Cockpit per le modalità di ingresso alla serata di dicembre e le istruzioni per la prossima candidatura."
+      ]
+    },
+    "uk": {
+      "title": "The Cockpit дає незавершеним роботам простір для експерименту",
+      "description": "Theatre in the Pound повертається до Мерілебона 21 грудня, а наступний прийом заявок має відкритися в січні.",
+      "category": "Вечір пробних показів",
+      "display_date": "9 грудня 2026 року",
+      "image_alt": "Театр The Cockpit на Самфорд-стріт у Мерілебоні",
+      "takeaway": null,
+      "paragraphs": [
+        "Грудневий Theatre in the Pound у The Cockpit відбудеться 21 грудня о 19:00. Майданчик у Мерілебоні описує його як некомерційний вечір пробних показів, на якому окремі виконавці й групи можуть випробувати приблизно десять-п’ятнадцять хвилин нової роботи. Тут можна побачити, як вистави набувають форми, а не оцінювати готові п’єси, що змагаються за вердикт.",
+        "Якщо ви створюєте власну роботу, тривалість стає корисним обмеженням. Коротким уривком можна перевірити щось одне: чи глядачі розуміють стосунки, чи спрацьовує зміна тону, чи потрібна історії передісторія, яку ви для неї написали. Якщо зібрати докупи всі вдалі фрагменти, відповіді часто стає важче знайти. Ми б пішли з одним таким запитанням і придивилися, що воно допоможе помітити в кількох різних роботах.",
+        "Подивитися грудневу програму й подати заявку на виступ — різні речі. На сторінці серії Theatre in the Pound зазначено, що прийом заявок зараз закритий і поновиться 4 січня 2027 року. Правила входу на грудневий вечір та інструкції до наступного прийому заявок шукайте на сайті The Cockpit."
+      ]
+    }
+  }
+}

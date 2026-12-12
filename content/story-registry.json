@@ -2271,6 +2271,18 @@
       "developmentKey": "soho-upstairs-december-run",
       "venue": "Soho Theatre, Soho Upstairs",
       "status": "published"
+    },
+    {
+      "url": "/news/little-fish-theatre-where-the-lines-are-drawn-casting.html",
+      "date": "2026-12-12",
+      "title": "Little Fish Theatre seeks one actor for a £650-a-week schools tour",
+      "description": "One paid role remains in Where the Lines Are Drawn. The London and Medway tour runs after two weeks of rehearsals in Greenwich. Apply by 9 p.m. UK time on 18th December.",
+      "category": "Casting opportunity",
+      "source": "https://littlefishtheatre.co.uk/recruitment/",
+      "storyKey": "little-fish-where-the-lines-are-drawn-2027/remaining-performer-open-call-december-2026",
+      "subjectKey": "little-fish-where-the-lines-are-drawn-2027",
+      "developmentKey": "remaining-performer-open-call-december-2026",
+      "status": "published"
     }
   ],
   "removed": [

@@ -4656,6 +4656,29 @@
         "height": 3428,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/little-fish-theatre-where-the-lines-are-drawn-casting.html",
+      "date": "2026-12-12",
+      "title": "Little Fish Theatre seeks one actor for a £650-a-week schools tour",
+      "description": "One paid role remains in Where the Lines Are Drawn. The London and Medway tour runs after two weeks of rehearsals in Greenwich. Apply by 9 p.m. UK time on 18th December.",
+      "category": "Casting opportunity",
+      "source": "https://littlefishtheatre.co.uk/recruitment/",
+      "subjectKey": "little-fish-where-the-lines-are-drawn-2027",
+      "developmentKey": "remaining-performer-open-call-december-2026",
+      "storyKey": "little-fish-where-the-lines-are-drawn-2027/remaining-performer-open-call-december-2026",
+      "deadline": "2026-12-18",
+      "applicationUrl": "https://littlefishtheatre.co.uk/recruitment/",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Greenwich_Theatre_-_geograph.org.uk_-_2752317.jpg/500px-Greenwich_Theatre_-_geograph.org.uk_-_2752317.jpg",
+        "alt": "Archive photograph of Greenwich Theatre, illustrating the rehearsal area, not the production venue",
+        "credit": "Greenwich Theatre by Colin Smith · CC BY-SA 2.0 · archive area photograph, not the rehearsal venue",
+        "source": "https://commons.wikimedia.org/wiki/File:Greenwich_Theatre_-_geograph.org.uk_-_2752317.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 500,
+        "height": 667,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

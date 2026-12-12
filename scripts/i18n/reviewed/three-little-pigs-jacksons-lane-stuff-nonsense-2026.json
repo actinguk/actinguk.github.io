@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/three-little-pigs-jacksons-lane-stuff-nonsense-2026.html",
+  "source_sha256": "b77da9c5dcd2afdd51dbc5389d343c8f9c8a650ab317bea456a18db68ded1940",
+  "translations": {
+    "de": {
+      "title": "Drei kleine Schweine machen den Hausbau zum Puppentheater bei Jacksons Lane",
+      "description": "Stuff and Nonsense bringt vom 8. bis 13. Dezember Musik, Puppenspiel und einen Wolf, der etwas beweisen will, nach Highgate.",
+      "category": "Stückvorschau",
+      "display_date": "6. Dezember 2026",
+      "image_alt": "Außenansicht des Jacksons Lane Arts Centre in Highgate, September 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Obwohl fast alle die Geschichte kennen, lässt Die drei kleinen Schweinchen einer Theatertruppe erstaunlich viel Spielraum. Wie bauen drei Schweine vor einem Saal voller Kinder? Wie zeigt man, dass ein Haus stabiler ist als das nächste, bevor der Wolf überhaupt Luft holt? Stuff and Nonsense bringt seine Puppentheaterfassung vom 8. bis 13. Dezember zu Jacksons Lane in Highgate.",
+        "Das Theater kündigt eine Mischung aus Puppenspiel, Musik und Komik an, mit 60 Minuten Spielzeit und einer Altersempfehlung ab drei Jahren. Laut Tourneeplan der Truppe liegt London vor den Vorstellungen bei Circomedia in Bristol. Bei Jacksons Lane ändern sich die Zeiten im Laufe der Woche; lieber den konkreten Termin prüfen, als von lauter Nachmittagsvorstellungen auszugehen.",
+        "Für Darstellende mit Interesse an jungem Publikum ist reizvoll, wie viel sich vor dem ersten gesprochenen Satz tun lässt. Ein Gegenstand bekommt Gewicht durch die Art, wie er geführt wird. Eine Pause gibt einem Kind Zeit, etwas zu bemerken, das eine Figur noch nicht sieht. Wenn die Handlung vertraut ist, fallen solche kleinen Entscheidungen stärker auf, nicht weniger."
+      ]
+    },
+    "fr": {
+      "title": "Trois petits cochons font de la construction une affaire de marionnettes à Jacksons Lane",
+      "description": "Stuff and Nonsense apporte de la musique, des marionnettes et un loup qui a quelque chose à prouver à Highgate du 8 au 13 décembre.",
+      "category": "Avant-première théâtrale",
+      "image_alt": "Vue extérieure de Jacksons Lane Arts Centre à Highgate, sur une photographie de septembre 2026",
+      "paragraphs": [
+        "Pour une histoire que presque tout le monde connaît, Les Trois Petits Cochons laisse étonnamment de place à l’invention. Comment faire construire des maisons à trois cochons devant une salle pleine d’enfants ? Comment montrer qu’une maison est plus solide que la précédente avant même que le loup ne prenne son souffle ? Stuff and Nonsense présente sa version avec marionnettes à Jacksons Lane, à Highgate, du 8 au 13 décembre.",
+        "Le lieu annonce un mélange de marionnettes, de musique et de comédie, d’une durée de 60 minutes et conseillé à partir de trois ans. Le calendrier de la compagnie place cette étape londonienne avant une série de représentations au Circomedia de Bristol. À Jacksons Lane, les horaires varient selon les jours : vérifiez la date qui vous intéresse au lieu de supposer que tout se joue en matinée.",
+        "Pour les comédiens qui s’intéressent au jeune public, le charme de cette histoire tient à tout ce qu’un interprète peut faire avant de prononcer une seule réplique. Un objet prend du poids par la façon dont on le manipule ; une pause laisse à l’enfant le temps de remarquer ce qu’un personnage n’a pas vu. Connaître l’histoire rend ces petits choix plus visibles, pas moins."
+      ],
+      "takeaway": null,
+      "display_date": "6 décembre 2026"
+    },
+    "es": {
+      "title": "Tres cerditos convierten la construcción de casas en un espectáculo de títeres en Jacksons Lane",
+      "description": "Stuff and Nonsense lleva a Highgate música, títeres y un lobo con algo que demostrar del 8 al 13 de diciembre.",
+      "category": "Adelanto de una producción",
+      "image_alt": "Exterior de Jacksons Lane Arts Centre en Highgate, en una fotografía de septiembre de 2026",
+      "paragraphs": [
+        "Para una historia que conoce casi todo el mundo, Los tres cerditos deja un margen sorprendente para que una compañía invente. ¿Cómo construyen tres cerdos unas casas ante una sala llena de niños? ¿Cómo mostrar que una es más sólida que otra antes de que el lobo siquiera tome aire? Stuff and Nonsense lleva su versión con títeres a Jacksons Lane, en Highgate, del 8 al 13 de diciembre.",
+        "El teatro lo presenta como una mezcla de títeres, música y comedia, de 60 minutos y recomendada a partir de los tres años. El calendario de gira de la compañía sitúa la parada londinense antes de las funciones en Circomedia, Bristol. En Jacksons Lane los horarios varían durante la semana, así que comprueba la fecha concreta en lugar de dar por hecho que todas las funciones son por la tarde.",
+        "Para quienes se interesan por el teatro para público infantil, el atractivo de esta historia está en todo lo que un intérprete puede hacer antes de decir una frase. Un objeto gana peso por la manera de manipularlo; una pausa da a un niño tiempo para ver lo que un personaje no ha visto. Conocer el argumento hace que esas pequeñas decisiones se aprecien más, no menos."
+      ],
+      "takeaway": null,
+      "display_date": "6 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "아기 돼지 삼 형제의 집짓기, 잭슨스 레인의 인형극으로",
+      "description": "스터프 앤 논센스가 12월 8~13일 하이게이트에서 음악과 인형, 한 수 보여 주려는 늑대가 등장하는 공연을 선보인다.",
+      "category": "공연 프리뷰",
+      "display_date": "2026년 12월 6일",
+      "image_alt": "2026년 9월에 촬영한 하이게이트 잭슨스 레인 아츠 센터 외관",
+      "takeaway": null,
+      "paragraphs": [
+        "거의 누구나 아는 이야기지만 《아기 돼지 삼 형제》에는 극단이 창의력을 발휘할 여지가 의외로 많다. 어린이 관객 앞에서 돼지 세 마리가 어떻게 집을 지을까? 늑대가 숨을 들이마시기 전에 어느 집이 더 튼튼한지 어떻게 보여 줄까? 스터프 앤 논센스가 인형을 중심으로 한 버전을 하이게이트 잭슨스 레인에서 12월 8~13일 선보이는 일정이다.",
+        "공연장은 인형극, 음악, 코미디가 섞인 60분 공연으로 소개하며 만 3세 이상에게 권장한다. 극단의 순회 일정에는 런던에 이어 브리스틀 서코미디어 공연이 잡혀 있다. 잭슨스 레인의 공지에는 날짜에 따라 공연 시간이 달랐다. 모두 낮 공연으로 잡힌 것은 아니었다.",
+        "어린 관객을 위한 작품에 관심 있는 배우라면 대사를 시작하기도 전에 공연자가 얼마나 많은 것을 해낼 수 있는지 보자. 물건은 다루는 방식에 따라 무게감을 얻고, 한 번의 멈춤은 인물이 아직 알아채지 못한 점을 아이에게 볼 시간을 준다. 관객이 줄거리를 알고 있기에 이런 작은 선택이 오히려 더 선명하게 보인다."
+      ]
+    },
+    "zh-cn": {
+      "title": "三只小猪在 Jacksons Lane 把盖房子变成木偶戏",
+      "description": "Stuff and Nonsense 在12月8日至13日来到海格特，带来音乐、木偶和一只非要证明自己的狼。",
+      "category": "演出前瞻",
+      "display_date": "2026年12月6日",
+      "image_alt": "2026年9月拍摄的海格特 Jacksons Lane Arts Centre 外观",
+      "takeaway": null,
+      "paragraphs": [
+        "几乎人人都知道《三只小猪》，故事却给剧团留下了不少发挥空间。三只猪怎么在满屋孩子面前盖房子？狼还没吸气，怎样让大家看出哪间屋子更结实？Stuff and Nonsense 的木偶版在海格特 Jacksons Lane 的完整演期为12月8日至13日。",
+        "剧院介绍称演出融合木偶、音乐和喜剧，时长60分钟，推荐三岁及以上观众观看。剧团巡演表上，伦敦场之后是布里斯托尔的 Circomedia。Jacksons Lane 各场开演时间不一，请查看具体日期，不要以为都是日场。",
+        "对想为年轻观众演出的演员来说，这个故事的妙处在于，没说台词前就能做许多事。物件如何被拿起，可以让人感觉它有重量；一次停顿，能让孩子察觉人物尚未发现的事。情节越熟悉，这些小选择反而越显眼。"
+      ]
+    },
+    "ja": {
+      "title": "三匹のこぶたの家づくりが、ジャクソンズ・レーンで人形劇に",
+      "description": "Stuff and Nonsenseが12月8日から13日まで、音楽、人形、ひと泡吹かせたいオオカミをハイゲートへ連れてくる。",
+      "category": "公演プレビュー",
+      "display_date": "2026年12月6日",
+      "image_alt": "2026年9月に撮影したハイゲートのジャクソンズ・レーン・アーツ・センター外観",
+      "takeaway": null,
+      "paragraphs": [
+        "誰もが知る話なのに、『三匹のこぶた』には劇団が工夫できる余地が驚くほどある。子どもたちの前で、こぶたはどう家を建てるのか。オオカミが息を吸う前に、家の頑丈さの違いをどう見せるのか。Stuff and Nonsenseの人形を中心とした舞台は、ハイゲートのジャクソンズ・レーンで12月8日から13日までの日程で組まれた。",
+        "会場の案内では人形劇、音楽、コメディーを組み合わせた60分で、対象の目安は3歳以上。劇団のツアー日程では、ロンドンの次にブリストルのCircomediaで公演する。ジャクソンズ・レーンの案内では公演時刻は日によって異なり、すべてがマチネではなかった。",
+        "子ども向けの仕事に関心がある俳優には、台詞が一つも出ないうちにどれほどのことを伝えられるかが面白い。物は扱い方で重さを持ち、間があれば、登場人物がまだ気づいていないことに子どもは気づける。筋書きを知っているからこそ、そうした小さな選択がかえって見えやすくなる。"
+      ]
+    },
+    "it": {
+      "title": "I tre porcellini trasformano il cantiere in teatro di figura al Jacksons Lane",
+      "description": "Dall’8 al 13 dicembre Stuff and Nonsense porta a Highgate musica, pupazzi e un lupo che vuole dimostrare qualcosa.",
+      "category": "Anteprima di spettacolo",
+      "display_date": "6 dicembre 2026",
+      "image_alt": "Esterno del Jacksons Lane Arts Centre a Highgate, in una foto del settembre 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Anche se quasi tutti conoscono I tre porcellini, la storia lascia sorprendentemente spazio al gioco di una compagnia. Come fanno tre maialini a costruire davanti a una sala piena di bambini? Come si mostra che una casa è più solida di un’altra prima ancora che il lupo prenda fiato? Stuff and Nonsense porta la sua versione a pupazzi al Jacksons Lane, a Highgate, dall’8 al 13 dicembre.",
+        "Il teatro lo presenta come un misto di pupazzi, musica e comicità, della durata di 60 minuti e consigliato dai tre anni. Il calendario della compagnia colloca la tappa di Londra prima delle recite al Circomedia di Bristol. Al Jacksons Lane gli orari variano durante la settimana: meglio controllare la data specifica che dare per scontato che tutte le recite siano matinée.",
+        "Per chi recita per un pubblico giovane, il fascino di questa storia è quanto si può fare prima di pronunciare una parola. Un oggetto acquista peso per come viene maneggiato; una pausa dà a un bambino il tempo di notare qualcosa che un personaggio non ha ancora visto. Conoscere la trama rende quelle piccole scelte più visibili, non meno."
+      ]
+    },
+    "uk": {
+      "title": "У Jacksons Lane троє поросят перетворюють будівництво на лялькову виставу",
+      "description": "Stuff and Nonsense привозить до Гайґейту музику, ляльок і вовка, якому треба дещо довести. Повна серія показів — з 8 до 13 грудня.",
+      "category": "Анонс вистави",
+      "display_date": "6 грудня 2026 року",
+      "image_alt": "Зовнішній вигляд Jacksons Lane Arts Centre у Гайґейті на фото вересня 2026 року",
+      "takeaway": null,
+      "paragraphs": [
+        "Казку «Троє поросят» знають майже всі, але вона залишає театральній трупі чимало простору для гри. Як троє поросят зводять будинки перед цілою залою дітей? Як показати, що один будинок міцніший за інший, перш ніж вовк устигне вдихнути? Stuff and Nonsense показує лялькову версію в Jacksons Lane у Гайґейті з 8 до 13 грудня.",
+        "Майданчик описує виставу як поєднання ляльок, музики й комедії. Вона триває 60 хвилин і рекомендована дітям від трьох років. У гастрольному розкладі після Лондона стоїть Circomedia в Бристолі. У Jacksons Lane час показів протягом тижня різниться, тож перевірте конкретну дату: не всі вистави денні.",
+        "Для акторів, яким цікава робота для юної публіки, принада казки в тому, як багато можна зробити до першої репліки. Предмет набуває ваги завдяки тому, як його беруть у руки; пауза дозволяє дитині помітити те, чого ще не помітив персонаж. Знайомий сюжет робить ці дрібні рішення виразнішими."
+      ]
+    }
+  }
+}

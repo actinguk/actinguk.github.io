@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#E6EFF0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Share your news | Acting UK</title>
+<meta name="description" content="Send Acting UK your production news, casting announcements and press releases for editorial consideration.">
+<link rel="canonical" href="https://actinguk.com/share-your-news/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Share your news">
+<meta property="og:description" content="Send Acting UK your production news, casting announcements and press releases for editorial consideration.">
+<meta property="og:url" content="https://actinguk.com/share-your-news/">
+<meta property="og:site_name" content="Acting UK">
+<link rel="stylesheet" href="/assets/article.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "name": "Share your news",
+      "description": "Send Acting UK your production news, casting announcements and press releases for editorial consideration.",
+      "url": "https://actinguk.com/share-your-news/",
+      "inLanguage": "en-GB",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Acting UK",
+        "url": "https://actinguk.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://actinguk.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Share your news",
+          "item": "https://actinguk.com/share-your-news/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  .pitch {border-left:4px solid #97602c;padding-left:clamp(16px,3vw,32px)}
+  .pitch label {display:block;font-weight:700;margin:18px 0 5px}
+  .pitch :is(input,textarea,select) {display:block;width:100%;padding:12px;font:inherit;background:var(--white);color:var(--ink);border:1px solid #76909a;border-radius:3px}
+  .pitch textarea {resize:vertical}
+  .pitch button {background:#f6ebda;border:1px solid #97602c;cursor:pointer;padding:12px 18px;color:#293941;font:700 16px Arial;margin:6px 8px 6px 0}
+  .pitch button:hover {background:#efd9b9}
+  .pitch button[type=button] {background:transparent;border-color:transparent;text-decoration:underline}
+  .pitch small {font-weight:400;color:var(--muted)}
+  .pitch p {font-size:15px;margin:12px 0}
+  .side a {overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="logo" href="/">Acting<span> UK</span></a><nav class="navlinks" aria-label="Main navigation"><a href="/">Home</a><a href="/training/">Training</a><a href="/agents/">Agents</a><a href="/casting/">Casting</a><a href="/coaches.html">Coaches</a><a href="/guides/">Guides</a><a href="/journal.html">Journal</a></nav></div></header>
+<main id="main" class="wrap">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> <span>›</span> <span aria-current="page">Share your news</span></nav>
+<div class="hero">
+  <span class="eyebrow">Acting UK / News desk</span>
+  <h1>Share your news</h1>
+  <p class="lead">Opening a show, announcing a cast or taking a production on tour? Tell us what’s happening on stage or on screen, anywhere in the UK.</p>
+</div>
+<div class="layout">
+  <section class="content pitch">
+    <h2>What’s the story?</h2>
+    <p>A few lines are enough. If you already have a press release, you can email it directly to <a href="mailto:actinguk@outlook.com?subject=Acting%20UK%20%7C%20Press%20release">actinguk@outlook.com</a>.</p>
+    <form id="pitch" hidden>
+      <label for="kind">Type of news</label>
+      <select id="kind">
+        <option>New production or tour</option>
+        <option>Casting announcement</option>
+        <option>Film or television</option>
+        <option>Festival or event</option>
+        <option>Other industry news</option>
+      </select>
+      <label for="headline">Title or headline</label>
+      <input id="headline" required maxlength="100" pattern=".*\S.*">
+      <label for="story">Your news</label>
+      <small id="guide">Include names, dates, venue and a link to the announcement or box office, if available.</small>
+      <textarea id="story" rows="5" required aria-describedby="guide"></textarea>
+      <label for="byline">Your name and company, if applicable</label>
+      <input id="byline" required autocomplete="name" maxlength="100" pattern=".*\S.*">
+      <label for="hold">Embargo <small>(optional)</small></label>
+      <input id="hold" maxlength="100" placeholder="Date, time and time zone">
+      <p>Open the draft in your email app, add any attachments and press Send. Nothing is submitted until you send the email.</p>
+      <button type="submit">Open email draft</button>
+      <button type="button" id="copy">Copy submission</button>
+      <p id="status" role="status"></p>
+      <textarea id="manual" aria-label="Submission to copy" readonly hidden style="display:none" rows="6"></textarea>
+    </form>
+  </section>
+  <aside class="side">
+    <span class="eyebrow">Before you send</span>
+    <h2>Press photos</h2>
+    <p>Attach a photo or include a download link. Please name the people pictured, credit the photographer and confirm we have permission to publish it.</p>
+    <h2>Embargoes</h2>
+    <p>If the news is under embargo, put the release date, time and time zone at the top of your email.</p>
+    <h2>Editorial review</h2>
+    <p>Submissions are free. We review them individually and can’t guarantee coverage. We’ll use your email address to follow up if we have questions.</p>
+    <a href="/editorial-policy/">Read our editorial policy</a>
+  </aside>
+</div>
+<footer class="footer"><div><a class="logo" href="/">Acting<span> UK</span></a><p>Independent guidance for UK actors.</p></div><div><a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/directory-methodology/">Directory methodology</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></div></footer>
+
+</main>
+<script>
+  (() => {
+    const field = id => document.getElementById(id);
+    const form = field('pitch');
+    const value = id => field(id).value.trim();
+    const status = field('status');
+    const manual = field('manual');
+    function draft() {
+      return [value('hold') && 'EMBARGO: ' + value('hold'), value('kind'), value('headline'), value('story'), 'From: ' + value('byline')].filter(Boolean).join('\r\n\r\n');
+    }
+    function fallback(message) {
+      status.textContent = message + ' Copy the text below into an email to actinguk@outlook.com.';
+      manual.value = draft();
+      manual.hidden = false;
+      manual.style.display = 'block';
+      manual.select();
+    }
+    form.oninput = () => {
+      field('story').setCustomValidity(value('story') ? '' : 'Please add your news.');
+      status.textContent = '';
+      manual.style.display = 'none';
+    };
+    field('copy').onclick = async () => {
+      if (!form.reportValidity()) return;
+      try {
+        await navigator.clipboard.writeText(draft());
+        status.textContent = 'Copied. Paste into an email to actinguk@outlook.com and press Send.';
+      } catch { fallback('Automatic copying is unavailable.'); }
+    };
+    form.onsubmit = event => {
+      event.preventDefault();
+      const subject = 'Acting UK | ' + value('kind') + ' | ' + value('headline');
+      const url = 'mailto:actinguk@outlook.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(draft());
+      if (url.length > 1800) return fallback('This draft is too long for an email link.');
+      status.textContent = 'If your email app didn’t open, use Copy submission and email actinguk@outlook.com.';
+      location.href = url;
+    };
+    form.hidden = false;
+  })();
+</script>
+<script src="/assets/analytics.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS reviews (
+ id TEXT PRIMARY KEY, data TEXT NOT NULL,
+ state TEXT NOT NULL DEFAULT 'pending', created INTEGER NOT NULL,
+ changed INTEGER NOT NULL, embargo INTEGER NOT NULL, reminder INTEGER
+);
+CREATE INDEX IF NOT EXISTS review_due ON reviews(state, embargo);
+CREATE TABLE IF NOT EXISTS limits (bucket TEXT PRIMARY KEY, n INTEGER NOT NULL, expires INTEGER NOT NULL);

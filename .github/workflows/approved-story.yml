@@ -1,0 +1,61 @@
+name: Publish an editor-approved submission
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        required: true
+        type: string
+      article:
+        required: true
+        type: string
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: approved-${{ inputs.id }}
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.actor_id == '356316388' && github.triggering_actor == 'actinguk'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Validate only approved public fields
+        env:
+          ACTINGUK_APPROVED_ID: ${{ inputs.id }}
+          APPROVED_ARTICLE: ${{ inputs.article }}
+        run: node desk/prepare.mjs "$RUNNER_TEMP/approved"
+      - name: Apply editorial checks and publish once
+        env:
+          ACTINGUK_APPROVED_ID: ${{ inputs.id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "actinguk-newsroom[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fd -- news/ london-fringe-theatre/
+            for section in news london-fringe-theatre; do
+              if test -f "$section/submission-$ACTINGUK_APPROVED_ID.html"; then
+                echo "Already committed"
+                exit 0
+              fi
+            done
+            node scripts/publish-inbox.mjs "$RUNNER_TEMP/approved"
+            node scripts/format_articles.mjs --check
+            python3 scripts/validate_seo.py
+            git add -- news/ london-fringe-theatre/ content/story-registry.json index.html sitemap.xml news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml casting-opportunities/index.html follow/index.html
+            git commit -m "Publish reviewed submission $ACTINGUK_APPROVED_ID"
+            if git push origin HEAD:main; then
+              gh workflow run kokoro-audio.yml --ref main
+              exit 0
+            fi
+          done
+          exit 1

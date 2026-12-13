@@ -56,16 +56,19 @@ function page(a,template){const {r,image,section,paragraphs,sources}=a,fringe=se
  const html='<!doctype html>\n<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(r.title)+' | Acting UK</title><meta name="description" content="'+e(r.description)+'"><link rel="canonical" href="'+base+r.url+'"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="article"><meta property="og:title" content="'+e(r.title)+'"><meta property="og:description" content="'+e(r.description)+'"><meta property="og:url" content="'+base+r.url+'">'+(image?'<meta property="og:image" content="'+e(image.src)+'"><meta property="og:image:alt" content="'+e(image.alt)+'">':'')+'<meta name="twitter:card" content="'+(image?'summary_large_image':'summary')+'"><link rel="stylesheet" href="/assets/article.css"><link rel="stylesheet" href="/assets/newsroom-images.css"><link rel="alternate" type="application/rss+xml" href="/'+feed+'"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><script type="application/ld+json">'+JSON.stringify(ld).replace(/</g,'\\u003c')+'</script></head><body><a class="skip" href="#main">Skip to content</a>'+header+'<main class="wrap" id="main"><nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/'+section+'/">'+label+'</a> › <span aria-current="page">'+e(r.title)+'</span></nav><article><div class="hero"><span class="eyebrow">'+label+' / '+e(r.category)+'</span><h1>'+e(r.title)+'</h1><p class="lead">'+e(r.description)+'</p><div class="meta"><span>Acting UK editorial</span><time datetime="'+r.date+'">'+visible(r.date)+'</time></div></div>'+(image?'<figure class="newsroom-figure"><img class="newsroom-lead" src="'+e(image.src)+'" alt="'+e(image.alt)+'" width="'+image.width+'" height="'+image.height+'" loading="eager" decoding="async"><figcaption>'+e(image.credit)+(image.license?' · <a href="'+e(image.source)+'" target="_blank" rel="noopener noreferrer">Image source</a> · <a href="'+e(image.license)+'" target="_blank" rel="noopener noreferrer">Licence</a>':'')+'</figcaption></figure>':'')+'<div class="layout"><div class="content">'+paragraphs.map(p=>'<p>'+e(p)+'</p>').join('')+(r.actorTakeaway?'<aside class="actor-takeaway"><h2>What this means for actors</h2><p>'+e(r.actorTakeaway)+'</p></aside>':'')+'<div class="sources"><h2>Sources and further information</h2>'+sources.map((s,j)=>'<p><a href="'+e(s)+'" target="_blank" rel="noopener noreferrer">'+(j?'Further information':'Primary source')+'</a></p>').join('')+'</div></div></div></article></main>'+footer+'<script src="/assets/article-audio.js" defer></script><script src="/assets/analytics.js" defer></script></body></html>';
  const format=s=>execFileSync(process.execPath,['scripts/format_articles.mjs','--stdin'],{input:s,encoding:'utf8',maxBuffer:1024*1024});const result=format(html);if(format(result)!==result)throw Error('Formatting not idempotent');return result;
 }
-function insert(s,marker,add){if(s.split(marker).length!==2)throw Error('Expected unique insertion marker '+marker);return s.replace(marker,marker+'\n'+add+'\n')}
+function insert(s,marker,add){if(s.split(marker).length!==2)throw Error('Expected unique insertion marker '+marker);return s.replace(marker,()=>marker+'\n'+add+'\n')}
 const [inbox,flag,reserve,...extra]=process.argv.slice(2);if(!inbox||extra.length||(flag!==undefined&&(flag!=='--reserve'||!reserve)))throw Error('Usage: node scripts/publish-inbox.mjs <inbox-directory> [--reserve <reserve-directory>]');
 const index=json('news/editorial-index.json'),registry=json('content/story-registry.json');const baseline=validate(index,registry);if(baseline.length)throw Error('Existing editorial state invalid: '+baseline.join('; '));
-const counts=Object.fromEntries(sections.map(s=>[s,index.articles.filter(a=>a.date===day&&a.url.startsWith('/'+s+'/')).length]));
-if(sections.some(s=>counts[s]>quota[s]))throw Error('Existing quota exceeded; refusing additional writes');
-if(sections.every(s=>counts[s]===quota[s])){console.log('Quota already complete',counts);process.exit(0)}
+const approved=process.env.ACTINGUK_APPROVED_ID;
+if(approved && (!/^[a-f0-9-]{36}$/.test(approved)||reserve))throw Error("Invalid approval");
+const counts=Object.fromEntries(sections.map(s=>[s,index.articles.filter(a=>a.date===day&&!a.url.startsWith(`/${s}/submission-`)&&a.url.startsWith('/'+s+'/')).length]));
+if(!approved&&sections.some(s=>counts[s]>quota[s]))throw Error('Existing quota exceeded; refusing additional writes');
+if(!approved&&sections.every(s=>counts[s]===quota[s])){console.log('Quota already complete',counts);process.exit(0)}
 const directory=path.join(inbox,day),accepted=[];
 function consider(draft,label,fromReserve=false){
  try{
-  if(draft&&sections.includes(draft.section)&&counts[draft.section]>=quota[draft.section])return;
+  if(!approved&&draft&&sections.includes(draft.section)&&counts[draft.section]>=quota[draft.section])return;
+  if(approved && draft.slug!==`submission-${approved}`)throw Error("Approval mismatch");
   const a=candidate(draft);
   if(index.articles.some(r=>r.url===a.r.url)){if(!fromReserve)console.log('Already published',a.r.url);return;}
   if(fs.existsSync(a.r.url.slice(1)))throw Error('Article path already exists');
@@ -87,6 +90,7 @@ if(reserve&&sections.some(s=>counts[s]<quota[s])){
   if(sections.every(s=>counts[s]===quota[s]))break;
  }
 }
+if(approved && accepted.length!==1)throw Error('Approved story did not pass editorial validation');
 if(!accepted.length){console.log('No qualifying new stories',counts);process.exit(0)}
 const templateRow=[...index.articles].reverse().find(r=>r.url.startsWith('/news/')&&fs.existsSync(r.url.slice(1)));if(!templateRow)throw Error('No current article template');const template=read(templateRow.url.slice(1));
 const output=new Map();
@@ -98,7 +102,7 @@ for(const section of sections){const group=accepted.filter(a=>a.section===sectio
 index.articles.push(...accepted.map(a=>a.r));
 output.set('index.html',renderHomeEdition(read('index.html'),index));
 const sitemap=read('sitemap.xml');if(!sitemap.includes('</urlset>'))throw Error('Missing sitemap marker');output.set('sitemap.xml',sitemap.replace('</urlset>',accepted.map(({r})=>'<url><loc>'+base+r.url+'</loc><lastmod>'+day+'</lastmod></url>').join('\n')+'\n</urlset>'));
-const rss=read('rss.xml'),pub=new Date().toUTCString();const items=accepted.map(({r})=>'<item><title>'+e(r.title)+'</title><link>'+base+r.url+'</link><guid isPermaLink="true">'+base+r.url+'</guid><description>'+e(r.description)+'</description><pubDate>'+pub+'</pubDate></item>').join('\n');if(!rss.includes('<item>'))throw Error('RSS missing item marker');output.set('rss.xml',rss.replace('<item>',items+'\n<item>'));
+const rss=read('rss.xml'),pub=new Date().toUTCString();const items=accepted.map(({r})=>'<item><title>'+e(r.title)+'</title><link>'+base+r.url+'</link><guid isPermaLink="true">'+base+r.url+'</guid><description>'+e(r.description)+'</description><pubDate>'+pub+'</pubDate></item>').join('\n');if(!rss.includes('<item>'))throw Error('RSS missing item marker');output.set('rss.xml',rss.replace('<item>',()=>items+'\n<item>'));
 for(const [p,s] of output)write(p,s);
 save('news/editorial-index.json',index);
 execFileSync(process.execPath,['scripts/editorial-guard.mjs','--sync'],{stdio:'inherit'});

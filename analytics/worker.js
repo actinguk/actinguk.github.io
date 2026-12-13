@@ -123,6 +123,25 @@ async function makeSession(env) {
   const body = toBase64(encoder.encode(JSON.stringify({role:"owner", exp:Date.now() + SESSION_MS, nonce:crypto.randomUUID()})));
   return body + "." + toBase64(await hmac(env.SESSION_SECRET, body));
 }
+// A machine-only reader for the same aggregate response as the owner dashboard.
+const DOT_READER_SPKI = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEH9b6H+pM99p9CRtlAGNt5wpx/AR3hgMQc2QAAYa4gDD3kwU0unr7+koJpOp3/IIuGttr14Pet66z2GhBAkClQw==";
+const DOT_READER_ROUTE = "/api/dot-reader/v1/stats";
+const DOT_READER_AUDIENCE = "actinguk-analytics:dot-reader:v1";
+async function verifyDotReader(request,env) {
+  if(env.DOT_READER_DISABLED==="1" || request.method!=="GET")return false;
+  const url=new URL(request.url);
+  if(url.pathname!==DOT_READER_ROUTE || url.search.length>200)return false;
+  const timestamp=request.headers.get("X-AU-Reader-Time")||"";
+  const signature=request.headers.get("X-AU-Reader-Signature")||"";
+  if(!/^\d{10}$/.test(timestamp)||!/^[A-Za-z0-9_-]{86}$/.test(signature)||
+     Math.abs(Math.floor(Date.now()/1000)-Number(timestamp))>45)return false;
+  try {
+    const key=await crypto.subtle.importKey("spki",fromBase64(env.DOT_READER_PUBLIC_KEY||DOT_READER_SPKI),
+      {name:"ECDSA",namedCurve:"P-256"},false,["verify"]);
+    const message=[DOT_READER_AUDIENCE,request.method,url.pathname+url.search,timestamp].join("\n");
+    return await crypto.subtle.verify({name:"ECDSA",hash:"SHA-256"},key,fromBase64(signature),encoder.encode(message));
+  } catch {return false;}
+}
 function device(agent) {
   if (/iPad|Tablet|Silk|Kindle/i.test(agent)) return "Tablet";
   if (/Mobile|Android|iPhone|iPod/i.test(agent)) return "Mobile";
@@ -384,6 +403,12 @@ export default {
         return respond("",303,"text/plain",{"Location":"/","Set-Cookie":"au_session=; HttpOnly; Secure; SameSite=Strict; Path=/; Max-Age=0"});
       }
       if(pathname==="/app.css" && request.method==="GET")return respond(STYLES,200,"text/css; charset=utf-8");
+      if(pathname===DOT_READER_ROUTE) {
+        if(!await verifyDotReader(request,env))return respond("Unauthorised",401,"text/plain");
+        const range=reportRange(new URL(request.url).searchParams);
+        if(!range)return json({error:"Invalid UTC date range"},400);
+        return json(await stats(env,range));
+      }
       const authorised=await session(request,env);
       // Native same-origin sign-in and sign-out forms need a non-null Origin.
       // Keep cross-origin referrers suppressed and keep both POST origin checks strict.

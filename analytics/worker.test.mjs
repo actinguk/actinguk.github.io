@@ -219,3 +219,38 @@ test("homepage portrait and navigation events enforce route and fixed labels",as
  assert.equal(sqlCalls.at(-1).params[7],"jobs");
  assert.equal((await send("section_navigation","/de/","search query text")).status,400);
 });
+
+test("dedicated signed reader rejects missing, wrong, stale and changed requests before database access",async()=>{
+ const {generateKeyPairSync,sign}=await import("node:crypto");
+ const pair=generateKeyPairSync("ec",{namedCurve:"P-256"});
+ const path="/api/dot-reader/v1/stats?period=all";
+ const context="actinguk-analytics:dot-reader:v1";
+ const t=String(Math.floor(Date.now()/1000));
+ const headersFor=(route,ts=t,method="GET")=>({
+   "X-AU-Reader-Time":ts,
+   "X-AU-Reader-Signature":sign("sha256",Buffer.from([context,method,route,ts].join("\n")),
+     {key:pair.privateKey,dsaEncoding:"ieee-p1363"}).toString("base64url")
+ });
+ let batchCalls=0;
+ const live={...env,DOT_READER_PUBLIC_KEY:pair.publicKey.export({type:"spki",format:"der"}).toString("base64"),
+     DB:{prepare(sql){
+       assert.match(sql,/^SELECT |^WITH selected /);
+       assert.doesNotMatch(sql,/\b(?:INSERT INTO|UPDATE au_|DELETE FROM)\b/);
+       return {bind(){return this;}};
+     },async batch(q){batchCalls++;return q.map(()=>({results:[]}));}}};
+ for(const [route,head,method] of [
+   [path,{},"GET"],
+   [path,headersFor(path,String(Number(t)-60)),"GET"],
+   [path,headersFor(path),"POST"],
+   [path+"&days=7",headersFor(path),"GET"],
+   [path+"x",headersFor(path),"GET"]
+ ]) assert.equal((await worker.fetch(request(route,{headers:head,method}),live)).status,401);
+ assert.equal(batchCalls,0);
+ const ok=await worker.fetch(request(path,{headers:headersFor(path)}),live);
+ assert.equal(ok.status,200);
+ assert.equal((await ok.json()).overview.views,0);
+ assert.equal(batchCalls,1);
+ assert.equal((await worker.fetch(request(path,{headers:headersFor(path)}),{...live,DOT_READER_DISABLED:"1"})).status,401);
+ assert.equal((await worker.fetch(request("/api/stats",{headers:headersFor("/api/stats")}),live)).status,401);
+ assert.equal(batchCalls,1);
+});

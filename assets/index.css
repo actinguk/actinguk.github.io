@@ -803,38 +803,48 @@ header {
     height:84px
   }
 }
-.portrait-feature {
-  display:grid;
-  grid-template-columns:minmax(0,316px) minmax(0,1fr);
-  gap:10px 32px;
-  align-items:center;
-  margin-top:22px;
-  padding:22px 28px;
-  background:var(--white);
-  border:1px solid var(--line)
-}
-.portrait-feature > .portrait-partner {
-  grid-column:1 / -1;
-  margin:0;
+.portrait-partner.eyebrow {
+  margin:22px 0 3px;
   font-size:10px;
   font-weight:500;
   letter-spacing:.04em;
   text-transform:none;
   line-height:1.35
 }
+.portrait-feature {
+  display:grid;
+  grid-template-columns:minmax(0,360px) minmax(0,1fr);
+  gap:28px;
+  align-items:stretch;
+  margin:0;
+  padding:0;
+  background:var(--white);
+  border:1px solid var(--line)
+}
 .portrait-duo {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:8px;
-  align-items:start
+  min-height:224px;
+  gap:2px
+}
+.portrait-duo > a {
+  position:relative
 }
 .portrait-duo img {
+  position:absolute;
+  inset:0;
   display:block;
   width:100%;
-  height:auto;
-  aspect-ratio:4/5;
+  height:100%;
   object-fit:cover;
-  border-radius:2px
+  object-position:50% 12%
+}
+.portrait-duo a:nth-child(2) img {
+  object-position:50% 37%
+}
+.portrait-copy {
+  align-self:center;
+  padding:22px 28px 22px 0
 }
 .portrait-copy h3 {
   font-size:clamp(26px,3vw,38px);
@@ -864,24 +874,19 @@ header {
 }
 @media(max-width:650px) {
   .portrait-feature {
-    grid-template-columns:1fr;
-    gap:18px;
-    padding:16px
+    grid-template-columns:minmax(0,1fr);
+    gap:14px
   }
-  .portrait-feature > .portrait-partner {margin-bottom:-8px}
-  .portrait-feature .portrait-duo {
-    width:auto;
-    max-width:none;
-    margin:0 -16px;
-    gap:2px
+  .portrait-duo {
+    min-height:0
   }
-  .portrait-feature .portrait-duo img {
-    aspect-ratio:1;
-    border-radius:0;
-    object-position:50% 12%
+  .portrait-duo img {
+    position:static;
+    height:auto;
+    aspect-ratio:1
   }
-  .portrait-feature .portrait-duo a:nth-child(2) img {
-    object-position:50% 37%
+  .portrait-copy {
+    padding:0 16px 16px
   }
   .portrait-copy p {
     font-size:14px

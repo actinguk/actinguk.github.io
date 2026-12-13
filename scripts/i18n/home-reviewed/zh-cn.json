@@ -3,7 +3,7 @@
   "locale": "zh-cn",
   "route": "/",
   "reviewed": true,
-  "shell_sha256": "28ec1e3519d750b0691b071bcf67a0eb61dbe916c1c56346ffcf1289d8178ae0",
+  "shell_sha256": "ad0bd30047797db34abdd95818ec537f27543577d5caf4f55f8844689c1ed9bb",
   "js_sha256": "7527250d938134170c34726992e288be83dd5a684342d470e4468f19a27095b5",
   "translations": {
     "27501aced9f3328e6fc7f99af91932c04bae834f5773bd789f764f7917d4d5c5": "官方合作伙伴",

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/snow-white-many-squatters-cockpit-church-street.html",
+  "source_sha256": "5e15c155f144e930d4343228f050596010744436b99374929c60eb28233124cf",
+  "translations": {
+    "de": {
+      "title": "Church Streets Seniorentheater bringt Schneewittchen in Wohnungsnot",
+      "description": "Die teilimprovisierte Pantomime des Dendê Collective ist zweimal im Cockpit zu sehen. Das Publikum zahlt, was es kann.",
+      "category": "Theater aus dem Stadtteil",
+      "image_alt": "Archivfoto der Außenansicht des Cockpit in Marylebone",
+      "paragraphs": [
+        "Im Cockpit denkt die böse Königin zu Weihnachten vor allem an Immobilien. Snow White & the Many Squatters entstand mit Teilnehmenden des Programms Church Street Drama for Elders des Dendê Collective. Das Stück macht aus der bekannten Flucht in den Wald die Suche nach einem Ort zum Wohnen. Es ist am 19. und 20. Dezember zu sehen, am Samstag um 19 Uhr und am Sonntag um 15.30 Uhr.",
+        "Das Stück ist teils vorgegeben, teils improvisiert. Regisseur und Kursleiter André Pink arbeitet mit Darstellerinnen und Darstellern aus dem lokalen Projekt. Caroline Jones verantwortet die Gestaltung, Bob Karper übernimmt musikalische Leitung und Bühnenmanagement. Uns gefällt, wie eine Pantomime, bei der das Publikum laut antworten darf, zu einem Verfahren passt, bei dem die Mitwirkenden den Verlauf mitbestimmen. Eine Zeile kann eine andere Wendung nehmen, ohne dass das Publikum deswegen neue Regeln lernen muss.",
+        "Das Cockpit bittet auch bei Wahl des Gratistickets um eine Reservierung und darum, eine halbe Stunde vor Beginn einzutreffen. Die Produktion ist familienfreundlich. Unabhängig davon teilt das Ensemble mit, dass die kostenlosen Theaterkurse in der Church Street Library Menschen ab 55 Jahren ohne Vorkenntnisse offenstehen. Die beiden Termine sind öffentliche Vorstellungen, keine Castings."
+      ],
+      "takeaway": null,
+      "display_date": "13. Dezember 2026"
+    },
+    "fr": {
+      "title": "Les aînés de Church Street donnent à Blanche-Neige un problème de logement",
+      "description": "La pantomime en partie improvisée de Dendê Collective se joue deux fois au Cockpit, à prix libre.",
+      "category": "Théâtre participatif",
+      "image_alt": "L’extérieur du Cockpit à Marylebone sur une photographie d’archives",
+      "paragraphs": [
+        "Pour Noël au Cockpit, la Méchante Reine s’intéresse à l’immobilier. Snow White & the Many Squatters, créé avec les participants au programme Church Street Drama for Elders de Dendê Collective, transforme la célèbre fuite dans les bois en quête d’un endroit où vivre. Deux représentations sont prévues les 19 et 20 décembre : le samedi à 19 h et le dimanche à 15 h 30.",
+        "Le spectacle mêle texte écrit et improvisation. Le metteur en scène et animateur André Pink travaille avec une distribution issue du projet local. Caroline Jones signe la création visuelle, et Bob Karper assure à la fois la direction musicale et la régie. Nous aimons la rencontre entre une pantomime qui attend du public qu’il réplique et un processus où les interprètes décident en partie de ce qui se passe. Une réplique peut prendre un autre tour sans obliger les spectateurs à apprendre de nouvelles règles.",
+        "Le Cockpit demande de réserver même si l’on choisit un billet gratuit et d’arriver une demi-heure avant le spectacle. La production est adaptée à toute la famille. Par ailleurs, la compagnie indique que ses ateliers gratuits de théâtre à la bibliothèque de Church Street accueillent les personnes de 55 ans et plus, sans expérience préalable. Les deux représentations sont publiques ; ce ne sont pas des séances de casting."
+      ],
+      "takeaway": null,
+      "display_date": "13 décembre 2026"
+    },
+    "es": {
+      "title": "Los mayores de Church Street le dan a Blancanieves un problema de vivienda",
+      "description": "La pantomima parcialmente improvisada de Dendê Collective ofrece dos funciones de precio libre en el Cockpit.",
+      "category": "Teatro comunitario",
+      "image_alt": "El exterior del Cockpit, en Marylebone, en una fotografía de archivo",
+      "paragraphs": [
+        "Esta Navidad, en el Cockpit, a la Reina Malvada le preocupa el negocio inmobiliario. Snow White & the Many Squatters, creada con participantes del programa Church Street Drama for Elders de Dendê Collective, convierte la conocida huida al bosque en una historia sobre encontrar dónde vivir. Hay dos funciones, el 19 y el 20 de diciembre: el sábado a las 19:00 y el domingo a las 15:30.",
+        "Parte del espectáculo está escrita y parte se improvisa. El director y facilitador André Pink trabaja con un elenco del proyecto local; Caroline Jones firma el diseño y Bob Karper se ocupa tanto de la dirección musical como de la regiduría. Nos gusta cómo encajan una pantomima que espera que el público conteste y un proceso en el que los intérpretes ayudan a decidir lo que ocurre. Una réplica puede tomar otro rumbo sin que los espectadores tengan que aprender reglas nuevas.",
+        "El Cockpit pide reservar incluso si se elige la entrada gratuita y llegar media hora antes de la función. El montaje es apto para toda la familia. Por separado, la compañía indica que sus talleres gratuitos de teatro en la biblioteca de Church Street admiten a personas de 55 años o más sin experiencia previa. Las dos funciones son espectáculos abiertos al público, no sesiones de casting."
+      ],
+      "takeaway": null,
+      "display_date": "13 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "처치 스트리트의 어르신들이 백설공주에게 집 문제를 안겨주다",
+      "description": "덴데 컬렉티브의 부분 즉흥 팬터마임이 콕핏에서 원하는 만큼 내는 공연을 두 차례 올린다.",
+      "category": "지역사회 연극",
+      "image_alt": "메릴본의 콕핏 극장 외관 자료 사진",
+      "paragraphs": [
+        "이번 크리스마스에 콕핏의 사악한 왕비는 부동산에 마음을 쏟는다. 덴데 컬렉티브의 처치 스트리트 어르신 연극 프로그램 참여자들과 만든 ‘Snow White & the Many Squatters’는 익숙한 숲속 도피를 살 곳을 찾는 이야기로 바꿨다. 12월 19일 토요일 오후 7시와 20일 일요일 오후 3시 30분에 공연한다.",
+        "대본과 즉흥을 섞은 공연이다. 연출과 진행을 맡은 앙드레 핑크는 지역 프로젝트 참가자들과 무대를 꾸리고, 캐럴라인 존스가 디자인을, 밥 카퍼가 음악감독과 무대감독을 맡는다. 관객의 응답을 기대하는 팬터마임과 출연진이 이야기의 흐름을 함께 정하는 제작 방식이 잘 어울린다. 대사가 다른 길로 가더라도 관객이 새 규칙을 배울 필요가 없다.",
+        "콕핏은 무료 표를 고르더라도 예약하고 공연 30분 전까지 도착해 달라고 당부한다. 가족이 함께 볼 수 있는 작품이다. 별도로 단체는 처치 스트리트 도서관에서 55세 이상이면 경험에 관계없이 무료 연극 수업에 참여할 수 있다고 안내한다. 두 회차 모두 공개 공연이며 캐스팅 행사가 아니다."
+      ],
+      "takeaway": null,
+      "display_date": "2026년 12월 13일"
+    },
+    "zh-cn": {
+      "category": "社区戏剧",
+      "title": "教堂街长者版白雪公主遇上住房难题",
+      "description": "Dendê Collective 的半即兴英式童话喜剧将在 Cockpit 演出两场，票价随心。",
+      "image_alt": "马里波恩 Cockpit 剧院外景，档案照片",
+      "paragraphs": [
+        "这个圣诞节，Cockpit 剧院里的邪恶王后正惦记着房产。《白雪公主与众多占屋者》由 Dendê Collective 和教堂街长者戏剧项目的参与者共同创作，把人人熟悉的逃进森林改写成找住所的故事。12月19日周六19:00演出，20日周日15:30再演一场。",
+        "演出一部分按剧本进行，一部分即兴发挥。导演兼工作坊带领者安德烈·平克从当地项目招募演员，卡罗琳·琼斯负责设计，鲍勃·卡珀兼任音乐指导和舞台监督。我们喜欢这种契合：英式童话喜剧本就期待观众回嘴，而演员也参与决定情节如何发展。一句台词可以临时拐个弯，观众不用为此重新学一套规则。",
+        "Cockpit 请观众即使选择免费票也要预订，并提前半小时到场。演出适合全家观看。剧团另称，教堂街图书馆的免费戏剧活动欢迎55岁及以上人士参加，不要求经验。这两场是公开演出，不是选角活动。"
+      ],
+      "takeaway": null,
+      "display_date": "2026年12月13日"
+    },
+    "ja": {
+      "title": "チャーチ・ストリートのシニアたち、白雪姫に住まいの難題を",
+      "description": "デンデ・コレクティヴによる即興を交えたパントマイムを、コックピットで2公演。料金は払える額を選べる。",
+      "category": "コミュニティ演劇",
+      "image_alt": "メリルボーンにあるコックピットの外観の資料写真",
+      "paragraphs": [
+        "今年のクリスマス、コックピットの悪い女王は不動産が気になって仕方ない。デンデ・コレクティヴがチャーチ・ストリートのシニア向け演劇プログラムの参加者と作った『Snow White & the Many Squatters』では、おなじみの森への逃避が住む場所を探す話に変わる。12月19日土曜日は午後7時、20日日曜日は午後3時30分に開演する。",
+        "台本のある部分と即興の部分が混じる。演出と進行のアンドレ・ピンクは地域プロジェクトの参加者を起用。キャロライン・ジョーンズがデザイン、ボブ・カーパーが音楽監督と舞台監督を務める。客席からの掛け声を前提とするパントマイムに、演者も展開を決める創作の進め方がよく合う。せりふが思わぬ方向に転んでも、客席が新しいルールを覚える必要はない。",
+        "コックピットは無料チケットでも予約し、開演30分前までに来場するよう案内している。家族向けの作品だ。別途、団体はチャーチ・ストリート図書館で、経験を問わず55歳以上を対象とした無料の演劇講座も開いている。2回とも一般向け公演で、配役のための催しではない。"
+      ],
+      "takeaway": null,
+      "display_date": "2026年12月13日"
+    },
+    "it": {
+      "title": "Gli anziani di Church Street danno a Biancaneve un problema di casa",
+      "description": "La pantomima in parte improvvisata del Dendê Collective va in scena al Cockpit per due repliche a offerta libera.",
+      "category": "Teatro di comunità",
+      "image_alt": "Foto d’archivio dell’esterno del Cockpit a Marylebone",
+      "paragraphs": [
+        "Al Cockpit, questo Natale, la Regina Cattiva pensa soprattutto alle case. Snow White & the Many Squatters, realizzato con chi partecipa al programma Church Street Drama for Elders del Dendê Collective, trasforma la nota fuga nel bosco nella ricerca di un posto dove vivere. Va in scena il 19 e il 20 dicembre, sabato alle 19 e domenica alle 15.30.",
+        "Lo spettacolo è in parte scritto e in parte improvvisato. Il regista e conduttore del laboratorio André Pink lavora con un cast che arriva dal progetto di quartiere. Caroline Jones cura l’allestimento, mentre Bob Karper si occupa sia della direzione musicale sia del coordinamento di scena. Ci piace l’incontro tra una pantomima che si aspetta che il pubblico risponda a voce alta e un metodo di lavoro in cui chi recita contribuisce a decidere cosa succede. Una battuta può prendere una piega diversa senza che il pubblico debba imparare nuove regole.",
+        "Il Cockpit chiede di prenotare anche a chi sceglie il biglietto gratuito e di arrivare mezz’ora prima. Lo spettacolo è adatto alle famiglie. A parte, la compagnia precisa che i laboratori gratuiti alla Church Street Library sono aperti a chi ha almeno 55 anni, anche senza esperienza. Le due repliche sono spettacoli pubblici, non sessioni di casting."
+      ],
+      "takeaway": null,
+      "display_date": "13 dicembre 2026"
+    },
+    "uk": {
+      "category": "Театр громади",
+      "title": "Старші мешканці Черч-стріт залишають Білосніжку з житловою проблемою",
+      "description": "Частково імпровізовану різдвяну пантоміму Dendê Collective покажуть у Cockpit двічі, з оплатою за можливостями глядачів.",
+      "image_alt": "Будівля театру Cockpit у Мерілебоні на архівному фото",
+      "paragraphs": [
+        "Цього Різдва в Cockpit Зла Королева переймається нерухомістю. «Snow White & the Many Squatters» створено з учасниками програми Dendê Collective «Church Street Drama for Elders». Знайома втеча до лісу тут перетворюється на історію про пошуки житла. Виставу покажуть у суботу, 19 грудня, о 19:00 і в неділю, 20 грудня, о 15:30.",
+        "Вистава частково йде за сценарієм, частково імпровізується. Режисер і ведучий занять Андре Пінк зібрав склад із учасників місцевого проєкту, Каролайн Джонс відповідає за оформлення, а Боб Карпер поєднує музичне керівництво з обов’язками менеджера сцени. Нам подобається, як тут поєднуються пантоміма, в якій публіку заохочують відповідати зі своїх місць, і процес, у якому виконавці вирішують, що станеться. Репліка може несподівано повернути в інший бік, і глядачам не доведеться вчити нові правила.",
+        "Cockpit просить забронювати квитки навіть тих, хто обирає безплатний варіант, і прийти за пів години до початку. Вистава підходить для всієї родини. Окремо колектив повідомляє, що його безплатні заняття з театру в бібліотеці Черч-стріт відкриті для людей від 55 років, досвід не потрібен. Обидва покази публічні; це не кастингові сесії."
+      ],
+      "takeaway": null,
+      "display_date": "13 грудня 2026 року"
+    }
+  }
+}

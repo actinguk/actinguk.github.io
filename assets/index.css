@@ -986,3 +986,20 @@ header .nav > a.logo {
     background: none;
   }
 }
+
+/* Compact the three homepage sections immediately below the partner card. */
+.section:is(#start,#directory,#private-coaches) {
+  padding-block:clamp(24px,3vw,34px)
+}
+.section:is(#start,#directory,#private-coaches) .head {
+  margin-bottom:16px
+}
+#start > p:last-child {
+  margin-block:0
+}
+.call-sheet .call-sheet-actions .share-news-cta {
+  text-decoration-line:underline;
+  text-decoration-thickness:4px;
+  text-decoration-color:var(--call-sheet-accent,#97602c);
+  text-underline-offset:.24em
+}

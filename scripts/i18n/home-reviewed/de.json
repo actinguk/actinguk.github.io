@@ -3,7 +3,7 @@
   "route": "/",
   "locale": "de",
   "reviewed": true,
-  "shell_sha256": "ad0bd30047797db34abdd95818ec537f27543577d5caf4f55f8844689c1ed9bb",
+  "shell_sha256": "2e3d6556e874bb92f67463361902a483fee309961cc107fd48e37f75e7560ec4",
   "js_sha256": "7527250d938134170c34726992e288be83dd5a684342d470e4468f19a27095b5",
   "translations": {
     "27501aced9f3328e6fc7f99af91932c04bae834f5773bd789f764f7917d4d5c5": "Offizieller Partner",
@@ -317,7 +317,7 @@
     "89714663ee294dbcea5ddae99f6fc1fe11853e889072a2a92b0f130716ebf299": "so recht beantwortet.",
     "6da1a8dbfa88aaf9dcac5d1c93a9daf29333f1d6c345ae9dae98f55a14a4adf0": "{total} Einträge · {showing} angezeigt",
     "bd7b0b0db1fe5d901046de52863fa788cac471882e4f89593d1576ba2f8f938a": "© 2026 Acting UK. Redaktionelle Grafiken aus eigener Produktion.",
-    "17c07069a9775a5823d17702abd2dd425192c6f09e5e7eb932be1ee0de622451": "Neuigkeiten einreichen"
+    "8f78edfcc6d3bc6239b8391ca01c5fbbaaf026b7c3091f2e6392bf6b3d0b129f": "Neuigkeiten einreichen!"
   },
   "edition": {
     "sha256": "27cd609d338fefd7192a44415176aca6d547af452cf6eb7696e314525942e63a",

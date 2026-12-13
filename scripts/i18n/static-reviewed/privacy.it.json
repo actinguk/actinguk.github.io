@@ -2,7 +2,7 @@
   "schema": 1,
   "locale": "it",
   "route": "/privacy/",
-  "source_sha256": "e657bbe92b733a74a4ab0caa6477a57c5145889cc2bec111b7302bd653497525",
+  "source_sha256": "306c6438a0dd9faa563f0b8477d52dcc0b7770dfd1683a7e80afe977f5fc95cf",
   "reviewed": true,
   "translations": {
     "0": "Privacy | Acting UK",
@@ -30,7 +30,7 @@
     "22": "Archiviazione del browser",
     "23": "Le versioni precedenti di Acting UK salvavano sul vostro dispositivo i progressi di una lista di controllo. La lista non è più in uso. Potete cancellare eventuali dati rimasti dalle impostazioni del browser.",
     "24": "Statistiche del sito",
-    "25": "Acting UK usa uno script di statistiche leggero sui propri server per capire quali pagine vengono visitate, i domini di provenienza, i paesi approssimativi, le categorie di dispositivi, le famiglie di browser e i sistemi operativi, gli ascolti dell’audio degli articoli, i clic sul link al nostro fotografo e le ricerche completate nella directory del sito, senza conservare le parole digitate. Il nostro strumento non imposta cookie di analisi né crea identificatori persistenti dei visitatori. Lo script rispetta le impostazioni Global Privacy Control e Do Not Track del browser. I dati sono stime e possono non comprendere chi blocca il tracciamento.",
+    "25": "Acting UK usa uno script di statistiche leggero sui propri server per capire quali pagine vengono visitate, i domini di provenienza, i paesi approssimativi, le categorie di dispositivi, le famiglie di browser e i sistemi operativi, gli ascolti dell’audio degli articoli, i clic sul link al nostro fotografo e le ricerche completate nella directory del sito, senza conservare le parole digitate. Il nostro strumento non imposta cookie di analisi né crea identificatori persistenti dei visitatori. Lo script rispetta le impostazioni Global Privacy Control e Do Not Track del browser. I dati sono stime e possono non comprendere chi blocca il tracciamento. Contiamo anche quando il riquadro dei ritratti in homepage è visibile e quando i visitatori selezionano i link alla bacheca delle offerte o ai calendari.",
     "26": "Le richieste passano per Cloudflare. L’indirizzo IP del visitatore e lo user agent del browser sono usati temporaneamente per creare un hash pseudonimo che cambia ogni giorno e serve a stimare il numero giornaliero di visitatori. Nessuno dei due valori originali viene conservato nel database delle statistiche. I singoli eventi vengono eliminati dopo l’aggregazione in conteggi giornalieri. Conserviamo i conteggi per confronti a lungo termine: non contengono identificatori dei visitatori. Solo il titolare del sito può accedere alle statistiche, tramite un pannello con autenticazione separata. Le query Google mostrate nel pannello provengono da rapporti Search Console importati manualmente, non dal monitoraggio di singoli visitatori.",
     "27": "Cookie facoltativi di Google Analytics",
     "28": "Se consentite questi cookie, usiamo Google Analytics 4 per misurare le visite e capire come le persone usano Acting UK. Google Analytics imposta cookie per distinguere i browser e riceve dati sulla visita, come la pagina, il sito di provenienza e il dispositivo. Il tag del nostro sito non attiva i segnali pubblicitari di Google né la personalizzazione. Google spiega",

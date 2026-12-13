@@ -241,10 +241,11 @@ def transform(s, data, locale, pack, copy, now):
       "ko":("현재 지원 가능한 유급 기회","무대 뒤 채용","조건에 맞는 모집이 없습니다."),
       "zh-cn":("全部开放的有薪机会","幕后岗位","没有符合筛选条件的开放岗位。"),
     }[locale]
+    count_separator = "：" if locale in {"ja", "zh-cn"} else "&thinsp;:&nbsp;" if locale == "fr" else ":&nbsp;"
     aliases=''.join(f'<span id="{id}" class="opportunity-anchor"></span>' for id in ("current-auditions","industry-jobs","additional-casting","additional-paid-jobs"))
     filters='<div class="opportunity-filters" data-job-filters hidden role="group" aria-label="'+esc(labels[1])+'">'
     for kind,label in (("paid",board_title),("casting",labels[0]),("job",offstage)):
-        filters+=f'<button type="button" data-job-filter="{kind}" aria-pressed="{str(kind=="paid").lower()}" aria-controls="paid-opportunity-grid">{esc(label)} <span data-job-count-for="{kind}"></span></button>'
+        filters+=f'<button type="button" data-job-filter="{kind}" aria-pressed="{str(kind=="paid").lower()}" aria-controls="paid-opportunity-grid">{esc(label)}{count_separator}<span data-job-count-for="{kind}"></span></button>'
     filters+='</div>'
     cast_text=CARD.sub('',cast[0])
     cast_text=re.sub(r'<div class="links-grid">\s*</div>', '',cast_text)
@@ -253,7 +254,7 @@ def transform(s, data, locale, pack, copy, now):
     extras=re.sub(r'<p>\s*<a\b[^>]*href="#(?:productions-to-watch|industry-jobs)"[^>]*>.*?</a>\s*</p>', '', extras, flags=re.S)
     paid=sorted(cards(cast[0],"casting")+cards(jobs[0],"job"),key=sort_key)
     board=(f'<section class="section" id="paid-opportunities" aria-labelledby="paid-opportunities-title" data-opportunities-rendered="true">'
-           f'{aliases}<h2 id="paid-opportunities-title">{esc(board_title)} <span class="opportunity-total" data-job-count-for="paid"></span></h2>'
+           f'{aliases}<h2 id="paid-opportunities-title">{esc(board_title)}{count_separator}<span class="opportunity-total" data-job-count-for="paid"></span></h2>'
            f'{filters}<p id="paid-filter-empty" hidden>{esc(empty)}</p>'
            +grid(paid).replace('class="links-grid opportunity-grid"','class="links-grid opportunity-grid" id="paid-opportunity-grid"',1)
            +extras+'</section>')

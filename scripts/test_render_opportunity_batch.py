@@ -50,6 +50,13 @@ class CompactJobsTests(unittest.TestCase):
         self.assertIn('aria-pressed="true" aria-controls="paid-opportunity-grid"',out)
         self.assertLess(out.index('id="paid-opportunities"'),out.index('id="join-a-company"'))
         self.assertLess(out.index('id="join-a-company"'),out.index('id="productions-to-watch"'))
+    def test_heading_and_every_filter_has_localized_count_separator(self):
+        for locale in app.LOCAL:
+            with self.subTest(locale=locale):
+                out=app.transform(self.doc,{"checked":"2026-12-13","records":[]},locale,{},{}, "2026-12-13T15:00:00Z")
+                sep="：" if locale in {"ja","zh-cn"} else "&thinsp;:&nbsp;" if locale=="fr" else ":&nbsp;"
+                self.assertEqual(out.count(sep+'<span data-job-count-for='),3)
+                self.assertIn(sep+'<span class="opportunity-total" data-job-count-for=',out)
     def test_rolling_not_guaranteed_and_has_review_cutoff(self):
         self.r.update(date=None,time=None,kind="participation")
         self.assertEqual(app.expire(self.r,"2026-12-13")[1],"editorial-review")

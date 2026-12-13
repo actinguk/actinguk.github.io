@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/incident-at-vichy-melly-still-arcola-studio-one.html",
+  "source_sha256": "1f66be6c4c7f6ded70683f3354a8847ecf6979a2328085b6e60df1f9cfc0a6d0",
+  "translations": {
+    "de": {
+      "title": "Melly Still inszeniert Arthur Millers Incident at Vichy in Dalston",
+      "description": "Arcolas Studio 1 zeigt Millers spannungsgeladenes Ensemblestück ab dem 15. Januar.",
+      "category": "Theater-Neuinszenierung",
+      "image_alt": "Historische Straßenaufnahme der Ashwin Street in Dalston, dem Standort des Arcola Theatre",
+      "paragraphs": [
+        "Arthur Millers Incident at Vichy kommt vom 15. Januar bis 20. Februar 2027 in einer Inszenierung von Melly Still ans Arcola Theatre. Nach Sputnik Sweetheart kehrt Still an das Haus zurück. Miller lässt eine Gruppe von Menschen 1942 in Frankreich in einem Warteraum zusammentreffen, wo aus einer vermeintlichen Ausweiskontrolle etwas weit Gefährlicheres wird.",
+        "An der Neuinszenierung interessiert uns die Zeit, die Miller den Wartenden gibt. Jemand wird zum Verhör abgeführt, und die Zurückgebliebenen müssen entscheiden, was sie von der Lage begreifen und wie viel sie sagen wollen. Ein Ensemble kann diese Veränderung bereits sichtbar machen, bevor eine Figur Worte dafür findet: Wer schaut zur Tür? Wer schaut weg? Wer hält das alles noch für ein Missverständnis? In einem Studiotheater können solche Entscheidungen ebenso deutlich werden wie das, worüber gestritten wird.",
+        "Arcola gibt für die Vorstellung im Studio 1 eine Dauer von 90 Minuten ohne Pause und eine Altersempfehlung ab 14 Jahren an. Die Website weist auf Holocaustbezüge und diskriminierende Sprache hin und nennt eine Vorstellung mit Übertiteln am 1. Februar und eine entspannte Vorstellung am 6. Februar. Das Stück ist für die Öffentlichkeit bestimmt; es handelt sich nicht um einen Castingaufruf."
+      ],
+      "takeaway": null,
+      "display_date": "13. Dezember 2026"
+    },
+    "fr": {
+      "title": "Melly Still met en scène Incident at Vichy d’Arthur Miller à Dalston",
+      "description": "La pièce chorale sous tension de Miller sera à l’affiche du Studio 1 de l’Arcola à partir du 15 janvier.",
+      "category": "Reprise théâtrale",
+      "image_alt": "Vue d’archives d’Ashwin Street à Dalston, où se trouve l’Arcola Theatre",
+      "paragraphs": [
+        "Incident at Vichy d’Arthur Miller arrive à l’Arcola Theatre dans une mise en scène de Melly Still, du 15 janvier au 20 février 2027. Still revient dans ce théâtre après Sputnik Sweetheart. Miller réunit un groupe de personnes dans une salle d’attente, en France en 1942, où ce qui ressemble à un contrôle d’identité prend une tournure bien plus dangereuse.",
+        "Ce qui nous intéresse dans cette reprise, c’est le temps que Miller accorde à ceux qui attendent. On emmène quelqu’un pour l’interroger, et ceux qui restent doivent décider ce qu’ils comprennent et ce qu’ils sont prêts à dire. La troupe peut rendre sensible ce basculement avant qu’un personnage ne le formule : qui surveille la porte, qui détourne le regard et qui pense encore à un malentendu. Dans une petite salle, ces choix peuvent être aussi lisibles que le débat lui-même.",
+        "L’Arcola annonce au Studio 1 une durée de 90 minutes sans entracte et recommande le spectacle à partir de 14 ans. Sa page signale des références à la Shoah et des propos discriminatoires, ainsi qu’une représentation surtitrée le 1er février et une représentation en environnement adapté le 6 février. Il s’agit d’une série de représentations publiques, pas d’un appel à auditions."
+      ],
+      "takeaway": null,
+      "display_date": "13 décembre 2026"
+    },
+    "es": {
+      "title": "Melly Still dirige Incident at Vichy, de Arthur Miller, en Dalston",
+      "description": "La tensa obra coral de Miller se representará en el Studio 1 de Arcola a partir del 15 de enero.",
+      "category": "Reposición teatral",
+      "image_alt": "Imagen de archivo de Ashwin Street, en Dalston, donde está Arcola Theatre",
+      "paragraphs": [
+        "Incident at Vichy, de Arthur Miller, llega a Arcola Theatre en un montaje dirigido por Melly Still del 15 de enero al 20 de febrero de 2027. Still vuelve al teatro después de Sputnik Sweetheart. Miller reúne a varias personas en una sala de espera en la Francia de 1942, donde un aparente control de identidad se convierte en algo mucho más peligroso.",
+        "Lo que nos interesa de la reposición es el tiempo que Miller concede a quienes esperan. Se llevan a alguien para interrogarlo, y quienes quedan tienen que decidir cuánto entienden y cuánto están dispuestos a decir. El elenco puede hacer visible ese cambio antes de que un personaje lo ponga en palabras: quién vigila la puerta, quién aparta la mirada y quién todavía cree que todo es un malentendido. En una sala pequeña, esas decisiones pueden resultar tan claras como la propia discusión.",
+        "Arcola indica que el espectáculo en el Studio 1 dura 90 minutos sin descanso y está recomendado a partir de 14 años. La página advierte de referencias al Holocausto y lenguaje discriminatorio, e indica una función con subtítulos el 1 de febrero y otra en ambiente relajado el 6 de febrero. Es una temporada abierta al público, no una convocatoria de casting."
+      ],
+      "takeaway": null,
+      "display_date": "13 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "멜리 스틸, 달스턴에서 아서 밀러의 ‘Incident at Vichy’ 연출",
+      "description": "아콜라 스튜디오 1에서 밀러의 긴장감 넘치는 앙상블극이 1월 15일 막을 올린다.",
+      "category": "연극 재공연",
+      "image_alt": "아콜라 시어터가 있는 달스턴 애슈윈 스트리트의 자료 사진",
+      "paragraphs": [
+        "멜리 스틸이 연출하는 아서 밀러의 ‘Incident at Vichy’가 2027년 1월 15일부터 2월 20일까지 아콜라 시어터에서 공연된다. 스틸은 ‘Sputnik Sweetheart’에 이어 이 극장으로 돌아온다. 밀러는 1942년 프랑스의 대기실에 사람들을 모아 놓고, 단순한 신원 확인처럼 보였던 일이 훨씬 위험한 상황으로 변하는 과정을 그린다.",
+        "이 재공연에서 눈길을 끄는 건 밀러가 기다리는 이들에게 내주는 시간이다. 누군가가 심문을 받으러 끌려가면 남은 사람들은 자신이 어디까지 이해했는지, 어디까지 말할 수 있는지 판단해야 한다. 앙상블은 인물의 대사에 앞서 그 변화를 보여줄 수 있다. 누가 문을 지켜보고, 누가 시선을 돌리며, 누가 아직도 오해라고 믿는가. 스튜디오 극장에서는 이런 선택이 논쟁 자체만큼 선명하게 읽힌다.",
+        "아콜라는 스튜디오 1 공연의 소요 시간을 휴식 없이 90분, 권장 연령을 14세 이상으로 안내한다. 공식 페이지에는 홀로코스트 언급과 차별적 표현에 대한 고지가 있으며, 2월 1일 자막 회차와 2월 6일 관람 환경을 완화한 회차가 명시돼 있다. 일반 관객 대상 공연이며 출연자 모집이 아니다."
+      ],
+      "takeaway": null,
+      "display_date": "2026년 12월 13일"
+    },
+    "zh-cn": {
+      "category": "经典戏剧复排",
+      "title": "梅莉·斯蒂尔在达尔斯顿执导阿瑟·米勒《维希事件》",
+      "description": "1月15日起，阿科拉一号演出厅将上演米勒这部紧张的群像戏。",
+      "image_alt": "达尔斯顿阿什温街的档案街景，阿科拉剧院坐落于此",
+      "paragraphs": [
+        "2027年1月15日至2月20日，阿科拉剧院将推出梅莉·斯蒂尔执导的阿瑟·米勒《维希事件》。这是斯蒂尔继《斯普特尼克恋人》后重返该剧院。米勒把一群人放在1942年法国的一间等候室里，一场看似普通的身份核查逐渐变得危险得多。",
+        "我们对这次复排感兴趣的是米勒留给等待者的时间。有人被带走问话，留下的人要决定自己弄明白了多少，又愿意说出多少。在角色开口之前，演员们已经可以把这种变化传达出来：谁盯着门，谁避开目光，谁仍觉得这只是一场误会。在小剧场里，这些选择可以像争论本身一样清晰。",
+        "阿科拉一号厅的演出全长90分钟，不设中场休息，建议14岁及以上观众观看。官网提示剧中提及大屠杀并含歧视性语言，2月1日为字幕场，2月6日为宽松环境场。这是公开演出档期，并非选角公告。"
+      ],
+      "takeaway": null,
+      "display_date": "2026年12月13日"
+    },
+    "ja": {
+      "title": "メリー・スティル、ダルストンでアーサー・ミラーの『Incident at Vichy』を演出",
+      "description": "アーコラのスタジオ1で、ミラーの緊迫した群像劇が1月15日から上演される。",
+      "category": "演劇の再演",
+      "image_alt": "アーコラ・シアターがあるダルストン、アッシュウィン・ストリートの資料写真",
+      "paragraphs": [
+        "アーサー・ミラーの『Incident at Vichy』がメリー・スティルの演出で、2027年1月15日から2月20日までアーコラ・シアターにかかる。スティルは『Sputnik Sweetheart』に続いて同劇場に戻る。1942年、フランスの待合室に集められた人々。身元確認に見えたことが、はるかに危険な事態へと変わっていく。",
+        "再演で注目したいのは、ミラーが待つ人々に与える時間だ。誰かが尋問に連れていかれ、残された人々はどこまで状況を理解し、どこまで口にするかを決めなければならない。誰かが言葉にする前に、アンサンブルはその変化を伝えられる。誰が扉を見つめ、誰が目をそらし、誰がまだ誤解だと思っているのか。スタジオ劇場では、そうした選択が言い争いそのものと同じほどはっきり見える。",
+        "スタジオ1での上演は休憩なしの90分で、推奨年齢は14歳以上。公式ページはホロコーストへの言及と差別的な言葉について注意を促し、2月1日に字幕付き公演、2月6日にリラックスド公演を案内している。一般向けの公演であり、出演者募集ではない。"
+      ],
+      "takeaway": null,
+      "display_date": "2026年12月13日"
+    },
+    "it": {
+      "title": "Melly Still dirige Incident at Vichy di Arthur Miller a Dalston",
+      "description": "Lo Studio 1 dell’Arcola ospita dal 15 gennaio il teso dramma corale di Miller.",
+      "category": "Nuovo allestimento",
+      "image_alt": "Veduta d’archivio di Ashwin Street a Dalston, sede dell’Arcola Theatre",
+      "paragraphs": [
+        "Incident at Vichy di Arthur Miller arriva all’Arcola Theatre per la regia di Melly Still, dal 15 gennaio al 20 febbraio 2027. Still torna al teatro dopo Sputnik Sweetheart. Miller mette un gruppo di persone in una sala d’attesa nella Francia del 1942, dove un apparente controllo d’identità diventa qualcosa di ben più pericoloso.",
+        "Nel riallestimento ci interessa il tempo che Miller concede a chi aspetta. Qualcuno viene portato via per essere interrogato; chi resta deve decidere quanto ha capito e quanto è disposto a dire. Un gruppo di interpreti può rendere visibile questo cambiamento prima che un personaggio lo esprima a parole: chi tiene d’occhio la porta, chi distoglie lo sguardo e chi crede ancora che sia un malinteso. In una sala piccola, queste scelte possono risultare chiare quanto la discussione stessa.",
+        "L’Arcola indica per lo Studio 1 una durata di 90 minuti senza intervallo e un’età consigliata dai 14 anni. La pagina avverte che ci sono riferimenti all’Olocausto e un linguaggio discriminatorio. Segnala inoltre una replica con sovratitoli il 1º febbraio e una in ambiente rilassato il 6 febbraio. Sono repliche pubbliche, non audizioni."
+      ],
+      "takeaway": null,
+      "display_date": "13 dicembre 2026"
+    },
+    "uk": {
+      "category": "Відновлення постановки",
+      "title": "Меллі Стілл поставить «Incident at Vichy» Артура Міллера в Долстоні",
+      "description": "З 15 січня Studio 1 театру Arcola покаже напружену ансамблеву п’єсу Міллера.",
+      "image_alt": "Архівна фотографія Ешвін-стріт у Долстоні, де працює театр Arcola",
+      "paragraphs": [
+        "З 15 січня до 20 лютого 2027 року театр Arcola покаже «Incident at Vichy» Артура Міллера в постановці Меллі Стілл. Це її повернення до театру після «Sputnik Sweetheart». Міллер збирає групу людей у залі очікування у Франції 1942 року. Те, що спочатку здається перевіркою документів, виявляється значно небезпечнішим.",
+        "У новій постановці нас цікавить час, який Міллер відводить людям на очікування. Когось забирають на допит, а решта має вирішити, скільки вони розуміють і скільки готові сказати. Ансамбль може передати цю зміну до того, як хтось із персонажів її озвучить: хто дивиться на двері, хто відводить погляд, а хто досі вважає, що це непорозуміння. У камерній залі ці рішення можуть бути такими ж виразними, як і сама суперечка.",
+        "За інформацією Arcola, вистава у Studio 1 триває 90 хвилин без антракту й рекомендована від 14 років. Сторінка попереджає про згадки Голокосту й дискримінаційну лексику, а також зазначає показ із субтитрами 1 лютого та адаптований для сенсорних потреб показ 6 лютого. Це публічні вистави, а не кастинг."
+      ],
+      "takeaway": null,
+      "display_date": "13 грудня 2026 року"
+    }
+  }
+}

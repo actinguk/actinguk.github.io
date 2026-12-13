@@ -4975,6 +4975,141 @@
         "height": 1600,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/loch-ness-mysteries-glasgow-filming-cast.html",
+      "date": "2026-12-13",
+      "title": "The Loch Ness Mysteries starts filming with Clive Russell and Neve McIntosh",
+      "description": "BritBox and the BBC name more of the cast as their six-part drama begins production in and around Glasgow.",
+      "category": "Screen production",
+      "source": "https://press.britbox.com/post/britbox-announces-start-of-production-additional-casting-for-new",
+      "subjectKey": "production:loch-ness-mysteries-bbc-britbox",
+      "developmentKey": "filming-and-cast:2026-12-10",
+      "storyKey": "production:loch-ness-mysteries-bbc-britbox/filming-and-cast:2026-12-10",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Clive_Russell.jpg",
+        "alt": "Clive Russell at Collectormania in 2014",
+        "credit": "CelebHeights.com / Wikimedia Commons (2014 archive portrait, CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Clive_Russell.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 286,
+        "height": 400,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/beverley-knight-legally-blonde-paulette-coliseum.html",
+      "date": "2026-12-13",
+      "title": "Beverley Knight will play Paulette in the West End’s Legally Blonde",
+      "description": "Knight joins Amber Davies for the musical’s nine-week London Coliseum run next spring.",
+      "category": "Musical theatre casting",
+      "source": "https://legallyblondelondon.com/",
+      "subjectKey": "production:legally-blonde-coliseum-2027",
+      "developmentKey": "casting:2026-12-10",
+      "storyKey": "production:legally-blonde-coliseum-2027/casting:2026-12-10",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Beverley_knight_2019_1.jpg",
+        "alt": "Beverley Knight at the Asian Awards in 2019",
+        "credit": "The Asian Awards / Wikimedia Commons (2019 archive video still, CC BY 3.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Beverley_knight_2019_1.jpg",
+        "license": "https://creativecommons.org/licenses/by/3.0/",
+        "width": 974,
+        "height": 1242,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/gentlemen-prefer-blondes-palladium-lipkin-antolin-nicholas.html",
+      "date": "2026-12-13",
+      "title": "Three more join the Palladium’s Gentlemen Prefer Blondes concert",
+      "description": "Simon Lipkin, Marc Antolin and Trevor Dion Nicholas join Megan Hilty and Rachel Tucker for three March performances.",
+      "category": "Musical theatre casting",
+      "source": "https://www.livenation.co.uk/event/gentlemen-prefer-blondes-london-tickets-edp1696833",
+      "subjectKey": "production:gentlemen-prefer-blondes-palladium-2027",
+      "developmentKey": "casting:2026-12-11",
+      "storyKey": "production:gentlemen-prefer-blondes-palladium-2027/casting:2026-12-11",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/London_Palladium_May_2025.jpg",
+        "alt": "The London Palladium photographed in May 2025",
+        "credit": "Celsoazevedo / Wikimedia Commons (2025 archive venue photograph, CC BY 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:London_Palladium_May_2025.jpg",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 4488,
+        "height": 3366,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/the-shroud-maker-arcola-sara-masry.html",
+      "date": "2026-12-13",
+      "title": "Sara Masry takes on Ahmed Masoud’s The Shroud Maker at Arcola",
+      "description": "PalArt Collective brings Masoud’s one-woman satire to the Dalston theatre’s smaller studio in January.",
+      "category": "Solo theatre",
+      "source": "https://www.arcolatheatre.com/event/the-shroud-maker/",
+      "subjectKey": "production:the-shroud-maker-arcola-2027",
+      "developmentKey": "run:2027-01-13",
+      "storyKey": "production:the-shroud-maker-arcola-2027/run:2027-01-13",
+      "venue": "Arcola Theatre, Studio 2",
+      "startDate": "2027-01-13",
+      "endDate": "2027-02-06",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Arcola_Theatre_auditorium%2C_Dalston_(33788145784).jpg",
+        "alt": "Arcola Theatre during a different production in 2017; not the set for The Shroud Maker",
+        "credit": "Luke McKernan / Wikimedia Commons (2017 archive venue photograph of a different production, CC BY-SA 2.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Arcola_Theatre_auditorium%2C_Dalston_(33788145784).jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 3264,
+        "height": 1836,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/incident-at-vichy-melly-still-arcola-studio-one.html",
+      "date": "2026-12-13",
+      "title": "Melly Still directs Arthur Miller’s Incident at Vichy in Dalston",
+      "description": "Arcola’s Studio 1 will stage Miller’s tense ensemble play from 15th January.",
+      "category": "Theatre revival",
+      "source": "https://www.arcolatheatre.com/event/incident-at-vichy/",
+      "subjectKey": "production:incident-at-vichy-arcola-2027",
+      "developmentKey": "run:2027-01-15",
+      "storyKey": "production:incident-at-vichy-arcola-2027/run:2027-01-15",
+      "venue": "Arcola Theatre, Studio 1",
+      "startDate": "2027-01-15",
+      "endDate": "2027-02-20",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Ashwin_Street%2C_Dalston_-_geograph.org.uk_-_4341679.jpg",
+        "alt": "Archive streetscape of Ashwin Street in Dalston, where Arcola Theatre is based",
+        "credit": "Chris Whippet / Geograph (2015 archive streetscape, CC BY-SA 2.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Ashwin_Street%2C_Dalston_-_geograph.org.uk_-_4341679.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 2272,
+        "height": 1704,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/last-michaelmas-sam-macgregor-hope-theatre.html",
+      "date": "2026-12-13",
+      "title": "The Last Michaelmas sends one monk into a Northumberland village",
+      "description": "Sam Macgregor’s new play is billed for a single January evening at the Hope Theatre, with sound by Johnny Phethean.",
+      "category": "New writing",
+      "source": "https://www.thehopetheatre.com/thelastmichaelmas",
+      "subjectKey": "production:last-michaelmas-hope-theatre-2027",
+      "developmentKey": "performance:2027-01-19",
+      "storyKey": "production:last-michaelmas-hope-theatre-2027/performance:2027-01-19",
+      "venue": "The Hope Theatre, Islington",
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+        "alt": "The Hope and Anchor on Upper Street, which houses the Hope Theatre",
+        "credit": "Philafrenzy / Wikimedia Commons (archive venue photograph, CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 3000,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

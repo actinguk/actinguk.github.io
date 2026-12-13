@@ -62,9 +62,9 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "677ecf3a111052b359611e6b03d0b4b8eff8f0edf7dcea96f6b5c132e77d1767",
+      "hash": "07a5246042ef81d2768846552e6e472da9905b43fa7a42ae25c226ef51ccbf39",
       "status": 200,
-      "at": "2026-12-13T13:46:10.526Z"
+      "at": "2026-12-13T17:26:50.853Z"
     },
     "https://actinguk.com/news/": {
       "hash": "921a8e57883c0d0e48d98e65c58a57bae06500ec009a90d30a7b00e7277e04d7",
@@ -1070,12 +1070,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:30:13.430Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/self-and-other-fictions-anthology-camden-2026.html"
-    },
     {
       "at": "2026-12-09T23:30:13.432Z",
       "service": "live",
@@ -2628,6 +2622,14 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-13T17:26:50.853Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/"
+      ]
     }
   ]
 }

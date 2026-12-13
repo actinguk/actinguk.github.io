@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "92bf3577bfe10ea14d53da71c0174d78d7eefe0531edc18d851d746c48e234ff",
+      "hash": "677ecf3a111052b359611e6b03d0b4b8eff8f0edf7dcea96f6b5c132e77d1767",
       "status": 200,
-      "at": "2026-12-12T23:16:59.932Z"
+      "at": "2026-12-13T13:46:10.526Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "9200653aaf552ba710e71c1704f9ed48a1115b2a5fba2d9eb8b00209d4b5c97a",
+      "hash": "921a8e57883c0d0e48d98e65c58a57bae06500ec009a90d30a7b00e7277e04d7",
       "status": 200,
-      "at": "2026-12-12T23:16:59.932Z"
+      "at": "2026-12-13T13:46:10.526Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "eb4223e9b7dcb57413dd0e68417296ea75a5bd06fff038b0d3e8c614afef3105",
+      "hash": "18b502a5326137683723359a6064322bf91e641a6df9d002546b9965ae4ccbc4",
       "status": 200,
-      "at": "2026-12-12T23:16:59.932Z"
+      "at": "2026-12-13T13:46:10.526Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "90ac1caa9eb790910d5eb03800e7f003e68a9336c220b9678d7f6f5e8fb39bd1",
+      "hash": "57b0aa1d0b400d1d6439cb567ee0b9fb8c099341ba158627dd847eaa937bcf24",
       "status": 200,
-      "at": "2026-12-13T02:09:21.616Z"
+      "at": "2026-12-13T13:46:10.526Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "b5215c41bf996d95f98ea8d3d302419ee717c7cddc819bb48933a95d57f5374b",
+      "hash": "080231381f0ff64c1bebd728b453d1ab53479d52debbee7d40965ad4c3136683",
       "status": 200,
-      "at": "2026-12-13T08:25:07.796Z"
+      "at": "2026-12-13T13:46:10.526Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1000,50 +1000,76 @@
       "hash": "fb0737421fa3e8b2c05d2317f020f4bc7ac7c08b803b84348ff3ce886bb6deb1",
       "status": 200,
       "at": "2026-12-12T19:32:55.617Z"
+    },
+    "https://actinguk.com/news/henry-v-old-vic-lindsay-duncan-cast-2027.html": {
+      "hash": "54e87decf318e2f4d6b11e1d364dad9b223d518fd901749f8dc22018b75f872f",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/news/noises-off-stratford-east-harman-suttie-cast.html": {
+      "hash": "92fd380b51ae6bcf40d274d609cc048549cb06c434e30f2834223b485f4ed7fc",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/snow-white-many-squatters-cockpit-church-street.html": {
+      "hash": "5e15c155f144e930d4343228f050596010744436b99374929c60eb28233124cf",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/festive-family-fortunes-les-dennis-park200.html": {
+      "hash": "eccf2407fd6a015275e5bccd125ab435e867a752de25079c6fc2d2f3a8174901",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/news/beverley-knight-legally-blonde-paulette-coliseum.html": {
+      "hash": "a7b42e3bf9b10dc15bf07b96dd03d0fb7f550bb8624f3fa712fcb291907a98e0",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/news/loch-ness-mysteries-glasgow-filming-cast.html": {
+      "hash": "362322b47988b95eeabf2d9c80a742d8671d73c7a9f6a66183df67a7f713d7d7",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/incident-at-vichy-melly-still-arcola-studio-one.html": {
+      "hash": "1f66be6c4c7f6ded70683f3354a8847ecf6979a2328085b6e60df1f9cfc0a6d0",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/last-michaelmas-sam-macgregor-hope-theatre.html": {
+      "hash": "333f7dbd42c7865274250682432287ea3bce189762e6f754741e96b268d60721",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/the-shroud-maker-arcola-sara-masry.html": {
+      "hash": "0bb8f2947af7a9a17881edffdfdd2ca5fc1545e7d1d05a94693f5062bb58db1b",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/news/gentlemen-prefer-blondes-palladium-lipkin-antolin-nicholas.html": {
+      "hash": "d709ec61a6d38c5cd3aa0b8eafa620f585c985512fc4e1303facc554f9003ab1",
+      "status": 200,
+      "at": "2026-12-13T13:46:10.526Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "90fcd10825ce42f877e74c8df9f24026e35f115b4cb84faa706c0371c27998b0",
+      "hash": "4ff5bdd9037b8b81ff348ee78ce091023acfec39bd4023c5eb00a6c8a0ffd99d",
       "status": 204,
-      "at": "2026-12-12T19:32:56.705Z"
+      "at": "2026-12-13T13:46:11.657Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "2efc9536c779b98144c6e774ca8ad986e3bd40e290b373c122e14f28847414f1",
+      "hash": "1531e5b8977944402108398aa21a5d056e3962b67afb816412b6e703d2bdbe1e",
       "status": 204,
-      "at": "2026-12-12T19:32:57.730Z"
+      "at": "2026-12-13T13:46:12.644Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "73df573521d8a24774657167e882191dbceef2fcf567025ef9bf4349645f63c8",
+      "hash": "b40af61ac576c288f4ca5da7381253ac1c2f221ab859d87ebff68f52dba8edb5",
       "status": 204,
-      "at": "2026-12-12T19:32:59.026Z"
+      "at": "2026-12-13T13:46:13.846Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:29:27.924Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/three-little-pigs-jacksons-lane-stuff-nonsense-2026.html"
-    },
-    {
-      "at": "2026-12-09T23:30:13.371Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/bonnie-langford-mary-cassatt-little-dancer-west-end-2027.html"
-    },
-    {
-      "at": "2026-12-09T23:30:13.373Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026.html"
-    },
-    {
-      "at": "2026-12-09T23:30:13.427Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/sami-abu-wardeh-hates-you-park90-2026.html"
-    },
     {
       "at": "2026-12-09T23:30:13.430Z",
       "service": "live",
@@ -2562,6 +2588,46 @@
       "detail": [
         "https://actinguk.com/casting-opportunities/"
       ]
+    },
+    {
+      "at": "2026-12-13T13:46:10.526Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/henry-v-old-vic-lindsay-duncan-cast-2027.html",
+        "https://actinguk.com/news/noises-off-stratford-east-harman-suttie-cast.html",
+        "https://actinguk.com/london-fringe-theatre/snow-white-many-squatters-cockpit-church-street.html",
+        "https://actinguk.com/london-fringe-theatre/festive-family-fortunes-les-dennis-park200.html",
+        "https://actinguk.com/news/beverley-knight-legally-blonde-paulette-coliseum.html",
+        "https://actinguk.com/news/loch-ness-mysteries-glasgow-filming-cast.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/incident-at-vichy-melly-still-arcola-studio-one.html",
+        "https://actinguk.com/london-fringe-theatre/last-michaelmas-sam-macgregor-hope-theatre.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/london-fringe-theatre/the-shroud-maker-arcola-sara-masry.html",
+        "https://actinguk.com/news/gentlemen-prefer-blondes-palladium-lipkin-antolin-nicholas.html",
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-13T13:46:11.657Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-13T13:46:12.644Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-13T13:46:13.846Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

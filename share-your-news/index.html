@@ -64,6 +64,11 @@
   .pitch small {font-weight:400;color:var(--muted)}
   .pitch p {font-size:15px;margin:12px 0}
   .side a {overflow-wrap:anywhere}
+  .pitch input[type=file]{font-size:15px;cursor:pointer}
+  .pitch #attachments{padding:0;list-style:none;overflow-wrap:anywhere}
+  .pitch #attachments button{margin:0;padding:4px 10px;font-size:14px}
+  .pitch #status:not(:empty){background:var(--white);padding:16px;font-weight:700}
+  .pitch button:disabled{opacity:.65;cursor:wait}
 </style>
 </head>
 <body>
@@ -80,12 +85,42 @@
   <section class="content pitch">
     <h2>What’s the story?</h2>
     <p>A few lines are enough. Tell us who’s involved, what’s happening and when.</p>
-    <p id="status" role="status">Submissions are temporarily paused while we upgrade the form. Please check back shortly.</p>
+    <form id="pitch" hidden>
+      <label for="kind">What would you like to share?</label>
+      <select id="kind" name="category">
+        <option>New production or tour</option>
+        <option>London fringe</option>
+        <option>Casting announcement</option>
+        <option>Film or television</option>
+        <option>Festival or event</option>
+        <option>Other industry news</option>
+        <option>General enquiry</option>
+        <option>Correction</option>
+      </select>
+      <label for="headline">Title or subject</label>
+      <input id="headline" name="headline" required maxlength="180" pattern=".*\S.*">
+      <label for="story">Your message</label>
+      <textarea id="story" name="story" rows="6" required maxlength="15000"></textarea>
+      <label for="files">Photos, posters or press releases <small>(optional)</small></label>
+      <small id="limits">Up to five files, 15 MB in total. JPEG, PNG, WebP, HEIC, HEIF or PDF.</small>
+      <input id="files" name="files" type="file" multiple accept=".jpg,.jpeg,.png,.webp,.heic,.heif,.pdf" aria-describedby="limits">
+      <ul id="attachments" aria-live="polite"></ul>
+      <label for="byline">Your name and company, if applicable</label>
+      <input id="byline" name="contact" autocomplete="name" required maxlength="140" pattern=".*\S.*">
+      <label for="reply">Your email address <small>(private)</small></label>
+      <input id="reply" name="email" type="email" required autocomplete="email" maxlength="254">
+      <label for="hold">Embargo <small>(optional)</small></label>
+      <input id="hold" name="hold" maxlength="150" placeholder="Date, time and time zone">
+      <div hidden><input name="website" tabindex="-1" autocomplete="off"></div>
+      <p>Only the editor can access your submission. Sending it doesn’t publish it.</p>
+      <button type="submit">Send to the editor</button>
+    </form>
+    <p id="status" role="status" tabindex="-1">Please enable JavaScript to use the form.</p>
   </section>
   <aside class="side">
     <span class="eyebrow">Before you send</span>
     <h2>Press photos</h2>
-    <p>Please send only photos cleared for publication. Please name the people pictured, credit the photographer and confirm we have permission to publish it.</p>
+    <p>Send only photos cleared for publication. Include the photographer’s credit and the names of those pictured in your message.</p>
     <h2>Embargoes</h2>
     <p>If the news is under embargo, put the release date, time and time zone in your submission.</p>
     <h2>Editorial review</h2>
@@ -96,6 +131,7 @@
 <footer class="footer"><div><a class="logo" href="/">Acting<span> UK</span></a><p>Independent guidance for UK actors.</p></div><div><a href="/about/">About</a> · <a href="/editorial-policy/">Editorial policy</a> · <a href="/directory-methodology/">Directory methodology</a> · <a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a></div></footer>
 
 </main>
+<script src="/assets/share-your-news.js?v=private-form-1" defer></script>
 <script src="/assets/analytics.js" defer></script>
 </body>
 </html>

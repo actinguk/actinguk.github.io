@@ -7,7 +7,7 @@ const source=fs.readFileSync(new URL('../assets/analytics.js',import.meta.url),'
   .split('/* Optional GA4.')[0];
 const markup=fs.readFileSync(new URL('../journal/acting-headshots-london.html',import.meta.url),'utf8');
 const location='/journal/acting-headshots-london.html';
-function tracker({path=location,gpc=false,webdriver=false,hasGallery=true,visible=true,hasObserver=true}={}){
+function tracker({path=location,gpc=false,webdriver=false,hasGallery=true,visible=true,hasObserver=true,hasPortrait=false,query=""}={}){
   const reports=[],winEvents={},docEvents={},obs=[];
   class FakeElement {
     constructor(hostname='www.kirill.co.uk',kind){this.hostname=hostname;this.href='https://'+hostname+'/';this.dataset={headshotLink:kind};this.img={};}
@@ -22,12 +22,13 @@ function tracker({path=location,gpc=false,webdriver=false,hasGallery=true,visibl
     disconnect(){this.targets=[];}
   }
   const first=new FakeElement(),second=new FakeElement(),price=new FakeElement('www.kirill.co.uk','prices'),portfolio=new FakeElement('www.kirill.co.uk','portfolio'),faq=new FakeElement(),bad=new FakeElement('elsewhere.test','prices');
-  const document={referrer:'',visibilityState:visible?'visible':'hidden',querySelector:()=>null,
+  const portrait={querySelectorAll:()=>[first,second]};
+  const document={referrer:'',visibilityState:visible?'visible':'hidden',querySelector:q=>hasPortrait&&q===".portrait-feature"?portrait:null,
     querySelectorAll:()=>hasGallery?[first,second]:[],
     addEventListener(type,fn){(docEvents[type]??=[]).push(fn);},
     removeEventListener(type,fn){docEvents[type]=docEvents[type].filter(f=>f!==fn);}};
   const window=hasObserver?{IntersectionObserver:FakeIO}:{};
-  vm.runInNewContext(source,{document,window,location:{pathname:path,href:'https://actinguk.com'+path},
+  vm.runInNewContext(source,{document,window,location:{pathname:path,href:'https://actinguk.com'+path+query},
     navigator:{globalPrivacyControl:gpc,webdriver,sendBeacon:(url,body)=>reports.push(JSON.parse(body.fragment))},
     addEventListener(type,fn){winEvents[type]=fn;},IntersectionObserver:FakeIO,Blob:FakeBlob,URL,Element:FakeElement,HTMLAudioElement:class{}});
   const clicks=(target,type='click',button=0,trusted=true)=>(docEvents[type]??[]).forEach(f=>f({type,target,button,isTrusted:trusted}));
@@ -67,4 +68,32 @@ test('private preference, automated browser, unrelated pages and translation pla
   assert.deepEqual(a.types(),[]);assert.deepEqual(b.types(),[]);
   assert.deepEqual(c.types(),['pageview']);assert.deepEqual(d.types(),['pageview']);
   assert.deepEqual(e.types(),['pageview','headshot_guide_view']);
+});
+
+test('home portraits count only a visible impression and one genuine click',()=>{
+ const t=tracker({path:'/zh-cn/',hasPortrait:true,visible:false});
+ t.show(); t.clicks(t.first,'click',0,false);
+ assert.deepEqual(t.types(),['pageview']);
+ t.reveal(); t.show(.49); t.show(); t.show(); t.clicks(t.first); t.clicks(t.second);
+ assert.equal(t.types().filter(x=>x==='home_portrait_impression').length,1);
+ assert.equal(t.types().filter(x=>x==='home_portrait_click').length,1);
+ assert.equal(t.types().filter(x=>x==='headshot_gallery_view').length,0);
+});
+test('QA sessions and non-home portrait markup cannot produce homepage impressions',()=>{
+ const qa=tracker({path:'/',hasPortrait:true,query:'?au_analytics_test=1'});
+ qa.show(); qa.clicks(qa.first);
+ assert.deepEqual(qa.types(),[]);
+ const article=tracker({path:'/news/test.html',hasPortrait:true});
+ article.show(); article.clicks(article.first);
+ assert.equal(article.types().filter(x=>x.startsWith('home_portrait_')).length,0);
+});
+
+test('genuine internal navigation counts each of Jobs and calendars only once per source page',()=>{
+ const t=tracker({path:'/de/'});
+ const make=(href)=>Object.assign(new t.first.constructor("actinguk.com"),{href});
+ const jobs=make('https://actinguk.com/de/casting-opportunities/');
+ const calendar=make('https://actinguk.com/de/guides/actor-calendar/');
+ const outside=make('https://example.com/de/casting-opportunities/');
+ t.clicks(jobs,'click',0,false); t.clicks(jobs); t.clicks(jobs); t.clicks(calendar,'auxclick',1); t.clicks(outside);
+ assert.deepEqual(t.types(),['pageview','section_navigation','section_navigation']);
 });

@@ -206,3 +206,16 @@ test("login budgets follow connections, and a verifier cannot fall back to the o
   assert.equal(success.status,303);
   assert.match(success.headers.get("Set-Cookie"),/HttpOnly; Secure; SameSite=Strict/);
 });
+
+test("homepage portrait and navigation events enforce route and fixed labels",async()=>{
+ const send=(type,path,detail)=>worker.fetch(request("/collect",{method:"POST",headers:{Origin:"https://actinguk.com"},body:JSON.stringify({type,path,ref:"https://actinguk.com/ignored",detail})}),env);
+ for (const h of ["/","/de/","/zh-cn/index.html"]) {
+  assert.equal((await send("home_portrait_impression",h,"do not keep")).status,204);
+  assert.equal(sqlCalls.at(-1).params[7],"");
+  assert.equal((await send("home_portrait_click",h,"")).status,204);
+ }
+ assert.equal((await send("home_portrait_click","/journal/acting-headshots-london.html","")).status,400);
+ assert.equal((await send("section_navigation","/de/","jobs")).status,204);
+ assert.equal(sqlCalls.at(-1).params[7],"jobs");
+ assert.equal((await send("section_navigation","/de/","search query text")).status,400);
+});

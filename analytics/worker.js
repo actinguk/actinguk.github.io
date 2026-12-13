@@ -5,6 +5,9 @@ const ALLOWED = new Set(["https://actinguk.com","https://www.actinguk.com","http
 const HEADSHOT_GUIDE = "/journal/acting-headshots-london.html";
 const HEADSHOT_GUIDE_PATH = /^(?:\/(?:de|fr|es|ko|zh-cn|ja|it|uk))?\/journal\/acting-headshots-london\.html$/;
 const HEADSHOT_EVENTS = ["headshot_guide_view","headshot_gallery_view","headshot_gallery_click","headshot_price_click","headshot_portfolio_click"];
+const HOME_ROUTE = /^\/(?:index\.html|(?:de|fr|es|ko|zh-cn|ja|it|uk)\/(?:index\.html)?)?$/;
+const HOME_EVENTS = ["home_portrait_impression","home_portrait_click"];
+const SECTION_TARGETS = new Set(["jobs","actor-calendar","fringe-calendar"]);
 const MAX_CSV = 200000;
 const DAY_MS = 86400000;
 const SESSION_MS = 12 * 60 * 60 * 1000;
@@ -174,9 +177,11 @@ async function collect(request, env) {
   if(!payload || Array.isArray(payload) || typeof payload!=="object") return respond("",400,"text/plain");
   const type = payload.type;
   const path = payload.path;
-  if (!["pageview","audio_play","headshot_click","site_search",...HEADSHOT_EVENTS].includes(type)) return respond("", 400, "text/plain");
+  if (!["pageview","audio_play","headshot_click","site_search",...HEADSHOT_EVENTS,...HOME_EVENTS,"section_navigation"].includes(type)) return respond("", 400, "text/plain");
   if (typeof path !== "string" || !path.startsWith("/") || path.startsWith("//") || path.length > 240 || /[\r\n<>]/.test(path)) return respond("", 400, "text/plain");
   if (HEADSHOT_EVENTS.includes(type) && !HEADSHOT_GUIDE_PATH.test(path)) return respond("",400,"text/plain");
+  if (HOME_EVENTS.includes(type) && !HOME_ROUTE.test(path)) return respond("",400,"text/plain");
+  if (type==="section_navigation" && !SECTION_TARGETS.has(payload.detail)) return respond("",400,"text/plain");
   if (path.startsWith("/statistics/")) return respond("", 204, "text/plain", {"Access-Control-Allow-Origin":origin,"Vary":"Origin"});
   const now = new Date();
   if(!await allowAttempt(env,await ipKey(request,env,"collect:"+now.toISOString().slice(0,10)),now.getTime(),60000,120))
@@ -188,7 +193,7 @@ async function collect(request, env) {
   const ua = request.headers.get("User-Agent") || "";
   const ref = referer(payload.ref);
   // Never retain the text entered into the visitor-facing directory search box.
-  const detail = type==="pageview" ? JSON.stringify({browser:browserFamily(ua),os:operatingSystem(ua),engine:engine(ref),channel:channel(ref)}) : "";
+  const detail = type==="pageview" ? JSON.stringify({browser:browserFamily(ua),os:operatingSystem(ua),engine:engine(ref),channel:channel(ref)}) : type==="section_navigation"?payload.detail:"";
   await env.DB.prepare(
     "INSERT INTO au_events (day, kind, path, referrer, country, device, daily_visitor, detail, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)"
   ).bind(day, type, path, ref, country, device(ua), key, detail, at).run();
@@ -211,6 +216,7 @@ const P = "FROM selected WHERE kind='pageview'";
 const jsonField = key => "COALESCE(NULLIF(json_extract(CASE WHEN json_valid(detail) THEN detail ELSE '{}' END, '$."+key+"'),''),'Other / unknown')";
 const group = (metric, field, extra="") => "SELECT day,'"+metric+"' AS metric,"+field+" AS label,COUNT(*) AS total "+P+extra+" GROUP BY day,"+field;
 // Cloudflare D1 enforces a smaller compound SELECT limit than desktop SQLite.
+const EDITION = "CASE WHEN substr(path,1,7)='/zh-cn/' THEN 'zh-cn' WHEN substr(path,1,4) IN ('/de/','/fr/','/es/','/ko/','/ja/','/it/','/uk/') THEN substr(path,2,2) ELSE 'en' END";
 const METRICS = {
   views:["summary","SELECT day,'summary' AS metric,'views' AS label,COUNT(*) AS total "+P+" GROUP BY day"," AND label='views'"],
   visitor_days:["summary","SELECT day,'summary' AS metric,'visitor_days' AS label,COUNT(DISTINCT daily_visitor) AS total "+P+" GROUP BY day"," AND label='visitor_days'"],
@@ -220,6 +226,11 @@ const METRICS = {
   browsers:["browsers",group("browsers",jsonField("browser"))], systems:["systems",group("systems",jsonField("os"))],
   channels:["channels",group("channels",jsonField("channel"))],
   engines:["engines",group("engines",jsonField("engine")," AND "+jsonField("engine")+"!='Other / unknown'")],
+  editions:["editions",group("editions",EDITION)],
+  landing_pages:["landing_pages",group("landing_pages","path"," AND referrer!='Internal'")],
+  organic_landing_pages:["organic_landing_pages",group("organic_landing_pages","path"," AND "+jsonField("engine")+"!='Other / unknown'")],
+  section_navigation:["section_navigation","SELECT day,'section_navigation' AS metric,detail AS label,COUNT(*) AS total FROM selected WHERE kind='section_navigation' GROUP BY day,detail"],
+  home_portraits_by_edition:["home_portraits_by_edition","SELECT day,'home_portraits_by_edition' AS metric,("+EDITION+") || ':' || kind AS label,COUNT(*) AS total FROM selected WHERE kind IN ('home_portrait_click','home_portrait_impression') GROUP BY day,label"],
   actions:["actions","SELECT day,'actions' AS metric,kind AS label,COUNT(*) AS total FROM selected WHERE kind!='pageview' GROUP BY day,kind"]
 };
 // Hourly totals use the existing UTC event timestamps. No visitor key is archived.
@@ -296,7 +307,9 @@ async function stats(env,range) {
   const galleryViews=actionCount("headshot_gallery_view");
   const photoClicks=actionCount("headshot_gallery_click");
   const headshotFunnel={pageViews:Number(rows.at(-1).results[0]?.value||0),trackedViews:actionCount("headshot_guide_view"),galleryViews,photoClicks,priceClicks:actionCount("headshot_price_click"),portfolioClicks:actionCount("headshot_portfolio_click"),photoCTR:galleryViews>0&&photoClicks<=galleryViews?photoClicks/galleryViews:null};
-  return {start,end,since:start,all,granularity,hourly,headshotFunnel,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:trends.views,trends,pages:by.pages,referrers:by.referrers,countries:by.countries,country_visitors:by.country_visitors,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+trendMetrics.length].results,days:Math.floor(period/DAY_MS)+1};
+  const homeImpressions=actionCount("home_portrait_impression"), homeClicks=actionCount("home_portrait_click");
+  const discovery={homePortrait:{impressions:homeImpressions,clicks:homeClicks,ctr:homeImpressions>0&&homeClicks<=homeImpressions?homeClicks/homeImpressions:null,byEdition:by.home_portraits_by_edition},editions:by.editions,landingPages:by.landing_pages,organicLandingPages:by.organic_landing_pages,sectionNavigation:by.section_navigation};
+  return {start,end,since:start,all,granularity,hourly,headshotFunnel,discovery,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:trends.views,trends,pages:by.pages,referrers:by.referrers,countries:by.countries,country_visitors:by.country_visitors,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+trendMetrics.length].results,days:Math.floor(period/DAY_MS)+1};
 }
 async function archive(env) {
   // 03:11 UTC: archive completed days. Commit counters and erase raw rows
@@ -360,7 +373,7 @@ export default {
     if(pathname==="/health" && request.method==="GET") {
       let ready=usable(env);
       if(ready) {try{await env.DB.prepare("SELECT 1 FROM au_events LIMIT 1").first();await env.DB.prepare("SELECT 1 FROM au_daily_stats LIMIT 1").first();}catch{ready=false;}}
-      return json({ready});
+      return respond(JSON.stringify({ready}),200,"application/json; charset=utf-8",{"X-ActingUK-Analytics-Revision":"discovery-v1"});
     }
     if(!usable(env)) return respond("Analytics not configured",503,"text/plain");
     try {

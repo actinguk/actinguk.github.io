@@ -144,6 +144,7 @@
   if (navigator.webdriver === true || navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
   if (location.pathname.startsWith("/statistics/")) return;
   if (document.querySelector('meta[http-equiv="refresh"]')) return;
+  if (new URL(location.href).searchParams.get("au_analytics_test") === "1") return;
   const endpoint = "https://actinguk-analytics.actinguk.workers.dev/collect";
   const path = location.pathname;
   const ref = (() => {
@@ -166,6 +167,7 @@
     if (e.target instanceof HTMLAudioElement && e.target.closest(".article-audio")) send("audio_play");
   }, true);
   document.addEventListener("click", e => {
+    if (!e.isTrusted) return;
     const link = e.target instanceof Element ? e.target.closest("a[href]") : null;
     if (!link) return;
     try {
@@ -173,6 +175,69 @@
       if (host === "kirill.co.uk" || host === "www.kirill.co.uk") send("headshot_click");
     } catch { /* Ignore invalid URLs */ }
   }, true);
+  // Count impressions of the home portrait feature (not the editorial guide).
+  const homeRoute = /^\/(?:index\.html|(?:de|fr|es|ko|zh-cn|ja|it|uk)\/(?:index\.html)?)?$/;
+  const portrait = homeRoute.test(path) ? document.querySelector(".portrait-feature") : null;
+  const portraitLinks = portrait ? Array.from(portrait.querySelectorAll("a[href]"))
+    .filter(a => /^(?:www\.)?kirill\.co\.uk$/.test(a.hostname)) : [];
+  if (portraitLinks.length) {
+    let seen = false, clicked = false, observer;
+    const show = () => {
+      if (seen) return;
+      seen = true;
+      send("home_portrait_impression");
+      observer?.disconnect();
+    };
+    const targets = portraitLinks.flatMap(a => [a.querySelector("img") || a]);
+    if ("IntersectionObserver" in window) {
+      observer = new IntersectionObserver(entries => {
+        if (document.visibilityState === "visible" &&
+            entries.some(e => e.isIntersecting && e.intersectionRatio >= 0.5)) show();
+      }, { threshold: 0.5 });
+      const observe = () => targets.forEach(t => observer.observe(t));
+      observe();
+      if (document.visibilityState !== "visible") {
+        document.addEventListener("visibilitychange", function onVisible() {
+          if (document.visibilityState !== "visible") return;
+          document.removeEventListener("visibilitychange", onVisible);
+          if (!seen) { observer.disconnect(); observe(); }
+        });
+      }
+    }
+    const clickPortrait = event => {
+      if (!event.isTrusted || (event.type === "auxclick" && event.button !== 1) || clicked) return;
+      const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+      if (!portraitLinks.includes(link)) return;
+      show(); // A genuine keyboard or pointer activation also demonstrates exposure.
+      clicked = true;
+      send("home_portrait_click");
+    };
+    document.addEventListener("click", clickPortrait, true);
+    document.addEventListener("auxclick", clickPortrait, true);
+  }
+
+  // Internal navigation intent, not a claim that the target fully loaded.
+  const localPrefix = /^\/(?:de|fr|es|ko|zh-cn|ja|it|uk)(?=\/)/;
+  const localHost = /^(?:www\.)?actinguk\.com$/;
+  const sectionPaths = new Map([["/casting-opportunities/", "jobs"], ["/guides/actor-calendar/", "actor-calendar"], ["/london-fringe-theatre/calendar/", "fringe-calendar"]]);
+  const targetSeen = new Set();
+  const trackNavigation = event => {
+    if (!event.isTrusted || (event.type === "auxclick" && event.button !== 1)) return;
+    const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+    if (!link?.href) return;
+    try {
+      const dest = new URL(link.href, location.href);
+      if (!localHost.test(dest.hostname) || !/^https?:$/.test(dest.protocol)) return;
+      const canonical = pathname => pathname.replace(localPrefix, "").replace(/(?:index\.html)?\/?$/, "/");
+      const target = sectionPaths.get(canonical(dest.pathname));
+      if (!target || canonical(path) === canonical(dest.pathname) || targetSeen.has(target)) return;
+      targetSeen.add(target);
+      send("section_navigation", target);
+    } catch { /* Invalid link */ }
+  };
+  document.addEventListener("click", trackNavigation, true);
+  document.addEventListener("auxclick", trackNavigation, true);
+
   // Count this guide only; never count placeholders, the home feature, or unrelated links.
   const guidePath = /^(?:\/(?:de|fr|es|ko|zh-cn|ja|it|uk))?\/journal\/acting-headshots-london\.html$/;
   const galleryLinks = guidePath.test(path)

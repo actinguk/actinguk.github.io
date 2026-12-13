@@ -2396,6 +2396,56 @@
       "developmentKey": "uk-premiere-walthamstow",
       "venue": "Soho Theatre Walthamstow",
       "status": "published"
+    },
+    {
+      "url": "/news/henry-v-old-vic-lindsay-duncan-cast-2027.html",
+      "date": "2026-12-13",
+      "title": "Lindsay Duncan joins Damian Lewis in the Old Vic’s Henry V",
+      "description": "Rupert Goold’s first production in his Old Vic season casts Duncan as Montjoy, the French herald.",
+      "category": "Stage casting",
+      "source": "https://www.oldvictheatre.com/stage/henry-v/",
+      "storyKey": "production:henry-v-old-vic-2027/casting:2026-12-10",
+      "subjectKey": "production:henry-v-old-vic-2027",
+      "developmentKey": "casting:2026-12-10",
+      "status": "published"
+    },
+    {
+      "url": "/news/noises-off-stratford-east-harman-suttie-cast.html",
+      "date": "2026-12-13",
+      "title": "Nigel Harman and Isy Suttie join Stratford East’s Noises Off",
+      "description": "Lisa Spirling’s Michael Frayn revival names its company, with Tameka Empson and Paterson Joseph already on the bill.",
+      "category": "Stage casting",
+      "source": "https://www.stratfordeast.com/whats-on/noises-off/",
+      "storyKey": "production:noises-off-stratford-east-2027/casting:2026-12-10",
+      "subjectKey": "production:noises-off-stratford-east-2027",
+      "developmentKey": "casting:2026-12-10",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/snow-white-many-squatters-cockpit-church-street.html",
+      "date": "2026-12-13",
+      "title": "Church Street’s elders give Snow White a housing problem",
+      "description": "Dendê Collective’s part-improvised pantomime plays two pay-what-you-can performances at the Cockpit.",
+      "category": "Community theatre",
+      "source": "https://www.thecockpit.org.uk/node/3028",
+      "storyKey": "production:snow-white-many-squatters-cockpit-2026/run:2026-12-19",
+      "subjectKey": "production:snow-white-many-squatters-cockpit-2026",
+      "developmentKey": "run:2026-12-19",
+      "venue": "The Cockpit, Marylebone",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/festive-family-fortunes-les-dennis-park200.html",
+      "date": "2026-12-13",
+      "title": "Les Dennis brings Family Fortunes to Park200 for one evening",
+      "description": "Park Theatre swaps a scripted show for a participatory fundraiser on 14th December.",
+      "category": "Live performance",
+      "source": "https://parktheatre.co.uk/events/park-theatre-festive-friends/",
+      "storyKey": "event:festive-family-fortunes-park-theatre-2026/event:2026-12-14",
+      "subjectKey": "event:festive-family-fortunes-park-theatre-2026",
+      "developmentKey": "event:2026-12-14",
+      "venue": "Park Theatre, Park200",
+      "status": "published"
     }
   ],
   "removed": [

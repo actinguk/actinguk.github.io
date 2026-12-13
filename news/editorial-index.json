@@ -4885,6 +4885,96 @@
         "height": 720,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/henry-v-old-vic-lindsay-duncan-cast-2027.html",
+      "date": "2026-12-13",
+      "title": "Lindsay Duncan joins Damian Lewis in the Old Vic’s Henry V",
+      "description": "Rupert Goold’s first production in his Old Vic season casts Duncan as Montjoy, the French herald.",
+      "category": "Stage casting",
+      "source": "https://www.oldvictheatre.com/stage/henry-v/",
+      "subjectKey": "production:henry-v-old-vic-2027",
+      "developmentKey": "casting:2026-12-10",
+      "storyKey": "production:henry-v-old-vic-2027/casting:2026-12-10",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Damian_Lewis_Berlin_2015.jpg",
+        "alt": "Damian Lewis at the Berlin film festival in 2015",
+        "credit": "Siebbi / Wikimedia Commons (2015 archive portrait, CC BY-SA 3.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Damian_Lewis_Berlin_2015.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 784,
+        "height": 1257,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/noises-off-stratford-east-harman-suttie-cast.html",
+      "date": "2026-12-13",
+      "title": "Nigel Harman and Isy Suttie join Stratford East’s Noises Off",
+      "description": "Lisa Spirling’s Michael Frayn revival names its company, with Tameka Empson and Paterson Joseph already on the bill.",
+      "category": "Stage casting",
+      "source": "https://www.stratfordeast.com/whats-on/noises-off/",
+      "subjectKey": "production:noises-off-stratford-east-2027",
+      "developmentKey": "casting:2026-12-10",
+      "storyKey": "production:noises-off-stratford-east-2027/casting:2026-12-10",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Theatre_Royal_Stratford_East%2C_June_2023_08.jpg",
+        "alt": "Theatre Royal Stratford East in June 2023",
+        "credit": "No Swan So Fine / Wikimedia Commons (2023 archive venue photograph, CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Theatre_Royal_Stratford_East%2C_June_2023_08.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3024,
+        "height": 4032,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/snow-white-many-squatters-cockpit-church-street.html",
+      "date": "2026-12-13",
+      "title": "Church Street’s elders give Snow White a housing problem",
+      "description": "Dendê Collective’s part-improvised pantomime plays two pay-what-you-can performances at the Cockpit.",
+      "category": "Community theatre",
+      "source": "https://www.thecockpit.org.uk/node/3028",
+      "subjectKey": "production:snow-white-many-squatters-cockpit-2026",
+      "developmentKey": "run:2026-12-19",
+      "storyKey": "production:snow-white-many-squatters-cockpit-2026/run:2026-12-19",
+      "venue": "The Cockpit, Marylebone",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Cockpit_Theatre_(Marylebone)_-_Exterior.jpg",
+        "alt": "The outside of the Cockpit in Marylebone in an archive photograph",
+        "credit": "Onthemat at English Wikipedia / Wikimedia Commons (2006 archive venue photograph, CC BY-SA 3.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Cockpit_Theatre_(Marylebone)_-_Exterior.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 450,
+        "height": 287,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/festive-family-fortunes-les-dennis-park200.html",
+      "date": "2026-12-13",
+      "title": "Les Dennis brings Family Fortunes to Park200 for one evening",
+      "description": "Park Theatre swaps a scripted show for a participatory fundraiser on 14th December.",
+      "category": "Live performance",
+      "source": "https://parktheatre.co.uk/events/park-theatre-festive-friends/",
+      "subjectKey": "event:festive-family-fortunes-park-theatre-2026",
+      "developmentKey": "event:2026-12-14",
+      "storyKey": "event:festive-family-fortunes-park-theatre-2026/event:2026-12-14",
+      "venue": "Park Theatre, Park200",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-14",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Park_Theatre%2C_Finsbury_Park_-_geograph.org.uk_-_5919057.jpg",
+        "alt": "Park Theatre in Finsbury Park in an archive photograph",
+        "credit": "Jim Osley / Geograph (archive venue photograph, CC BY-SA 2.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_Theatre%2C_Finsbury_Park_-_geograph.org.uk_-_5919057.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 987,
+        "height": 1600,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

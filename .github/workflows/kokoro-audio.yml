@@ -98,14 +98,14 @@ jobs:
             a94f64d2b7e148d9b22083a954e720cf.txt e69c198de4e1a2f1291e5e767f8cdd985.txt \
             about agents assets authors casting casting-opportunities coaches contact \
             directory-methodology editorial-policy follow guides headshots journal london-fringe-theatre news \
-            privacy resources statistics training | tar -x -C _site
+            privacy resources share-your-news statistics training | tar -x -C _site
           python - <<'PYTHON'
           from pathlib import Path
           allowed = {'.html', '.xml', '.png', '.ico', '.svg', '.txt', '.webmanifest',
                      '.css', '.js', '.json', '.webp', '.avif', '.jpg', '.jpeg',
                      '.gif', '.woff', '.woff2', '.mp3'}
           root = Path('_site')
-          expected_roots = set('about agents assets authors casting casting-opportunities coaches contact directory-methodology editorial-policy follow guides headshots journal london-fringe-theatre news privacy resources statistics training'.split())
+          expected_roots = set('about agents assets authors casting casting-opportunities coaches contact directory-methodology editorial-policy follow guides headshots journal london-fringe-theatre news privacy resources share-your-news statistics training'.split())
           for path in root.rglob('*'):
               rel = path.relative_to(root)
               if path.is_symlink() or (len(rel.parts) > 1 and rel.parts[0] not in expected_roots):

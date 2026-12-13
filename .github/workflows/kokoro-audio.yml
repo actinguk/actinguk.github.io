@@ -156,6 +156,13 @@ jobs:
             rm -rf _site_i18n
             echo "::warning::Language build skipped; publishing unchanged English edition"
           fi
+      - name: Test and remove expired jobs from every published edition
+        run: |
+          python -m unittest discover -s scripts -p 'test_expire_jobs.py'
+          node --test scripts/test_jobs_expiry_browser.test.mjs
+          python3 -m unittest discover -s scripts -p 'test_render_opportunity_batch.py'
+          python3 scripts/render-opportunity-batch.py --source . --site _site
+          python scripts/expire_jobs.py --source . --site _site
       - name: Install and verify shared favicons
         run: python scripts/install_favicons.py --site _site
       - name: Install privacy-conscious analytics on all published pages

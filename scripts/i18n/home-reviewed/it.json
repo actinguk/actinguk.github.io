@@ -3,7 +3,7 @@
   "locale": "it",
   "route": "/",
   "reviewed": true,
-  "shell_sha256": "05a7b7b6f720d2643a00faefb86cbc9ee153f42a5db4577008fa46a495d48e07",
+  "shell_sha256": "1e016f3f7c2538eacaf8cbd23e558f382d213ffb9dc0c039b50dee8fc38ad091",
   "js_sha256": "7527250d938134170c34726992e288be83dd5a684342d470e4468f19a27095b5",
   "translations": {
     "b6536a755b03b3076cf58ff38e38e3d580ec407ccf345266f7ba70bacbb67e32": ". Rassegna editoriale: 13 novembre 2026.",
@@ -315,7 +315,8 @@
     "f18dccf66b7c5e5bf4fd59fd9101ad780817ff372cab74ed63ab1cfaa185eefd": "informativa sulla privacy",
     "89714663ee294dbcea5ddae99f6fc1fe11853e889072a2a92b0f130716ebf299": "risponde fino in fondo.",
     "6da1a8dbfa88aaf9dcac5d1c93a9daf29333f1d6c345ae9dae98f55a14a4adf0": "{total} risorse · ne mostriamo {showing}",
-    "bd7b0b0db1fe5d901046de52863fa788cac471882e4f89593d1576ba2f8f938a": "© 2026 Acting UK. Grafica editoriale originale."
+    "bd7b0b0db1fe5d901046de52863fa788cac471882e4f89593d1576ba2f8f938a": "© 2026 Acting UK. Grafica editoriale originale.",
+    "17c07069a9775a5823d17702abd2dd425192c6f09e5e7eb932be1ee0de622451": "Condividi la tua notizia"
   },
   "edition": {
     "sha256": "27cd609d338fefd7192a44415176aca6d547af452cf6eb7696e314525942e63a",

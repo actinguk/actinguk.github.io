@@ -1,0 +1,234 @@
+#!/usr/bin/env python3
+"""Render compact, dated opportunity cards on the public Jobs editions."""
+import argparse
+import datetime as dt
+import html
+import json
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
+
+UK = ZoneInfo("Europe/London")
+LOCAL = {
+ "en": ("Open auditions", "Jobs", "Join a company and other opportunities", "Paid vacancies", "Open calls, development programmes and participation. A place in a pool does not guarantee work.", "Apply on the official site", "Official details and participation", "Closing", "Next or final session", "Rolling", "Pay not published", "No pay advertised", "English details", "hour", "day", "week", "year", "fee"),
+ "de": ("Castings", "Stellen", "Ensembles und weitere Möglichkeiten", "Bezahlte Stellen", "Offene Aufrufe, Förderprogramme und Mitmachangebote. Eine Aufnahme in einen Pool garantiert keine Arbeit.", "Offiziell bewerben", "Offizielle Informationen und Teilnahme", "Frist", "Nächster oder letzter Termin", "Laufend", "Vergütung nicht veröffentlicht", "Keine Vergütung angegeben", "Details auf Englisch", "Std.", "Tag", "Woche", "Jahr", "Honorar"),
+ "fr": ("Auditions", "Emplois", "Rejoindre une troupe et autres possibilités", "Postes rémunérés", "Appels ouverts, programmes et participation. Un vivier de candidats ne garantit pas un emploi.", "Postuler sur le site officiel", "Informations officielles et participation", "Date limite", "Prochaine ou dernière séance", "En continu", "Rémunération non publiée", "Rémunération non annoncée", "Détails en anglais", "heure", "jour", "semaine", "an", "cachet"),
+ "es": ("Audiciones", "Empleos", "Únete a una compañía y otras oportunidades", "Puestos remunerados", "Convocatorias, programas y participación. Formar parte de una bolsa no garantiza trabajo.", "Solicitar en la web oficial", "Información oficial y participación", "Plazo", "Próxima o última sesión", "Abierto de forma continua", "Remuneración no publicada", "No se indica remuneración", "Detalles en inglés", "hora", "día", "semana", "año", "honorarios"),
+ "it": ("Audizioni", "Offerte di lavoro", "Entra in una compagnia e altre opportunità", "Posizioni retribuite", "Bandi, programmi e partecipazione. L'inserimento in un elenco non garantisce lavoro.", "Candidati sul sito ufficiale", "Informazioni ufficiali e partecipazione", "Scadenza", "Prossima o ultima sessione", "Continuativo", "Retribuzione non pubblicata", "Compenso non indicato", "Dettagli in inglese", "ora", "giorno", "settimana", "anno", "compenso"),
+ "uk": ("Кастинги", "Вакансії", "Вступ до труп та інші можливості", "Оплачувані вакансії", "Відкриті набори, програми та участь. Реєстрація в кадровому резерві не гарантує роботи.", "Подати заявку на офіційному сайті", "Офіційні відомості та участь", "Кінцевий термін", "Найближча або остання зустріч", "Постійний набір", "Оплату не оприлюднено", "Оплату не зазначено", "Подробиці англійською", "год", "день", "тиждень", "рік", "гонорар"),
+ "ja": ("オーディション", "求人", "劇団参加・その他の募集", "有給の求人", "公募、育成プログラム、参加募集。人材登録は仕事を保証するものではありません。", "公式サイトで応募", "公式情報・参加方法", "締切", "次回または最終日程", "随時受付", "報酬は非公開", "報酬の記載なし", "英語の詳細", "時間", "日", "週", "年", "報酬"),
+ "ko": ("오디션", "채용", "극단 참여 및 기타 기회", "유급 채용", "공개 모집, 개발 프로그램과 참여 기회입니다. 인력풀에 등록해도 일자리가 보장되지는 않습니다.", "공식 사이트에서 지원", "공식 정보 및 참여 방법", "마감", "다음 또는 마지막 일정", "상시 모집", "보수 미공개", "보수 안내 없음", "영어 상세 정보", "시간", "일", "주", "년", "사례비"),
+ "zh-cn": ("试镜", "招聘", "加入剧团及其他机会", "有薪岗位", "公开招募、发展项目及参与机会。加入人才库并不保证获得工作。", "在官方网站申请", "官方信息及参与方式", "截止", "下一场或最后一场", "持续招募", "未公布薪酬", "未注明报酬", "英文详情", "小时", "天", "周", "年", "报酬"),
+}
+CAST_STORIES = {
+ "reallynice-seesaw": "reallynice-seesaw-2027-paid-performer-open-call.html",
+ "little-fish-where-lines-drawn": "little-fish-theatre-where-the-lines-are-drawn-casting.html",
+ "tair-rafiq-syd-hedgehog": "tair-rafiq-syd-hedgehog-performer-open-call-2027.html",
+}
+CARD = re.compile(r'(<article\b[^>]*>)(.*?)</article>', re.S)
+HEADING = re.compile(r'<h3\b[^>]*>(.*?)</h3>', re.S)
+KEY = re.compile(r'[a-z0-9][a-z0-9-]{1,95}\Z')
+MONEY = re.compile(r'£[0-9,.]+(?:[–-]£[0-9,.]+)?')
+HUB_ONLY = {"notebook-backstage-team"}
+YEAR = {"rada-wigs-hair-makeup-supervisor","theatre-peckham-technical-production-manager","theatre-peckham-technical-operations-manager","camden-stages-of-change-producer","polka-assistant-producer","derby-sound-technician","new-wolsey-data-revenue-manager","orange-tree-artistic-director-co-ceo"}
+FTE = {"theatre-peckham-technical-production-manager","theatre-peckham-technical-operations-manager"}
+TERMS = {"sfp-john-proctor-head-hair-makeup":"SOLT/BECTU", "pride-sound":"SOLT/BECTU", "pride-stage":"SOLT/BECTU", "popinjay-stage-crew":"SOLT/BECTU", "ssco-indian-dance-performer":"ITC", "bristol-old-vic-stage-management-call":"Equity", "jamie-wilson-mrs-doubtfire-asm-book-cover":"Equity"}
+MISC_MONEY = {"love-dance-scotland-commission","middle-child-mural-commission","live-theatre-live-writes","southwark-freelance-technician-pool","acting-film-collective-intake","neath-little-theatre-members","echo-youth-theatre-newsies","solomon-skin-deep"}
+ADDED = {"en":"Added to Acting UK", "de":"Auf Acting UK seit", "fr":"Ajouté sur Acting UK", "es":"Añadido a Acting UK", "it":"Su Acting UK dal", "uk":"Додано до Acting UK", "ja":"Acting UK 掲載日", "ko":"Acting UK 등록일", "zh-cn":"Acting UK 发布日期"}
+BASIC_LOCATION = {
+ "London": ("London","Londres","Londres","Londra","Лондон","ロンドン","런던","伦敦"),
+ "Wales": ("Wales","Pays de Galles","Gales","Galles","Уельс","ウェールズ","웨일스","威尔士"),
+ "Scotland": ("Schottland","Écosse","Escocia","Scozia","Шотландія","スコットランド","스코틀랜드","苏格兰"),
+ "United Kingdom": ("Vereinigtes Königreich","Royaume-Uni","Reino Unido","Regno Unito","Велика Британія","英国","영국","英国"),
+}
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+def clear(s):
+    return html.unescape(re.sub(r'<[^>]+>','',s)).strip()
+
+def valid_day(s):
+    return isinstance(s,str) and bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}',s)) and dt.date.fromisoformat(s).isoformat()==s
+
+def validate(x):
+    if not KEY.fullmatch(x["id"]) or x["kind"] not in {"casting","job","participation"}:
+        raise ValueError("Invalid card identity")
+    if x["date"] is not None and not valid_day(x["date"]):
+        raise ValueError("Invalid deadline")
+    if x["time"] is not None and (not x["date"] or not re.fullmatch(r'([01]\d|2[0-3]):[0-5]\d',x["time"])):
+        raise ValueError("Invalid deadline hour")
+    u=urlsplit(x["url"])
+    if u.scheme!="https" or not u.hostname or u.username or u.password:
+        raise ValueError("Invalid application URL")
+    for k in ("title","summary","organization","location"):
+        if not isinstance(x[k],str) or not 1<=len(x[k])<=1000:
+            raise ValueError("Missing card copy for "+x["id"])
+
+def expire(x, checked):
+    if "expiryOverride" in x:
+        v=x["expiryOverride"]
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z',v):
+            raise ValueError("Invalid conservative cutoff")
+        return v, "deadline"
+    if not x["date"]:
+        day=dt.date.fromisoformat(checked)+dt.timedelta(days=31)
+        t=dt.time()
+        kind="editorial-review"
+    else:
+        day=dt.date.fromisoformat(x["date"])
+        t=dt.time.fromisoformat(x["time"]) if x["time"] else dt.time()
+        if not x["time"]: day+=dt.timedelta(days=1)
+        kind="event" if x.get("event") else "deadline"
+    return dt.datetime.combine(day,t,UK).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),kind
+
+def date_label(iso, locale):
+    d=dt.date.fromisoformat(iso)
+    if locale=="en":
+        n=d.day
+        suf="th" if 11<=n%100<=13 else {1:"st",2:"nd",3:"rd"}.get(n%10,"th")
+        return f"{n}{suf} {d.strftime('%B')} {d.year}"
+    if locale=="ja" or locale=="zh-cn":return f"{d.year}年{d.month}月{d.day}日"
+    if locale=="ko":return f"{d.year}년 {d.month}월 {d.day}일"
+    if locale in {"de","uk"}:return d.strftime("%d.%m.%Y")
+    return d.strftime("%d/%m/%Y")
+
+def pay_label(x, locale):
+    txt=x["summary"]
+    m=MONEY.search(txt)
+    labs=LOCAL[locale]
+    key=x["id"]
+    if key in TERMS: return TERMS[key]
+    if key in HUB_ONLY:return {"en":"See each role","de":"Je nach Stelle","fr":"Selon le poste","es":"Según el puesto","it":"Secondo il ruolo","uk":"Залежить від посади","ja":"職種による","ko":"직무별 상이","zh-cn":"因岗位而异"}[locale]
+    if x["kind"]=="participation" and key not in MISC_MONEY:
+        if key=="south-devon-hamlet-profit-share":
+            return {"en":"Profit share","de":"Erlösbeteiligung","fr":"Partage des recettes","es":"Reparto de ingresos","it":"Quota degli incassi","uk":"Частка виручки","ja":"収益分配","ko":"수익 배분","zh-cn":"收益分成"}[locale]
+        if re.search(r'\bunpaid\b|volunteer|not paid',txt,re.I):
+            return {"en":"Unpaid / voluntary","de":"Unbezahlt / ehrenamtlich","fr":"Non rémunéré / bénévole","es":"Sin remuneración / voluntariado","it":"Non retribuito / volontariato","uk":"Без оплати / волонтерство","ja":"無報酬・ボランティア","ko":"무급·자원봉사","zh-cn":"无薪／志愿参与"}[locale]
+        return labs[11] if "free" not in txt.lower() else {"en":"Free to take part","de":"Kostenlose Teilnahme","fr":"Participation gratuite","es":"Participación gratuita","it":"Partecipazione gratuita","uk":"Безплатна участь","ja":"参加無料","ko":"무료 참여","zh-cn":"免费参加"}[locale]
+    if key=="handlebards-romeo-juliet-2027": return f"£572–£600 / {labs[15]}"
+    if not m: return labs[10]
+    suffix=txt[m.end():].lower()
+    unit=next((lab for p,lab in [(r"^\s*(?:an?|per) hour",labs[13]),(r"^\s*(?:an?|per) day",labs[14]),(r"^\s*(?:an?|per) week",labs[15]),(r"^\s*(?:an?|per) year",labs[16])] if re.search(p,suffix)), "")
+    if key in YEAR:unit=labs[16]
+    value=m[0]+(" / "+unit if unit else "")
+    if key in FTE: value+=" (FTE)"
+    if key=="solomon-skin-deep":value={"en":"Up to","de":"Bis zu","fr":"Jusqu’à","es":"Hasta","it":"Fino a","uk":"До","ja":"上限","ko":"최대","zh-cn":"最高"}[locale]+" "+value
+    if key in {"acting-film-collective-intake","neath-little-theatre-members","echo-youth-theatre-newsies"}:
+        value={"en":"Participation cost","de":"Teilnahmegebühr","fr":"Frais de participation","es":"Coste de participación","it":"Costo di partecipazione","uk":"Вартість участі","ja":"参加費","ko":"참가비","zh-cn":"参与费用"}[locale]+": "+value
+    return value
+
+def render_card(x, locale, translations, copy, checked, original=None):
+    labels=LOCAL[locale]
+    expiry, expiry_kind=expire(x,checked)
+    date=x["date"]
+    if date:
+        kind=labels[8] if x.get("event") else labels[7]
+        hour=f' · {x["time"]} UK' if x["time"] else ""
+        deadline=f'{esc(kind)}: <time datetime="{esc(date)}">{esc(date_label(date,locale)+hour)}</time>'
+    else: deadline=esc(labels[9])
+    mh=HEADING.search(original) if original else None
+    if mh: title=clear(mh.group(1))
+    elif locale=="en": title=x["title"]
+    else: title=translations.get(x["id"])
+    if not title:
+        raise ValueError(f"Missing reviewed title: {locale} {x['id']}")
+    
+    loc=x["location"]
+    if locale!="en" and loc in BASIC_LOCATION:loc=BASIC_LOCATION[loc][list(LOCAL)[1:].index(locale)]
+    original_body=original
+    if mh:
+        # Keep existing photographs, translated text and all linked material. Preserve the
+        # editorial title link as a secondary link rather than nesting it in the control.
+        old_heading=mh.group(1)
+        tail=f'<p>{old_heading}</p>' if "<a " in old_heading else ""
+        original_body=original[:mh.start()]+original[mh.end():]+tail
+    button_label=labels[6] if x["kind"]=="participation" else labels[5]
+    button=f'<p><a class="opportunity-apply" href="{esc(x["url"])}" target="_blank" rel="noopener noreferrer">{esc(button_label)}</a></p>'
+    if original_body:
+        details=original_body
+        # Put the existing verified application route in button position without discarding media or contextual links.
+        applications=re.compile(r'<p>\s*<a\b([^>]*href="https://[^"]+"[^>]*)>([^<]*)</a>\s*</p>')
+        found=list(applications.finditer(details))
+        if found:
+            target=found[-1]
+            attrs=target.group(1)
+            styled=f'<p><a class="opportunity-apply"{attrs}>{esc(button_label)}</a></p>'
+            details=details[:target.start()]+styled+details[target.end():]
+        else:details+=button
+    else:
+        summary=x["summary"] if locale=="en" else copy.get(x["id"])
+        if not summary:
+            raise ValueError(f"Missing reviewed details: {locale} {x['id']}")
+        details=f'<p>{esc(loc)}</p><p>{esc(summary)}</p>{button}'
+        if date:details+=f'<p class="opportunity-added">{esc(ADDED[locale])}: <time datetime="{checked}">{esc(date_label(checked,locale))}</time></p>' 
+    return (f'<article class="tile opportunity-card" id="{esc(x["id"])}" data-job-expires="{expiry}" data-job-expiry-kind="{expiry_kind}">'
+            '<details class="opportunity-details"><summary>'
+            f'<span class="opportunity-head"><strong>{esc(title)}</strong><span> · {esc(x["organization"])}</span></span>'
+            f'<span class="opportunity-meta">{esc(pay_label(x,locale))} <span aria-hidden="true">·</span> {deadline}</span>'
+            f'</summary><div class="opportunity-body">{details}</div></details></article>')
+
+def transform(s, data, locale, pack, copy, now):
+    if 'data-opportunities-rendered="true"' in s:raise ValueError("Jobs overlay was applied twice")
+    by_id={x["id"]:x for x in data["records"]}
+    wrapped=set()
+    def replace(m):
+        attr,body=m.groups()
+        idm=re.search(r'\bid="([^"]+)"',attr)
+        key=idm.group(1) if idm else ""
+        if not key:
+            key=next((k for k,v in CAST_STORIES.items() if v in body),"")
+        if key not in by_id:return m[0]
+        if key in wrapped:raise ValueError("Duplicate existing Jobs card: "+key)
+        wrapped.add(key)
+        return render_card(by_id[key],locale,pack,copy,data["checked"],body)
+    s=CARD.sub(replace,s)
+    for k in ("casting","job","participation"):
+        records=[x for x in data["records"] if x["kind"]==k and x["id"] not in wrapped and not x.get("existingOnly") and expire(x,data["checked"])[0]>now]
+        records.sort(key=lambda x:(x["date"] or "9999",x["time"] or "23:59",x["id"]))
+        title=LOCAL[locale][{"casting":0,"job":3,"participation":2}[k]]
+        section_id={"casting":"additional-casting","job":"additional-paid-jobs","participation":"join-a-company"}[k]
+        inner="".join(render_card(x,locale,pack,copy,data["checked"]) for x in records)
+        about=f'<p>{esc(LOCAL[locale][4])}</p>' if k=="participation" else ""
+        section=f'<section class="section" id="{section_id}" aria-labelledby="{section_id}-title"><h2 id="{section_id}-title">{esc(title)}</h2>{about}<div class="links-grid opportunity-grid">{inner}</div></section>'
+        if k=="casting":
+            anchor=re.search(r'<section\b[^>]*\bid="productions-to-watch"',s)
+            if not anchor:raise ValueError("Missing Jobs watch anchor")
+            s=s[:anchor.start()]+section+s[anchor.start():]
+        else:
+            anchor=s.rfind("</main>")
+            if anchor<0:raise ValueError("Missing Jobs main")
+            s=s[:anchor]+section+s[anchor:]
+    nav=f'<nav class="calendar-links opportunity-nav" data-opportunities-rendered="true" aria-label="{esc(LOCAL[locale][1])}"><a href="#current-auditions">{esc(LOCAL[locale][0])}</a><a href="#industry-jobs">{esc(LOCAL[locale][1])}</a><a href="#join-a-company">{esc(LOCAL[locale][2])}</a></nav>'
+    h=s.find("</section>")
+    if h<0:raise ValueError("Missing Jobs hero end")
+    s=s[:h+10]+nav+s[h+10:].replace('<section class="section">','<section class="section" id="current-auditions">',1)
+    return s.replace("</head>",'<link rel="stylesheet" href="/assets/opportunities.css"></head>',1)
+
+def main():
+    ap=argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--source",type=Path,required=True);ap.add_argument("--site",type=Path,required=True)
+    ap.add_argument("--now",help="UTC reference time for testing (YYYY-MM-DDTHH:MM:SSZ)")
+    a=ap.parse_args()
+    now=a.now or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    data=json.loads((a.source/"content/jobs/opportunity-batch.json").read_text())
+    packs=json.loads((a.source/"content/jobs/opportunity-titles.json").read_text())
+    summaries=json.loads((a.source/"content/jobs/opportunity-copy.json").read_text())
+    if not valid_day(data["checked"]):raise ValueError("Invalid coverage date")
+    rows=data["records"]
+    for x in rows:validate(x)
+    if len({x["id"] for x in rows})!=len(rows):raise ValueError("Duplicate editorial identity")
+    (a.site/"assets").mkdir(exist_ok=True)
+    (a.site/"assets/opportunities.css").write_bytes((a.source/"assets/opportunities.css").read_bytes())
+    built=[]
+    for locale in LOCAL:
+        p=a.site/("" if locale=="en" else locale)/"casting-opportunities/index.html"
+        if not p.is_file():
+            if locale=="en":raise ValueError("No English Jobs output")
+            continue
+        p.write_text(transform(p.read_text(),data,locale,packs.get(locale,{}),summaries.get(locale,{}),now))
+        built.append(locale)
+    print(f"Rendered {len(rows)} opportunities on {len(built)} Jobs editions")
+
+if __name__=="__main__":main()

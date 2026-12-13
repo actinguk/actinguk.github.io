@@ -1,0 +1,48 @@
+import importlib.util
+from pathlib import Path
+import unittest
+
+spec=importlib.util.spec_from_file_location("opportunity_batch",Path(__file__).with_name("render-opportunity-batch.py"))
+app=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(app)
+
+class CompactJobsTests(unittest.TestCase):
+    def setUp(self):
+        self.r={"kind":"job","id":"example-sound","title":"Sound <Assistant>","organization":"Theatre & Co.","location":"London",
+                "summary":"The role pays £625 a week.", "url":"https://example.org/opening?a=1&b=2","date":"2027-06-08","time":"12:00"}
+        self.doc='<html lang="en-GB"><head></head><body><main><section class="hero"></section><section class="section"><h2>Auditions</h2></section><section id="productions-to-watch"></section><section id="industry-jobs"></section></main></body></html>'
+    def test_exact_local_time_in_summer(self):
+        self.assertEqual(app.expire(self.r,"2026-12-13"),("2027-06-08T11:00:00Z","deadline"))
+        self.r["time"]=None
+        self.assertEqual(app.expire(self.r,"2026-12-13"),("2027-06-08T23:00:00Z","deadline"))
+    def test_no_link_in_compact_summary(self):
+        out=app.render_card(self.r,"en",{},{},"2026-12-13")
+        summary, detail=out.split("</summary>",1)
+        self.assertIn("Sound &lt;Assistant&gt;",summary)
+        self.assertIn("£625 / week",summary)
+        self.assertNotIn("href=",summary)
+        self.assertIn('href="https://example.org/opening?a=1&amp;b=2"',detail)
+    def test_preserves_original_photo_and_source(self):
+        orig='<h3>Approved title</h3><figure><img src="/assets/original.jpg"></figure><p><a href="https://example.org/original">Application</a></p>'
+        out=app.render_card(self.r,"en",{},{},"2026-12-13",orig)
+        self.assertIn("Approved title",out)
+        self.assertIn('src="/assets/original.jpg"',out)
+        self.assertIn('class="opportunity-apply" href="https://example.org/original"',out)
+    def test_locale_details_and_local_money_unit(self):
+        out=app.render_card(self.r,"fr",{"example-sound":"Régie son"},{"example-sound":"£625 par semaine."},"2026-12-13")
+        self.assertIn("Régie son",out)
+        self.assertIn("£625 / semaine",out)
+        self.assertIn("£625 par semaine.",out)
+        self.assertNotIn("The role pays",out)
+    def test_does_not_resurface_closed_or_unlisted_legacy_record(self):
+        data={"checked":"2026-12-13","records":[self.r]}
+        out=app.transform(self.doc,data,"en",{},{}, "2027-06-08T11:00:00Z")
+        self.assertNotIn('id="example-sound"',out)
+        self.assertIn('href="#current-auditions"',out)
+        self.assertIn('id="current-auditions"',out)
+    def test_rolling_not_guaranteed_and_has_review_cutoff(self):
+        self.r.update(date=None,time=None,kind="participation")
+        self.assertEqual(app.expire(self.r,"2026-12-13")[1],"editorial-review")
+        self.assertIn("Rolling",app.render_card(self.r,"en",{},{},"2026-12-13"))
+
+if __name__=="__main__":unittest.main()

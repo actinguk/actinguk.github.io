@@ -1,0 +1,9 @@
+# Acting UK job cards
+
+The public Jobs route has compact cards with pay and a UK deadline. Expand a card to see the original terms and official application. Performer casting, offstage jobs, and troupe participation or talent programmes are separate. Production Watch is unaffected.
+
+The curated source is `content/jobs/opportunity-batch.json`. For new opportunities, verify the employer's official notice, record `date` and `time` (24-hour Europe/London, or null if not published), and supply matching reviewed localized titles and details for the supported editions. Do not invent an opening date or salary; the detail line records the Acting UK listing date, not the employer's publication date. Different roles may legitimately share one employer URL. Programme cards may use their final actionable session, identified as a session rather than an application deadline. A rolling card has a 31-day editorial review cutoff, not a claimed employer deadline. Refresh the reviewed records before extending this cutoff.
+
+A date-only application remains visible through that calendar day in London. An exact deadline is converted to an exclusive UTC cutoff, including BST. After localization, the Pages build removes expired cards from the published HTML. A small first-party script also removes cards at the instant of cutoff between deployments, including on already-open pages. The daily existing Pages build clears expired cards from the no-JS HTML. Source records and ordinary news articles stay intact. Closed or filled before the published deadline requires an editorial update, not a guessed timer.
+
+For newsroom-generated casting cards, the existing editorial index supplies the deadline; curated precise exceptions must not be inferred from the visitor's clock or from a browser time zone. Tests cover UTC/DST, date-only, live countdown and application-link preservation.

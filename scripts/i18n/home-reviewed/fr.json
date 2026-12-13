@@ -3,9 +3,10 @@
   "locale": "fr",
   "route": "/",
   "reviewed": true,
-  "shell_sha256": "1e016f3f7c2538eacaf8cbd23e558f382d213ffb9dc0c039b50dee8fc38ad091",
+  "shell_sha256": "62cdba3ec0f2b72484a02e743ee9e03ee95ef120a3c7f90ef10cd4a195fffc7e",
   "js_sha256": "7527250d938134170c34726992e288be83dd5a684342d470e4468f19a27095b5",
   "translations": {
+    "27501aced9f3328e6fc7f99af91932c04bae834f5773bd789f764f7917d4d5c5": "Partenaire officiel",
     "b6536a755b03b3076cf58ff38e38e3d580ec407ccf345266f7ba70bacbb67e32": ". Compilation éditoriale : 13 novembre 2026.",
     "5427b562239b8d02730867adef543039d239cfbe6e39f06c2633bf3f08530407": "02 / Annuaire du métier d’acteur au Royaume-Uni",
     "d7310bbaa75b57f4895280c063061a2a4b073af393802ba9836db692a2f23444": "03 / Le guide pratique",

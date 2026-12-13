@@ -869,10 +869,19 @@ header {
     padding:16px
   }
   .portrait-feature > .portrait-partner {margin-bottom:-8px}
-  .portrait-duo {
-    max-width:320px;
-    width:100%;
-    margin:auto
+  .portrait-feature .portrait-duo {
+    width:auto;
+    max-width:none;
+    margin:0 -16px;
+    gap:2px
+  }
+  .portrait-feature .portrait-duo img {
+    aspect-ratio:1;
+    border-radius:0;
+    object-position:50% 12%
+  }
+  .portrait-feature .portrait-duo a:nth-child(2) img {
+    object-position:50% 37%
   }
   .portrait-copy p {
     font-size:14px

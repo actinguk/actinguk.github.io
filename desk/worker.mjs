@@ -1,4 +1,3 @@
-const editor = 'actinguk@outlook.com';
 const origin = 'https://actinguk.com';
 const choices = {approve:'Approve & publish',reject:'Disapprove',later:'Leave for later'};
 const escape = s => String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -57,7 +56,7 @@ export function message(e,row){
   const embed=e.PROVIDER_ID?'<script type="application/adaptivecard+json">'+JSON.stringify(card).replace(/</g,'\\u003c')+'</script>':'';
   const preview=lines.map((s,i)=>i===1?'<h2>'+escape(s)+'</h2>':'<p>'+escape(s)+'</p>').join('');
   const links=Object.entries(choices).map(([k,label])=>'<a style="display:inline-block;padding:12px;margin:4px;background:#e6eff0;color:#193548" href="'+review+'?choice='+k+'">'+escape(label)+'</a>').join(' ');
-  return {card,preview,mail:{from:e.FROM,to:editor,subject:'Acting UK | '+(row.state==='later'?'Reminder':'New submission')+' | '+a.title,
+  return {card,preview,mail:{from:e.FROM,to:e.EDITOR_EMAIL,subject:'Acting UK | '+(row.state==='later'?'Reminder':'New submission')+' | '+a.title,
     html:'<!DOCTYPE html><html><head>'+embed+'</head><body>'+preview+links+'</body></html>'}};
 }
 
@@ -71,7 +70,7 @@ export async function verify(token,e,web=false){
   const aud=web?e.ACCESS_AUD:e.APP_ID;
   check(issuer && aud && claims.iss===issuer && header.alg==='RS256' && header.kid &&
     [].concat(claims.aud).includes(aud) && claims.exp>now && (!claims.nbf || claims.nbf<=now+30),401);
-  if(web) check(claims.email?.toLowerCase()===editor,403);
+  if(web) check(claims.email?.toLowerCase()===e.EDITOR_EMAIL && e.EDITOR_EMAIL,403);
   else check(e.EDITOR_OID && claims.oid===e.EDITOR_OID && claims.tid===e.TENANT_ID &&
     claims.azp==='48af08dc-f6d2-435f-b2a7-069abd99c086' && claims.scp?.split(' ').includes('Review.Decide'),403);
   const keysUrl=web?issuer+'/cdn-cgi/access/certs':'https://login.microsoftonline.com/'+e.TENANT_ID+'/discovery/v2.0/keys';
@@ -120,7 +119,7 @@ async function handle(r,e,ctx){
   const u=new URL(r.url);
   check(u.origin===e.BASE,403);
   if(u.pathname==='/ready' && r.method==='GET'){
-    check(e.ENABLED==='yes' && e.DISPATCH_TOKEN && e.ACCESS_AUD && e.ACCESS_ISSUER && e.FROM && e.EMAIL && e.DB,503);
+    check(e.ENABLED==='yes' && e.DISPATCH_TOKEN && e.EDITOR_EMAIL && e.ACCESS_AUD && e.ACCESS_ISSUER && e.FROM && e.EMAIL && e.DB,503);
     await e.DB.prepare('SELECT id FROM reviews LIMIT 1').first();
     return response(JSON.stringify({intake:'actinguk-reviewed-v1'}),200,{'Content-Type':'application/json'});
   }
@@ -129,7 +128,7 @@ async function handle(r,e,ctx){
     check(r.headers.get('Origin')===origin,403);
     if(r.method==='OPTIONS')return response(null,204);
     check(r.method==='POST' && r.headers.get('Content-Type')==='application/json' && Number(r.headers.get('Content-Length')||Infinity)<=24000,400);
-    check(e.DISPATCH_TOKEN && e.ACCESS_AUD && e.ACCESS_ISSUER && e.FROM,503);
+    check(e.DISPATCH_TOKEN && e.EDITOR_EMAIL && e.ACCESS_AUD && e.ACCESS_ISSUER && e.FROM,503);
     const now=Date.now();
     const bucket=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',encode(Math.floor(now/hour)+'|'+r.headers.get('cf-connecting-ip'))))).join('.');
     const {n}=await sql(e,'INSERT INTO limits VALUES (?,1,?) ON CONFLICT(bucket) DO UPDATE SET n=n+1 RETURNING n',bucket,now+hour).first();
@@ -190,7 +189,7 @@ export default {
           const live=await fetch(url,{redirect:'manual'});
           const published=live.ok && (await live.text()).includes('href="'+url+'"');
           if(!published && row.changed>now-hour)continue;
-          await e.EMAIL.send({from:e.FROM,to:editor,subject:'Acting UK | '+(published?'Live':'Publication needs attention')+' | '+article.title,
+          await e.EMAIL.send({from:e.FROM,to:e.EDITOR_EMAIL,subject:'Acting UK | '+(published?'Live':'Publication needs attention')+' | '+article.title,
             text:published?url:'Publication not confirmed. Review '+row.id+' in GitHub Actions. No automatic second publication.'});
           await sql(e,'UPDATE reviews SET state=?,changed=? WHERE id=?',published?'live':'attention',now,row.id).run();
         }else await processRow(e,row);

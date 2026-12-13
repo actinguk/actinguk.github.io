@@ -7,7 +7,7 @@ import worker,{parse,decide,message,processRow} from './worker.mjs';
 const db=new DatabaseSync(':memory:');
 db.exec(readFileSync(new URL('schema.sql',import.meta.url),'utf8'));
 const mailbox=[],jobs=[];
-const env={ENABLED:'yes',BASE:'https://desk.actinguk.com',FROM:'desk@actinguk.com',ACCESS_AUD:'web',ACCESS_ISSUER:'https://example.invalid',
+const env={EDITOR_EMAIL:'desk@example.invalid',ENABLED:'yes',BASE:'https://desk.actinguk.com',FROM:'desk@actinguk.com',ACCESS_AUD:'web',ACCESS_ISSUER:'https://example.invalid',
   TENANT_ID:'test',APP_ID:'client',EDITOR_OID:'me',PROVIDER_ID:'provider',DISPATCH_TOKEN:'test',
   EMAIL:{send:m=>mailbox.push(m)},DB:{prepare:q=>({bind:(...a)=>({
     run:()=>({meta:db.prepare(q).run(...a)}),first:async()=>db.prepare(q).get(...a),all:()=>({results:db.prepare(q).all(...a)})
@@ -44,7 +44,7 @@ test('reject invalid submissions, unknown section and invalid embargo',()=>{
 });
 test('private delivery, escaped content and read-only preview',async()=>{
   const row=await submit();
-  assert.equal(mailbox[0].to,'actinguk@outlook.com');
+  assert.equal(mailbox[0].to,'desk@example.invalid');
   assert.ok(!mailbox[0].html.includes('</script><img>'));
   assert.equal(message(env,row).card.actions.length,4);
   const path='/review/'+row.id+'?choice=approve';

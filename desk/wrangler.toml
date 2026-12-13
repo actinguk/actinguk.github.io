@@ -9,7 +9,7 @@ database_name = "actinguk-desk"
 database_id = "REPLACE_WITH_PRIVATE_D1_ID"
 [[send_email]]
 name = "EMAIL"
-destination_address = "actinguk@outlook.com"
+# Configure destination_address privately before enabling.
 [vars]
 ENABLED = "no"
 BASE = "https://desk.actinguk.com"

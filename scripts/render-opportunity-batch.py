@@ -41,7 +41,30 @@ BASIC_LOCATION = {
  "Wales": ("Wales","Pays de Galles","Gales","Galles","Уельс","ウェールズ","웨일스","威尔士"),
  "Scotland": ("Schottland","Écosse","Escocia","Scozia","Шотландія","スコットランド","스코틀랜드","苏格兰"),
  "United Kingdom": ("Vereinigtes Königreich","Royaume-Uni","Reino Unido","Regno Unito","Велика Британія","英国","영국","英国"),
+ "UK": ("Vereinigtes Königreich","Royaume-Uni","Reino Unido","Regno Unito","Велика Британія","イギリス","영국","英国"),
+ "UK-wide": ("Im ganzen Vereinigten Königreich","Partout au Royaume-Uni","Todo el Reino Unido","In tutto il Regno Unito","По всій Великій Британії","イギリス全域","영국 전역","英国各地"),
+ "Bishop’s Stortford rehearsals; schools tour of England": ("Proben in Bishop’s Stortford; Schultournee in England","Répétitions à Bishop’s Stortford ; tournée scolaire en Angleterre","Ensayos en Bishop’s Stortford y gira escolar por Inglaterra","Prove a Bishop’s Stortford e tournée scolastica in Inghilterra","Репетиції в Bishop’s Stortford; шкільні гастролі Англією","ビショップス・ストートフォードで稽古、イングランドの学校を巡演","비숍스 스토트퍼드에서 리허설, 잉글랜드 학교 순회","在 Bishop’s Stortford 排练，巡演英格兰各地学校"),
+ "London, hybrid": ("London, hybrid","Londres, hybride","Londres, modalidad híbrida","Londra, modalità ibrida","Лондон, гібридний формат","ロンドン、ハイブリッド勤務","런던, 하이브리드 근무","伦敦，混合办公"),
+ "UK cycling tour; London audition": ("Fahrradtournee im Vereinigten Königreich; Vorsprechen in London","Tournée à vélo au Royaume-Uni ; audition à Londres","Gira en bicicleta por el Reino Unido; audición en Londres","Tournée in bicicletta nel Regno Unito; audizione a Londra","Велогастролі Великою Британією; прослуховування в Лондоні","イギリス自転車巡演、ロンドンでオーディション","영국 자전거 순회공연, 런던 오디션","英国自行车巡演，伦敦试镜"),
+ "London and Edinburgh in summer": ("London und im Sommer Edinburgh","Londres, puis Édimbourg en été","Londres y Edimburgo en verano","Londra ed Edimburgo in estate","Лондон, улітку також Единбург","ロンドン、夏季はエディンバラ","런던, 여름에는 에든버러","伦敦，夏季在爱丁堡"),
+ "UK and Ireland tour": ("Tournee im Vereinigten Königreich und in Irland","Tournée au Royaume-Uni et en Irlande","Gira por el Reino Unido e Irlanda","Tournée nel Regno Unito e in Irlanda","Гастролі Великою Британією та Ірландією","イギリスとアイルランド巡演","영국과 아일랜드 순회공연","英国及爱尔兰巡演"),
+ "Dundee, Glasgow and Scottish tour": ("Dundee, Glasgow und Schottland-Tournee","Dundee, Glasgow et tournée en Écosse","Dundee, Glasgow y gira por Escocia","Dundee, Glasgow e tournée in Scozia","Данді, Глазго й гастролі Шотландією","ダンディー、グラスゴー、スコットランド巡演","던디, 글래스고 및 스코틀랜드 순회공연","邓迪、格拉斯哥及苏格兰巡演"),
+ "North East England": ("Nordostengland","Nord-Est de l’Angleterre","Nordeste de Inglaterra","Inghilterra nordorientale","Північний Схід Англії","イングランド北東部","잉글랜드 북동부","英格兰东北部"),
+ "Community groups": ("Lokale Gruppen","Groupes locaux","Grupos comunitarios","Gruppi locali","Місцеві групи","地域の団体","지역 단체","社区团体"),
 }
+
+LOCAL_JOIN=(" und "," et "," y "," e "," і ","・"," 및 ","和")
+UK_TIME={"en":"UK","de":"brit. Zeit","fr":"heure du Royaume-Uni","es":"hora británica","it":"ora del Regno Unito","uk":"час Великої Британії","ja":"英国時間","ko":"영국 시간","zh-cn":"英国时间"}
+
+def local_place(value, locale):
+    if locale=="en":
+        return value
+    i=list(LOCAL)[1:].index(locale)
+    if value in BASIC_LOCATION:
+        return BASIC_LOCATION[value][i]
+    if value.endswith(", London"):
+        value=value[:-len("London")]+BASIC_LOCATION["London"][i]
+    return value.replace(" and ",LOCAL_JOIN[i])
 
 def esc(s):
     return html.escape(str(s), quote=True)
@@ -125,7 +148,7 @@ def render_card(x, locale, translations, copy, checked, original=None):
     date=x["date"]
     if date:
         kind=labels[8] if x.get("event") else labels[7]
-        hour=f' · {x["time"]} UK' if x["time"] else ""
+        hour=f' · {x["time"]} {UK_TIME[locale]}' if x["time"] else ""
         deadline=f'{esc(kind)}: <time datetime="{esc(date)}">{esc(date_label(date,locale)+hour)}</time>'
     else: deadline=esc(labels[9])
     mh=HEADING.search(original) if original else None
@@ -135,8 +158,7 @@ def render_card(x, locale, translations, copy, checked, original=None):
     if not title:
         raise ValueError(f"Missing reviewed title: {locale} {x['id']}")
     
-    loc=x["location"]
-    if locale!="en" and loc in BASIC_LOCATION:loc=BASIC_LOCATION[loc][list(LOCAL)[1:].index(locale)]
+    loc=local_place(x["location"],locale)
     original_body=original
     if mh:
         # Keep existing photographs, translated text and all linked material. Preserve the

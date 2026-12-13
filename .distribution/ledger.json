@@ -87,9 +87,9 @@
       "at": "2026-12-13T02:09:21.616Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "4409ed1ca6403ac923ad237338afd7d5508038df00cd563f2ee5c5bc07b41ea8",
+      "hash": "b5215c41bf996d95f98ea8d3d302419ee717c7cddc819bb48933a95d57f5374b",
       "status": 200,
-      "at": "2026-12-13T02:09:21.616Z"
+      "at": "2026-12-13T08:25:07.796Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1020,12 +1020,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:29:27.852Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/spencer-jones-dogs-soho-december-2026.html"
-    },
     {
       "at": "2026-12-09T23:29:27.924Z",
       "service": "live",
@@ -2559,6 +2553,14 @@
       "detail": [
         "https://actinguk.com/casting-opportunities/",
         "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-13T08:25:07.796Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/casting-opportunities/"
       ]
     }
   ]

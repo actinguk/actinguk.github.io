@@ -38,8 +38,18 @@ class CompactJobsTests(unittest.TestCase):
         data={"checked":"2026-12-13","records":[self.r]}
         out=app.transform(self.doc,data,"en",{},{}, "2027-06-08T11:00:00Z")
         self.assertNotIn('id="example-sound"',out)
-        self.assertIn('href="#current-auditions"',out)
+        self.assertIn('id="paid-opportunities"',out)
         self.assertIn('id="current-auditions"',out)
+    def test_paid_cards_share_one_top_board_and_participation_stays_separate(self):
+        records=[self.r,dict(self.r,id="new-audition",kind="casting"),dict(self.r,id="new-troupe",kind="participation")]
+        out=app.transform(self.doc,{"checked":"2026-12-13","records":records},"en",{},{}, "2026-12-13T15:00:00Z")
+        board=out.split('id="paid-opportunity-grid"',1)[1].split('</section>',1)[0]
+        self.assertIn('id="new-audition"',board)
+        self.assertIn('id="example-sound"',board)
+        self.assertNotIn('id="new-troupe"',board)
+        self.assertIn('aria-pressed="true" aria-controls="paid-opportunity-grid"',out)
+        self.assertLess(out.index('id="paid-opportunities"'),out.index('id="join-a-company"'))
+        self.assertLess(out.index('id="join-a-company"'),out.index('id="productions-to-watch"'))
     def test_rolling_not_guaranteed_and_has_review_cutoff(self):
         self.r.update(date=None,time=None,kind="participation")
         self.assertEqual(app.expire(self.r,"2026-12-13")[1],"editorial-review")

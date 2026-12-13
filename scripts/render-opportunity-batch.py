@@ -185,7 +185,7 @@ def render_card(x, locale, translations, copy, checked, original=None):
             raise ValueError(f"Missing reviewed details: {locale} {x['id']}")
         details=f'<p>{esc(loc)}</p><p>{esc(summary)}</p>{button}'
         if date:details+=f'<p class="opportunity-added">{esc(ADDED[locale])}: <time datetime="{checked}">{esc(date_label(checked,locale))}</time></p>' 
-    return (f'<article class="tile opportunity-card" id="{esc(x["id"])}" data-job-expires="{expiry}" data-job-expiry-kind="{expiry_kind}">'
+    return (f'<article class="tile opportunity-card" id="{esc(x["id"])}" data-job-expires="{expiry}" data-job-expiry-kind="{expiry_kind}" data-job-kind="{esc(x["kind"])}">'
             '<details class="opportunity-details"><summary>'
             f'<span class="opportunity-head"><strong>{esc(title)}</strong><span> · {esc(x["organization"])}</span></span>'
             f'<span class="opportunity-meta">{esc(pay_label(x,locale))} <span aria-hidden="true">·</span> {deadline}</span>'
@@ -206,26 +206,59 @@ def transform(s, data, locale, pack, copy, now):
         wrapped.add(key)
         return render_card(by_id[key],locale,pack,copy,data["checked"],body)
     s=CARD.sub(replace,s)
-    for k in ("casting","job","participation"):
-        records=[x for x in data["records"] if x["kind"]==k and x["id"] not in wrapped and not x.get("existingOnly") and expire(x,data["checked"])[0]>now]
-        records.sort(key=lambda x:(x["date"] or "9999",x["time"] or "23:59",x["id"]))
-        title=LOCAL[locale][{"casting":0,"job":3,"participation":2}[k]]
-        section_id={"casting":"additional-casting","job":"additional-paid-jobs","participation":"join-a-company"}[k]
-        inner="".join(render_card(x,locale,pack,copy,data["checked"]) for x in records)
-        about=f'<p>{esc(LOCAL[locale][4])}</p>' if k=="participation" else ""
-        section=f'<section class="section" id="{section_id}" aria-labelledby="{section_id}-title"><h2 id="{section_id}-title">{esc(title)}</h2>{about}<div class="links-grid opportunity-grid">{inner}</div></section>'
-        if k=="casting":
-            anchor=re.search(r'<section\b[^>]*\bid="productions-to-watch"',s)
-            if not anchor:raise ValueError("Missing Jobs watch anchor")
-            s=s[:anchor.start()]+section+s[anchor.start():]
-        else:
-            anchor=s.rfind("</main>")
-            if anchor<0:raise ValueError("Missing Jobs main")
-            s=s[:anchor]+section+s[anchor:]
-    nav=f'<nav class="calendar-links opportunity-nav" data-opportunities-rendered="true" aria-label="{esc(LOCAL[locale][1])}"><a href="#current-auditions">{esc(LOCAL[locale][0])}</a><a href="#industry-jobs">{esc(LOCAL[locale][1])}</a><a href="#join-a-company">{esc(LOCAL[locale][2])}</a></nav>'
-    h=s.find("</section>")
-    if h<0:raise ValueError("Missing Jobs hero end")
-    s=s[:h+10]+nav+s[h+10:].replace('<section class="section">','<section class="section" id="current-auditions">',1)
+    sections=list(re.finditer(r'<section\b[^>]*>.*?</section>',s,re.S))
+    if len(sections)!=4 or 'id="productions-to-watch"' not in sections[2][0] or 'id="industry-jobs"' not in sections[3][0]:
+        raise ValueError("Unexpected public Jobs layout")
+    hero,cast,watch,jobs=sections
+    pending={}
+    for kind in ("casting","job","participation"):
+        rows=[x for x in data["records"] if x["kind"]==kind and x["id"] not in wrapped and not x.get("existingOnly") and expire(x,data["checked"])[0]>now]
+        pending[kind]=[render_card(x,locale,pack,copy,data["checked"]) for x in rows]
+    def sort_key(card):
+        close=re.search(r'data-job-expires="([^"]+)"',card)
+        return close[1] if close else "9999"
+    def cards(original, kind):
+        existing=[]
+        for card in CARD.finditer(original):
+            item=card[0]
+            if 'data-job-kind=' not in card[1]:
+                item=card[1][:-1]+f' data-job-kind="{kind}">'+card[2]+"</article>"
+            existing.append(item)
+        return sorted(existing+pending[kind],key=sort_key)
+    def grid(items):
+        return '<div class="links-grid opportunity-grid">'+''.join(items)+'</div>'
+    def paragraph_section(id, title, intro, items):
+        return f'<section class="section" id="{id}" aria-labelledby="{id}-title"><h2 id="{id}-title">{esc(title)}</h2>{intro}{grid(items)}</section>'
+    labels=LOCAL[locale]
+    board_title,offstage,empty={
+      "en":("All open paid opportunities","Offstage jobs","No active listings match this filter."),
+      "de":("Alle offenen bezahlten Angebote","Stellen hinter der Bühne","Keine offenen Angebote passen zum Filter."),
+      "fr":("Toutes les offres rémunérées ouvertes","Emplois en coulisses","Aucune offre ouverte ne correspond à ce filtre."),
+      "es":("Todas las oportunidades remuneradas abiertas","Puestos entre bastidores","No hay ofertas abiertas que coincidan con este filtro."),
+      "it":("Tutte le opportunità retribuite aperte","Lavori dietro le quinte","Nessuna offerta aperta corrisponde al filtro."),
+      "uk":("Усі відкриті оплачувані пропозиції","Робота за лаштунками","Немає відкритих пропозицій за цим фільтром."),
+      "ja":("募集中の有給案件一覧","舞台裏の求人","該当する募集中の案件はありません。"),
+      "ko":("현재 지원 가능한 유급 기회","무대 뒤 채용","조건에 맞는 모집이 없습니다."),
+      "zh-cn":("全部开放的有薪机会","幕后岗位","没有符合筛选条件的开放岗位。"),
+    }[locale]
+    aliases=''.join(f'<span id="{id}" class="opportunity-anchor"></span>' for id in ("current-auditions","industry-jobs","additional-casting","additional-paid-jobs"))
+    filters='<div class="opportunity-filters" data-job-filters hidden role="group" aria-label="'+esc(labels[1])+'">'
+    for kind,label in (("paid",board_title),("casting",labels[0]),("job",offstage)):
+        filters+=f'<button type="button" data-job-filter="{kind}" aria-pressed="{str(kind=="paid").lower()}" aria-controls="paid-opportunity-grid">{esc(label)} <span data-job-count-for="{kind}"></span></button>'
+    filters+='</div>'
+    cast_text=CARD.sub('',cast[0])
+    cast_text=re.sub(r'<div class="links-grid">\s*</div>', '',cast_text)
+    cast_heading=re.search(r'</h2>(.*?)</section>',cast_text,re.S)
+    extras=cast_heading[1] if cast_heading else ""
+    extras=re.sub(r'<p>\s*<a\b[^>]*href="#(?:productions-to-watch|industry-jobs)"[^>]*>.*?</a>\s*</p>', '', extras, flags=re.S)
+    paid=sorted(cards(cast[0],"casting")+cards(jobs[0],"job"),key=sort_key)
+    board=(f'<section class="section" id="paid-opportunities" aria-labelledby="paid-opportunities-title" data-opportunities-rendered="true">'
+           f'{aliases}<h2 id="paid-opportunities-title">{esc(board_title)} <span class="opportunity-total" data-job-count-for="paid"></span></h2>'
+           f'{filters}<p id="paid-filter-empty" hidden>{esc(empty)}</p>'
+           +grid(paid).replace('class="links-grid opportunity-grid"','class="links-grid opportunity-grid" id="paid-opportunity-grid"',1)
+           +extras+'</section>')
+    join=paragraph_section("join-a-company",labels[2],f'<p>{esc(labels[4])}</p>',cards("","participation"))
+    s=s[:hero.end()]+board+join+watch[0]+s[jobs.end():]
     return s.replace("</head>",'<link rel="stylesheet" href="/assets/opportunities.css"></head>',1)
 
 def main():

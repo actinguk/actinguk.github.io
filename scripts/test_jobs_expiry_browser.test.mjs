@@ -12,6 +12,8 @@ function harness(start, nodes) {
   let now = Date.parse(start), delay = null, pending = null;
   const listeners = {};
   const document = {
+    getElementById: () => null,
+    querySelector: () => null,
     querySelectorAll: (selector) => {
       assert.equal(selector, 'article[data-job-expires]');
       return nodes;

@@ -161,7 +161,18 @@ def filter_page(html, now, stories=None, ids=None):
             active_clock = True
     for start, end, substitution in sorted(replacements, reverse=True):
         html = html[:start]+substitution+html[end:]
-    if active_clock and SCRIPT not in html:
+    if 'data-job-count-for=' in html:
+        counts = {}
+        for _, _, _, attrs, section, _ in ArticleRanges(html).articles:
+            if "tile" not in attrs.get("class", "").split() or section != "paid-opportunities":
+                continue
+            kind=attrs.get("data-job-kind")
+            counts["paid"]=counts.get("paid",0)+1
+            if kind:
+                counts[kind]=counts.get(kind,0)+1
+        html = re.sub(r'(<span\b[^>]*data-job-count-for="([a-z-]+)"[^>]*>)\d*(</span>)',
+                      lambda m: m[1] + str(counts.get(m[2], 0)) + m[3], html)
+    if (active_clock or "data-job-filters" in html) and SCRIPT not in html:
         if "</body>" not in html:
             raise ValueError("Jobs page missing body ending")
         html = html.replace("</body>", SCRIPT + "</body>", 1)

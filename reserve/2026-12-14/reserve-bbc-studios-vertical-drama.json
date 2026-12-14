@@ -1,0 +1,32 @@
+[
+  {
+    "section": "news",
+    "slug": "bbc-studios-roseberry-eastenders-silent-witness-vertical-recut",
+    "title": "BBC Studios will recut EastEnders and Silent Witness for upright screens",
+    "description": "Pocket Screen Studios and RoseBerry Media are adapting selected storylines from the two dramas for smartphone viewing.",
+    "category": "Screen industry",
+    "subjectKey": "bbc-pocket-screen-vertical-drama",
+    "developmentKey": "roseberry-eastenders-silent-witness-archive",
+    "source": "https://www.bbcstudios.com/?itemId=63a8d05e-e282-47e7-a3ad-e568af8c9e12&type=Simple",
+    "sources": [
+      "https://www.radiotimes.com/tv/soaps/eastenders/bbc-studios-eastenders-silent-witness-vertical-drama-format-newsupdate/"
+    ],
+    "paragraphs": [
+      "BBC Studios has announced a partnership between its digital label Pocket Screen Studios and RoseBerry Media to rework selected stories from EastEnders and Silent Witness as vertical dramas. The project uses existing storylines rather than announcing a new run of either programme. Radio Times reports that the short instalments are intended for smartphone viewing and will become available on RoseBerry’s Epis service in 2027.",
+      "A recut gives viewers an unusual opportunity: the story can be familiar even when the way it is framed and divided into episodes is not. A wide television shot can let us read a response at the edge of the picture or see two characters standing apart. An upright frame has less room for that arrangement. The cut may have to decide which face we are watching and when we are allowed to see the other person react.",
+      "That difference is useful for an actor making their own screen material. Try recording a short two-person scene in landscape and upright formats, keeping the dialogue and performances as close as possible. Then compare what you notice about the listener before the next line. If the shift in the relationship is clear in one version and hard to read in the other, framing and the choice of reaction shot may matter more than another take."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/BBC_Broadcasting_House%2C_Portland_Place_-_geograph.org.uk_-_5171679.jpg",
+      "width": 3456,
+      "height": 4608,
+      "alt": "BBC Broadcasting House on Portland Place, London",
+      "credit": "Archive location photograph: Paul Farmer / Geograph, CC BY-SA 2.0; not a production still",
+      "source": "https://commons.wikimedia.org/wiki/File:BBC_Broadcasting_House,_Portland_Place_-_geograph.org.uk_-_5171679.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "verifiedOn": "2026-12-14",
+    "publishFrom": "2026-12-15",
+    "expiresOn": "2026-12-18"
+  }
+]

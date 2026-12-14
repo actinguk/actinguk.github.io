@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/news/one-man-two-guvnors-menier-casting-2027.html",
+  "source_sha256": "0f7de6fd4baf4e0738f9777c6d40c128c07feea07a2f2ec7b4858f68c66f34d4",
+  "translations": {
+    "de": {
+      "title": "Joel Montague hat am Menier gleich zwei Arbeitgeber",
+      "description": "Lindsay Posner inszeniert Richard Beans Farce. Die ersten acht Namen für die Wiederaufnahme im Frühjahr stehen fest.",
+      "category": "Theaterbesetzung",
+      "image_alt": "Menier Chocolate Factory in der Southwark Street",
+      "display_date": "14. Dezember 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Joel Montague spielt Francis Henshall in der Neuinszenierung von One Man, Two Guvnors an der Menier Chocolate Factory. Richard Beans Komödie läuft unter der Regie von Lindsay Posner vom 6. März bis zum 15. Mai 2027 in London. Die gemeinsame Produktion mit dem Theatre Royal Bath soll dort vom 25. Mai bis zum 5. Juni zu sehen sein.",
+        "Zur ersten Besetzung gehören außerdem Esme Kennedy, Nick Moran, Harry Morrison, Molly Osborne, Miles Richardson, Jo Servi und Jamie Wilkes. Weitere Namen werden erwartet. Die Musik stammt von Grant Olding, Bühne und Kostüme entwirft Paul Farnsworth.",
+        "Bean verlegt Goldonis Komödie über geteilte Loyalitäten ins Brighton des Jahres 1963. Francis hat ein akutes Geldproblem und eine scheinbar geniale Lösung: Er arbeitet für zwei Leute, ohne dass einer von beiden etwas davon erfährt. Das stellt das Ensemble vor eine besondere komische Aufgabe.",
+        "An dieser Neuinszenierung interessiert uns die Disziplin hinter dem scheinbaren Kontrollverlust. In einer Farce müssen die Darstellenden genau wissen, welche Figur was weiß, während sich das Publikum an den Folgen ihres Nichtwissens erfreut. Ein verpasstes Stichwort kann die Logik einer ganzen Szene verändern. Das körperliche Spiel muss deshalb eng mit den Absichten der Figuren verbunden bleiben. Für alle, die sich für Ensemblekomik interessieren, lohnt es sich, diese Produktion im Blick zu behalten."
+      ]
+    },
+    "fr": {
+      "title": "Au Menier, Joel Montague travaille pour deux patrons",
+      "description": "Lindsay Posner met en scène la farce de Richard Bean, dont les huit premiers interprètes sont annoncés pour la reprise du printemps.",
+      "category": "Distribution théâtrale",
+      "image_alt": "Le Menier Chocolate Factory sur Southwark Street",
+      "paragraphs": [
+        "Joel Montague incarnera Francis Henshall dans la reprise de One Man, Two Guvnors au Menier Chocolate Factory. La comédie de Richard Bean, mise en scène par Lindsay Posner, se jouera à Londres du 6 mars au 15 mai 2027. Montée avec le Theatre Royal Bath, elle doit ensuite y être présentée du 25 mai au 5 juin.",
+        "La première annonce nomme également Esme Kennedy, Nick Moran, Harry Morrison, Molly Osborne, Miles Richardson, Jo Servi et Jamie Wilkes. D’autres noms sont attendus. Grant Olding signe la musique, Paul Farnsworth les décors et les costumes.",
+        "Bean transpose à Brighton, en 1963, la comédie de Goldoni sur les loyautés partagées. Francis a un problème d’argent pressant et une solution apparemment ingénieuse : travailler pour deux personnes sans que l’une ou l’autre le découvre. La situation impose à la troupe un exercice comique particulièrement exigeant.",
+        "Ce qui nous intéresse dans cette reprise, c’est la discipline derrière le désordre apparent. Dans une farce, chaque interprète doit savoir très précisément ce que son personnage sait, tandis que le public s’amuse de ce qu’il ignore. Un signal manqué peut bouleverser toute la logique d’une scène. Le jeu physique doit donc rester solidaire des intentions. Cette production mérite ainsi l’attention des comédiens qui travaillent la comédie d’ensemble."
+      ],
+      "takeaway": null,
+      "display_date": "14 décembre 2026"
+    },
+    "es": {
+      "title": "Joel Montague trabaja para dos jefes en el Menier",
+      "description": "Lindsay Posner dirige la farsa de Richard Bean, que ya ha anunciado a sus primeros ocho intérpretes para la reposición de primavera.",
+      "category": "Reparto teatral",
+      "image_alt": "Menier Chocolate Factory, en Southwark Street",
+      "paragraphs": [
+        "Joel Montague interpretará a Francis Henshall en la reposición de One Man, Two Guvnors del Menier Chocolate Factory. La comedia de Richard Bean, dirigida por Lindsay Posner, se representará en Londres del 6 de marzo al 15 de mayo de 2027. La producción se comparte con Theatre Royal Bath, donde está prevista del 25 de mayo al 5 de junio.",
+        "El primer reparto anunciado incluye también a Esme Kennedy, Nick Moran, Harry Morrison, Molly Osborne, Miles Richardson, Jo Servi y Jamie Wilkes. Se esperan más nombres. Grant Olding firma la música, y Paul Farnsworth, la escenografía y el vestuario.",
+        "Bean traslada al Brighton de 1963 la comedia de Goldoni sobre lealtades divididas. Francis necesita dinero de inmediato y encuentra una solución en apariencia ingeniosa: trabajar para dos personas sin que ninguna se entere. La premisa plantea un reto cómico especialmente exigente para el elenco.",
+        "Lo que nos interesa de esta reposición es la disciplina que sostiene el aparente descontrol. En la farsa, cada intérprete debe saber con exactitud qué sabe su personaje, mientras el público disfruta de las consecuencias de lo que ignora. Una entrada a destiempo puede alterar la lógica de toda la escena. El juego físico tiene que ir unido a las intenciones de los personajes. Por eso merece la atención de quienes trabajan la comedia de conjunto."
+      ],
+      "takeaway": null,
+      "display_date": "14 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "메니어의 《One Man, Two Guvnors》에서 두 주인을 모시는 조엘 몬태규",
+      "description": "린지 포즈너가 리처드 빈의 소극을 연출한다. 봄 재공연을 앞두고 첫 출연진 여덟 명이 공개됐다.",
+      "category": "무대 캐스팅",
+      "image_alt": "서더크 스트리트의 메니어 초콜릿 팩토리",
+      "display_date": "2026년 12월 14일",
+      "takeaway": null,
+      "paragraphs": [
+        "조엘 몬태규가 메니어 초콜릿 팩토리의 《One Man, Two Guvnors》 재공연에서 프랜시스 헨셜을 연기한다. 린지 포즈너가 연출하는 리처드 빈의 이 코미디는 런던에서 2027년 3월 6일부터 5월 15일까지 공연된다. 공동 제작에 참여하는 시어터 로열 배스에서는 5월 25일부터 6월 5일까지 공연할 예정이다.",
+        "첫 출연진에는 에스메 케네디, 닉 모런, 해리 모리슨, 몰리 오즈번, 마일스 리처드슨, 조 세르비, 제이미 윌크스도 포함됐다. 추가 배역이 발표될 예정이다. 그랜트 올딩이 음악을 맡고, 폴 판즈워스가 무대와 의상을 디자인한다.",
+        "빈은 엇갈린 충성을 다룬 골도니의 희극을 1963년 브라이턴으로 옮겼다. 돈이 급한 프랜시스의 묘안은 두 사람을 동시에 섬기면서 어느 쪽에도 들키지 않는 것이다. 이 설정에는 출연진의 정교한 호흡이 필요하다.",
+        "이 재공연의 흥미는 걷잡을 수 없어 보이는 행동 뒤의 규율에 있다. 관객은 등장인물의 무지에서 비롯된 결과를 즐기지만, 배우는 누가 무엇을 아는지 정확히 파악해야 한다. 신호 하나를 놓치면 장면 전체의 논리가 달라진다. 몸으로 만드는 웃음 역시 인물의 의도와 분리될 수 없다. 앙상블 코미디에 관심 있는 배우라면 눈여겨볼 만하다."
+      ]
+    },
+    "zh-cn": {
+      "title": "乔尔·蒙塔古将在梅尼尔剧院一人侍奉两位雇主",
+      "description": "林赛·波斯纳执导理查德·比恩的闹剧，春季复排首批八位演员已经公布。",
+      "category": "舞台选角",
+      "image_alt": "萨瑟克街的梅尼尔巧克力工厂剧院",
+      "display_date": "2026年12月14日",
+      "takeaway": null,
+      "paragraphs": [
+        "乔尔·蒙塔古将在梅尼尔巧克力工厂剧院复排的《一仆二主》中饰演弗朗西斯·亨歇尔。伦敦场将于2027年3月6日开演，演至5月15日，理查德·比恩这部喜剧由林赛·波斯纳执导。该制作也将在巴斯皇家剧院上演，档期为5月25日至6月5日。",
+        "首批演员还包括埃斯梅·肯尼迪、尼克·莫兰、哈里·莫里森、莫莉·奥斯本、迈尔斯·理查森、乔·瑟维和杰米·威尔克斯。后续阵容仍待公布。格兰特·奥尔丁负责音乐，保罗·法恩斯沃思设计布景与服装。",
+        "比恩把哥尔多尼笔下左右为难的喜剧搬到了1963年的布赖顿。弗朗西斯眼下缺钱，自以为想了个妙招：同时替两个人做事，还不能让任何一方知道。这给整个演员班底出了一道难度不低的喜剧题。",
+        "这次复排值得关注的是，看似失控的举动背后其实讲究严密的分寸。观众在笑角色蒙在鼓里，演员却得始终清楚每个人知道什么。一个接错的信号就可能打乱整场戏的逻辑，所以肢体动作始终不能脱离角色的意图。对想研究群戏喜剧的演员来说，这个制作值得留意。"
+      ]
+    },
+    "ja": {
+      "title": "ジョエル・モンタギュー、メニエの『One Man, Two Guvnors』で二人の主人に仕える",
+      "description": "リチャード・ビーンの笑劇をリンゼイ・ポズナーが演出。春の再演に向け、出演者8人が発表された。",
+      "category": "舞台のキャスティング",
+      "image_alt": "サザーク・ストリートのメニエ・チョコレート・ファクトリー",
+      "display_date": "2026年12月14日",
+      "takeaway": null,
+      "paragraphs": [
+        "メニエ・チョコレート・ファクトリーが再演する『One Man, Two Guvnors』で、ジョエル・モンタギューがフランシス・ヘンシャルを演じる。リチャード・ビーンの喜劇をリンゼイ・ポズナーが演出し、ロンドン公演は2027年3月6日から5月15日まで。共同製作のシアター・ロイヤル・バースでは5月25日から6月5日まで上演予定だ。",
+        "最初に発表された出演者には、エスメ・ケネディ、ニック・モラン、ハリー・モリソン、モリー・オズボーン、マイルズ・リチャードソン、ジョー・セルヴィ、ジェイミー・ウィルクスも名を連ねる。今後、追加の配役発表が予定されている。音楽はグラント・オールディング、舞台美術と衣装はポール・ファーンズワース。",
+        "ビーンは板挟みを描くゴルドーニの喜劇を1963年のブライトンに移した。金に困ったフランシスの妙案は、互いに知られないまま二人に雇われること。この仕掛けは、出演者全員に高度な連携を求める。",
+        "この再演で注目したいのは、制御不能に見える振る舞いの裏にある規律だ。観客が無知ゆえの行き違いを楽しむ一方、俳優には各人物が何を知っているかを正確に把握する必要がある。一つのきっかけを逃すだけで、場面全体の筋が変わり得る。身体を使った笑いも、人物の意図から切り離せない。アンサンブルによる喜劇に関心のある俳優にとって、注目に値する公演だ。"
+      ]
+    },
+    "it": {
+      "title": "Joel Montague al Menier al servizio di due padroni",
+      "description": "Lindsay Posner dirige la farsa di Richard Bean. Annunciati i primi otto interpreti per la ripresa di primavera.",
+      "category": "Cast teatrale",
+      "image_alt": "Menier Chocolate Factory su Southwark Street",
+      "display_date": "14 dicembre 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Joel Montague interpreterà Francis Henshall nel nuovo allestimento di One Man, Two Guvnors alla Menier Chocolate Factory. La commedia di Richard Bean, diretta da Lindsay Posner, sarà in scena a Londra dal 6 marzo al 15 maggio 2027. La produzione è condivisa con il Theatre Royal Bath, dove è prevista dal 25 maggio al 5 giugno.",
+        "Completano il primo gruppo di interpreti Esme Kennedy, Nick Moran, Harry Morrison, Molly Osborne, Miles Richardson, Jo Servi e Jamie Wilkes. Sono attesi altri nomi. Le musiche sono di Grant Olding; scene e costumi sono di Paul Farnsworth.",
+        "Bean trasferisce a Brighton, nel 1963, la commedia di Goldoni sulle lealtà divise. Francis ha un problema urgente di soldi e una soluzione apparentemente geniale: lavorare per due persone senza che nessuna delle due lo scopra. È una premessa che mette a dura prova la precisione comica del gruppo.",
+        "A interessarci è la disciplina dietro la perdita di controllo apparente. Nella farsa gli interpreti devono sapere con precisione che cosa sa ciascun personaggio, mentre il pubblico si diverte per le conseguenze di ciò che quei personaggi ignorano. Una battuta d’attacco mancata può cambiare la logica di una scena intera. Le azioni fisiche devono quindi restare legate alle intenzioni dei personaggi. Chi si interessa alla commedia d’insieme ha un buon motivo per seguire questo allestimento."
+      ]
+    },
+    "uk": {
+      "title": "Джоел Монтегю служитиме двом панам на сцені Menier",
+      "description": "Ліндсі Познер ставить фарс Річарда Біна; оголошено перших вісьмох учасників весняного поновлення.",
+      "category": "Театральний кастинг",
+      "image_alt": "Театр Menier Chocolate Factory на Саутварк-стріт",
+      "display_date": "14 грудня 2026 року",
+      "takeaway": null,
+      "paragraphs": [
+        "Джоел Монтегю зіграє Френсіса Геншелла у поновленні «One Man, Two Guvnors» у Menier Chocolate Factory. Лондонські покази комедії Річарда Біна в постановці Ліндсі Познера триватимуть з 6 березня до 15 травня 2027 року. Виставу також покажуть у Theatre Royal Bath, де її заплановано з 25 травня до 5 червня.",
+        "До першого оголошеного складу також увійшли Есме Кеннеді, Нік Моран, Гаррі Моррісон, Моллі Осборн, Майлз Річардсон, Джо Серві та Джеймі Вілкс. Решту складу мають оголосити пізніше. За музику відповідає Ґрант Олдінґ, за сценографію та костюми — Пол Фарнсворт.",
+        "Бін переносить комедію Ґольдоні про суперечливі зобов’язання у Брайтон 1963 року. Френсісові терміново потрібні гроші, і він вигадує, здавалося б, геніальне рішення: працювати на двох людей так, щоб жоден із них про це не здогадався. Така зав’язка ставить перед усім ансамблем непросте комедійне завдання.",
+        "У цьому поновленні нас цікавить дисципліна, яка стоїть за позірно некерованою поведінкою. Глядач сміється з наслідків необізнаності героїв, але актори мають точно знати, хто і що розуміє. Один пропущений сигнал здатен порушити логіку цілої сцени, тому пластика має залишатися невіддільною від намірів персонажа. Цю постановку варто відстежувати тим, хто цікавиться ансамблевою комедією."
+      ]
+    }
+  }
+}

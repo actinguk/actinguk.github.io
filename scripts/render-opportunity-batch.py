@@ -49,6 +49,7 @@ BASIC_LOCATION = {
  "London and Edinburgh in summer": ("London und im Sommer Edinburgh","Londres, puis Édimbourg en été","Londres y Edimburgo en verano","Londra ed Edimburgo in estate","Лондон, улітку також Единбург","ロンドン、夏季はエディンバラ","런던, 여름에는 에든버러","伦敦，夏季在爱丁堡"),
  "UK and Ireland tour": ("Tournee im Vereinigten Königreich und in Irland","Tournée au Royaume-Uni et en Irlande","Gira por el Reino Unido e Irlanda","Tournée nel Regno Unito e in Irlanda","Гастролі Великою Британією та Ірландією","イギリスとアイルランド巡演","영국과 아일랜드 순회공연","英国及爱尔兰巡演"),
  "Dundee, Glasgow and Scottish tour": ("Dundee, Glasgow und Schottland-Tournee","Dundee, Glasgow et tournée en Écosse","Dundee, Glasgow y gira por Escocia","Dundee, Glasgow e tournée in Scozia","Данді, Глазго й гастролі Шотландією","ダンディー、グラスゴー、スコットランド巡演","던디, 글래스고 및 스코틀랜드 순회공연","邓迪、格拉斯哥及苏格兰巡演"),
+ "Northern England, hybrid": ("Nordengland, hybrid","Nord de l’Angleterre, travail hybride","Norte de Inglaterra, modalidad híbrida","Nord dell’Inghilterra, modalità ibrida","Північ Англії, гібридний формат","イングランド北部、ハイブリッド勤務","잉글랜드 북부, 하이브리드 근무","英格兰北部，混合办公"),
  "North East England": ("Nordostengland","Nord-Est de l’Angleterre","Nordeste de Inglaterra","Inghilterra nordorientale","Північний Схід Англії","イングランド北東部","잉글랜드 북동부","英格兰东北部"),
  "Community groups": ("Lokale Gruppen","Groupes locaux","Grupos comunitarios","Gruppi locali","Місцеві групи","地域の団体","지역 단체","社区团体"),
 }
@@ -78,6 +79,8 @@ def valid_day(s):
 def validate(x):
     if not KEY.fullmatch(x["id"]) or x["kind"] not in {"casting","job","participation"}:
         raise ValueError("Invalid card identity")
+    if "added" in x and not valid_day(x["added"]):
+        raise ValueError("Invalid posting date")
     if x["date"] is not None and not valid_day(x["date"]):
         raise ValueError("Invalid deadline")
     if x["time"] is not None and (not x["date"] or not re.fullmatch(r'([01]\d|2[0-3]):[0-5]\d',x["time"])):
@@ -137,7 +140,7 @@ def pay_label(x, locale):
     if key in YEAR:unit=labs[16]
     value=m[0]+(" / "+unit if unit else "")
     if key in FTE: value+=" (FTE)"
-    if key=="solomon-skin-deep":value={"en":"Up to","de":"Bis zu","fr":"Jusqu’à","es":"Hasta","it":"Fino a","uk":"До","ja":"上限","ko":"최대","zh-cn":"最高"}[locale]+" "+value
+    if key in {"solomon-skin-deep","screen-yorkshire-project-manager"}:value={"en":"Up to","de":"Bis zu","fr":"Jusqu’à","es":"Hasta","it":"Fino a","uk":"До","ja":"上限","ko":"최대","zh-cn":"最高"}[locale]+" "+value
     if key in {"acting-film-collective-intake","neath-little-theatre-members","echo-youth-theatre-newsies"}:
         value={"en":"Participation cost","de":"Teilnahmegebühr","fr":"Frais de participation","es":"Coste de participación","it":"Costo di partecipazione","uk":"Вартість участі","ja":"参加費","ko":"참가비","zh-cn":"参与费用"}[locale]+": "+value
     return value
@@ -184,7 +187,8 @@ def render_card(x, locale, translations, copy, checked, original=None):
         if not summary:
             raise ValueError(f"Missing reviewed details: {locale} {x['id']}")
         details=f'<p>{esc(loc)}</p><p>{esc(summary)}</p>{button}'
-        if date:details+=f'<p class="opportunity-added">{esc(ADDED[locale])}: <time datetime="{checked}">{esc(date_label(checked,locale))}</time></p>' 
+        added=x.get("added",checked)
+        if date:details+=f'<p class="opportunity-added">{esc(ADDED[locale])}: <time datetime="{added}">{esc(date_label(added,locale))}</time></p>'
     return (f'<article class="tile opportunity-card" id="{esc(x["id"])}" data-job-expires="{expiry}" data-job-expiry-kind="{expiry_kind}" data-job-kind="{esc(x["kind"])}">'
             '<details class="opportunity-details"><summary>'
             f'<span class="opportunity-head"><strong>{esc(title)}</strong><span> · {esc(x["organization"])}</span></span>'

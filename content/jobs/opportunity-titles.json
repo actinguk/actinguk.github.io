@@ -77,7 +77,8 @@
     "acting-film-collective-intake": "Mitgliedschaft im Acting & Film Collective",
     "kiln-casual-technical-pool": "Bewerberpool für gelegentliche Technikeinsätze",
     "cardboard-citizens-creative-register": "Registrierung für künftige Möglichkeiten in den darstellenden Künsten",
-    "proforca-casting-register": "Castingregister von Proforca"
+    "proforca-casting-register": "Castingregister von Proforca",
+    "screen-yorkshire-project-manager": "Freiberufliche Projektleitung"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -157,7 +158,8 @@
     "acting-film-collective-intake": "Adhésion à l’Acting & Film Collective",
     "kiln-casual-technical-pool": "Vivier de techniciens et techniciennes pour des missions ponctuelles",
     "cardboard-citizens-creative-register": "Inscription pour de futures opportunités dans les arts du spectacle",
-    "proforca-casting-register": "Registre de casting de Proforca"
+    "proforca-casting-register": "Registre de casting de Proforca",
+    "screen-yorkshire-project-manager": "Chef ou cheffe de projet freelance"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -237,7 +239,8 @@
     "acting-film-collective-intake": "Inscripción en el Acting & Film Collective",
     "kiln-casual-technical-pool": "Bolsa de técnicos y técnicas para trabajos puntuales",
     "cardboard-citizens-creative-register": "Registro para futuras oportunidades en las artes escénicas",
-    "proforca-casting-register": "Registro de casting de Proforca"
+    "proforca-casting-register": "Registro de casting de Proforca",
+    "screen-yorkshire-project-manager": "Responsable de proyectos freelance"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -340,7 +343,8 @@
     "turtle-opera-february-2027": "Turtle Opera, progetto di teatro giovanile",
     "kiln-casual-technical-pool": "Elenco di tecnici occasionali",
     "cardboard-citizens-creative-register": "Iscrizione per future opportunità nelle arti performative",
-    "proforca-casting-register": "Registro casting di Proforca"
+    "proforca-casting-register": "Registro casting di Proforca",
+    "screen-yorkshire-project-manager": "Responsabile di progetto freelance"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -443,7 +447,8 @@
     "turtle-opera-february-2027": "Turtle Opera, молодіжний театральний проєкт",
     "kiln-casual-technical-pool": "Кадровий резерв техніків на окремі зміни",
     "cardboard-citizens-creative-register": "Реєстрація для майбутніх можливостей у виконавських мистецтвах",
-    "proforca-casting-register": "Реєстр для кастингів Proforca"
+    "proforca-casting-register": "Реєстр для кастингів Proforca",
+    "screen-yorkshire-project-manager": "Керівник або керівниця проєкту на фрилансі"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -546,7 +551,8 @@
     "turtle-opera-february-2027": "Turtle Opera 青少年演劇プロジェクト",
     "kiln-casual-technical-pool": "臨時技術スタッフ登録",
     "cardboard-citizens-creative-register": "今後の舞台芸術の機会に向けた登録",
-    "proforca-casting-register": "Proforca キャスティング登録"
+    "proforca-casting-register": "Proforca キャスティング登録",
+    "screen-yorkshire-project-manager": "フリーランスのプロジェクトマネージャー"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -649,7 +655,8 @@
     "turtle-opera-february-2027": "Turtle Opera 청소년 연극 프로젝트",
     "kiln-casual-technical-pool": "수시 근무 기술 스태프 인력풀",
     "cardboard-citizens-creative-register": "향후 공연예술 기회 등록",
-    "proforca-casting-register": "Proforca 캐스팅 등록"
+    "proforca-casting-register": "Proforca 캐스팅 등록",
+    "screen-yorkshire-project-manager": "프리랜서 프로젝트 매니저"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -752,6 +759,7 @@
     "turtle-opera-february-2027": "Turtle Opera 青少年戏剧项目",
     "kiln-casual-technical-pool": "临时技术人员人才库",
     "cardboard-citizens-creative-register": "表演艺术后续机会登记",
-    "proforca-casting-register": "Proforca 选角资料库登记"
+    "proforca-casting-register": "Proforca 选角资料库登记",
+    "screen-yorkshire-project-manager": "自由职业项目经理"
   }
 }

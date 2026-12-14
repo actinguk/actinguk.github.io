@@ -1140,6 +1140,18 @@
       "date": null,
       "time": null,
       "existingOnly": true
+    },
+    {
+      "id": "screen-yorkshire-project-manager",
+      "kind": "job",
+      "title": "Freelance project manager",
+      "organization": "Screen Yorkshire / Screen Alliance North",
+      "location": "Northern England, hybrid",
+      "summary": "Lead a training programme for mid-level crew in high-end scripted television. The freelance contract runs from January 2027 to March 2028, for about 80 days. The fee is up to £24,000, depending on experience and agreed deliverables. Applicants must be based in northern England and able to travel across the partner regions.",
+      "url": "https://www.screenyorkshire.co.uk/jobs/",
+      "date": "2026-12-23",
+      "time": null,
+      "added": "2026-12-14"
     }
   ]
 }

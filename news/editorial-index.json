@@ -5122,13 +5122,14 @@
       "developmentKey": "initial-cast",
       "storyKey": "production:one-man-two-guvnors-menier-2027/initial-cast",
       "image": {
-        "src": "https://actinguk.com/news/one-man-two-guvnors-menier-casting-2027-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/one-man-two-guvnors-menier-casting-2027.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Menier_Chocolate_Factory_-_geograph.org.uk_-_4466306.jpg",
+        "alt": "Menier Chocolate Factory on Southwark Street",
+        "credit": "Archive venue photograph: N Chadwick / Geograph, CC BY-SA 2.0; not a production still",
+        "source": "https://commons.wikimedia.org/wiki/File:Menier_Chocolate_Factory_-_geograph.org.uk_-_4466306.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 430,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -5302,13 +5303,14 @@
       "endDate": "2026-12-23",
       "fringePickNote": "A south London festive show for actors interested in how local references land with different people in the same audience.",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/a-ladd-in-peckham-theatre-peckham-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/a-ladd-in-peckham-theatre-peckham-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Theatre_Peckham_-_geograph.org.uk_-_1446009.jpg",
+        "alt": "Theatre Peckham’s former building, photographed in 2009",
+        "credit": "Archive photograph of the former Theatre Peckham building, 2009: Mike Faherty / Geograph, CC BY-SA 2.0; not a production still",
+        "source": "https://commons.wikimedia.org/wiki/File:Theatre_Peckham_-_geograph.org.uk_-_1446009.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -5325,13 +5327,14 @@
       "startDate": "2026-11-14",
       "endDate": "2027-01-03",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/santas-first-christmas-unicorn-james-cousins-2026-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/santas-first-christmas-unicorn-james-cousins-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Keith_Williams_Architects_Unicorn_Theatre.jpg",
+        "alt": "The Unicorn Theatre seen from Tooley Street in Southwark",
+        "credit": "Archive venue photograph: Krw01 / Wikimedia Commons, CC BY-SA 3.0; not a production still",
+        "source": "https://commons.wikimedia.org/wiki/File:Keith_Williams_Architects_Unicorn_Theatre.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 401,
+        "height": 720,
+        "kind": "contextual photograph"
       }
     }
   ]

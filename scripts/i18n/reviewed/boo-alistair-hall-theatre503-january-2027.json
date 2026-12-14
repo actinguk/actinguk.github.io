@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/boo-alistair-hall-theatre503-january-2027.html",
+  "source_sha256": "49aae6ec8ba59a61c54bebebd86d81474e49519e665ea01bd4ade10b2257d309",
+  "translations": {
+    "de": {
+      "title": "Alistair Halls Boo! verbindet eine Geistergeschichte am Meer mit einem Schreibaufruf",
+      "description": "Theatre503 und Theatre Royal Plymouth bringen Halls abendfüllendes London-Debüt nach Battersea. Zu den Januarvorstellungen gehört ein Kurzstückprogramm.",
+      "category": "Produktionsvorschau",
+      "image_alt": "Das Pub The Latchmere in Battersea, Spielstätte von Theatre503",
+      "display_date": "14. Dezember 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Alistair Halls Boo! läuft vom 14. Januar bis zum 6. Februar 2027 im Theatre503. Júlia Levai inszeniert die Koproduktion mit Theatre Royal Plymouth. Das Theater in Battersea bezeichnet es als Halls abendfüllendes Debüt in London und auf Tournee. Die Hauptfigur Bill zieht sich nach Tony in die Wohnung seiner Mutter am Meer zurück und hofft auf einen Neuanfang. Die Bekanntschaft mit einem Barkeeper setzt Begegnungen in Gang, die ihm nicht den einfachen Ausweg bieten, auf den er gehofft hat.",
+        "Theatre503 verknüpft die Produktion mit Rapid Write Response. Wer eine der Voraufführungen vom 14. bis zum 16. Januar besucht, kann laut Theater ein Kurzstück als Reaktion einreichen. Sechs zehnminütige Stücke werden ausgewählt und für die Bühne erarbeitet. Das ist ein Schreibaufruf, kein Casting. Auf der Website finden sich Informationen zu ermäßigten Voraufführungen für Schreibende und zu einer reizärmeren Vorstellung am 23. Januar um 14.30 Uhr.",
+        "Wer spielt und auch schreibt, kann aus der Voraufführung lieber eine konkrete Frage mitnehmen, als die Vorlage nachzuerzählen. Was passiert, wenn eine Figur nicht mehr bloß Trost sucht, sondern einen Fremden um etwas bittet? In einem zehnminütigen Stück kann ein verändertes Ziel in einem gut platzierten Austausch mehr bewirken als der Versuch, den ganzen Abend nachzubilden."
+      ]
+    },
+    "fr": {
+      "title": "Boo! d’Alistair Hall mêle une histoire de fantômes au bord de la mer et une invitation à écrire",
+      "description": "Theatre503 et Theatre Royal Plymouth présentent à Battersea la première pièce longue de Hall à Londres. Un projet de pièces courtes accompagne les avant-premières de janvier.",
+      "category": "Avant-première théâtrale",
+      "image_alt": "Le pub The Latchmere à Battersea, qui abrite Theatre503",
+      "paragraphs": [
+        "Boo!, d’Alistair Hall, se joue à Theatre503 du 14 janvier au 6 février 2027. Júlia Levai met en scène cette coproduction avec Theatre Royal Plymouth, que la salle de Battersea présente comme la première pièce longue de Hall à Londres et en tournée. Bill se réfugie dans l’appartement de sa mère au bord de la mer, après Tony, dans l’espoir de changer d’air. Une rencontre avec un barman l’entraîne dans une série d’événements qui ne lui offrent pas l’échappatoire espérée.",
+        "Le spectacle s’accompagne du programme Rapid Write Response. Les spectateurs des avant-premières du 14 au 16 janvier peuvent proposer une pièce courte en réponse. Six textes de dix minutes sont retenus et travaillés pour la scène. Il s’agit d’un appel à textes, pas d’un appel à interprètes. La salle précise les modalités des avant-premières à tarif réduit pour les auteurs et d’une représentation adaptée le 23 janvier à 14 h 30.",
+        "Pour un comédien qui écrit aussi, mieux vaut parfois repartir de l’avant-première avec une question précise plutôt qu’avec l’intention de refaire la pièce. Que se passe-t-il quand un personnage cesse de chercher du réconfort et commence à demander quelque chose à un inconnu ? En dix minutes, un changement d’objectif dans un échange bien placé peut avoir plus d’effet que de reproduire toute l’intrigue."
+      ],
+      "takeaway": null,
+      "display_date": "14 décembre 2026"
+    },
+    "es": {
+      "title": "Boo!, de Alistair Hall, une un cuento de fantasmas junto al mar y una invitación a escribir",
+      "description": "Theatre503 y Theatre Royal Plymouth llevan a Battersea el debut londinense de Hall con una obra larga, con una iniciativa de piezas breves vinculada a los pases previos de enero.",
+      "category": "Avance teatral",
+      "image_alt": "El pub The Latchmere, en Battersea, donde tiene su sede Theatre503",
+      "paragraphs": [
+        "Boo!, de Alistair Hall, estará en Theatre503 del 14 de enero al 6 de febrero de 2027. Júlia Levai dirige la coproducción con Theatre Royal Plymouth. La sala de Battersea la presenta como el debut de Hall con una obra larga en Londres y en gira. Bill se refugia en el piso de su madre junto al mar, después de Tony, en busca de un cambio. El encuentro con un camarero local da paso a una serie de sucesos que no le ofrecen la salida sencilla que esperaba.",
+        "Theatre503 vincula el montaje a Rapid Write Response. Quien asista a uno de los pases previos del 14 al 16 de enero puede enviar una obra breve en respuesta. Se seleccionan y preparan seis piezas de diez minutos para representarlas. Es una convocatoria de textos, no de intérpretes. En su web, la sala detalla los pases con descuento para dramaturgos y la función distendida del 23 de enero a las 14:30.",
+        "Para quien actúa y también escribe, puede ser útil salir del pase con una pregunta concreta en vez de intentar volver a contar la obra. ¿Qué pasa cuando un personaje deja de buscar consuelo y empieza a pedirle algo a un desconocido? En una pieza de diez minutos, cambiar el objetivo en un intercambio bien elegido puede surtir más efecto que reproducir la trama entera."
+      ],
+      "takeaway": null,
+      "display_date": "14 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "앨리스터 홀의 《Boo!》, 바닷가 유령 이야기와 단막극 공모",
+      "description": "시어터503과 시어터 로열 플리머스가 홀의 런던 장편 데뷔작을 배터시에 올린다. 1월 프리뷰와 연계한 단막극 프로그램도 마련된다.",
+      "category": "공연 프리뷰",
+      "image_alt": "시어터503이 자리한 배터시의 래치미어 펍",
+      "display_date": "2026년 12월 14일",
+      "takeaway": null,
+      "paragraphs": [
+        "앨리스터 홀의 《Boo!》가 2027년 1월 14일부터 2월 6일까지 시어터503에서 공연된다. 줄리아 레바이가 시어터 로열 플리머스와의 공동 제작을 연출한다. 극장에 따르면 홀의 런던 장편 데뷔작이자 첫 투어 장편이다. 토니 이후 변화를 찾던 빌은 바닷가에 있는 어머니의 집으로 가고, 동네 바텐더와 가까워지면서 간단한 도피와는 거리가 먼 만남을 겪는다.",
+        "시어터503은 이 공연을 Rapid Write Response와 연계한다. 1월 14~16일 프리뷰 관람객은 작품에 응답하는 단막극을 제출할 수 있다. 선정된 10분짜리 작품 여섯 편은 무대 공연을 위해 개발된다. 배우 모집이 아닌 창작 공모다. 작가 할인 프리뷰와 1월 23일 오후 2시 30분의 릴랙스드 공연은 극장 페이지에 안내돼 있다.",
+        "글도 쓰는 배우라면 원작을 다시 말하기보다 한 가지 질문을 가지고 극장을 나서는 것이 좋다. 위안을 찾던 인물이 낯선 사람에게 무언가를 부탁하기 시작하면 어떻게 될까. 10분짜리 극에서는 한 대화의 목표를 바꾸는 편이 장편의 줄거리를 재현하는 것보다 효과적일 수 있다."
+      ]
+    },
+    "zh-cn": {
+      "title": "阿利斯泰尔·霍尔的《Boo!》带来海边鬼故事，也邀请观众动笔",
+      "description": "Theatre503与普利茅斯皇家剧院把霍尔的首部长篇伦敦作品带到巴特西，还为1月的预演安排了短剧创作活动。",
+      "category": "演出预告",
+      "image_alt": "巴特西的拉奇米尔酒馆，Theatre503所在地",
+      "display_date": "2026年12月14日",
+      "takeaway": null,
+      "paragraphs": [
+        "阿利斯泰尔·霍尔的《Boo!》将于2027年1月14日至2月6日在Theatre503演出，由茹莉娅·莱瓦伊执导，Theatre503与普利茅斯皇家剧院联合制作。巴特西的这家剧院称，这是霍尔首部在伦敦上演并巡演的长篇剧作。经历了与托尼有关的变故之后，主人公比尔来到母亲的海滨公寓，想换一种生活。他结识了当地一位酒保，由此接连遭遇一些事，没能如愿一走了之。",
+        "Theatre503为这部戏配套推出Rapid Write Response短剧创作活动。剧院称，凡观看1月14日至16日任一场预演的观众，都可提交一部受到演出启发的短剧。主办方将选出六部十分钟作品，进一步打磨并搬上舞台。这是征稿，不是公开招募演员。官网还列出了面向写作者的预演优惠以及1月23日下午2点30分的友好场次信息。",
+        "对也写戏的演员来说，看完预演带走一个具体问题，可能比想着如何重讲全剧更有用。比如，人物什么时候不再只求安慰，转而向一个陌生人有所求？十分钟的短剧里，让人物在一场安排恰当的对话中改变目标，往往比复述整晚的情节更有效。"
+      ]
+    },
+    "ja": {
+      "title": "アリステア・ホールの『Boo!』、海辺の怪談から短編戯曲の募集へ",
+      "description": "シアター503とシアター・ロイヤル・プリマスがバタシーでホールのロンドン長編デビュー作を上演。1月のプレビューに連動した短編戯曲企画も行われる。",
+      "category": "公演プレビュー",
+      "image_alt": "シアター503が入るバタシーのパブ、ザ・ラッチミア",
+      "display_date": "2026年12月14日",
+      "takeaway": null,
+      "paragraphs": [
+        "アリステア・ホールの『Boo!』は、2027年1月14日から2月6日までシアター503で上演される。シアター・ロイヤル・プリマスとの共同制作で、ユーリア・レヴァイが演出。劇場によれば、ホールにとってロンドンとツアーでの長編デビューとなる。トニーとのことを経て、ビルは気分を変えようと海辺の母親の家へ向かうが、地元のバーテンダーとの交流から、単なる気晴らしでは済まない出会いが続く。",
+        "劇場は公演とRapid Write Responseを連動させる。1月14日から16日までのプレビューを観た人は、作品に応答する短編戯曲を提出できる。10分の戯曲が6本選ばれ、上演に向けて練り上げられる。出演者ではなく作品の募集だ。作家向け割引プレビューと1月23日午後2時30分のリラックスド公演は公式ページに案内がある。",
+        "書くこともある俳優なら、原作の語り直しを考えるより、具体的な問いを一つ持ち帰るとよい。癒やしを求めていた人物が、知らない相手に何かを頼み始めたらどうなるか。10分の戯曲では、元の筋書きを再現するより、一つのやりとりで人物の目的を変える方が大きな効果を生むことがある。"
+      ]
+    },
+    "it": {
+      "title": "Boo! di Alistair Hall unisce una storia di fantasmi al mare e un invito a scrivere",
+      "description": "Theatre503 e Theatre Royal Plymouth portano a Battersea il debutto londinese di Hall con un testo di lunga durata. Alle anteprime di gennaio è legata un’iniziativa per testi brevi.",
+      "category": "Anteprima teatrale",
+      "image_alt": "Il pub The Latchmere a Battersea, sede del Theatre503",
+      "display_date": "14 dicembre 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Boo! di Alistair Hall è al Theatre503 dal 14 gennaio al 6 febbraio 2027. Júlia Levai dirige la coproduzione con il Theatre Royal Plymouth. La sala di Battersea la presenta come il debutto di Hall a Londra e in tournée con un testo di lunga durata. Bill, il protagonista, dopo Tony si rifugia nell’appartamento della madre al mare sperando di ripartire. L’incontro con un barista del posto dà il via a una serie di incontri che non gli offrono la fuga facile che cercava.",
+        "Theatre503 abbina lo spettacolo a Rapid Write Response. Chi assiste a una delle anteprime dal 14 al 16 gennaio può inviare un testo breve in risposta, spiega il teatro. Sei lavori da dieci minuti vengono scelti e sviluppati per la scena. È un invito a scrivere, non un casting. Sul sito si trovano i dettagli delle anteprime a prezzo ridotto per chi scrive e della rappresentazione a stimoli ridotti del 23 gennaio alle 14.30.",
+        "Per chi recita e scrive può essere utile uscire dall’anteprima con una domanda precisa, senza cercare di riscrivere la storia. Che cosa succede quando un personaggio smette di cercare un po’ di conforto e comincia a chiedere qualcosa a uno sconosciuto? In dieci minuti, cambiare l’obiettivo in uno scambio ben collocato può fare più che provare a riprodurre tutto lo spettacolo."
+      ]
+    },
+    "uk": {
+      "title": "«Boo!» Алістера Голла поєднує приморську історію про привидів із запрошенням до письма",
+      "description": "Theatre503 і Theatre Royal Plymouth привозять до Баттерсі першу повноформатну п’єсу Голла в Лондоні. З січневими передпоказами пов’язана програма коротких п’єс.",
+      "category": "Анонс вистави",
+      "image_alt": "Паб The Latchmere в Баттерсі, де працює Theatre503",
+      "display_date": "14 грудня 2026 року",
+      "takeaway": null,
+      "paragraphs": [
+        "П’єса Алістера Голла «Boo!» ітиме в Theatre503 з 14 січня до 6 лютого 2027 року. Джулія Леваї ставить її у копродукції з Theatre Royal Plymouth. Театр у Баттерсі називає її повноформатним дебютом Голла в Лондоні й на гастролях. Після історії з Тоні головний герой Білл їде до матері в приморську квартиру, сподіваючись на зміни. Знайомство з місцевим барменом спричиняє низку зустрічей, які не дають йому просто втекти від минулого.",
+        "Theatre503 пов’язує виставу з програмою Rapid Write Response. Театр повідомляє, що всі, хто відвідає один із передпоказів з 14 до 16 січня, можуть подати коротку п’єсу у відповідь. Шість десятихвилинних робіт оберуть і підготують до показу. Це запрошення для авторів, а не набір виконавців. На сайті театру є подробиці про пільгові передпокази для авторів та адаптований показ 23 січня о 14:30.",
+        "Акторові, який також пише, корисно винести з передпоказу одне конкретне питання, а не задум переказати оригінал. Що відбувається, коли герой перестає шукати розради й починає чогось просити в незнайомої людини? У десятихвилинній п’єсі зміна мети персонажа в одному вдало розміщеному діалозі може зробити більше, ніж спроба відтворити весь сюжет вечора."
+      ]
+    }
+  }
+}

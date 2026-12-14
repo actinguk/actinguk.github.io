@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/news/jerwood-royal-court-commissioning-2027-writer-producer-partnerships.html",
+  "source_sha256": "396c1aa9e35e29e84f96b01417449f685b5c5e130daa19b2244c3f1e506697c3",
+  "translations": {
+    "de": {
+      "title": "Royal Court fördert Autorinnen und Autoren mit einem Produktionspartner",
+      "description": "Sechs Zuschüsse von 4.000 bis 6.000 Pfund helfen britischen Produzenten, neue Stücke in Auftrag zu geben. Bewerbungsschluss ist am 11. Januar um 12 Uhr.",
+      "category": "Neue Dramatik",
+      "image_alt": "Das Royal Court Theatre am Sloane Square",
+      "display_date": "14. Dezember 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Das Jerwood Royal Court Commissioning Scheme nimmt Bewerbungen für 2027 entgegen. Es unterstützt Produktionsorganisationen bei der Finanzierung neuer Stücke. Sechs Zuschüsse von 4.000 bis 6.000 Pfund stehen laut Royal Court zur Verfügung. Das Geld geht an den Produktionspartner und dient der ersten Zahlung für das Auftragswerk. Die Frist endet am 11. Januar 2027 um 12 Uhr. Das Programm verspricht keine Aufführung am Royal Court und ist kein Castingaufruf.",
+        "Bewerben kann sich nur eine Partnerschaft aus einem Dramatiker oder einer Dramatikerin und einer britischen Produktionsfirma oder Spielstätte. Weder einzelne Schreibende noch freiberufliche Einzelproduzenten können sich allein bewerben. Schreibpraxis muss nachweisbar sein, darf aber laut Richtlinien aus jedem Rahmen stammen. Das Stück muss eigenständig sein und darf noch nicht in Auftrag gegeben worden sein. Eine frühere Aufführung beim vorgeschlagenen Partner schließt die Bewerbung nicht zwingend aus, ein früherer vollständiger Schreibauftrag von diesem Partner dagegen schon.",
+        "Für Schauspielerinnen und Schauspieler, die eigene Stoffe entwickeln, ist der Unterschied wichtig: Hier geht es nicht darum, einem Theater in der Hoffnung auf einen Produzenten ein Manuskript zu schicken. Gefördert werden Schreibende und Partner, die bereits wissen, wie sie das Stück weiterentwickeln wollen. Die Fragen sind vorab verfügbar; das Onlineformular lässt sich nicht zwischenspeichern. Die Hinweise gibt es auch in britischer Gebärdensprache, als Audio und in Großdruck."
+      ]
+    },
+    "fr": {
+      "title": "Le Royal Court invite les auteurs à candidater avec un producteur",
+      "description": "Six aides de 4 000 à 6 000 £ aideront des structures britanniques à commander des pièces originales. Date limite : le 11 janvier à midi.",
+      "category": "Écriture contemporaine",
+      "image_alt": "Le Royal Court Theatre à Sloane Square",
+      "paragraphs": [
+        "Les candidatures au Jerwood Royal Court Commissioning Scheme 2027 sont ouvertes. Le dispositif aide des structures de production à financer de nouvelles pièces. Le Royal Court annonce six aides de 4 000 à 6 000 £, versées au partenaire producteur pour soutenir le premier versement d’une commande. La date limite est le 11 janvier 2027 à midi. Il ne s’agit ni d’une promesse de programmation au Royal Court ni d’un appel à interprètes.",
+        "La candidature associe un dramaturge et une compagnie ou une salle de production britannique. Ni un auteur seul ni un producteur indépendant à titre individuel ne peuvent candidater. Le dramaturge doit pouvoir justifier d’une pratique de l’écriture, quelle qu’en soit l’échelle. La pièce, originale, ne doit pas avoir déjà fait l’objet d’une commande. Une présentation ou une production antérieure par le partenaire envisagé n’est pas forcément éliminatoire, contrairement à une commande complète passée par ce même partenaire.",
+        "Pour les comédiens qui développent leur propre travail, la distinction est importante : on n’envoie pas un texte à un théâtre dans l’espoir qu’il trouve un producteur. Le programme appuie un auteur et un partenaire qui savent déjà comment poursuivre le projet. Le Royal Court fournit les questions du formulaire à l’avance, car la saisie en ligne ne peut pas être sauvegardée en cours de route. Le guide existe aussi en langue des signes britannique (BSL), en audio et en grands caractères."
+      ],
+      "takeaway": null,
+      "display_date": "14 décembre 2026"
+    },
+    "es": {
+      "title": "El Royal Court pide a los dramaturgos que se presenten con un productor",
+      "description": "Seis ayudas de entre 4.000 y 6.000 libras permitirán que entidades del Reino Unido encarguen obras originales. El plazo termina al mediodía del 11 de enero.",
+      "category": "Nueva dramaturgia",
+      "image_alt": "Royal Court Theatre, en Sloane Square",
+      "paragraphs": [
+        "Ya está abierto el plazo del Jerwood Royal Court Commissioning Scheme 2027, que ayuda a entidades de producción a financiar obras nuevas. El Royal Court anuncia seis ayudas de 4.000 a 6.000 libras, que se abonan a la entidad coproponente para sufragar el primer pago del encargo. El plazo termina al mediodía del 11 de enero de 2027. El programa no garantiza un montaje en el Royal Court y no es una convocatoria de reparto.",
+        "La solicitud debe ser conjunta entre un dramaturgo y una compañía productora o una sala del Reino Unido. No pueden presentarse un autor en solitario ni un productor autónomo a título individual. El dramaturgo debe acreditar experiencia de escritura, sin que importe su escala. La obra tiene que ser original y no haber sido encargada previamente. Un montaje o una presentación anterior a cargo de la entidad propuesta no excluye necesariamente la candidatura, pero un encargo completo anterior de esa misma entidad sí.",
+        "Para quienes además de actuar desarrollan obra propia, la diferencia importa: no se trata de enviar un texto a un teatro con la esperanza de que le encuentre productor. La ayuda es para un dramaturgo y un socio que ya saben cómo quieren avanzar. El Royal Court facilita las preguntas por adelantado, pues el formulario en línea no se puede guardar a medias. Las orientaciones también están disponibles en lengua de signos británica (BSL), audio y letra grande."
+      ],
+      "takeaway": null,
+      "display_date": "14 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "로열 코트 신작 위촉 지원, 극작가와 제작 파트너의 공동 신청 접수",
+      "description": "영국의 제작 단체가 독창적인 희곡을 위촉할 수 있도록 4,000~6,000파운드의 지원금 여섯 건을 제공한다. 마감은 1월 11일 정오다.",
+      "category": "신작 희곡",
+      "image_alt": "슬론 스퀘어의 로열 코트 시어터",
+      "display_date": "2026년 12월 14일",
+      "takeaway": null,
+      "paragraphs": [
+        "새 희곡의 제작 위촉을 돕는 2027년 저우드 로열 코트 위촉 지원 사업이 신청을 받는다. 총 여섯 건에 4,000~6,000파운드를 지급하며, 제작 파트너가 위촉 계약의 첫 지급분에 사용한다. 마감은 2027년 1월 11일 정오다. 로열 코트에서의 공연을 보장하지 않으며 캐스팅 공고도 아니다.",
+        "극작가는 영국의 제작사 또는 제작 극장과 공동으로 신청해야 한다. 작가 단독이나 개인 프리랜서 제작자는 신청할 수 없다. 규모와 관계없이 확인할 수 있는 집필 이력이 필요하다. 제안작은 독창적이고 이미 위촉되지 않은 희곡이어야 한다. 같은 파트너가 이전 작품을 공연했더라도 반드시 제외되는 것은 아니지만, 정식 위촉을 받은 적이 있다면 신청할 수 없다.",
+        "직접 작품을 만드는 배우에게 중요한 차이다. 대본을 내면 제작자를 찾아 주는 제도가 아니라, 이미 함께 작품을 추진할 계획을 세운 극작가와 파트너를 돕는다. 로열 코트는 신청서 질문을 미리 제공하며, 온라인 양식은 작성 도중 저장할 수 없다. 영국 수어, 오디오, 큰글자 안내도 제공한다."
+      ]
+    },
+    "zh-cn": {
+      "title": "皇家宫廷剧院新一轮委约计划要求编剧携制作方共同申请",
+      "description": "六笔4000至6000英镑的资助将帮助英国制作机构委约原创剧本，申请于1月11日中午截止。",
+      "category": "剧本新作",
+      "image_alt": "斯隆广场的皇家宫廷剧院",
+      "display_date": "2026年12月14日",
+      "takeaway": null,
+      "paragraphs": [
+        "2027年杰伍德皇家宫廷剧院委约计划现已开放申请，旨在帮助制作机构支付新剧本的委约费用。皇家宫廷剧院表示，此轮共设六笔资助，每笔4000至6000英镑，款项支付给合作制作方，用于支持委约的首笔付款。申请截止时间是2027年1月11日中午。获选并不意味着作品将在皇家宫廷剧院上演，此次也不是招募演员。",
+        "申请者须由一名剧作家与英国制作公司或剧院合作提出；剧作家个人或自由制片人个人不能单独申请。剧作家须能证明有写作经历，规模不限；拟申报剧本必须原创，且尚未获得委约。合作方曾制作或呈现过这位作者的剧作，并不必然影响资格，但曾向其发出完整的创作委约则不符合要求。",
+        "对自己也在创作的演员来说，这个区别很重要：这不是把剧本寄给剧院、等对方替你找制作人的机会。资助对象是已经知道如何共同推进作品的剧作家和合作方。皇家宫廷剧院提前公布表格问题，在线申请不能中途保存。申请指南也有英国手语、音频和大字版。"
+      ]
+    },
+    "ja": {
+      "title": "ロイヤル・コートの新作委嘱助成、劇作家と制作団体の共同申請を募集",
+      "description": "英国の制作団体によるオリジナル戯曲の委嘱を、1件4,000〜6,000ポンドの助成6件で支援する。締め切りは1月11日正午。",
+      "category": "新作戯曲",
+      "image_alt": "スローン・スクエアのロイヤル・コート・シアター",
+      "display_date": "2026年12月14日",
+      "takeaway": null,
+      "paragraphs": [
+        "新作戯曲の委嘱を支援する2027年のJerwood Royal Court Commissioning Schemeが申請を受け付けている。4,000〜6,000ポンドの助成を6件、制作側に支給し、委嘱料の初回支払いに充てる。締め切りは2027年1月11日正午。ロイヤル・コートでの上演を確約するものではなく、出演者募集でもない。",
+        "劇作家と英国の制作会社または劇場が共同で申請する。劇作家単独や個人のフリーランス・プロデューサーは対象外。規模にかかわらず、執筆実績を示す必要がある。提案作は未委嘱のオリジナル戯曲でなければならない。相手の団体が過去作を上演しただけなら必ずしも対象外ではないが、正式な委嘱を受けたことがある場合は申請できない。",
+        "自作を育てる俳優にとって大切な区別がある。戯曲を送って制作側を見つける制度ではなく、進め方をすでに話し合っている劇作家と制作団体を支える。応募フォームの設問は事前に確認でき、ウェブ上での入力は途中保存できない。案内は英国手話、音声、大活字版でも提供されている。"
+      ]
+    },
+    "it": {
+      "title": "Royal Court: per i nuovi testi si presenta domanda con un produttore",
+      "description": "Sei contributi da 4.000 a 6.000 sterline aiutano le strutture britanniche a commissionare nuove opere. Scadenza: mezzogiorno dell’11 gennaio.",
+      "category": "Nuova drammaturgia",
+      "image_alt": "Il Royal Court Theatre a Sloane Square",
+      "display_date": "14 dicembre 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Sono aperte le candidature al Jerwood Royal Court Commissioning Scheme 2027, che aiuta gli enti di produzione a finanziare nuovi testi teatrali. Il Royal Court prevede sei contributi da 4.000 a 6.000 sterline, versati al partner produttivo per coprire la prima rata della commissione. Le domande si chiudono a mezzogiorno dell’11 gennaio 2027. Il programma non garantisce una messa in scena al Royal Court e non è un casting.",
+        "La domanda deve arrivare da un partenariato tra un drammaturgo e una compagnia di produzione o un teatro del Regno Unito, non da un autore da solo né da un produttore freelance a titolo individuale. L’autore deve poter documentare un percorso di scrittura, anche su piccola scala. Il testo deve essere originale e non ancora commissionato. Aver già presentato o prodotto un lavoro con il partner non esclude necessariamente la candidatura; aver ricevuto da quello stesso partner una commissione completa sì.",
+        "Per chi recita e sviluppa progetti propri conta la distinzione: non si manda un copione al teatro nella speranza che trovi un produttore. Si sostiene una coppia di autore e partner che ha già deciso come portare avanti il lavoro. Le domande del modulo sono consultabili in anticipo, perché non è possibile salvare una compilazione a metà. Le istruzioni sono disponibili anche in lingua dei segni britannica, in audio e a caratteri grandi."
+      ]
+    },
+    "uk": {
+      "title": "Royal Court приймає заявки на замовлення п’єс від драматургів у партнерстві з продюсерами",
+      "description": "Шість грантів від £4 000 до £6 000 допоможуть британським організаціям замовити оригінальні п’єси. Заявки приймають до полудня 11 січня.",
+      "category": "Нова драматургія",
+      "image_alt": "Театр Royal Court на площі Слоун-сквер",
+      "display_date": "14 грудня 2026 року",
+      "takeaway": null,
+      "paragraphs": [
+        "Відкрито прийом заявок на Jerwood Royal Court Commissioning Scheme 2027 року. Програма допомагає продюсерським організаціям оплачувати замовлення нових п’єс. Royal Court пропонує шість грантів від £4 000 до £6 000. Кошти отримає партнер-виробник як підтримку першої виплати за замовлення. Термін подання — полудень 11 січня 2027 року. Програма не гарантує постановки в Royal Court і не є кастингом.",
+        "Заявку мають спільно подати драматург і британська продюсерська компанія або театр. Самостійні заявки від драматургів чи продюсерів-фрилансерів не приймають. Драматург має підтвердити досвід письма будь-якого масштабу. Запропонований твір має бути оригінальним і ще не замовленим. Попередня постановка чи презентація твору цим партнером не обов’язково виключає участь, але попереднє повне замовлення від того самого партнера виключає її.",
+        "Для акторів, які розробляють власні роботи, різниця важлива: тут не йдеться про те, щоб надіслати текст у театр і чекати, поки він знайде продюсера. Програма підтримує драматурга й партнера, які вже домовилися, як розвивати роботу. Royal Court публікує запитання форми заздалегідь, а заповнену частину онлайн-форми не можна зберегти. Інструкції доступні також британською жестовою мовою, в аудіоформаті та великим шрифтом."
+      ]
+    }
+  }
+}

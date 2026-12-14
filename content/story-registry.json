@@ -2546,6 +2546,19 @@
       "developmentKey": "park90-world-premiere",
       "venue": "Park Theatre, Park90",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/boo-alistair-hall-theatre503-january-2027.html",
+      "date": "2026-12-14",
+      "title": "Alistair Hall’s Boo! pairs a seaside ghost story with a writing invitation",
+      "description": "Theatre503 and Theatre Royal Plymouth bring Hall’s full-length London debut to Battersea, with a short-play initiative linked to January previews.",
+      "category": "Production preview",
+      "source": "https://theatre503.com/whats-on/boo/",
+      "storyKey": "boo-alistair-hall/theatre503-run-and-rapid-write-response",
+      "subjectKey": "boo-alistair-hall",
+      "developmentKey": "theatre503-run-and-rapid-write-response",
+      "venue": "Theatre503",
+      "status": "published"
     }
   ],
   "removed": [

@@ -5154,6 +5154,30 @@
         "height": 1600,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/boo-alistair-hall-theatre503-january-2027.html",
+      "date": "2026-12-14",
+      "title": "Alistair Hall’s Boo! pairs a seaside ghost story with a writing invitation",
+      "description": "Theatre503 and Theatre Royal Plymouth bring Hall’s full-length London debut to Battersea, with a short-play initiative linked to January previews.",
+      "category": "Production preview",
+      "source": "https://theatre503.com/whats-on/boo/",
+      "subjectKey": "boo-alistair-hall",
+      "developmentKey": "theatre503-run-and-rapid-write-response",
+      "storyKey": "boo-alistair-hall/theatre503-run-and-rapid-write-response",
+      "venue": "Theatre503",
+      "startDate": "2027-01-14",
+      "endDate": "2027-02-06",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Latchmere_Theatre_pub%2C_Battersea._-_geograph.org.uk_-_29529.jpg",
+        "alt": "The Latchmere pub in Battersea, home of Theatre503",
+        "credit": "Archive venue photograph: Noel Foster / Geograph, CC BY-SA 2.0; not a production still",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Latchmere_Theatre_pub,_Battersea._-_geograph.org.uk_-_29529.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

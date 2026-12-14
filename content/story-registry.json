@@ -2571,6 +2571,81 @@
       "subjectKey": "jerwood-royal-court-commissioning-2027",
       "developmentKey": "january-applications-open",
       "status": "published"
+    },
+    {
+      "url": "/news/purpose-royal-court-kalyne-coleman-phylicia-rashad.html",
+      "date": "2026-12-14",
+      "title": "Kalyne Coleman joins the Broadway ensemble for Purpose at the Royal Court",
+      "description": "Phylicia Rashad directs the European premiere of Branden Jacobs-Jenkins’s family drama, opening in London on 16th January.",
+      "category": "Theatre",
+      "source": "https://royalcourttheatre.com/events/purpose/",
+      "storyKey": "purpose-royal-court-2027/london-company-and-venue",
+      "subjectKey": "purpose-royal-court-2027",
+      "developmentKey": "london-company-and-venue",
+      "status": "published"
+    },
+    {
+      "url": "/news/old-vic-christmas-carol-lowry-salford-transfer-2026.html",
+      "date": "2026-12-14",
+      "title": "The Old Vic takes its Christmas Carol to Salford",
+      "description": "Matthew Warchus’s staging opens at Lowry on 11th December, its first run in another UK city since its 2017 premiere.",
+      "category": "Theatre production",
+      "source": "https://www.thelowry.com/whats-on/a-christmas-carol-n5zf",
+      "storyKey": "production:old-vic-christmas-carol-lowry-2026/first-uk-transfer-opening",
+      "subjectKey": "production:old-vic-christmas-carol-lowry-2026",
+      "developmentKey": "first-uk-transfer-opening",
+      "status": "published"
+    },
+    {
+      "url": "/news/channel-four-the-siege-dyer-morrissey-malhees-first-look-2026.html",
+      "date": "2026-12-14",
+      "title": "Channel 4 gives a first look at Danny Dyer, David Morrissey and Motaz Malhees in The Siege",
+      "description": "Three character images introduce Will Smith’s adaptation of Ben Macintyre’s book, due on Channel 4 in 2027.",
+      "category": "Television",
+      "source": "https://www.channel4.com/press/news/first-look-imagery-release-channel-4-drama-siege-starring-danny-dyer-david-morrisey-and",
+      "storyKey": "production:the-siege-channel-four-2027/first-look-character-images-december-2026",
+      "subjectKey": "production:the-siege-channel-four-2027",
+      "developmentKey": "first-look-character-images-december-2026",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/a-christmas-wish-lets-all-dance-jacksons-lane-2026.html",
+      "date": "2026-12-14",
+      "title": "A thirty-minute ballet makes a friendship visible in Highgate",
+      "description": "Let’s All Dance brings A Christmas Wish to Jacksons Lane from 15th to 20th December, with a fairy, an elf and a story told in movement.",
+      "category": "Fringe preview",
+      "source": "https://lets-all-dance.co.uk/pf/a-christmas-wish/",
+      "storyKey": "production:a-christmas-wish-lets-all-dance-highgate-2026/jacksons-lane-family-run",
+      "subjectKey": "production:a-christmas-wish-lets-all-dance-highgate-2026",
+      "developmentKey": "jacksons-lane-family-run",
+      "venue": "Jacksons Lane, Highgate",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/a-ladd-in-peckham-theatre-peckham-2026.html",
+      "date": "2026-12-14",
+      "title": "A Ladd in Peckham tells its festive story close to home",
+      "description": "Theatre Peckham’s festive show uses local references, original songs and movement to tell its own version of Aladdin.",
+      "category": "Festive theatre",
+      "source": "https://theatrepeckham.co.uk/show/a-ladd-in-peckham/",
+      "storyKey": "production:a-ladd-in-peckham-theatre-peckham-2026/theatre-peckham-december-run",
+      "subjectKey": "production:a-ladd-in-peckham-theatre-peckham-2026",
+      "developmentKey": "theatre-peckham-december-run",
+      "venue": "Theatre Peckham",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/santas-first-christmas-unicorn-james-cousins-2026.html",
+      "date": "2026-12-14",
+      "title": "The Unicorn gives Santa a night off in a dance-led Christmas show",
+      "description": "James Cousins directs and choreographs the Unicorn Theatre’s picture-book adaptation, running into January.",
+      "category": "Young audiences",
+      "source": "https://www.unicorntheatre.com/events/santas-first-christmas",
+      "storyKey": "production:santas-first-christmas-unicorn-2026/southwark-festive-run",
+      "subjectKey": "production:santas-first-christmas-unicorn-2026",
+      "developmentKey": "southwark-festive-run",
+      "venue": "Unicorn Theatre",
+      "status": "published"
     }
   ],
   "removed": [

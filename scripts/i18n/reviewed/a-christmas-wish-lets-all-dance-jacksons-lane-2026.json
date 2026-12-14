@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/a-christmas-wish-lets-all-dance-jacksons-lane-2026.html",
+  "source_sha256": "8228ee0811a02de446f5b3ed63e989a3d0860dbc9d292cb11645c98abe981b8c",
+  "translations": {
+    "de": {
+      "title": "Ein halbstündiges Ballett macht in Highgate eine Freundschaft sichtbar",
+      "description": "Let’s All Dance bringt A Christmas Wish vom 15. bis 20. Dezember nach Jacksons Lane: mit einer Fee, einem Elf und einer Geschichte, die Bewegung erzählt.",
+      "category": "Fringe-Vorschau",
+      "image_alt": "Jacksons Lane Arts Centre in Highgate, fotografiert im September 2026",
+      "display_date": "14. Dezember 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Fern ist eine Weihnachtsfee, Eggnog ein Elf. Das Wichtigste in ihrer Geschichte ist nicht das Päckchen, das sie austauschen, sondern was es mit ihrer Beziehung macht. A Christmas Wish der Let’s All Dance Ballet Company gastiert vom 15. bis zum 20. Dezember in Jacksons Lane in Highgate. Die Kompanie empfiehlt das Ballett Kindern bis acht Jahren und ihren Familien. Die Aufführung dauert 30 Minuten; danach kann man sich mit den Tänzerinnen und Tänzern fotografieren lassen.",
+        "Bei Familienstücken fragt man oft, ob die Aufmerksamkeit der Kinder hält. Für Darstellende ist interessanter, ob das Publikum eine Veränderung in einer Beziehung erkennt, bevor jemand sie erklärt. Spielt eine Geschenkübergabe ohne Dialog: Eine Person hat einen Grund, mit dem Überreichen zu zögern, die andere einen Grund, nicht gleich zuzugreifen. Das Publikum soll merken, wer zuerst die Distanz überbrückt. Je kleiner die Handlung, desto klarer müssen sich beide über ihre Bedeutung sein.",
+        "Darum ist ein kurzes Ballett mit zwei leicht erkennbaren Figuren eine gute Anschauung für Schauspielerinnen und Schauspieler, die mit wenig Dialog arbeiten. Die kurze Dauer lässt wenig Platz für schmückende Gesten. Jede Verlagerung der Aufmerksamkeit kann einen Teil der Geschichte erzählen."
+      ]
+    },
+    "fr": {
+      "title": "Un ballet de trente minutes donne corps à une amitié à Highgate",
+      "description": "Let’s All Dance présente A Christmas Wish à Jacksons Lane du 15 au 20 décembre, avec une fée, un elfe et une histoire racontée par le mouvement.",
+      "category": "Avant-première indépendante",
+      "image_alt": "Le Jacksons Lane Arts Centre de Highgate, photographié en septembre 2026",
+      "paragraphs": [
+        "Fern est une fée de Noël, Eggnog un elfe. Dans leur histoire, l’essentiel n’est pas le cadeau qu’ils échangent, mais l’effet de cet échange sur leur relation. A Christmas Wish, présenté par Let’s All Dance Ballet Company, se joue à Jacksons Lane, à Highgate, du 15 au 20 décembre. La compagnie recommande ce ballet aux enfants jusqu’à huit ans et à leur famille. Elle annonce trente minutes de spectacle et la possibilité de prendre une photo avec les danseurs ensuite.",
+        "On juge souvent un spectacle familial à sa capacité à retenir l’attention des plus jeunes. Pour l’interprète, une question plus intéressante est de savoir si le public perçoit un changement dans la relation avant qu’on le lui explique. Essayez de jouer un échange de cadeaux sans dialogue. Donnez à l’un une raison d’hésiter à tendre l’objet et à l’autre une raison de ne pas le prendre aussitôt. Le public pourra remarquer qui franchit le premier la distance qui les sépare. Plus l’action est petite, plus les deux interprètes doivent s’accorder sur son sens.",
+        "Voilà pourquoi un ballet bref aux deux personnages aisément reconnaissables peut nourrir le travail des comédiens qui disposent de peu de dialogue. Le format laisse peu de place à un geste purement décoratif ; chaque déplacement de l’attention peut faire avancer le récit."
+      ],
+      "takeaway": null,
+      "display_date": "14 décembre 2026"
+    },
+    "es": {
+      "title": "Un ballet de treinta minutos da forma a una amistad en Highgate",
+      "description": "Let’s All Dance lleva A Christmas Wish a Jacksons Lane del 15 al 20 de diciembre, con un hada, un elfo y una historia contada mediante el movimiento.",
+      "category": "Avance de teatro alternativo",
+      "image_alt": "Jacksons Lane Arts Centre, en Highgate, fotografiado en septiembre de 2026",
+      "paragraphs": [
+        "Fern es un hada navideña y Eggnog, un elfo. Lo importante en su historia no es el paquete que se intercambian, sino cómo ese gesto cambia su relación. A Christmas Wish, de Let’s All Dance Ballet Company, se presenta en Jacksons Lane, en Highgate, del 15 al 20 de diciembre. La compañía recomienda el ballet a familias con niños de hasta ocho años. Anuncia una duración de treinta minutos y la posibilidad de hacerse una foto con los bailarines al terminar.",
+        "Los espectáculos familiares suelen juzgarse por su capacidad para retener la atención de los más pequeños. Para un intérprete, una prueba más interesante es si el público percibe un cambio en la relación antes de que nadie se lo explique. Probad a representar un intercambio de regalos sin diálogo. Dad a una persona un motivo para dudar antes de entregar el objeto y a la otra, uno para no cogerlo enseguida. Dejad que el público vea quién salva primero la distancia entre ambos. Cuanto más pequeño sea el gesto, más claro debe estar para los dos lo que significa.",
+        "Por eso un ballet breve con dos personajes reconocibles puede resultar útil a intérpretes que trabajan con poco diálogo. Apenas hay tiempo para un gesto que solo adorne la escena: cada cambio de atención puede contar una parte de la historia."
+      ],
+      "takeaway": null,
+      "display_date": "14 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "하이게이트의 30분 발레, 우정을 몸짓으로 보여 주다",
+      "description": "렛츠 올 댄스가 12월 15~20일 잭슨스 레인에서 요정과 엘프의 이야기를 움직임으로 전하는 《A Christmas Wish》를 공연한다.",
+      "category": "프린지 공연 프리뷰",
+      "image_alt": "2026년 9월에 촬영한 하이게이트 잭슨스 레인 아트센터",
+      "display_date": "2026년 12월 14일",
+      "takeaway": null,
+      "paragraphs": [
+        "펀은 크리스마스 요정, 에그노그는 엘프다. 이 이야기에서 중요한 것은 주고받는 소포보다 그것이 둘의 관계를 어떻게 바꾸는가다. 렛츠 올 댄스 발레 컴퍼니의 《A Christmas Wish》는 12월 15~20일 하이게이트의 잭슨스 레인에서 공연된다. 8세 이하 어린이와 가족에게 권하는 30분 공연으로, 끝난 뒤에는 무용수와 사진을 찍을 수 있다.",
+        "가족 공연은 어린 관객의 집중력을 유지하는가로 평가되곤 하지만, 배우에게 더 흥미로운 시험은 설명하지 않아도 관계의 변화가 보이는가다. 대사 없이 선물을 교환해 보자. 한 사람에게는 건네기를, 다른 사람에게는 바로 받기를 망설일 이유를 준다. 두 사람 중 누가 먼저 거리를 좁히는지 관객이 알아차리게 한다. 동작이 작을수록 그 의미에 대한 두 배우의 합의는 더 명확해야 한다.",
+        "등장인물이 뚜렷한 짧은 발레는 대사가 적은 작업을 하는 배우에게 좋은 참고자료다. 30분이라는 시간에는 장면을 장식하기만 하는 동작을 넣을 여유가 거의 없다. 누가 무엇에 주의를 기울이는지가 바뀔 때마다 이야기를 조금씩 진전시킬 수 있다."
+      ]
+    },
+    "zh-cn": {
+      "title": "海格特的半小时芭蕾用动作讲述友情",
+      "description": "Let’s All Dance于12月15日至20日把《圣诞心愿》带到杰克逊巷艺术中心，用动作讲述仙女和精灵的故事。",
+      "category": "独立演出预告",
+      "image_alt": "海格特的杰克逊巷艺术中心，摄于2026年9月",
+      "display_date": "2026年12月14日",
+      "takeaway": null,
+      "paragraphs": [
+        "弗恩是一位圣诞仙女，埃格诺格是个精灵。故事最重要的不是两人交换了什么礼物，而是这件事怎样改变了他们的关系。Let’s All Dance芭蕾舞团将于12月15日至20日在海格特的杰克逊巷演出《圣诞心愿》。舞团推荐八岁及以下的孩子和家人观看，演出约30分钟，结束后有机会与舞者合影。",
+        "家庭演出常被问能否让孩子一直看下去，但对演员来说，更有意思的是：不靠解释，观众能否看出一段关系正在变化？可以排练一次没有对白的礼物交换。让一位表演者有理由迟疑再递出东西，另一位也有理由不马上接过。让观众自己注意到谁先拉近彼此的距离。动作越小，两个人越得清楚它意味着什么。",
+        "这就是为什么一部只有半小时、两个角色又容易辨认的芭蕾，对对白不多的演员也是有用的观察材料。这样的时长很少留给只作装饰的动作；注意力的每一次转移，都可以讲出故事的一部分。"
+      ]
+    },
+    "ja": {
+      "title": "ハイゲートの30分バレエ、友情を動きで描く",
+      "description": "レッツ・オール・ダンスが12月15日から20日までジャクソンズ・レーンで上演。妖精とエルフの物語を踊りで伝える。",
+      "category": "フリンジ公演プレビュー",
+      "image_alt": "2026年9月に撮影されたハイゲートのジャクソンズ・レーン・アーツ・センター",
+      "display_date": "2026年12月14日",
+      "takeaway": null,
+      "paragraphs": [
+        "ファーンはクリスマスの妖精、エッグノッグはエルフ。二人の物語で大切なのは渡し合う包みより、それで関係がどう変わるかだ。レッツ・オール・ダンス・バレエ・カンパニーの『A Christmas Wish』は12月15日から20日まで、ハイゲートのジャクソンズ・レーンで上演。8歳以下の子どもと家族に推奨される30分の公演で、終演後はダンサーと写真を撮る機会がある。",
+        "家族向け作品では子どもの集中が続くかが問われがちだが、演じ手にとってより面白いのは、説明される前に関係の変化が客席に見えるかだ。台詞なしで贈り物を渡す場面を試したい。一人には渡すのを、もう一人にはすぐ受け取るのをためらう理由を持たせ、どちらが先に距離を縮めるかを観客に見てもらう。動きが小さいほど、その意味を二人で明確に共有する必要がある。",
+        "登場人物が見分けやすい短いバレエは、台詞の少ない仕事をする俳優にも参考になる。30分では、ただ場面を飾るだけの身振りを入れる余裕はほとんどない。注意の向きが変わるたびに、物語の一部を伝えられる。"
+      ]
+    },
+    "it": {
+      "title": "Un balletto di mezz’ora rende visibile un’amicizia a Highgate",
+      "description": "Let’s All Dance porta A Christmas Wish a Jacksons Lane dal 15 al 20 dicembre: una fata, un elfo e un racconto affidato al movimento.",
+      "category": "Anteprima fringe",
+      "image_alt": "Il Jacksons Lane Arts Centre a Highgate, fotografato nel settembre 2026",
+      "display_date": "14 dicembre 2026",
+      "takeaway": null,
+      "paragraphs": [
+        "Fern è una fata del Natale, Eggnog è un elfo. Nella loro storia non conta tanto il pacchetto che si scambiano quanto il suo effetto sul loro rapporto. A Christmas Wish della Let’s All Dance Ballet Company è a Jacksons Lane, Highgate, dal 15 al 20 dicembre. La compagnia consiglia il balletto a bambini fino a otto anni e alle loro famiglie. Dura trenta minuti e al termine si può fare una foto con i danzatori.",
+        "Per gli spettacoli per famiglie ci si chiede spesso se reggano l’attenzione dei più piccoli. Per chi recita è più interessante capire se il pubblico può vedere un rapporto cambiare prima che qualcuno lo spieghi. Provate a mettere in scena uno scambio di regali senza parole. Date a una persona un motivo per esitare prima di porgere l’oggetto, all’altra un motivo per non prenderlo subito. Lasciate che il pubblico noti chi colma per primo la distanza. Più l’azione è piccola, più gli interpreti devono intendersi sul suo significato.",
+        "Un balletto breve con due personaggi riconoscibili è perciò un buon esempio per chi lavora con pochi dialoghi. C’è poco spazio per un gesto puramente ornamentale: ogni spostamento dell’attenzione può raccontare una parte della storia."
+      ]
+    },
+    "uk": {
+      "title": "Півгодинний балет у Гайґейті розповідає про дружбу мовою руху",
+      "description": "Let’s All Dance привезе «A Christmas Wish» до Jacksons Lane з 15 до 20 грудня. Історію феї та ельфа розповідають рухом.",
+      "category": "Анонс незалежної вистави",
+      "image_alt": "Мистецький центр Jacksons Lane у Гайґейті, фото вересня 2026 року",
+      "display_date": "14 грудня 2026 року",
+      "takeaway": null,
+      "paragraphs": [
+        "Ферн — різдвяна фея, Еґноґ — ельф, і найважливіше в їхній історії не те, чим вони обмінюються, а те, як подарунок змінює їхні стосунки. Балетна трупа Let’s All Dance показує «A Christmas Wish» у Jacksons Lane в Гайґейті з 15 до 20 грудня. Компанія рекомендує балет дітям до восьми років включно та їхнім родинам. Вистава триває 30 хвилин, після неї можна сфотографуватися з танцівниками.",
+        "Сімейні вистави часто оцінюють за тим, чи втримали вони увагу дітей. Для виконавця цікавіше інше: чи помічає глядач зміну стосунків перш ніж хтось її пояснить? Спробуйте поставити обмін подарунками без реплік. Дайте одному виконавцеві причину завагатися, перш ніж простягнути подарунок, а іншому — не прийняти його одразу. Нехай глядач сам помітить, хто першим подолає відстань. Що дрібніша дія, то чіткіше обидва мають розуміти її сенс.",
+        "Тому короткий балет із двома легко впізнаваними персонажами варто подивитися акторам, які мало спираються на діалог. Такий хронометраж лишає мало місця для суто декоративного жесту: кожне зміщення уваги може розповісти частину історії."
+      ]
+    }
+  }
+}

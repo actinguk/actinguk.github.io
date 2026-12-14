@@ -1,0 +1,59 @@
+[
+  {
+    "section": "news",
+    "slug": "grantchester-final-series-1963-itv-january-2027",
+    "title": "Grantchester sets its final series in the summer of 1963",
+    "description": "ITV’s first look puts Robson Green and Rishi Nair back at the centre of the eight-part Cambridgeshire drama, due in January.",
+    "category": "Television",
+    "subjectKey": "grantchester-series-11",
+    "developmentKey": "itv-december-first-look",
+    "source": "https://www.itv.com/presscentre/media-releases/itv-release-new-images-eleventh-and-final-series-grantchester",
+    "paragraphs": [
+      "ITV has released the first images from the eleventh and final series of Grantchester, ahead of its January 2027 return. The eight-part series is set in the summer of 1963. Robson Green returns as Geordie Keating and Rishi Nair as Alphy, the village vicar. The pictures also feature Tessa Peake-Jones, Kacey Ainsworth, Al Weaver, Oliver Dimsdale, Nick Brimble, Bradley Hall and Melissa Johns. The announcement gives a month rather than a premiere date.",
+      "The new cases are only part of the story ITV is setting up. Alphy learns more about his past, while an unexpected offer from the chief superintendent interrupts a relatively settled time for Geordie. Cathy has built up her fashion business, and Leonard, during a quiet spell at the halfway house, discovers a side of himself he had not recognised. Those strands give the supporting characters something to pursue that does not begin or end with the weekly investigation.",
+      "For actors revisiting earlier episodes ahead of the finale, it is worth comparing scenes where Geordie is on the job with scenes where his authority carries less weight. What changes in Green’s pace or in how quickly he answers? That kind of contrast is a useful way into a regular role: the character remains recognisable without arriving with the same energy in every room."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Church_of_St_Andrew_and_St_Mary%2C_Grantchester_-_geograph.org.uk_-_6197941.jpg",
+      "alt": "Church of St Andrew and St Mary in Grantchester",
+      "credit": "Archive location photograph: Roger Cornfoot / Geograph, CC BY-SA 2.0; not a production still",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_St_Andrew_and_St_Mary,_Grantchester_-_geograph.org.uk_-_6197941.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 1024,
+      "height": 768
+    },
+    "verifiedOn": "2026-12-14",
+    "publishFrom": "2026-12-15",
+    "expiresOn": "2026-12-19"
+  },
+  {
+    "section": "london-fringe-theatre",
+    "slug": "adam-riches-the-captain-park-theatre-january-2027",
+    "title": "Adam Riches brings his Channel-swim solo to Park Theatre",
+    "description": "Tom Parry directs The Captain in Finsbury Park, with a post-show discussion on the making of the play on 20th January.",
+    "category": "Production preview",
+    "subjectKey": "the-captain-adam-riches",
+    "developmentKey": "park-theatre-january-2027-run",
+    "source": "https://parktheatre.co.uk/events/the-captain-2/",
+    "venue": "Park Theatre",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-23",
+    "paragraphs": [
+      "Adam Riches is bringing The Captain, his one-person show about the first man to swim the English Channel, to Park Theatre in Finsbury Park from 12th to 23rd January 2027. Riches wrote and performs the piece, which is directed by Tom Parry and produced by Park Theatre and Tigco. The venue says the show, which won a 2026 Fringe First Award, runs for 60 minutes and contains moments of audience interaction.",
+      "The length is an interesting constraint. There is no need for an audience to experience every stroke of a long swim, but an actor still has to make the effort and passage of time legible. A physical action repeated at exactly the same intensity would soon disappear into the background. In a solo show, a shift in effort, focus or breathing can tell us as much about how the crossing is going as another line of narration. That is a useful thing to watch for whether or not you are developing a solo piece.",
+      "On 20th January, Stevie Martin will host a post-show conversation with Riches and Parry about making the piece. Park Theatre says the discussion is free to holders of tickets for that performance. For anyone interested in the exchange between a solo performer and their director, that is the date to put in the diary. Tickets are listed at £24 to £32."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Park_Theatre%2C_Finsbury_Park_-_geograph.org.uk_-_5919057.jpg",
+      "alt": "Park Theatre in Finsbury Park, photographed in 2018",
+      "credit": "Archive venue photograph: Jim Osley / Geograph, CC BY-SA 2.0; not a production still",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Theatre,_Finsbury_Park_-_geograph.org.uk_-_5919057.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 987,
+      "height": 1600
+    },
+    "verifiedOn": "2026-12-14",
+    "publishFrom": "2026-12-15",
+    "expiresOn": "2026-12-19"
+  }
+]

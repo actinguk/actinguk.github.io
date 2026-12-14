@@ -5130,6 +5130,30 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/intimacy-alex-bower-park90-olivia-lindsay.html",
+      "date": "2026-12-14",
+      "title": "Olivia Lindsay leads the Park90 premiere of Alex Bower’s Intimacy",
+      "description": "Monica Cox directs a new play about the boundaries between work, friendship and private life, opening in Finsbury Park on 27th January.",
+      "category": "Production preview",
+      "source": "https://parktheatre.co.uk/events/intimacy/",
+      "subjectKey": "intimacy-alex-bower",
+      "developmentKey": "park90-world-premiere",
+      "storyKey": "intimacy-alex-bower/park90-world-premiere",
+      "venue": "Park Theatre, Park90",
+      "startDate": "2027-01-27",
+      "endDate": "2027-02-20",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Park_Theatre%2C_Finsbury_Park_-_geograph.org.uk_-_5919057.jpg",
+        "alt": "Park Theatre in Finsbury Park, photographed in 2018",
+        "credit": "Archive venue photograph: Jim Osley / Geograph, CC BY-SA 2.0; not a production still",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_Theatre,_Finsbury_Park_-_geograph.org.uk_-_5919057.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 987,
+        "height": 1600,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

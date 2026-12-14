@@ -2533,6 +2533,19 @@
       "subjectKey": "production:one-man-two-guvnors-menier-2027",
       "developmentKey": "initial-cast",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/intimacy-alex-bower-park90-olivia-lindsay.html",
+      "date": "2026-12-14",
+      "title": "Olivia Lindsay leads the Park90 premiere of Alex Bower’s Intimacy",
+      "description": "Monica Cox directs a new play about the boundaries between work, friendship and private life, opening in Finsbury Park on 27th January.",
+      "category": "Production preview",
+      "source": "https://parktheatre.co.uk/events/intimacy/",
+      "storyKey": "intimacy-alex-bower/park90-world-premiere",
+      "subjectKey": "intimacy-alex-bower",
+      "developmentKey": "park90-world-premiere",
+      "venue": "Park Theatre, Park90",
+      "status": "published"
     }
   ],
   "removed": [

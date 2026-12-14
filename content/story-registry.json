@@ -2559,6 +2559,18 @@
       "developmentKey": "theatre503-run-and-rapid-write-response",
       "venue": "Theatre503",
       "status": "published"
+    },
+    {
+      "url": "/news/jerwood-royal-court-commissioning-2027-writer-producer-partnerships.html",
+      "date": "2026-12-14",
+      "title": "Royal Court commissioning round asks writers to apply with a producer",
+      "description": "Six grants of £4,000 to £6,000 will help UK producing organisations commission original plays. The deadline is noon on 11th January.",
+      "category": "New writing",
+      "source": "https://royalcourttheatre.com/write-and-create/jerwood-royal-court-commissioning-scheme/how-to-apply/",
+      "storyKey": "jerwood-royal-court-commissioning-2027/january-applications-open",
+      "subjectKey": "jerwood-royal-court-commissioning-2027",
+      "developmentKey": "january-applications-open",
+      "status": "published"
     }
   ],
   "removed": [

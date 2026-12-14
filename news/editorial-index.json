@@ -5178,6 +5178,27 @@
         "height": 480,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/jerwood-royal-court-commissioning-2027-writer-producer-partnerships.html",
+      "date": "2026-12-14",
+      "title": "Royal Court commissioning round asks writers to apply with a producer",
+      "description": "Six grants of £4,000 to £6,000 will help UK producing organisations commission original plays. The deadline is noon on 11th January.",
+      "category": "New writing",
+      "source": "https://royalcourttheatre.com/write-and-create/jerwood-royal-court-commissioning-scheme/how-to-apply/",
+      "subjectKey": "jerwood-royal-court-commissioning-2027",
+      "developmentKey": "january-applications-open",
+      "storyKey": "jerwood-royal-court-commissioning-2027/january-applications-open",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Royal_Court_Theatre%2C_Sloane_Square_SW1_-_geograph.org.uk_-_2105048.jpg",
+        "alt": "The Royal Court Theatre in Sloane Square",
+        "credit": "Archive venue photograph: Robin Sones / Geograph, CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_Court_Theatre,_Sloane_Square_SW1_-_geograph.org.uk_-_2105048.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 480,
+        "height": 640,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

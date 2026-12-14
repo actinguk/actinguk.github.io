@@ -1,0 +1,33 @@
+[
+  {
+    "date": "2026-12-14",
+    "section": "london-fringe-theatre",
+    "slug": "boo-alistair-hall-theatre503-january-2027",
+    "title": "Alistair Hall’s Boo! pairs a seaside ghost story with a writing invitation",
+    "description": "Theatre503 and Theatre Royal Plymouth bring Hall’s full-length London debut to Battersea, with a short-play initiative linked to January previews.",
+    "category": "Production preview",
+    "subjectKey": "boo-alistair-hall",
+    "developmentKey": "theatre503-run-and-rapid-write-response",
+    "source": "https://theatre503.com/whats-on/boo/",
+    "sources": [
+      "https://theatre503.com/503-twp/rapid-write-response/"
+    ],
+    "venue": "Theatre503",
+    "startDate": "2027-01-14",
+    "endDate": "2027-02-06",
+    "paragraphs": [
+      "Alistair Hall’s Boo! runs at Theatre503 from 14th January to 6th February 2027. Júlia Levai directs the co-production with Theatre Royal Plymouth. The Battersea venue describes it as Hall’s full-length London and touring debut. Its central character, Bill, heads to his mother’s flat by the sea after Tony, looking for a change. A connection with a local barman sets off a series of encounters that do not offer the straightforward escape he wanted.",
+      "Theatre503 is linking the production to Rapid Write Response. The theatre says anyone who attends one of the previews between 14th and 16th January can submit a short play in response. Six ten-minute pieces are selected and developed for performance. That is an invitation to submit writing, not a performer call. The theatre’s page gives details of its discounted writer previews and a relaxed performance on 23rd January at 2.30pm.",
+      "For an actor who also writes, it can be useful to come away from the preview with one specific question rather than a plan to retell the original. What happens when a character stops looking for solace and starts asking something of a stranger? In a ten-minute play, changing the objective in one carefully placed exchange can do more than trying to reproduce the full evening’s plot."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/The_Latchmere_Theatre_pub%2C_Battersea._-_geograph.org.uk_-_29529.jpg",
+      "alt": "The Latchmere pub in Battersea, home of Theatre503",
+      "credit": "Archive venue photograph: Noel Foster / Geograph, CC BY-SA 2.0; not a production still",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Latchmere_Theatre_pub,_Battersea._-_geograph.org.uk_-_29529.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 640,
+      "height": 480
+    }
+  }
+]

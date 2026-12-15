@@ -5336,6 +5336,48 @@
         "height": 720,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/hadestown-tour-harry-linacre.html",
+      "date": "2026-12-15",
+      "title": "Harry Linacre takes his first musical theatre role on the Hadestown tour",
+      "description": "The singer joins Yna Tresvalles and returning West End performers for the touring production, opening in Leicester in February.",
+      "category": "Musical theatre casting",
+      "source": "https://norwichtheatre.org/full-cast-and-creative-team-announced-for-the-uk-ireland-tour-of-hadestown-kicking-off-in-february-2027/",
+      "subjectKey": "production:hadestown-uk-ireland-tour-2027",
+      "developmentKey": "cast-announcement",
+      "storyKey": "production:hadestown-uk-ireland-tour-2027/cast-announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Curve%2C_Leicester_-_5_September_2026.jpg/960px-Curve%2C_Leicester_-_5_September_2026.jpg",
+        "alt": "Curve Theatre in Leicester in September 2026",
+        "credit": "Aethonatic · CC0 · archive venue photograph (resized)",
+        "source": "https://commons.wikimedia.org/wiki/File:Curve,_Leicester_-_5_September_2026.jpg",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 960,
+        "height": 935,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/full-monty-tour-kevin-clifton.html",
+      "date": "2026-12-15",
+      "title": "Kevin Clifton heads a touring Full Monty back to Sheffield",
+      "description": "Simon Beaufoy’s stage adaptation returns for a national tour in the film’s thirtieth anniversary year.",
+      "category": "Stage casting",
+      "source": "https://www.fullmontytheplay.com/",
+      "subjectKey": "production:full-monty-uk-tour-2027",
+      "developmentKey": "cast-announcement",
+      "storyKey": "production:full-monty-uk-tour-2027/cast-announcement",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lyceum_Theatre%2C_Sheffield_%281%29.JPG/960px-Lyceum_Theatre%2C_Sheffield_%281%29.JPG",
+        "alt": "The exterior of Sheffield’s Lyceum Theatre, photographed in 2013",
+        "credit": "Harry Mitchell · CC BY-SA 3.0 · archive venue photograph (resized)",
+        "source": "https://commons.wikimedia.org/wiki/File:Lyceum_Theatre,_Sheffield_(1).JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 717,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

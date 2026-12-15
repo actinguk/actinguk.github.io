@@ -2646,6 +2646,30 @@
       "developmentKey": "southwark-festive-run",
       "venue": "Unicorn Theatre",
       "status": "published"
+    },
+    {
+      "url": "/news/hadestown-tour-harry-linacre.html",
+      "date": "2026-12-15",
+      "title": "Harry Linacre takes his first musical theatre role on the Hadestown tour",
+      "description": "The singer joins Yna Tresvalles and returning West End performers for the touring production, opening in Leicester in February.",
+      "category": "Musical theatre casting",
+      "source": "https://norwichtheatre.org/full-cast-and-creative-team-announced-for-the-uk-ireland-tour-of-hadestown-kicking-off-in-february-2027/",
+      "storyKey": "production:hadestown-uk-ireland-tour-2027/cast-announcement",
+      "subjectKey": "production:hadestown-uk-ireland-tour-2027",
+      "developmentKey": "cast-announcement",
+      "status": "published"
+    },
+    {
+      "url": "/news/full-monty-tour-kevin-clifton.html",
+      "date": "2026-12-15",
+      "title": "Kevin Clifton heads a touring Full Monty back to Sheffield",
+      "description": "Simon Beaufoy’s stage adaptation returns for a national tour in the film’s thirtieth anniversary year.",
+      "category": "Stage casting",
+      "source": "https://www.fullmontytheplay.com/",
+      "storyKey": "production:full-monty-uk-tour-2027/cast-announcement",
+      "subjectKey": "production:full-monty-uk-tour-2027",
+      "developmentKey": "cast-announcement",
+      "status": "published"
     }
   ],
   "removed": [

@@ -1,0 +1,33 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "sherlock-holmes-christmas-alexandra-palace-december-2026",
+    "title": "Sherlock Holmes follows a trail through the theatres of Victorian London",
+    "description": "Bo Poraj and Marc Antolin play Holmes and Watson in a festive murder mystery with songs by Tim Rice and Howard Goodall at Alexandra Palace Theatre.",
+    "category": "Production preview",
+    "subjectKey": "production:sherlock-christmas-alexandra-palace-2026",
+    "developmentKey": "december-london-run",
+    "source": "https://www.alexandrapalace.com/whats-on/sherlock-holmes-12-days-of-xmas/",
+    "venue": "Alexandra Palace Theatre",
+    "startDate": "2026-12-15",
+    "endDate": "2027-01-17",
+    "paragraphs": [
+      "Sherlock Holmes and the 12 Days of Christmas runs at Alexandra Palace Theatre from 15th December 2026 to 17th January 2027. Bo Poraj plays Holmes and Marc Antolin plays Watson in a festive mystery set in Victorian London. The victims are performers who die in the middle of their scenes, and the detective finds a pattern in the familiar Christmas song. Tim Rice and Howard Goodall supply the show's songs.",
+      "For actors, the premise is an invitation to watch how the two leads handle shifts in register. A detective story asks the audience to scrutinise what people say and do; a festive musical can spill over into a joke or a song. Poraj and Antolin are playing recognisable characters, but they also have to make room for the audience to enjoy getting ahead of them. Watch who gets to be the straight man in each exchange, and what happens when the roles reverse.",
+      "Alexandra Palace lists a running time of two hours and thirty minutes including an interval, with a recommended age of ten and above. The venue lists a captioned matinee at 1pm on 3rd January 2027 and an audio-described performance at 7.30pm on 12th January 2027."
+    ],
+    "fringePickNote": "Watch how the Holmes and Watson double act makes room for both a clue and a laugh.",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ally_Pally_Theatre_entrance_2025-06-06.jpg/960px-Ally_Pally_Theatre_entrance_2025-06-06.jpg",
+      "alt": "Entrance to Alexandra Palace Theatre, photographed in June 2025",
+      "credit": "Keith Page · CC BY-SA 2.0 · archive venue photograph (resized)",
+      "source": "https://commons.wikimedia.org/wiki/File:Ally_Pally_Theatre_entrance_2025-06-06.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 960,
+      "height": 640
+    },
+    "verifiedOn": "2026-12-15",
+    "publishFrom": "2026-12-17",
+    "expiresOn": "2026-12-19"
+  }
+]

@@ -2696,6 +2696,45 @@
       "developmentKey": "january-preview",
       "venue": "Omnibus Theatre",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/brixton-calling-southwark-january-2027.html",
+      "date": "2026-12-15",
+      "title": "Brixton Calling returns to Southwark Playhouse Borough",
+      "description": "Bronagh Lagan directs a return engagement of the play about the making of the Brixton Academy.",
+      "category": "Production preview",
+      "source": "https://southwarkplayhouse.co.uk/productions/brixton-calling/",
+      "storyKey": "production:brixton-calling-southwark-january-2027/january-preview",
+      "subjectKey": "production:brixton-calling-southwark-january-2027",
+      "developmentKey": "january-preview",
+      "venue": "Southwark Playhouse Borough",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/an-mor-hope-theatre-reading-january-2027.html",
+      "date": "2026-12-15",
+      "title": "An Mor returns to a Cornish fishing village in a Hope Theatre reading",
+      "description": "Daisy Roe’s play is presented as a rehearsed reading in the Islington venue’s Write Club programme.",
+      "category": "Production preview",
+      "source": "https://www.thehopetheatre.com/anmor",
+      "storyKey": "production:an-mor-hope-theatre-reading-january-2027/january-preview",
+      "subjectKey": "production:an-mor-hope-theatre-reading-january-2027",
+      "developmentKey": "january-preview",
+      "venue": "The Hope Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/everybody-jermyn-street-jan-2027.html",
+      "date": "2026-12-15",
+      "title": "A live lottery gives Everybody a different cast of characters",
+      "description": "Atri Banerjee directs the UK premiere of Branden Jacobs-Jenkins’s play at Jermyn Street Theatre.",
+      "category": "Production preview",
+      "source": "https://www.jermynstreettheatre.co.uk/show/everybody/",
+      "storyKey": "production:everybody-jermyn-street-jan-2027/january-preview",
+      "subjectKey": "production:everybody-jermyn-street-jan-2027",
+      "developmentKey": "january-preview",
+      "venue": "Jermyn Street Theatre",
+      "status": "published"
     }
   ],
   "removed": [

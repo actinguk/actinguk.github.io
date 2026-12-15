@@ -5426,6 +5426,78 @@
         "height": 810,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/brixton-calling-southwark-january-2027.html",
+      "date": "2026-12-15",
+      "title": "Brixton Calling returns to Southwark Playhouse Borough",
+      "description": "Bronagh Lagan directs a return engagement of the play about the making of the Brixton Academy.",
+      "category": "Production preview",
+      "source": "https://southwarkplayhouse.co.uk/productions/brixton-calling/",
+      "subjectKey": "production:brixton-calling-southwark-january-2027",
+      "developmentKey": "january-preview",
+      "storyKey": "production:brixton-calling-southwark-january-2027/january-preview",
+      "venue": "Southwark Playhouse Borough",
+      "startDate": "2027-01-22",
+      "endDate": "2027-03-13",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg/960px-Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg",
+        "alt": "Southwark Playhouse Borough on Newington Causeway",
+        "credit": "N Chadwick · CC BY-SA 2.0 · archive venue photograph (resized)",
+        "source": "https://commons.wikimedia.org/wiki/File:Southwark_Playhouse_-_geograph.org.uk_-_7529844.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 641,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/an-mor-hope-theatre-reading-january-2027.html",
+      "date": "2026-12-15",
+      "title": "An Mor returns to a Cornish fishing village in a Hope Theatre reading",
+      "description": "Daisy Roe’s play is presented as a rehearsed reading in the Islington venue’s Write Club programme.",
+      "category": "Production preview",
+      "source": "https://www.thehopetheatre.com/anmor",
+      "subjectKey": "production:an-mor-hope-theatre-reading-january-2027",
+      "developmentKey": "january-preview",
+      "storyKey": "production:an-mor-hope-theatre-reading-january-2027/january-preview",
+      "venue": "The Hope Theatre",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-06",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+        "alt": "The Hope and Anchor on Upper Street, which houses the Hope Theatre",
+        "credit": "Philafrenzy / Wikimedia Commons (archive venue photograph, CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 3000,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/everybody-jermyn-street-jan-2027.html",
+      "date": "2026-12-15",
+      "title": "A live lottery gives Everybody a different cast of characters",
+      "description": "Atri Banerjee directs the UK premiere of Branden Jacobs-Jenkins’s play at Jermyn Street Theatre.",
+      "category": "Production preview",
+      "source": "https://www.jermynstreettheatre.co.uk/show/everybody/",
+      "subjectKey": "production:everybody-jermyn-street-jan-2027",
+      "developmentKey": "january-preview",
+      "storyKey": "production:everybody-jermyn-street-jan-2027/january-preview",
+      "venue": "Jermyn Street Theatre",
+      "startDate": "2027-01-28",
+      "endDate": "2027-03-06",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Jermyn_Street_Theatre.JPG",
+        "alt": "Jermyn Street Theatre entrance in 2008; archive venue photograph",
+        "credit": "ExpressingYourself (Wikimedia Commons)",
+        "source": "https://commons.wikimedia.org/wiki/File:Jermyn_Street_Theatre.JPG",
+        "license": "https://commons.wikimedia.org/wiki/File:Jermyn_Street_Theatre.JPG",
+        "width": 432,
+        "height": 648,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

@@ -57,6 +57,14 @@ class CompactJobsTests(unittest.TestCase):
                 sep="：" if locale in {"ja","zh-cn"} else "&thinsp;:&nbsp;" if locale=="fr" else ":&nbsp;"
                 self.assertEqual(out.count(sep+'<span data-job-count-for='),3)
                 self.assertIn(sep+'<span class="opportunity-total" data-job-count-for=',out)
+    def test_only_explicit_localized_notice_skips_board_renderer(self):
+        doc = '<html lang="fr" data-au-jobs-unavailable="true"><head></head><body>Notice</body></html>'
+        args = ({"checked":"2026-12-15","records":[]},)
+        self.assertIsNone(app.render_edition(doc, *args, "fr", {}, {}, "2026-12-15T12:00:00Z"))
+        with self.assertRaisesRegex(ValueError, "Jobs edition en"):
+            app.render_edition(doc, *args, "en", {}, {}, "2026-12-15T12:00:00Z")
+        with self.assertRaisesRegex(ValueError, "Jobs edition fr"):
+            app.render_edition(doc.replace(' data-au-jobs-unavailable="true"', ''), *args, "fr", {}, {}, "2026-12-15T12:00:00Z")
     def test_rolling_not_guaranteed_and_has_review_cutoff(self):
         self.r.update(date=None,time=None,kind="participation")
         self.assertEqual(app.expire(self.r,"2026-12-13")[1],"editorial-review")

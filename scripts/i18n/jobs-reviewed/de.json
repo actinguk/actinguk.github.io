@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "de",
   "reviewed": true,
-  "source_sha256": "55c0c4a4d53c0dc194371a9c0020f879fb200c92a2cbe576ebddb1a2ece587e7",
+  "source_sha256": "bab76450c7744a061f5781a4f6868c9cbf0f1e547bfba1518db490ce8456dcfe",
   "translations": {
     "14e01c03d40a26653cb8": "Castings und Theaterjobs im Vereinigten Königreich | Acting UK",
     "0735384a5adec10b02de": "Geprüfte Castings und Stellen in der britischen Theaterbranche, mit Fristen und direkten Bewerbungslinks.",
@@ -23,7 +23,6 @@
     "0f48ced20245f207e932": "Mit dem britischen Kalender für Schauspielschaffende können Sie vorausplanen",
     "946c2f831cbaaed738aa": "und die bestätigten Festival- und Branchenfristen nachschlagen.",
     "2b89ef7442de071c356b": "Acting UK hat die Angebote geprüft am:",
-    "10e4b2cad1b9ab1445e8": "14. Dezember 2026",
     "4a741e2a7951998e710d": "Zwei zeitgenössische Tanzschaffende für Ulfah",
     "e78dbce619d0a15dfb75": "Rendez-Vous dance bietet £725 pro Woche und übernimmt Reise- und Unterkunftskosten. Das Projekt läuft von Mitte Januar bis Juni 2027. Das Vortanzen für die engere Auswahl findet am 7. Januar in London oder am 9. Januar in Newcastle statt. Bewerben können sich Männer und nichtbinäre Tanzschaffende, die im Vereinigten Königreich arbeiten dürfen und nach Frankreich reisen können.",
     "05a57583865366214a00": "Bewerbungsschluss: 15. Dezember 2026",
@@ -123,10 +122,6 @@
     "9e975842edcb2bb90c8d": "National Theatre · South Bank, London",
     "9d4700f2125abaf82dc8": "£28,665 pro Jahr; auf 12 Monate befristet. Erstellen und bearbeiten Sie Print- und Digitalvorlagen nach den Designvorgaben des Creative Studio.",
     "fa369daad8606dc7c5f3": "Bewerbung bis zum 18. Dezember 2026 mittags.",
-    "2c9914003b8832311e24": "Mitarbeit im Marketing",
-    "f9902ce527790dea0b9a": "Underbelly · Farringdon, London",
-    "ed077b2f7997fbd88907": "£30,200 pro Jahr; Vollzeit, unbefristet. Unterstützen Sie Kampagnen für Liveveranstaltungen und Festivals, vom Briefing der Kreativteams bis zur Erstellung von Newslettern.",
-    "bcbf8e8c544c1e5efa95": "Die Bewerbungsfrist steht auf der Bewerbungsseite.",
     "05e0217f7f3084050a15": "Marketingkoordination",
     "f11a214a80ae7cef33c7": "Society of London Theatre & UK Theatre · Covent Garden, London",
     "f6c7e0f443e40ee7df8b": "£27,000–£30,000 pro Jahr; unbefristet, 35 Stunden pro Woche. Arbeiten Sie an E-Mail-, Web- und Social-Media-Kampagnen für die Theaterbranche.",
@@ -188,6 +183,7 @@
     "2957b81c1067117f597e": "£14.85 pro Stunde. Zu den Aufgaben gehören Kartenverkauf und die Bearbeitung von Kundenanfragen; Vorerfahrung an einer Theaterkasse ist nicht erforderlich.",
     "18c4934e26ca9a80aa5b": "Bewerbungsschluss ist der 14. Dezember 2026; die Ausschreibung kann früher enden.",
     "3cd1d6ea2c12ccea8d70": "Redaktionelle Richtlinien",
-    "2b5c3d26721ae9c350cf": "Kontakt"
+    "2b5c3d26721ae9c350cf": "Kontakt",
+    "99e505721fa77aba7166": "15. Dezember 2026"
   }
 }

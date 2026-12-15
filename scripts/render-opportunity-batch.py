@@ -266,6 +266,17 @@ def transform(s, data, locale, pack, copy, now):
     s=s[:hero.end()]+board+join+watch[0]+s[jobs.end():]
     return s.replace("</head>",'<link rel="stylesheet" href="/assets/opportunities.css"></head>',1)
 
+def render_edition(source, data, locale, pack, copy, now):
+    # Fail closed on malformed English/translated boards, but not on the explicitly
+    # generated noindex availability notices for translations awaiting review.
+    tag = re.search(r'<html\b[^>]*>', source)
+    if locale != "en" and tag and 'data-au-jobs-unavailable="true"' in tag[0]:
+        return None
+    try:
+        return transform(source, data, locale, pack, copy, now)
+    except ValueError as exc:
+        raise ValueError(f"Jobs edition {locale}: {exc}") from exc
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--source",type=Path,required=True);ap.add_argument("--site",type=Path,required=True)
@@ -287,7 +298,11 @@ def main():
         if not p.is_file():
             if locale=="en":raise ValueError("No English Jobs output")
             continue
-        p.write_text(transform(p.read_text(),data,locale,packs.get(locale,{}),summaries.get(locale,{}),now))
+        page=render_edition(p.read_text(),data,locale,packs.get(locale,{}),summaries.get(locale,{}),now)
+        if page is None:
+            print(f"Jobs edition {locale} held: reviewed translation unavailable")
+            continue
+        p.write_text(page)
         built.append(locale)
     print(f"Rendered {len(rows)} opportunities on {len(built)} Jobs editions")
 

@@ -5552,14 +5552,14 @@
       "developmentKey": "confirmed-december-update",
       "storyKey": "report:bfi-sunrise-murnau-centenary-2027/confirmed-december-update",
       "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/BFI_Southbank_2025-08-21.jpg/960px-BFI_Southbank_2025-08-21.jpg",
-        "alt": "BFI Southbank cinema entrance in London",
-        "credit": "Ewan Munro / Wikimedia Commons · CC BY-SA 4.0 · 2025 archive venue photograph",
-        "source": "https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "width": 960,
-        "height": 542,
-        "kind": "contextual photograph"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/George_O%27Brien_and_Margaret_Livingston_in_Sunrise.jpeg",
+        "alt": "George O’Brien and Margaret Livingston in a 1927 publicity photograph for Sunrise",
+        "credit": "Unknown photographer · 1927 Sunrise publicity photograph, via Wikimedia Commons",
+        "source": "https://commons.wikimedia.org/wiki/File:George_O%27Brien_and_Margaret_Livingston_in_Sunrise.jpeg",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "width": 2400,
+        "height": 1348,
+        "kind": "archival production photograph"
       }
     }
   ]

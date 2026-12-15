@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "fr",
   "reviewed": true,
-  "source_sha256": "55c0c4a4d53c0dc194371a9c0020f879fb200c92a2cbe576ebddb1a2ece587e7",
+  "source_sha256": "bab76450c7744a061f5781a4f6868c9cbf0f1e547bfba1518db490ce8456dcfe",
   "translations": {
     "14e01c03d40a26653cb8": "Castings et emplois dans le théâtre au Royaume-Uni | Acting UK",
     "0735384a5adec10b02de": "Offres de casting et emplois dans le théâtre au Royaume-Uni, vérifiés et accompagnés des dates limites et des liens directs pour postuler.",
@@ -23,7 +23,6 @@
     "0f48ced20245f207e932": "Anticipez avec le calendrier des artistes-interprètes au Royaume-Uni",
     "946c2f831cbaaed738aa": "pour les échéances confirmées des festivals et du secteur.",
     "2b89ef7442de071c356b": "Annonces d’Acting UK vérifiées le :",
-    "10e4b2cad1b9ab1445e8": "14 décembre 2026",
     "4a741e2a7951998e710d": "Deux artistes de danse contemporaine pour Ulfah",
     "e78dbce619d0a15dfb75": "Rendez-Vous dance propose £725 par semaine, avec transport et hébergement pris en charge. Le projet se déroule de la mi-janvier à juin 2027. Les auditions sur présélection auront lieu à Londres le 7 janvier ou à Newcastle le 9 janvier. L’appel s’adresse aux hommes et aux artistes non binaires autorisés à travailler au Royaume-Uni et pouvant se rendre en France.",
     "05a57583865366214a00": "Date limite : 15 décembre 2026",
@@ -123,10 +122,6 @@
     "9e975842edcb2bb90c8d": "National Theatre · South Bank, Londres",
     "9d4700f2125abaf82dc8": "£28,665 par an ; contrat de 12 mois à durée déterminée. Préparez des supports imprimés et numériques à partir des chartes graphiques du Creative Studio.",
     "fa369daad8606dc7c5f3": "Postulez avant midi le 18 décembre 2026.",
-    "2c9914003b8832311e24": "Chargé·e de marketing",
-    "f9902ce527790dea0b9a": "Underbelly · Farringdon, Londres",
-    "ed077b2f7997fbd88907": "£30,200 par an ; poste permanent à temps plein. Participez à des campagnes pour des événements et des festivals, des briefs aux équipes créatives à la réalisation des newsletters.",
-    "bcbf8e8c544c1e5efa95": "Consultez la page de candidature pour connaître la date limite.",
     "05e0217f7f3084050a15": "Coordination marketing",
     "f11a214a80ae7cef33c7": "Society of London Theatre & UK Theatre · Covent Garden, Londres",
     "f6c7e0f443e40ee7df8b": "£27,000–£30,000 par an ; poste permanent, 35 heures par semaine. Travaillez sur des campagnes par e-mail, sur le web et sur les réseaux sociaux pour le secteur théâtral.",
@@ -188,6 +183,7 @@
     "2957b81c1067117f597e": "£14.85 de l’heure. Le poste consiste à vendre des billets et à répondre aux demandes du public. Une expérience en billetterie n’est pas indispensable.",
     "18c4934e26ca9a80aa5b": "Les candidatures ferment le 14 décembre 2026, éventuellement plus tôt.",
     "3cd1d6ea2c12ccea8d70": "Politique éditoriale",
-    "2b5c3d26721ae9c350cf": "Contact"
+    "2b5c3d26721ae9c350cf": "Contact",
+    "99e505721fa77aba7166": "15 décembre 2026"
   }
 }

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/an-mor-hope-theatre-reading-january-2027.html",
+  "source_sha256": "a1c20604bfd186db5ba41d958e3c964e340f1fefec908a04d0ce62db801db690",
+  "translations": {
+    "de": {
+      "title": "An Mor führt bei einer Lesung am Hope Theatre zurück in ein kornisches Fischerdorf",
+      "description": "Daisy Roes Stück wird im Rahmen des Write Club des Theaters in Islington als szenische Lesung gezeigt.",
+      "category": "Vorschau",
+      "display_date": "15. Dezember 2026",
+      "image_alt": "Das Hope and Anchor an der Upper Street, in dem das Hope Theatre untergebracht ist",
+      "takeaway": null,
+      "paragraphs": [
+        "Daisy Roes An Mor steht am 6. Januar 2027 um 20:30 Uhr als szenische Lesung am Hope Theatre auf dem Programm. Die einstündige Veranstaltung gehört zum Write Club des Theaters in Islington. Die Spielstätte gibt Eintrittspreise von 8 bis 10 Pfund und ein Mindestalter von 18 Jahren an.",
+        "Das Stück folgt Elowen, die das kornische Fischerdorf, in dem sie aufgewachsen ist, verlassen hat und nach einem Todesfall in der Familie zurückkehrt. Die Heimat ist nicht mehr der Ort, an den sie sich erinnert, doch eine Person aus ihrer Kindheit taucht wieder auf. Die Spannung entsteht nicht nur daraus, was sich im Dorf verändert hat, sondern auch daraus, woran Elowen sich im Zusammenhang mit ihrem Weggang vielleicht lieber nicht erinnern wollte.",
+        "Eine Lesung eignet sich gut für diese Frage. Die Darstellenden müssen genug vom Dorfleben vermitteln, damit sich die merkwürdigeren Teile der Geschichte davon abheben, ohne unbedingt Ton und Licht einer vollständigen Inszenierung zur Verfügung zu haben. Interessant ist, welche Teile von Elowens Vergangenheit durch die Erinnerungen anderer Figuren vermittelt werden und wo der Text den Darstellenden Spielraum lässt, deren Darstellung zu widersprechen. Das Theater kündigt eine Lesung an, kein offenes Casting."
+      ]
+    },
+    "fr": {
+      "title": "An Mor retourne dans un village de pêcheurs des Cornouailles lors d’une lecture au Hope Theatre",
+      "description": "La pièce de Daisy Roe est présentée en lecture mise en espace dans le cadre du Write Club de ce théâtre d’Islington.",
+      "category": "Présentation du spectacle",
+      "display_date": "15 décembre 2026",
+      "image_alt": "Le Hope and Anchor, sur Upper Street, qui abrite le Hope Theatre",
+      "takeaway": null,
+      "paragraphs": [
+        "An Mor, de Daisy Roe, est annoncé en lecture mise en espace au Hope Theatre le 6 janvier 2027 à 20 h 30. Cet événement d’une heure s’inscrit dans le programme Write Club du théâtre d’Islington. La salle annonce des billets de 8 à 10 livres sterling et un accès réservé aux personnes de 18 ans et plus.",
+        "La pièce suit Elowen, qui a quitté le village de pêcheurs des Cornouailles où elle a grandi et y revient après un décès dans sa famille. Le village n’est plus celui dont elle se souvient, mais une personne de son enfance réapparaît. La tension tient autant à ce qui a changé au village qu’à ce qu’Elowen a peut-être préféré oublier de son départ.",
+        "La lecture se prête bien à cette question. Les interprètes doivent rendre suffisamment tangible la vie ordinaire du village pour que les aspects plus étranges du récit ressortent, sans disposer nécessairement du son ou des lumières d’une production complète. Nous serions attentifs à ce que les souvenirs des autres personnages révèlent du passé d’Elowen, et aux endroits où le texte laisse aux interprètes la possibilité de contester leur version. Le théâtre annonce une lecture, pas une audition ouverte."
+      ]
+    },
+    "es": {
+      "title": "An Mor vuelve a un pueblo pesquero de Cornualles en una lectura en el Hope Theatre",
+      "description": "La obra de Daisy Roe se presenta como lectura dramatizada en el programa Write Club del teatro de Islington.",
+      "category": "Avance del montaje",
+      "display_date": "15 de diciembre de 2026",
+      "image_alt": "El Hope and Anchor, en Upper Street, que alberga el Hope Theatre",
+      "takeaway": null,
+      "paragraphs": [
+        "An Mor, de Daisy Roe, se anuncia como lectura dramatizada en el Hope Theatre el 6 de enero de 2027 a las 20:30. La cita, de una hora, forma parte del programa Write Club del teatro de Islington. La sala anuncia entradas de 8 a 10 libras y una edad mínima de 18 años.",
+        "La obra sigue a Elowen, que dejó el pueblo pesquero de Cornualles donde creció y regresa al morir un familiar. Su hogar ya no es el lugar que recuerda, pero reaparece una persona de su infancia. La tensión no surge solo de lo que ha cambiado en el pueblo, sino también de lo que Elowen quizá haya preferido olvidar acerca de su marcha.",
+        "Una lectura es un formato útil para esa pregunta. Los intérpretes deben transmitir lo suficiente de la vida cotidiana del pueblo para que los elementos más extraños del relato destaquen, sin contar necesariamente con el sonido o la iluminación de un montaje completo. Nos fijaríamos en qué partes del pasado de Elowen llegan a través de los recuerdos de otros personajes y dónde el texto permite al intérprete discrepar de esa versión. El teatro anuncia una lectura, no una audición abierta."
+      ]
+    },
+    "it": {
+      "title": "An Mor torna in un villaggio di pescatori della Cornovaglia in una lettura all’Hope Theatre",
+      "description": "Il testo di Daisy Roe viene presentato in forma di lettura scenica nel programma Write Club del teatro di Islington.",
+      "category": "Anteprima dello spettacolo",
+      "display_date": "15 dicembre 2026",
+      "image_alt": "L’Hope and Anchor su Upper Street, che ospita l’Hope Theatre",
+      "takeaway": null,
+      "paragraphs": [
+        "An Mor di Daisy Roe è annunciato come lettura scenica all’Hope Theatre il 6 gennaio 2027 alle 20:30. L’appuntamento, della durata di un’ora, fa parte del programma Write Club del teatro di Islington. Il teatro indica biglietti tra 8 e 10 sterline e un’età minima di 18 anni.",
+        "Il testo segue Elowen, che ha lasciato il villaggio di pescatori della Cornovaglia in cui è cresciuta e vi torna dopo un lutto in famiglia. Casa non è più il luogo che ricorda, ma riappare una persona della sua infanzia. La tensione nasce non solo da ciò che è cambiato nel villaggio, ma anche da ciò che Elowen potrebbe aver scelto di non ricordare della propria partenza.",
+        "La lettura è un formato adatto a questa domanda. Gli interpreti devono restituire abbastanza della vita quotidiana del villaggio perché gli aspetti più strani della storia risaltino, senza avere necessariamente i suoni o le luci di un allestimento completo. Vale la pena ascoltare quali parti del passato di Elowen emergono dai ricordi degli altri personaggi e dove il testo lascia a chi recita la possibilità di contraddire la loro versione. Il teatro lo presenta come una lettura, non come un provino aperto."
+      ]
+    },
+    "uk": {
+      "title": "An Mor повертається до рибальського селища в Корнуоллі в читці на сцені Hope Theatre",
+      "description": "П’єсу Дейзі Роу покажуть у форматі підготовленої читки в межах програми Write Club театру в Іслінгтоні.",
+      "category": "Анонс постановки",
+      "display_date": "15 грудня 2026 року",
+      "image_alt": "Паб Hope and Anchor на Аппер-стрит, де розміщується Hope Theatre",
+      "takeaway": null,
+      "paragraphs": [
+        "Підготовлену читку п’єси Дейзі Роу An Mor анонсовано в Hope Theatre на 6 січня 2027 року о 20:30. Годинна подія є частиною програми Write Club іслінгтонського театру. Як повідомляє театр, квитки коштують 8–10 фунтів, а глядачам має бути щонайменше 18 років.",
+        "П’єса розповідає про Еловен, яка покинула рибальське селище в Корнуоллі, де виросла, а після смерті в родині повертається туди. Дім уже не той, яким вона його пам’ятає, але знову з’являється людина з її дитинства. Напруга в цій зав’язці виникає не лише через зміни в селищі, а й через те, що Еловен, можливо, воліла не згадувати про свій від’їзд.",
+        "Формат читки добре пасує до цього питання. Виконавцям треба передати достатньо деталей буденного життя селища, щоб на його тлі виразніше проступили дивніші елементи історії, навіть якщо немає звуку чи освітлення повноцінної постановки. Варто прислухатися, які частини минулого Еловен стають відомими зі спогадів інших персонажів і де текст залишає виконавцям простір не погодитися з їхньою версією. Театр анонсує читку, а не відкритий кастинг."
+      ]
+    },
+    "ja": {
+      "title": "『An Mor』が描くコーンウォールの漁村、ホープ・シアターでリーディング公演",
+      "description": "デイジー・ローの戯曲が、イズリントンの同劇場の「Write Club」で、稽古を経たリーディング形式で披露される。",
+      "category": "公演プレビュー",
+      "display_date": "2026年12月15日",
+      "image_alt": "ホープ・シアターが入る、アッパー・ストリートのホープ・アンド・アンカー",
+      "takeaway": null,
+      "paragraphs": [
+        "デイジー・ローの『An Mor』は、2027年1月6日午後8時30分からホープ・シアターでリーディング公演として上演される。上演時間は1時間で、イズリントンにある同劇場の「Write Club」の一環。劇場によると、チケットは8～10ポンドで、対象は18歳以上。",
+        "物語の主人公エロウェンは、育ったコーンウォールの漁村を離れていたが、家族の死をきっかけに戻ってくる。故郷は記憶の中の場所とは違っていたが、幼い頃に知っていた人物が再び現れる。緊張感を生むのは村の変化だけではない。自分が去ったときのことを、エロウェンがあえて思い出さずにきた可能性もある。",
+        "そんな問いには、リーディングという形式がよく合う。通常の舞台公演のような音響や照明があるとは限らないなか、演者は、物語の不思議な部分が際立つよう、村の日常を十分に感じさせる必要がある。他の登場人物の記憶を通じてエロウェンの過去のどの部分が伝えられ、どこで役者がその語りに異を唱えられるのか、耳を傾けたい。劇場が告知しているのはリーディング公演であり、公開オーディションではない。"
+      ]
+    },
+    "ko": {
+      "title": "호프 시어터 낭독 공연 《An Mor》, 콘월 어촌으로 돌아가다",
+      "description": "데이지 로의 희곡이 이즐링턴 극장의 ‘Write Club’ 프로그램에서 리허설을 거친 낭독 형식으로 선보인다.",
+      "category": "공연 미리보기",
+      "display_date": "2026년 12월 15일",
+      "image_alt": "호프 시어터가 자리한 어퍼 스트리트의 호프 앤드 앵커",
+      "takeaway": null,
+      "paragraphs": [
+        "데이지 로의 《An Mor》가 2027년 1월 6일 오후 8시 30분 호프 시어터에서 낭독 공연으로 열린다. 한 시간 동안 진행되는 이 행사는 이즐링턴 극장의 ‘Write Club’ 프로그램에 속한다. 극장이 안내한 표값은 8~10파운드이고, 관람은 18세 이상이다.",
+        "콘월의 어촌에서 자란 엘로웬은 마을을 떠났다가 가족이 세상을 떠난 뒤 돌아온다. 고향은 기억 속과는 달라졌지만 어린 시절 알았던 인물이 다시 나타난다. 극의 긴장감은 마을이 변한 데서만 나오지 않는다. 엘로웬이 떠날 당시의 기억 가운데 일부를 애써 잊고 지냈을 가능성에서도 비롯된다.",
+        "낭독은 이 질문을 살리기에 좋은 형식이다. 본공연 수준의 음향이나 조명이 반드시 있는 것은 아니므로 연기자들은 이야기의 낯선 부분이 두드러질 만큼 마을의 평범한 일상을 충분히 전달해야 한다. 다른 인물들의 기억이 엘로웬의 과거를 어디까지 보여 주는지, 그리고 대본이 어디에서 연기자에게 그 기억에 이의를 제기할 여지를 남기는지 귀 기울여 볼 만하다. 극장이 안내하는 것은 낭독 공연이지 공개 오디션이 아니다."
+      ]
+    },
+    "zh-cn": {
+      "title": "希望剧院朗读演出《An Mor》，重返康沃尔渔村",
+      "description": "戴茜·罗的剧作将在伊斯灵顿这家剧院的 Write Club 活动中以排练式朗读呈现。",
+      "category": "演出预告",
+      "display_date": "2026年12月15日",
+      "image_alt": "位于上街的 Hope and Anchor 酒馆，希望剧院设在其中。",
+      "takeaway": null,
+      "paragraphs": [
+        "戴茜·罗的《An Mor》将于2027年1月6日晚8点30分在希望剧院举行排练式朗读演出。活动时长一小时，是这家伊斯灵顿剧院的 Write Club 项目之一。剧院公布的票价为8至10英镑，观众须年满18岁。",
+        "故事的主人公埃洛温离开了她长大的康沃尔渔村，直到家中有人去世才返回。故乡已不是她记忆中的样子，但一位童年旧识再度出现。戏剧张力不单来自村庄的变化，也来自埃洛温可能刻意不愿回想的离乡往事。",
+        "朗读形式很适合探究这一点。没有完整制作的音效和灯光，表演者也要让观众充分感受到村里的日常，才能衬出故事中更离奇的部分。可以留意埃洛温的哪些过去由其他角色的记忆串起，以及剧本在哪些地方为演员留下质疑那些说法的空间。剧院公布的是朗读演出，不是公开试镜。"
+      ]
+    }
+  }
+}

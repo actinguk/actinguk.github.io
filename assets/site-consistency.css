@@ -1,6 +1,7 @@
 /* Shared Soft Modernist canvas and footer: loaded after each page's original CSS. */
 :root {
   --paper:#E6EFF0;
+  dynamic-range-limit:standard;
   --site-gutter:48px;
 }
 html,body {

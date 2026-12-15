@@ -40,7 +40,7 @@ FALLBACK = {"en":"This page is in English. See what’s available in another lan
     "ja":"このページは選択した言語ではまだ公開されていません。",
     "it":"Questa pagina non è ancora disponibile nella lingua scelta.","uk":"Ця сторінка ще не перекладена вибраною мовою."}
 HEADER = re.compile(r'<header\b[^>]*>.*?</header>',re.I|re.S)
-CSS = '<link rel="stylesheet" href="/assets/language-chip.css?v=underline-1">'
+CSS = '<link rel="stylesheet" href="/assets/language-chip.css?v=underline-sdr-1">'
 JS = '<script src="/assets/language-chip.js?v=editions-1" defer></script>'
 ABOUT_EN = (
     "Acting UK brings together practical career guidance, training, casting and representation resources for actors at different stages. The directory is selective and is not an official accreditation or ranking.",
@@ -108,6 +108,9 @@ def chip(route, locale, routes, canonical=None):
 
 def add_control(source, route, locale, routes, canonical=None, is_notice=False, availability=None):
     if 'class="language-chip"' in source: raise ValueError(f"{route}: language control already present")
+    if is_notice and route == "/casting-opportunities/" and locale != "en":
+        # The downstream Jobs renderer must not treat a translation notice as a board.
+        source = re.sub(r'<html\b[^>]*>', lambda m: m[0][:-1] + ' data-au-jobs-unavailable="true">', source, count=1)
     control=chip(route,locale,routes,canonical)
     if locale!="en":
         choices=sorted(canonical or routes)

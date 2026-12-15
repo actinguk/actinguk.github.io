@@ -2670,6 +2670,32 @@
       "subjectKey": "production:full-monty-uk-tour-2027",
       "developmentKey": "cast-announcement",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/rocking-horse-hope-theatre-january-2027.html",
+      "date": "2026-12-15",
+      "title": "An early guest upsets a carefully planned evening in Rocking Horse",
+      "description": "Roxanna Francombe’s play moves from the White Bear to the Hope Theatre’s new-writing festival in January.",
+      "category": "Production preview",
+      "source": "https://www.thehopetheatre.com/rockinghorse",
+      "storyKey": "production:rocking-horse-hope-theatre-january-2027/january-preview",
+      "subjectKey": "production:rocking-horse-hope-theatre-january-2027",
+      "developmentKey": "january-preview",
+      "venue": "The Hope Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/next-page-omnibus-rehearsed-readings-2027.html",
+      "date": "2026-12-15",
+      "title": "Omnibus Theatre puts unfinished scripts in front of a public audience",
+      "description": "Next Page brings rehearsed readings back to Clapham from 2nd to 23rd January, with £6 tickets.",
+      "category": "Production preview",
+      "source": "https://www.omnibus-clapham.org/whatson/next-page",
+      "storyKey": "production:next-page-omnibus-rehearsed-readings-2027/january-preview",
+      "subjectKey": "production:next-page-omnibus-rehearsed-readings-2027",
+      "developmentKey": "january-preview",
+      "venue": "Omnibus Theatre",
+      "status": "published"
     }
   ],
   "removed": [

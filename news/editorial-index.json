@@ -5378,6 +5378,54 @@
         "height": 717,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/rocking-horse-hope-theatre-january-2027.html",
+      "date": "2026-12-15",
+      "title": "An early guest upsets a carefully planned evening in Rocking Horse",
+      "description": "Roxanna Francombe’s play moves from the White Bear to the Hope Theatre’s new-writing festival in January.",
+      "category": "Production preview",
+      "source": "https://www.thehopetheatre.com/rockinghorse",
+      "subjectKey": "production:rocking-horse-hope-theatre-january-2027",
+      "developmentKey": "january-preview",
+      "storyKey": "production:rocking-horse-hope-theatre-january-2027/january-preview",
+      "venue": "The Hope Theatre",
+      "startDate": "2027-01-27",
+      "endDate": "2027-01-30",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+        "alt": "The Hope and Anchor on Upper Street, which houses the Hope Theatre",
+        "credit": "Philafrenzy / Wikimedia Commons (archive venue photograph, CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 3000,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/next-page-omnibus-rehearsed-readings-2027.html",
+      "date": "2026-12-15",
+      "title": "Omnibus Theatre puts unfinished scripts in front of a public audience",
+      "description": "Next Page brings rehearsed readings back to Clapham from 2nd to 23rd January, with £6 tickets.",
+      "category": "Production preview",
+      "source": "https://www.omnibus-clapham.org/whatson/next-page",
+      "subjectKey": "production:next-page-omnibus-rehearsed-readings-2027",
+      "developmentKey": "january-preview",
+      "storyKey": "production:next-page-omnibus-rehearsed-readings-2027/january-preview",
+      "venue": "Omnibus Theatre",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-23",
+      "image": {
+        "src": "https://actinguk.com/assets/edition-2026-12-10/omnibus.webp",
+        "alt": "The former Clapham library building that now houses Omnibus Theatre",
+        "credit": "Archive photograph of the Omnibus Theatre building: Reading Tom (web version; uncropped)",
+        "source": "https://commons.wikimedia.org/wiki/File:Former_Library_%288714311291%29.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1080,
+        "height": 810,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

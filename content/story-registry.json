@@ -2735,6 +2735,42 @@
       "developmentKey": "january-preview",
       "venue": "Jermyn Street Theatre",
       "status": "published"
+    },
+    {
+      "url": "/news/dirty-dancing-prince-edward-full-cast-2027.html",
+      "date": "2026-12-15",
+      "title": "Dirty Dancing names its full Prince Edward Theatre company",
+      "description": "Pippa Jackson and Michael O’Reilly head the company for a West End run opening on 19th January.",
+      "category": "Stage casting",
+      "source": "https://dirtydancingonstage.co.uk/london/london-cast-creative/",
+      "storyKey": "report:dirty-dancing-prince-edward-full-cast-2027/confirmed-december-update",
+      "subjectKey": "report:dirty-dancing-prince-edward-full-cast-2027",
+      "developmentKey": "confirmed-december-update",
+      "status": "published"
+    },
+    {
+      "url": "/news/cabaret-kit-kat-club-january-company-2027.html",
+      "date": "2026-12-15",
+      "title": "Jak Malone and Isabella Pappas will lead Cabaret’s January company",
+      "description": "The change at the Kit Kat Club also brings in Joanna Riding and Henry Everett.",
+      "category": "Stage casting",
+      "source": "https://kitkat.club/cast-creative/",
+      "storyKey": "report:cabaret-kit-kat-club-january-company-2027/confirmed-december-update",
+      "subjectKey": "report:cabaret-kit-kat-club-january-company-2027",
+      "developmentKey": "confirmed-december-update",
+      "status": "published"
+    },
+    {
+      "url": "/news/bfi-sunrise-murnau-centenary-2027.html",
+      "date": "2026-12-15",
+      "title": "Sunrise returns to UK cinemas a century after its release",
+      "description": "The BFI’s 2027 programme includes a restored edition of F.W. Murnau’s silent film and a season of his work.",
+      "category": "Cinema",
+      "source": "https://www.bfi.org.uk/news/bfi-programme-2027",
+      "storyKey": "report:bfi-sunrise-murnau-centenary-2027/confirmed-december-update",
+      "subjectKey": "report:bfi-sunrise-murnau-centenary-2027",
+      "developmentKey": "confirmed-december-update",
+      "status": "published"
     }
   ],
   "removed": [

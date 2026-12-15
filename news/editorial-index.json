@@ -5498,6 +5498,69 @@
         "height": 648,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/dirty-dancing-prince-edward-full-cast-2027.html",
+      "date": "2026-12-15",
+      "title": "Dirty Dancing names its full Prince Edward Theatre company",
+      "description": "Pippa Jackson and Michael O’Reilly head the company for a West End run opening on 19th January.",
+      "category": "Stage casting",
+      "source": "https://dirtydancingonstage.co.uk/london/london-cast-creative/",
+      "subjectKey": "report:dirty-dancing-prince-edward-full-cast-2027",
+      "developmentKey": "confirmed-december-update",
+      "storyKey": "report:dirty-dancing-prince-edward-full-cast-2027/confirmed-december-update",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Prince_Edward_theatre_in_Old_Compton_Street_-_geograph.org.uk_-_4837453.jpg",
+        "alt": "The Prince Edward Theatre in Old Compton Street",
+        "credit": "Rod Allday · CC BY-SA 2.0 · archive venue photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Prince_Edward_theatre_in_Old_Compton_Street_-_geograph.org.uk_-_4837453.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 453,
+        "height": 640,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/cabaret-kit-kat-club-january-company-2027.html",
+      "date": "2026-12-15",
+      "title": "Jak Malone and Isabella Pappas will lead Cabaret’s January company",
+      "description": "The change at the Kit Kat Club also brings in Joanna Riding and Henry Everett.",
+      "category": "Stage casting",
+      "source": "https://kitkat.club/cast-creative/",
+      "subjectKey": "report:cabaret-kit-kat-club-january-company-2027",
+      "developmentKey": "confirmed-december-update",
+      "storyKey": "report:cabaret-kit-kat-club-january-company-2027/confirmed-december-update",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/The_Playhouse_Northumberland_Avenue_-_geograph.org.uk_-_1258066.jpg",
+        "alt": "The Playhouse Theatre on Northumberland Avenue",
+        "credit": "Paul Farmer · CC BY-SA 2.0 · archive venue photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Playhouse_Northumberland_Avenue_-_geograph.org.uk_-_1258066.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/bfi-sunrise-murnau-centenary-2027.html",
+      "date": "2026-12-15",
+      "title": "Sunrise returns to UK cinemas a century after its release",
+      "description": "The BFI’s 2027 programme includes a restored edition of F.W. Murnau’s silent film and a season of his work.",
+      "category": "Cinema",
+      "source": "https://www.bfi.org.uk/news/bfi-programme-2027",
+      "subjectKey": "report:bfi-sunrise-murnau-centenary-2027",
+      "developmentKey": "confirmed-december-update",
+      "storyKey": "report:bfi-sunrise-murnau-centenary-2027/confirmed-december-update",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/BFI_Southbank_2025-08-21.jpg/960px-BFI_Southbank_2025-08-21.jpg",
+        "alt": "BFI Southbank cinema entrance in London",
+        "credit": "Ewan Munro / Wikimedia Commons · CC BY-SA 4.0 · 2025 archive venue photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 542,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

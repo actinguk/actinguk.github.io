@@ -5698,6 +5698,30 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/expecting-riverside-studios-elmegreen-fornarola-2027.html",
+      "date": "2026-12-16",
+      "title": "Expecting brings four actors to Riverside Studios for a play about becoming parents",
+      "description": "John Bradley, Joe Dempsie, Katie Leung and Jamie-Lee O’Donnell appear in Scott Elmegreen and Drew Fornarola’s new play, directed by Andy Sandberg.",
+      "category": "London Fringe",
+      "source": "https://riversidestudios.co.uk/whats-on/uUN-expecting/",
+      "subjectKey": "production:expecting-riverside-2027",
+      "developmentKey": "riverside-studios-new-play-and-ensemble",
+      "storyKey": "production:expecting-riverside-2027/riverside-studios-new-play-and-ensemble",
+      "venue": "Riverside Studios",
+      "startDate": "2027-01-30",
+      "endDate": "2027-03-27",
+      "fringePickNote": "An ensemble setup where the same piece of advice can sound supportive to one character and intrusive to another.",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/expecting-riverside-studios-elmegreen-fornarola-2027-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/expecting-riverside-studios-elmegreen-fornarola-2027.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

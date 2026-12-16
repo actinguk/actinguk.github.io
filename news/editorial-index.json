@@ -5561,6 +5561,26 @@
         "height": 1348,
         "kind": "archival production photograph"
       }
+    },
+    {
+      "url": "/news/ruby-barker-chef-greenwich-2027.html",
+      "date": "2026-12-16",
+      "title": "Ruby Barker takes on a solo role in Greenwich’s Chef",
+      "description": "The Bridgerton actor opens Greenwich Theatre’s new year of studio monologues with Sabrina Mahfouz’s award-winning play.",
+      "category": "Stage casting",
+      "source": "https://greenwichtheatre.org.uk/events/chef/",
+      "subjectKey": "production:chef-greenwich-2027",
+      "developmentKey": "ruby-barker-casting",
+      "storyKey": "production:chef-greenwich-2027/ruby-barker-casting",
+      "image": {
+        "src": "https://actinguk.com/news/ruby-barker-chef-greenwich-2027-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/ruby-barker-chef-greenwich-2027.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

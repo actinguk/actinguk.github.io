@@ -2771,6 +2771,18 @@
       "subjectKey": "report:bfi-sunrise-murnau-centenary-2027",
       "developmentKey": "confirmed-december-update",
       "status": "published"
+    },
+    {
+      "url": "/news/ruby-barker-chef-greenwich-2027.html",
+      "date": "2026-12-16",
+      "title": "Ruby Barker takes on a solo role in Greenwich’s Chef",
+      "description": "The Bridgerton actor opens Greenwich Theatre’s new year of studio monologues with Sabrina Mahfouz’s award-winning play.",
+      "category": "Stage casting",
+      "source": "https://greenwichtheatre.org.uk/events/chef/",
+      "storyKey": "production:chef-greenwich-2027/ruby-barker-casting",
+      "subjectKey": "production:chef-greenwich-2027",
+      "developmentKey": "ruby-barker-casting",
+      "status": "published"
     }
   ],
   "removed": [

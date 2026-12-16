@@ -2860,6 +2860,30 @@
       "developmentKey": "riverside-studios-new-play-and-ensemble",
       "venue": "Riverside Studios",
       "status": "published"
+    },
+    {
+      "url": "/news/oscars-99th-casting-shortlist-elsinore-odyssey-december-2026.html",
+      "date": "2026-12-16",
+      "title": "Elsinore and The Odyssey make the Oscars casting shortlist",
+      "description": "Ten films progress in the casting category, with the Academy scheduling footage and casting-director interviews ahead of nominations.",
+      "category": "Awards",
+      "source": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced",
+      "storyKey": "awards:99th-academy-awards-casting/december-2026-ten-film-shortlist",
+      "subjectKey": "awards:99th-academy-awards-casting",
+      "developmentKey": "december-2026-ten-film-shortlist",
+      "status": "published"
+    },
+    {
+      "url": "/news/rsc-bear-and-the-piano-wordless-puppetry-premiere.html",
+      "date": "2026-12-16",
+      "title": "The RSC’s The Bear and the Piano brings a wordless premiere to Stratford",
+      "description": "Toby Olié directs a five-strong cast in a puppetry and music adaptation of David Litchfield’s picture book, co-produced with Regent’s Park Open Air Theatre.",
+      "category": "Stage production",
+      "source": "https://www.rsc.org.uk/press/releases/first-look-rsc-releases-rehearsal-images-for-the-bear-and-the-piano",
+      "storyKey": "production:rsc-the-bear-and-the-piano/wordless-stage-premiere-december-2026",
+      "subjectKey": "production:rsc-the-bear-and-the-piano",
+      "developmentKey": "wordless-stage-premiere-december-2026",
+      "status": "published"
     }
   ],
   "removed": [

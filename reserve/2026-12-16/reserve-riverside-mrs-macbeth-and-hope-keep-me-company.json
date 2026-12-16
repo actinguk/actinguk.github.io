@@ -1,0 +1,49 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "category": "London Fringe",
+    "verifiedOn": "2026-12-16",
+    "publishFrom": "2026-12-18",
+    "expiresOn": "2026-12-21",
+    "slug": "mrs-macbeth-susanna-hamnett-riverside-studios-january-2027",
+    "title": "Susanna Hamnett’s Mrs Macbeth brings a witness to Riverside Studios",
+    "description": "The solo show gives Lady Macbeth’s gentlewoman the floor after the Scottish king’s downfall, with a Hammersmith run in January.",
+    "subjectKey": "production:mrs-macbeth-susanna-hamnett",
+    "developmentKey": "riverside-studios-london-engagement-2027",
+    "source": "https://riversidestudios.co.uk/whats-on/uSB-mrs-macbeth/",
+    "venue": "Riverside Studios",
+    "startDate": "2027-01-02",
+    "endDate": "2027-01-14",
+    "paragraphs": [
+      "Lady Macbeth’s gentlewoman sees the sleepwalking scene in Shakespeare’s tragedy, then is left to its margins. In Mrs Macbeth, writer and performer Susanna Hamnett gives her a name, Margaret, and asks what she did with what she knew. Directed by Joshua MacGregor, the solo show runs at Riverside Studios in Hammersmith from 2nd to 14th January 2027, following its premiere at the 2026 Edinburgh Festival Fringe.",
+      "The play begins after Macbeth’s rule, when an unseen interrogator demands an account of what happened. Margaret answers by reconstructing scenes from her time in the household. There’s a useful distinction here for an actor approaching Shakespeare from a new angle: she is not simply recalling what happened, but deciding which details will make someone believe her. In a solo show, those decisions are also what let the audience picture people who never walk on stage.",
+      "Hamnett has previously brought Nearly Lear and Hotel Elsinore to Riverside. For this production the venue credits Nigel Richards with voiceover and Lily MacGregor with the soundscape. The show is a chance to see how one actor, an unseen voice and sound can turn an account of the past into an argument happening in the room."
+    ],
+    "fringePickNote": "A solo performer turns a secondary Shakespeare character into a witness whose own account is under scrutiny."
+  },
+  {
+    "section": "london-fringe-theatre",
+    "category": "London Fringe",
+    "verifiedOn": "2026-12-16",
+    "publishFrom": "2026-12-18",
+    "expiresOn": "2026-12-21",
+    "slug": "keep-me-company-sulamaan-rahim-hope-theatre-january-2027",
+    "title": "Keep Me Company brings an uneasy night in to the Hope Theatre",
+    "description": "Sulamaan Rahim’s play follows a couple waiting for a guest, with Natasha Samrai directing the January run in Islington.",
+    "subjectKey": "production:keep-me-company-sulamaan-rahim",
+    "developmentKey": "hope-theatre-january-2027-run",
+    "source": "https://www.thehopetheatre.com/keepmecompany",
+    "sources": [
+      "https://www.ticketsource.com/thehopetheatre/e-rvdmozj"
+    ],
+    "venue": "The Hope Theatre",
+    "startDate": "2027-01-25",
+    "endDate": "2027-01-27",
+    "paragraphs": [
+      "A guest is due to arrive, and one couple are beginning to wonder why they invited him. Sulamaan Rahim’s Keep Me Company plays at the Hope Theatre in Islington from 25th to 27th January 2027. Natasha Samrai directs, and the venue lists Andrew Buzzeo as Hugo. The play runs for 70 minutes and the venue recommends it for adults aged 18 and over.",
+      "Hugo and Nadim have agreed to try a different arrangement in the hope of finding their way back to each other. But with time to fill before their guest arrives, the conversation keeps turning back to old hurts. The Hope describes a play concerned with masculinity, class, race and sexuality. The practical question underneath it is simpler: what do you risk telling the person you want to stay with?",
+      "For actors, the setup offers a useful way into a relationship scene. Instead of trying to play the whole history of the couple at once, look for the smaller negotiations: which question somebody won’t answer, when a joke becomes a defence and what changes when the two people are waiting for something different. The guest gives all of that a clock without requiring either character to explain themselves."
+    ],
+    "fringePickNote": "A compact setup for watching the balance of a relationship shift before a third person arrives."
+  }
+]

@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "07a5246042ef81d2768846552e6e472da9905b43fa7a42ae25c226ef51ccbf39",
+      "hash": "41b0e3828c7349de64dfb31f3fb046b6860ac141b7e0a8ea00a286b9534d3ce8",
       "status": 200,
-      "at": "2026-12-13T17:26:50.853Z"
+      "at": "2026-12-16T14:29:54.799Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "921a8e57883c0d0e48d98e65c58a57bae06500ec009a90d30a7b00e7277e04d7",
+      "hash": "442872a1d2a0b6686a79b735267778a6fe2014baf85b5f6915ecc122641d3a91",
       "status": 200,
-      "at": "2026-12-13T13:46:10.526Z"
+      "at": "2026-12-16T14:29:54.799Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "18b502a5326137683723359a6064322bf91e641a6df9d002546b9965ae4ccbc4",
+      "hash": "cf54f6e3fca21d7fec2c463855a0354f17a95b2d0e0a7b82f18b66ac987cc499",
       "status": 200,
-      "at": "2026-12-13T13:46:10.526Z"
+      "at": "2026-12-16T14:29:54.799Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "57b0aa1d0b400d1d6439cb567ee0b9fb8c099341ba158627dd847eaa937bcf24",
+      "hash": "caa84b505d22bab86458358067592ef316a7f15506531cd064953743cf7247a6",
       "status": 200,
-      "at": "2026-12-13T13:46:10.526Z"
+      "at": "2026-12-16T14:29:54.799Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "080231381f0ff64c1bebd728b453d1ab53479d52debbee7d40965ad4c3136683",
+      "hash": "980d9f5f9fdcceb6c11adcfda098c2724daf431b1c3b6401248c8a716f53e27d",
       "status": 200,
-      "at": "2026-12-13T13:46:10.526Z"
+      "at": "2026-12-16T14:29:54.799Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1050,50 +1050,176 @@
       "hash": "d709ec61a6d38c5cd3aa0b8eafa620f585c985512fc4e1303facc554f9003ab1",
       "status": 200,
       "at": "2026-12-13T13:46:10.526Z"
+    },
+    "https://actinguk.com/news/bafta-connect-membership-reopening-2027-diversity-update.html": {
+      "hash": "2c98d9b301f9c9b9f6529c6a74dc5d11b434f7afde161910d8010da4b16ee959",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/ruby-barker-chef-greenwich-2027.html": {
+      "hash": "502dc2cba67c4b92d2e0712d62f366d6037121f2cf5eaea24a6af89a12e8c3ee",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/the-definition-nay-oliver-murphy-hope-theatre-reading.html": {
+      "hash": "b64c95b50c423bb9f6f07f9f876b38a338b3d0cdcab53b6a013fce5cd9afeb28",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/an-intervention-adam-karim-riverside-studios-january-2027.html": {
+      "hash": "7b19bd33da59fdae9304f1cc2453fd1a02b3ac1f7a9e019c04f5e4f711afb858",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/nazareth-hassan-kat-theatre503-battersea-march-2027.html": {
+      "hash": "92e65a9e5f7fce16108a1736a4d0ec5eb110c284c9acf5e70224f9e13bda4086",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/if-im-being-honest-livewire-union-theatre-january-2027.html": {
+      "hash": "e1dd448fa317c553c913d4a061def24452c189e7a2a773a91fc68e92f69c888e",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/rsc-bear-and-the-piano-wordless-puppetry-premiere.html": {
+      "hash": "c3d2c9600216e485b5e0d3d54409ded58bd6173880be10f2f8590bd0b8ce72a1",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/full-monty-tour-kevin-clifton.html": {
+      "hash": "2bc927b78e7d6880d24ad36a508f95c7c11b7feb3cac524f9a65510036d404e5",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/oscars-99th-casting-shortlist-elsinore-odyssey-december-2026.html": {
+      "hash": "9125982cdbc99ff4f3fd34bd1fd1f905bc8febf41929338cb249cbd2e8589645",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/equity-backs-new-actors-centre-marylebone-december-2026.html": {
+      "hash": "0bba7bc4f9d0a1f54b68e4dcb2b05c784c9003dda42647a22cf80afd355b5fb9",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/hadestown-tour-harry-linacre.html": {
+      "hash": "5a7c31e1d5c59c46141b3cf4565473f614477bede7c6d1508659d6ffdea37f52",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/expecting-riverside-studios-elmegreen-fornarola-2027.html": {
+      "hash": "70237933bc072798445fedf0f968800d82ae6555f606739d34d38b3221793a41",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/everybody-jermyn-street-jan-2027.html": {
+      "hash": "78c06335e1a1be6ae3192e81a623b2ed8bf5a5bc6198df1ec908cfe9f78b1faa",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/an-mor-hope-theatre-reading-january-2027.html": {
+      "hash": "a1c20604bfd186db5ba41d958e3c964e340f1fefec908a04d0ce62db801db690",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/dirty-dancing-prince-edward-full-cast-2027.html": {
+      "hash": "c7caf370c2b4803fb96466efe7662dfb33570e8092b65094e352e59177313d49",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/rocking-horse-hope-theatre-january-2027.html": {
+      "hash": "30d4f88f03021cda421422886571359ceba3726dd3bdc4a0b9347ca0624d8923",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/brixton-calling-southwark-january-2027.html": {
+      "hash": "9db73c7856d3877991ce53091c498c1031a79b3cc3ae2c94ff636e4e4b62526b",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/next-page-omnibus-rehearsed-readings-2027.html": {
+      "hash": "e2db77be7be4dddeec63284f66d0accafaeff9c850796b6e0473335034ab3a91",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/jerwood-royal-court-commissioning-2027-writer-producer-partnerships.html": {
+      "hash": "396c1aa9e35e29e84f96b01417449f685b5c5e130daa19b2244c3f1e506697c3",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/intimacy-alex-bower-park90-olivia-lindsay.html": {
+      "hash": "a06bfafcfbfbe296c4755b061bbf2759655fe6b189589561583013c37ac5ae03",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/one-man-two-guvnors-menier-casting-2027.html": {
+      "hash": "0f7de6fd4baf4e0738f9777c6d40c128c07feea07a2f2ec7b4858f68c66f34d4",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/bfi-sunrise-murnau-centenary-2027.html": {
+      "hash": "f29b22dcdf4434938e8c9175611ec8ea1d63aef8a73c1bd369b8d84f0066177f",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/cabaret-kit-kat-club-january-company-2027.html": {
+      "hash": "f822af4a00e5a999401d976902eafc2d33a7ba874646790fcee6ef58e8145943",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/boo-alistair-hall-theatre503-january-2027.html": {
+      "hash": "49aae6ec8ba59a61c54bebebd86d81474e49519e665ea01bd4ade10b2257d309",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/purpose-royal-court-kalyne-coleman-phylicia-rashad.html": {
+      "hash": "4e91d4fa63fe6df3555cc9d6f9156be91ee34656fee5f58bbe959bebd38421b9",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/channel-four-the-siege-dyer-morrissey-malhees-first-look-2026.html": {
+      "hash": "acfd8af34b950bc59f2a99dd911c6a4458a33586e0fb77d294fd3af18cb64050",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/santas-first-christmas-unicorn-james-cousins-2026.html": {
+      "hash": "025456a933c1aa1cd1399269870fecb7085e284cfb01b90917f67f42426737ae",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/a-ladd-in-peckham-theatre-peckham-2026.html": {
+      "hash": "e083b9555cb0fc11779818cb5048d2d22b236edca3f86930a8f3de5a4d60f89c",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/a-christmas-wish-lets-all-dance-jacksons-lane-2026.html": {
+      "hash": "8228ee0811a02de446f5b3ed63e989a3d0860dbc9d292cb11645c98abe981b8c",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/old-vic-christmas-carol-lowry-salford-transfer-2026.html": {
+      "hash": "31baf2d431ff966b940a08d789ac6479e5a0b60ec97976dd1b86c3931a03db72",
+      "status": 200,
+      "at": "2026-12-16T14:29:54.799Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "4ff5bdd9037b8b81ff348ee78ce091023acfec39bd4023c5eb00a6c8a0ffd99d",
+      "hash": "613b1716504045033d6b9b20c43f5e2d351e7e1406c2c80906a0ff48425543d6",
       "status": 204,
-      "at": "2026-12-13T13:46:11.657Z"
+      "at": "2026-12-16T14:29:55.777Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "1531e5b8977944402108398aa21a5d056e3962b67afb816412b6e703d2bdbe1e",
+      "hash": "25c3848df363a523c98da15156cd32a97642bdb4fb31f6eb367d02c6ac78d2a9",
       "status": 204,
-      "at": "2026-12-13T13:46:12.644Z"
+      "at": "2026-12-16T14:29:56.583Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "b40af61ac576c288f4ca5da7381253ac1c2f221ab859d87ebff68f52dba8edb5",
+      "hash": "062a2feb8b839ca6fd851c8400cb5698acf15130565f0c62c03dab04029b7298",
       "status": 204,
-      "at": "2026-12-13T13:46:13.846Z"
+      "at": "2026-12-16T14:29:57.556Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:30:13.432Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/david-suchet-murder-in-the-cathedral-apollo-transfer-2027.html"
-    },
-    {
-      "at": "2026-12-09T23:30:13.486Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/michael-caine-screen-acting-december-2026.html"
-    },
-    {
-      "at": "2026-12-09T23:30:59.359Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/side-by-side-sondheim-gatehouse-december-2026.html"
-    },
-    {
-      "at": "2026-12-09T23:30:59.416Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/camp-as-christmas-purcell-room-december-2026.html"
-    },
     {
       "at": "2026-12-09T23:30:59.490Z",
       "service": "live",
@@ -2630,6 +2756,66 @@
       "detail": [
         "https://actinguk.com/"
       ]
+    },
+    {
+      "at": "2026-12-16T14:29:54.798Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/bafta-connect-membership-reopening-2027-diversity-update.html",
+        "https://actinguk.com/news/ruby-barker-chef-greenwich-2027.html",
+        "https://actinguk.com/london-fringe-theatre/the-definition-nay-oliver-murphy-hope-theatre-reading.html",
+        "https://actinguk.com/london-fringe-theatre/an-intervention-adam-karim-riverside-studios-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/nazareth-hassan-kat-theatre503-battersea-march-2027.html",
+        "https://actinguk.com/london-fringe-theatre/if-im-being-honest-livewire-union-theatre-january-2027.html",
+        "https://actinguk.com/news/rsc-bear-and-the-piano-wordless-puppetry-premiere.html",
+        "https://actinguk.com/news/full-monty-tour-kevin-clifton.html",
+        "https://actinguk.com/news/oscars-99th-casting-shortlist-elsinore-odyssey-december-2026.html",
+        "https://actinguk.com/news/equity-backs-new-actors-centre-marylebone-december-2026.html",
+        "https://actinguk.com/news/hadestown-tour-harry-linacre.html",
+        "https://actinguk.com/london-fringe-theatre/expecting-riverside-studios-elmegreen-fornarola-2027.html",
+        "https://actinguk.com/london-fringe-theatre/everybody-jermyn-street-jan-2027.html",
+        "https://actinguk.com/london-fringe-theatre/an-mor-hope-theatre-reading-january-2027.html",
+        "https://actinguk.com/news/dirty-dancing-prince-edward-full-cast-2027.html",
+        "https://actinguk.com/london-fringe-theatre/rocking-horse-hope-theatre-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/brixton-calling-southwark-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/next-page-omnibus-rehearsed-readings-2027.html",
+        "https://actinguk.com/news/jerwood-royal-court-commissioning-2027-writer-producer-partnerships.html",
+        "https://actinguk.com/london-fringe-theatre/intimacy-alex-bower-park90-olivia-lindsay.html",
+        "https://actinguk.com/news/one-man-two-guvnors-menier-casting-2027.html",
+        "https://actinguk.com/news/bfi-sunrise-murnau-centenary-2027.html",
+        "https://actinguk.com/news/cabaret-kit-kat-club-january-company-2027.html",
+        "https://actinguk.com/london-fringe-theatre/boo-alistair-hall-theatre503-january-2027.html",
+        "https://actinguk.com/news/purpose-royal-court-kalyne-coleman-phylicia-rashad.html",
+        "https://actinguk.com/news/channel-four-the-siege-dyer-morrissey-malhees-first-look-2026.html",
+        "https://actinguk.com/london-fringe-theatre/santas-first-christmas-unicorn-james-cousins-2026.html",
+        "https://actinguk.com/london-fringe-theatre/a-ladd-in-peckham-theatre-peckham-2026.html",
+        "https://actinguk.com/london-fringe-theatre/a-christmas-wish-lets-all-dance-jacksons-lane-2026.html",
+        "https://actinguk.com/news/old-vic-christmas-carol-lowry-salford-transfer-2026.html",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/",
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/"
+      ]
+    },
+    {
+      "at": "2026-12-16T14:29:55.777Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-16T14:29:56.583Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-16T14:29:57.556Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

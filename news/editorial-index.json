@@ -5764,6 +5764,27 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/equity-backs-new-actors-centre-marylebone-december-2026.html",
+      "date": "2026-12-16",
+      "title": "Equity’s London North branch backs the New Actors Centre",
+      "description": "The independent centre at Marylebone Theatre is building a programme of classes and workshops for actors, with Equity activists inviting colleagues to support it.",
+      "category": "Actor development",
+      "source": "https://www.equity.org.uk/news/2026/equity-members-support-new-home-for-actor-training-and-community",
+      "subjectKey": "organisation:new-actors-centre",
+      "developmentKey": "equity-london-north-membership-invitation-december-2026",
+      "storyKey": "organisation:new-actors-centre/equity-london-north-membership-invitation-december-2026",
+      "actorTakeaway": "Look at the centre’s current programme before joining and pick a session that matches a skill you want to keep working on.",
+      "image": {
+        "src": "https://actinguk.com/news/equity-backs-new-actors-centre-marylebone-december-2026-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/equity-backs-new-actors-centre-marylebone-december-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

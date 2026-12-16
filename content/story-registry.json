@@ -2884,6 +2884,18 @@
       "subjectKey": "production:rsc-the-bear-and-the-piano",
       "developmentKey": "wordless-stage-premiere-december-2026",
       "status": "published"
+    },
+    {
+      "url": "/news/equity-backs-new-actors-centre-marylebone-december-2026.html",
+      "date": "2026-12-16",
+      "title": "Equity’s London North branch backs the New Actors Centre",
+      "description": "The independent centre at Marylebone Theatre is building a programme of classes and workshops for actors, with Equity activists inviting colleagues to support it.",
+      "category": "Actor development",
+      "source": "https://www.equity.org.uk/news/2026/equity-members-support-new-home-for-actor-training-and-community",
+      "storyKey": "organisation:new-actors-centre/equity-london-north-membership-invitation-december-2026",
+      "subjectKey": "organisation:new-actors-centre",
+      "developmentKey": "equity-london-north-membership-invitation-december-2026",
+      "status": "published"
     }
   ],
   "removed": [

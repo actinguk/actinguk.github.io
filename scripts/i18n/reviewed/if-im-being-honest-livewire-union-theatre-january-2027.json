@@ -12,7 +12,7 @@
       ],
       "category": "Londoner Fringe",
       "display_date": "16. Dezember 2026",
-      "image_alt": "Redaktionelle Illustration einer leeren Bühne im Scheinwerferlicht",
+      "image_alt": "Union Theatre in Southwark",
       "takeaway": null
     },
     "fr": {
@@ -25,7 +25,7 @@
       ],
       "category": "Fringe londonien",
       "display_date": "16 décembre 2026",
-      "image_alt": "Illustration éditoriale d’une scène vide sous un projecteur",
+      "image_alt": "Union Theatre à Southwark",
       "takeaway": null
     },
     "es": {
@@ -38,7 +38,7 @@
       ],
       "category": "Fringe londinense",
       "display_date": "16 de diciembre de 2026",
-      "image_alt": "Ilustración editorial de un escenario vacío bajo un foco",
+      "image_alt": "Union Theatre en Southwark",
       "takeaway": null
     },
     "it": {
@@ -51,7 +51,7 @@
       ],
       "category": "Fringe londinese",
       "display_date": "16 dicembre 2026",
-      "image_alt": "Illustrazione editoriale di un palcoscenico vuoto sotto un riflettore",
+      "image_alt": "Union Theatre a Southwark",
       "takeaway": null
     },
     "uk": {
@@ -64,7 +64,7 @@
       ],
       "category": "Незалежний театр Лондона",
       "display_date": "16 грудня 2026",
-      "image_alt": "Редакційна ілюстрація порожньої сцени у світлі прожектора",
+      "image_alt": "Театр Union у Саутворку",
       "takeaway": null
     },
     "ko": {
@@ -77,7 +77,7 @@
       ],
       "category": "런던 프린지",
       "display_date": "2026년 12월 16일",
-      "image_alt": "스포트라이트를 받은 빈 무대를 그린 편집 일러스트",
+      "image_alt": "사우스워크의 유니언 극장",
       "takeaway": null
     },
     "zh-cn": {
@@ -90,7 +90,7 @@
       ],
       "category": "伦敦边缘戏剧",
       "display_date": "2026年12月16日",
-      "image_alt": "聚光灯下空舞台的编辑插图",
+      "image_alt": "萨瑟克的联合剧院",
       "takeaway": null
     },
     "ja": {
@@ -103,10 +103,10 @@
       ],
       "category": "ロンドンのフリンジ演劇",
       "display_date": "2026年12月16日",
-      "image_alt": "スポットライトが当たる空の舞台の編集部イラスト",
+      "image_alt": "サザークのユニオン劇場",
       "takeaway": null
     }
   },
-  "source_sha256": "5d2342427d033ff60bf5f93b16708db737a32add82e8ced200f6186e81aa7c79",
+  "source_sha256": "e1dd448fa317c553c913d4a061def24452c189e7a2a773a91fc68e92f69c888e",
   "reviewed": true
 }

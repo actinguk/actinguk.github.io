@@ -12,7 +12,7 @@
       ],
       "category": "Londoner Fringe",
       "display_date": "16. Dezember 2026",
-      "image_alt": "Redaktionelle Illustration einer leeren Bühne im Scheinwerferlicht",
+      "image_alt": "Theatre503 über dem Pub The Latchmere",
       "takeaway": null
     },
     "fr": {
@@ -25,7 +25,7 @@
       ],
       "category": "Fringe londonien",
       "display_date": "16 décembre 2026",
-      "image_alt": "Illustration éditoriale d’une scène vide sous un projecteur",
+      "image_alt": "Le Theatre503 au-dessus du pub The Latchmere",
       "takeaway": null
     },
     "es": {
@@ -38,7 +38,7 @@
       ],
       "category": "Fringe londinense",
       "display_date": "16 de diciembre de 2026",
-      "image_alt": "Ilustración editorial de un escenario vacío bajo un foco",
+      "image_alt": "Theatre503 sobre el pub The Latchmere",
       "takeaway": null
     },
     "it": {
@@ -51,7 +51,7 @@
       ],
       "category": "Fringe londinese",
       "display_date": "16 dicembre 2026",
-      "image_alt": "Illustrazione editoriale di un palcoscenico vuoto sotto un riflettore",
+      "image_alt": "Theatre503 sopra il pub The Latchmere",
       "takeaway": null
     },
     "ko": {
@@ -64,7 +64,7 @@
       ],
       "category": "런던 프린지",
       "display_date": "2026년 12월 16일",
-      "image_alt": "스포트라이트를 받은 빈 무대를 그린 편집 일러스트",
+      "image_alt": "래치미어 펍 위층의 시어터503",
       "takeaway": null
     },
     "zh-cn": {
@@ -77,7 +77,7 @@
       ],
       "category": "伦敦边缘戏剧",
       "display_date": "2026年12月16日",
-      "image_alt": "聚光灯下空舞台的编辑插图",
+      "image_alt": "拉奇米尔酒吧楼上的 Theatre503 剧院",
       "takeaway": null
     },
     "ja": {
@@ -90,7 +90,7 @@
       ],
       "category": "ロンドンのフリンジ演劇",
       "display_date": "2026年12月16日",
-      "image_alt": "スポットライトが当たる空の舞台の編集部イラスト",
+      "image_alt": "ラッチミアのパブの上階にあるシアター503",
       "takeaway": null
     },
     "uk": {
@@ -103,10 +103,10 @@
       ],
       "category": "Незалежний театр Лондона",
       "display_date": "16 грудня 2026",
-      "image_alt": "Редакційна ілюстрація порожньої сцени у світлі прожектора",
+      "image_alt": "Театр Theatre503 над пабом The Latchmere",
       "takeaway": null
     }
   },
-  "source_sha256": "44e30bf132682ed6256b23d10c3fd44cdd2fe2c07cda6f644b8eba23b92d7c41",
+  "source_sha256": "92e65a9e5f7fce16108a1736a4d0ec5eb110c284c9acf5e70224f9e13bda4086",
   "reviewed": true
 }

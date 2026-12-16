@@ -1298,6 +1298,114 @@
       "date": "2027-01-04",
       "time": "12:00",
       "added": "2026-12-16"
+    },
+    {
+      "id": "cft-seasonal-backstage-stage-2027",
+      "kind": "job",
+      "title": "Seasonal backstage stage team",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "Seasonal contracts from mid-March: stage supervisor £711, stage technician £659, stage crew £610.08 and transport/logistics assistant £549.17 per week. The transport role requires a full clean UK driving licence. Apply by email with a CV and covering letter, naming the role in the subject line.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-stage",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "burnley-college-theatre-production-operations-technician",
+      "kind": "job",
+      "title": "Theatre & Production Operations Technician",
+      "organization": "Burnley College",
+      "location": "Burnley, Lancashire",
+      "summary": "Up to £30,340 per year for a permanent full-time post starting 1 March. Lead technical operations for the college theatre and other performance spaces. Lighting and sound knowledge, UK right to work and enhanced DBS required; no visa sponsorship. Apply using the college’s application form, not a CV.",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/theatre-production-operations-technician-burnley-college",
+      "date": "2027-01-08",
+      "time": "17:00",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "tyne-theatre-venue-technician",
+      "kind": "job",
+      "title": "Venue Technician",
+      "organization": "Tyne Theatre & Opera House",
+      "location": "Newcastle upon Tyne",
+      "summary": "£26,850.72 per year. Permanent, 37.5 hours a week including evenings and weekends. Support stage, lighting and sound operations. Apply by email with a CV and cover letter.",
+      "url": "https://www.tynetheatreandoperahouse.uk/venue-technician-copy/",
+      "date": "2027-01-08",
+      "time": "09:00",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "birmingham-hippodrome-artist-facilitator",
+      "kind": "job",
+      "title": "Artist-Facilitator (Primary & Secondary)",
+      "organization": "Birmingham Hippodrome",
+      "location": "Birmingham and West Bromwich",
+      "summary": "£19,600 per year at 0.7 FTE (£28,000 full-time equivalent). Fixed-term, 26.5 hours per week, from February to 21 July 2027. Lead school theatre and movement workshops. School experience and enhanced DBS clearance required.",
+      "url": "https://careers.birminghamhippodrome.com/jobs/8879701-artist-facilitator-primary-secondary",
+      "date": "2027-01-08",
+      "time": null,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "camilla-arthur-hydration-brand-campaign",
+      "kind": "casting",
+      "title": "Lead performers for Hydration Brand Campaign",
+      "organization": "Camilla Arthur Casting",
+      "location": "London",
+      "summary": "Expected flat fee £1,000–£1,500, not yet final. Seeking sporty men and women aged 25–35 for a non-union online advert shooting in London 13–15 January 2027. Apply by 5 January to allow for the platform’s midnight cutoff; time zone not stated. Backstage membership is required to see full application instructions.",
+      "url": "https://www.backstage.com/casting/hydration-brand-campaign-3353167/men-and-women-5699839/",
+      "date": "2027-01-05",
+      "time": null,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "theatre503-interim-executive-director-2027",
+      "kind": "job",
+      "title": "Interim Executive Director & Co-CEO",
+      "organization": "Theatre503",
+      "location": "Battersea and Nine Elms, London",
+      "summary": "£44,558 a year full-time equivalent. A 12-month maternity cover starting in early April 2027; part-time and job-share applications welcome. Apply with a CV, short statement and monitoring form.",
+      "url": "https://theatre503.com/about-us/workwithus/",
+      "date": "2027-01-15",
+      "time": "10:00",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "bttf-tour-wigs-hair-makeup-assistant-2027",
+      "kind": "job",
+      "title": "Wigs, Hair and Makeup Assistant",
+      "organization": "Back to the Future: The Musical",
+      "location": "UK touring",
+      "summary": "UK tour from 4 February 2027 to February 2028. Competitive buyout in line with UK Theatre and BECTU agreements; exact pay not confirmed. Large-scale production and theatrical wig/hair styling experience essential. Send a CV and cover letter.",
+      "url": "https://uktheatre.org/job_listing/wigs-hair-and-makeup-assistant-2/",
+      "date": "2027-01-08",
+      "time": null,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "sassy-create-regional-voiceover-2027",
+      "kind": "casting",
+      "title": "Regional-accent voiceover for a UK TV promo",
+      "organization": "Sassy Create",
+      "location": "UK-wide, remote or Elstree",
+      "summary": "£400 flat for a nonunion voice artist aged 20–35 with a regional accent. Record 12 January at home or in Elstree; fee includes travel if applicable and one month of UK TV and streaming usage. Backstage membership required; apply by 2 January because the expiry time zone is not stated.",
+      "url": "https://www.backstage.com/casting/advertising-channel-premier-break-regional-accent-voiceover-3348203/regional-vo-artist-5692964/",
+      "date": "2027-01-02",
+      "time": null,
+      "added": "2026-12-16"
+    },
+    {
+      "id": "sports-commercial-remote-narrator-2026",
+      "kind": "casting",
+      "title": "Remote narrator for sports TV commercial",
+      "organization": "Confidential Backstage casting",
+      "location": "Remote worldwide, including UK",
+      "summary": "US$1,500 flat for a nonunion narrator aged 25+ with a professional home studio. Includes six months of worldwide TV and digital use. Backstage membership required; apply by 23 December because the expiry time zone is not stated.",
+      "url": "https://www.backstage.com/casting/30s-sports-add-3344115/narrator-5687102/",
+      "date": "2026-12-23",
+      "time": null,
+      "added": "2026-12-16"
     }
   ]
 }

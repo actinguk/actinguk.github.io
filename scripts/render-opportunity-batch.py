@@ -30,10 +30,10 @@ CARD = re.compile(r'(<article\b[^>]*>)(.*?)</article>', re.S)
 HEADING = re.compile(r'<h3\b[^>]*>(.*?)</h3>', re.S)
 KEY = re.compile(r'[a-z0-9][a-z0-9-]{1,95}\Z')
 MONEY = re.compile(r'£[0-9,.]+(?:[–-]£[0-9,.]+)?')
-HUB_ONLY = {"notebook-backstage-team"}
-YEAR = {"rada-wigs-hair-makeup-supervisor","theatre-peckham-technical-production-manager","theatre-peckham-technical-operations-manager","camden-stages-of-change-producer","polka-assistant-producer","derby-sound-technician","new-wolsey-data-revenue-manager","orange-tree-artistic-director-co-ceo"}
-FTE = {"theatre-peckham-technical-production-manager","theatre-peckham-technical-operations-manager"}
-TERMS = {"sfp-john-proctor-head-hair-makeup":"SOLT/BECTU", "pride-sound":"SOLT/BECTU", "pride-stage":"SOLT/BECTU", "popinjay-stage-crew":"SOLT/BECTU", "ssco-indian-dance-performer":"ITC", "bristol-old-vic-stage-management-call":"Equity", "jamie-wilson-mrs-doubtfire-asm-book-cover":"Equity"}
+HUB_ONLY = {"cft-seasonal-backstage-stage-2027","notebook-backstage-team"}
+YEAR = {"theatre503-interim-executive-director-2027","rada-wigs-hair-makeup-supervisor","theatre-peckham-technical-production-manager","theatre-peckham-technical-operations-manager","camden-stages-of-change-producer","polka-assistant-producer","derby-sound-technician","new-wolsey-data-revenue-manager","orange-tree-artistic-director-co-ceo"}
+FTE = {"theatre503-interim-executive-director-2027","theatre-peckham-technical-production-manager","theatre-peckham-technical-operations-manager"}
+TERMS = {"bttf-tour-wigs-hair-makeup-assistant-2027":"UK Theatre/BECTU", "sports-commercial-remote-narrator-2026":"US$1,500", "sfp-john-proctor-head-hair-makeup":"SOLT/BECTU", "pride-sound":"SOLT/BECTU", "pride-stage":"SOLT/BECTU", "popinjay-stage-crew":"SOLT/BECTU", "ssco-indian-dance-performer":"ITC", "bristol-old-vic-stage-management-call":"Equity", "jamie-wilson-mrs-doubtfire-asm-book-cover":"Equity"}
 MISC_MONEY = {"love-dance-scotland-commission","middle-child-mural-commission","live-theatre-live-writes","southwark-freelance-technician-pool","acting-film-collective-intake","neath-little-theatre-members","echo-youth-theatre-newsies","solomon-skin-deep"}
 ADDED = {"en":"Added to Acting UK", "de":"Auf Acting UK seit", "fr":"Ajouté sur Acting UK", "es":"Añadido a Acting UK", "it":"Su Acting UK dal", "uk":"Додано до Acting UK", "ja":"Acting UK 掲載日", "ko":"Acting UK 등록일", "zh-cn":"Acting UK 发布日期"}
 BASIC_LOCATION = {
@@ -140,7 +140,7 @@ def pay_label(x, locale):
     if key in YEAR:unit=labs[16]
     value=m[0]+(" / "+unit if unit else "")
     if key in FTE: value+=" (FTE)"
-    if key in {"solomon-skin-deep","screen-yorkshire-project-manager"}:value={"en":"Up to","de":"Bis zu","fr":"Jusqu’à","es":"Hasta","it":"Fino a","uk":"До","ja":"上限","ko":"최대","zh-cn":"最高"}[locale]+" "+value
+    if key in {"solomon-skin-deep","screen-yorkshire-project-manager","burnley-college-theatre-production-operations-technician"}:value={"en":"Up to","de":"Bis zu","fr":"Jusqu’à","es":"Hasta","it":"Fino a","uk":"До","ja":"上限","ko":"최대","zh-cn":"最高"}[locale]+" "+value
     if key in {"acting-film-collective-intake","neath-little-theatre-members","echo-youth-theatre-newsies"}:
         value={"en":"Participation cost","de":"Teilnahmegebühr","fr":"Frais de participation","es":"Coste de participación","it":"Costo di partecipazione","uk":"Вартість участі","ja":"参加費","ko":"참가비","zh-cn":"参与费用"}[locale]+": "+value
     return value

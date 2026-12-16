@@ -5581,6 +5581,51 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/bafta-connect-membership-reopening-2027-diversity-update.html",
+      "date": "2026-12-16",
+      "title": "BAFTA will reopen Connect membership in 2027",
+      "description": "The academy’s annual membership report confirms a new application round for emerging and mid-career screen practitioners who do not yet qualify for full membership.",
+      "category": "Screen industry",
+      "source": "https://www.bafta.org/media-centre/press-releases/bafta-membership-update-2026/",
+      "subjectKey": "bafta-connect-membership",
+      "developmentKey": "2026-annual-update-confirms-2027-reopening",
+      "storyKey": "bafta-connect-membership/2026-annual-update-confirms-2027-reopening",
+      "actorTakeaway": "Check BAFTA’s published criteria when the Connect round opens; the membership update is not an application notice.",
+      "image": {
+        "src": "https://actinguk.com/news/bafta-connect-membership-reopening-2027-diversity-update-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/bafta-connect-membership-reopening-2027-diversity-update.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/an-intervention-adam-karim-riverside-studios-january-2027.html",
+      "date": "2026-12-16",
+      "title": "Adam Karim brings Mike Bartlett’s An Intervention to Riverside Studios",
+      "description": "Arian Nik and Hannah Khalique-Brown play two friends whose argument over a military intervention becomes a test of their friendship.",
+      "category": "London Fringe",
+      "source": "https://riversidestudios.co.uk/whats-on/uGA-an-intervention/",
+      "subjectKey": "production:an-intervention-riverside-2027",
+      "developmentKey": "want-the-moon-riverside-revival",
+      "storyKey": "production:an-intervention-riverside-2027/want-the-moon-riverside-revival",
+      "venue": "Riverside Studios",
+      "startDate": "2027-01-13",
+      "endDate": "2027-02-14",
+      "fringePickNote": "A two-hander to watch for the moment a political disagreement turns into a personal negotiation.",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/an-intervention-adam-karim-riverside-studios-january-2027-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/an-intervention-adam-karim-riverside-studios-january-2027.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

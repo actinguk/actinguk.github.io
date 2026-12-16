@@ -2808,6 +2808,45 @@
       "developmentKey": "want-the-moon-riverside-revival",
       "venue": "Riverside Studios",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/the-definition-nay-oliver-murphy-hope-theatre-reading.html",
+      "date": "2026-12-16",
+      "title": "The Hope Theatre invites audiences into the rewrite of The Definition",
+      "description": "Cat Gannon directs a rehearsed reading of Nay Oliver Murphy’s play about a friendship thrown into doubt by the discovery of psychological research.",
+      "category": "London Fringe",
+      "source": "https://www.thehopetheatre.com/thedefinition",
+      "storyKey": "production:the-definition-nay-oliver-murphy/hope-theatre-rehearsed-reading-2027",
+      "subjectKey": "production:the-definition-nay-oliver-murphy",
+      "developmentKey": "hope-theatre-rehearsed-reading-2027",
+      "venue": "The Hope Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/nazareth-hassan-kat-theatre503-battersea-march-2027.html",
+      "date": "2026-12-16",
+      "title": "Nazareth Hassan’s kat puts a secret identity on stage at Theatre503",
+      "description": "The Battersea theatre pairs Hassan’s play about identity and belief with March previews that feed into its short-play response programme.",
+      "category": "London Fringe",
+      "source": "https://theatre503.com/whats-on/kat/",
+      "storyKey": "production:kat-nazareth-hassan-theatre503/battersea-run-and-march-preview-response",
+      "subjectKey": "production:kat-nazareth-hassan-theatre503",
+      "developmentKey": "battersea-run-and-march-preview-response",
+      "venue": "Theatre503",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/if-im-being-honest-livewire-union-theatre-january-2027.html",
+      "date": "2026-12-16",
+      "title": "Livewire gives emerging musical theatre performers a night at the Union",
+      "description": "If I’m Being Honest is a one-night cabaret about the difference between what people say and what they can bring themselves to admit.",
+      "category": "London Fringe",
+      "source": "https://uniontheatre.biz/show/if-im-being-honest/",
+      "storyKey": "production:if-im-being-honest-livewire/union-theatre-cabaret-january-2027",
+      "subjectKey": "production:if-im-being-honest-livewire",
+      "developmentKey": "union-theatre-cabaret-january-2027",
+      "venue": "Union Theatre",
+      "status": "published"
     }
   ],
   "removed": [

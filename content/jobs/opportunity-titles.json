@@ -89,7 +89,9 @@
     "scottish-opera-emerging-artist-repetiteur": "Korrepetitor:in im Nachwuchsprogramm",
     "eto-stage-technician-2027": "Bühnentechniker/in",
     "eto-music-director-2027": "Musikalische Leitung",
-    "mercury-colchester-stage-manager": "Leitung des Bühnenmanagements"
+    "mercury-colchester-stage-manager": "Leitung des Bühnenmanagements",
+    "nt-live-international-distribution-officer": "Mitarbeiter für internationalen Vertrieb, NT Live",
+    "nt-research-manager-data-insights": "Forschungsmanager, Daten und Analysen"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -181,7 +183,9 @@
     "scottish-opera-emerging-artist-repetiteur": "Chef ou cheffe de chant en début de carrière",
     "eto-stage-technician-2027": "Technicien ou technicienne de scène",
     "eto-music-director-2027": "Direction musicale",
-    "mercury-colchester-stage-manager": "Responsable de la régie de scène"
+    "mercury-colchester-stage-manager": "Responsable de la régie de scène",
+    "nt-live-international-distribution-officer": "Chargé de distribution internationale, NT Live",
+    "nt-research-manager-data-insights": "Responsable de la recherche, Données et analyses"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -273,7 +277,9 @@
     "scottish-opera-emerging-artist-repetiteur": "Repetidor/a de ópera en formación",
     "eto-stage-technician-2027": "Técnico/a de escenario",
     "eto-music-director-2027": "Dirección musical",
-    "mercury-colchester-stage-manager": "Jefe/a de regiduría"
+    "mercury-colchester-stage-manager": "Jefe/a de regiduría",
+    "nt-live-international-distribution-officer": "Responsable de distribución internacional, NT Live",
+    "nt-research-manager-data-insights": "Responsable de investigación, Datos y análisis"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -388,7 +394,9 @@
     "scottish-opera-emerging-artist-repetiteur": "Maestro o maestra collaboratrice emergente",
     "eto-stage-technician-2027": "Tecnico/a di palcoscenico",
     "eto-music-director-2027": "Direzione musicale",
-    "mercury-colchester-stage-manager": "Responsabile di palcoscenico"
+    "mercury-colchester-stage-manager": "Responsabile di palcoscenico",
+    "nt-live-international-distribution-officer": "Addetto alla distribuzione internazionale, NT Live",
+    "nt-research-manager-data-insights": "Responsabile della ricerca, Dati e analisi"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -503,7 +511,9 @@
     "scottish-opera-emerging-artist-repetiteur": "Оперний концертмейстер або концертмейстерка на початку кар’єри",
     "eto-stage-technician-2027": "Технік / технікиня сцени",
     "eto-music-director-2027": "Музичний керівник / музична керівниця",
-    "mercury-colchester-stage-manager": "Керівник / керівниця сценічної служби"
+    "mercury-colchester-stage-manager": "Керівник / керівниця сценічної служби",
+    "nt-live-international-distribution-officer": "Фахівець із міжнародної дистрибуції, NT Live",
+    "nt-research-manager-data-insights": "Керівник досліджень, відділ даних та аналітики"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -618,7 +628,9 @@
     "scottish-opera-emerging-artist-repetiteur": "若手育成枠：オペラのコレペティトゥーア",
     "eto-stage-technician-2027": "舞台技術スタッフ",
     "eto-music-director-2027": "音楽監督",
-    "mercury-colchester-stage-manager": "舞台監督"
+    "mercury-colchester-stage-manager": "舞台監督",
+    "nt-live-international-distribution-officer": "国際配給担当、NT Live",
+    "nt-research-manager-data-insights": "リサーチマネージャー、データ・分析部門"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -733,7 +745,9 @@
     "scottish-opera-emerging-artist-repetiteur": "신진 오페라 레페티퇴르",
     "eto-stage-technician-2027": "무대 기술 스태프",
     "eto-music-director-2027": "음악감독",
-    "mercury-colchester-stage-manager": "무대감독"
+    "mercury-colchester-stage-manager": "무대감독",
+    "nt-live-international-distribution-officer": "NT Live 국제 배급 담당자",
+    "nt-research-manager-data-insights": "데이터·인사이트팀 연구 매니저"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -848,6 +862,8 @@
     "scottish-opera-emerging-artist-repetiteur": "新锐艺术家计划：歌剧艺术指导",
     "eto-stage-technician-2027": "舞台技术员",
     "eto-music-director-2027": "音乐总监",
-    "mercury-colchester-stage-manager": "舞台监督"
+    "mercury-colchester-stage-manager": "舞台监督",
+    "nt-live-international-distribution-officer": "NT Live 国际发行专员",
+    "nt-research-manager-data-insights": "研究经理（数据与洞察团队）"
   }
 }

@@ -174,9 +174,9 @@
       "organization": "ATG Entertainment / Liverpool Empire",
       "location": "Liverpool",
       "summary": "The position pays £38,500 a year.",
-      "url": "https://solt.co.uk/job_listing/senior-stage-technician-deputy-head-of-stage-2/",
+      "url": "https://uk-careers.atgentertainment.com/job-search/job-detail.html?jobid=331983",
       "date": "2026-12-16",
-      "time": null
+      "time": "23:59"
     },
     {
       "id": "marlowe-tale-of-two-cities-lighting-video",
@@ -1274,6 +1274,30 @@
       "date": "2027-01-11",
       "time": "10:00",
       "added": "2026-12-15"
+    },
+    {
+      "id": "nt-live-international-distribution-officer",
+      "kind": "job",
+      "title": "International Distribution Officer, NT Live",
+      "organization": "National Theatre",
+      "location": "London",
+      "summary": "£34,650 per year. Permanent role supporting international sales and distribution for National Theatre Live screenings.",
+      "url": "https://jobs.nationaltheatre.org.uk/job/international-distribution-officer-nt-live-6117572",
+      "date": "2027-01-05",
+      "time": "12:00",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "nt-research-manager-data-insights",
+      "kind": "job",
+      "title": "Research Manager, Data and Insights",
+      "organization": "National Theatre",
+      "location": "London",
+      "summary": "£50,000 per year. Fixed-term role developing research funding proposals and building partnerships with academic and cultural organisations.",
+      "url": "https://jobs.nationaltheatre.org.uk/job/research-manager-6116259",
+      "date": "2027-01-04",
+      "time": "12:00",
+      "added": "2026-12-16"
     }
   ]
 }

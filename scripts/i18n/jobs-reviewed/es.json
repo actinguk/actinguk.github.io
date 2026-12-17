@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "es",
   "reviewed": true,
-  "source_sha256": "980d9f5f9fdcceb6c11adcfda098c2724daf431b1c3b6401248c8a716f53e27d",
+  "source_sha256": "18d036d8645526c3bb159774a33f33e5275692e90f4da77ed7316db4c180f4b7",
   "translations": {
     "14e01c03d40a26653cb8": "Castings y empleo teatral en el Reino Unido | Acting UK",
     "0735384a5adec10b02de": "Convocatorias de casting y ofertas de empleo teatral verificadas en el Reino Unido, con plazos y enlaces directos para presentar la candidatura.",
@@ -23,7 +23,6 @@
     "0f48ced20245f207e932": "Planifica con el calendario de intérpretes del Reino Unido",
     "946c2f831cbaaed738aa": "para consultar los plazos confirmados de festivales y del sector.",
     "2b89ef7442de071c356b": "Anuncios de Acting UK verificados el:",
-    "e846bf81719ba535a8bf": "16 de diciembre de 2026",
     "d4c0329572cb09b94bc0": "Little Fish Theatre busca intérprete para una gira escolar por £650 semanales",
     "75f07724a45f95d57919": "Queda un papel remunerado en Where the Lines Are Drawn. La gira por Londres y Medway se realizará tras dos semanas de ensayos en Greenwich. Envía tu candidatura antes de las 9 de la noche, hora británica, del 18 de diciembre.",
     "14b7bd664cb6b8b3ea13": "Fecha límite: 18 de diciembre de 2026",
@@ -188,6 +187,7 @@
     "2957b81c1067117f597e": "£14.85 por hora. El puesto incluye la venta de entradas y la atención al público. No es imprescindible tener experiencia previa en taquilla.",
     "18c4934e26ca9a80aa5b": "El plazo de solicitud finaliza el 14 de diciembre de 2026, aunque puede cerrarse antes.",
     "3cd1d6ea2c12ccea8d70": "Política editorial",
-    "2b5c3d26721ae9c350cf": "Contacto"
+    "2b5c3d26721ae9c350cf": "Contacto",
+    "bb6defcd6a18aa52594d": "17 de diciembre de 2026"
   }
 }

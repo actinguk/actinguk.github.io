@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "de",
   "reviewed": true,
-  "source_sha256": "980d9f5f9fdcceb6c11adcfda098c2724daf431b1c3b6401248c8a716f53e27d",
+  "source_sha256": "18d036d8645526c3bb159774a33f33e5275692e90f4da77ed7316db4c180f4b7",
   "translations": {
     "14e01c03d40a26653cb8": "Castings und Theaterjobs im Vereinigten Königreich | Acting UK",
     "0735384a5adec10b02de": "Geprüfte Castings und Stellen in der britischen Theaterbranche, mit Fristen und direkten Bewerbungslinks.",
@@ -23,7 +23,6 @@
     "0f48ced20245f207e932": "Mit dem britischen Kalender für Schauspielschaffende können Sie vorausplanen",
     "946c2f831cbaaed738aa": "und die bestätigten Festival- und Branchenfristen nachschlagen.",
     "2b89ef7442de071c356b": "Acting UK hat die Angebote geprüft am:",
-    "e846bf81719ba535a8bf": "16. Dezember 2026",
     "d4c0329572cb09b94bc0": "Little Fish Theatre sucht einen Schauspieler oder eine Schauspielerin für eine Schultournee mit £650 pro Woche",
     "75f07724a45f95d57919": "Für Where the Lines Are Drawn ist noch eine bezahlte Rolle zu besetzen. Die Tournee durch London und Medway folgt auf zwei Probenwochen in Greenwich. Bewerbung bis zum 18. Dezember um 9 Uhr abends britischer Zeit.",
     "14b7bd664cb6b8b3ea13": "Bewerbungsfrist: 18. Dezember 2026",
@@ -188,6 +187,7 @@
     "2957b81c1067117f597e": "£14.85 pro Stunde. Zu den Aufgaben gehören Kartenverkauf und die Bearbeitung von Kundenanfragen; Vorerfahrung an einer Theaterkasse ist nicht erforderlich.",
     "18c4934e26ca9a80aa5b": "Bewerbungsschluss ist der 14. Dezember 2026; die Ausschreibung kann früher enden.",
     "3cd1d6ea2c12ccea8d70": "Redaktionelle Richtlinien",
-    "2b5c3d26721ae9c350cf": "Kontakt"
+    "2b5c3d26721ae9c350cf": "Kontakt",
+    "bb6defcd6a18aa52594d": "17. Dezember 2026"
   }
 }

@@ -1406,6 +1406,18 @@
       "date": "2026-12-23",
       "time": null,
       "added": "2026-12-16"
+    },
+    {
+      "id": "atg-production-coordinator-london",
+      "kind": "job",
+      "title": "Production Coordinator",
+      "organization": "ATG Productions",
+      "location": "London",
+      "summary": "Permanent, 40 hours a week, £37,500 a year. Coordinate West End and touring productions from pre-production through the run. Commercial theatre production experience is required.",
+      "url": "https://uk-careers.atgentertainment.com/job-search/job-detail.html?jobid=334222",
+      "date": "2027-01-04",
+      "time": "23:59",
+      "added": "2026-12-17"
     }
   ]
 }

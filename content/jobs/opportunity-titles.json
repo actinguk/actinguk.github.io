@@ -100,7 +100,8 @@
     "theatre503-interim-executive-director-2027": "Kommissarische Geschäftsführung und Co-Leitung",
     "bttf-tour-wigs-hair-makeup-assistant-2027": "Assistenz für Perücken, Haare und Make-up",
     "sassy-create-regional-voiceover-2027": "Sprechrolle mit regionalem Akzent für britischen TV-Spot",
-    "sports-commercial-remote-narrator-2026": "Remote-Sprechrolle für einen Sport-TV-Spot"
+    "sports-commercial-remote-narrator-2026": "Remote-Sprechrolle für einen Sport-TV-Spot",
+    "atg-production-coordinator-london": "Produktionskoordinator:in"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -203,7 +204,8 @@
     "theatre503-interim-executive-director-2027": "Direction exécutive intérimaire et codirection générale",
     "bttf-tour-wigs-hair-makeup-assistant-2027": "Assistance perruques, coiffure et maquillage",
     "sassy-create-regional-voiceover-2027": "Voix avec accent régional pour un spot télévisé britannique",
-    "sports-commercial-remote-narrator-2026": "Voix à distance pour un spot publicitaire sportif"
+    "sports-commercial-remote-narrator-2026": "Voix à distance pour un spot publicitaire sportif",
+    "atg-production-coordinator-london": "Coordinateur ou coordinatrice de production"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -306,7 +308,8 @@
     "theatre503-interim-executive-director-2027": "Dirección ejecutiva interina y codirección general",
     "bttf-tour-wigs-hair-makeup-assistant-2027": "Asistente de pelucas, peluquería y maquillaje",
     "sassy-create-regional-voiceover-2027": "Locución con acento regional para un anuncio televisivo británico",
-    "sports-commercial-remote-narrator-2026": "Locución remota para anuncio deportivo de TV"
+    "sports-commercial-remote-narrator-2026": "Locución remota para anuncio deportivo de TV",
+    "atg-production-coordinator-london": "Coordinador o coordinadora de producción"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -432,7 +435,8 @@
     "theatre503-interim-executive-director-2027": "Direzione esecutiva ad interim e co-direzione generale",
     "bttf-tour-wigs-hair-makeup-assistant-2027": "Assistente parrucche, acconciature e trucco",
     "sassy-create-regional-voiceover-2027": "Voce con accento regionale per promo televisivo britannico",
-    "sports-commercial-remote-narrator-2026": "Voce da remoto per spot televisivo sportivo"
+    "sports-commercial-remote-narrator-2026": "Voce da remoto per spot televisivo sportivo",
+    "atg-production-coordinator-london": "Coordinatore o coordinatrice di produzione"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -558,7 +562,8 @@
     "theatre503-interim-executive-director-2027": "Тимчасова виконавча дирекція та спільне керівництво",
     "bttf-tour-wigs-hair-makeup-assistant-2027": "Асистент або асистентка з перук, зачісок і гриму",
     "sassy-create-regional-voiceover-2027": "Озвучення британського телепромо з регіональним акцентом",
-    "sports-commercial-remote-narrator-2026": "Дистанційне озвучення спортивної телереклами"
+    "sports-commercial-remote-narrator-2026": "Дистанційне озвучення спортивної телереклами",
+    "atg-production-coordinator-london": "Координатор або координаторка театрального виробництва"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -684,7 +689,8 @@
     "theatre503-interim-executive-director-2027": "暫定エグゼクティブ・ディレクター兼共同CEO",
     "bttf-tour-wigs-hair-makeup-assistant-2027": "ウィッグ・ヘアメイク助手",
     "sassy-create-regional-voiceover-2027": "英国テレビの告知映像向け方言ナレーター",
-    "sports-commercial-remote-narrator-2026": "スポーツテレビCMのリモートナレーター"
+    "sports-commercial-remote-narrator-2026": "スポーツテレビCMのリモートナレーター",
+    "atg-production-coordinator-london": "舞台制作コーディネーター"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -810,7 +816,8 @@
     "theatre503-interim-executive-director-2027": "임시 총괄 디렉터 겸 공동 CEO",
     "bttf-tour-wigs-hair-makeup-assistant-2027": "가발·헤어·메이크업 어시스턴트",
     "sassy-create-regional-voiceover-2027": "영국 TV 홍보 영상 지역 억양 내레이션",
-    "sports-commercial-remote-narrator-2026": "스포츠 TV 광고 원격 내레이터"
+    "sports-commercial-remote-narrator-2026": "스포츠 TV 광고 원격 내레이터",
+    "atg-production-coordinator-london": "공연 제작 코디네이터"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -936,6 +943,7 @@
     "theatre503-interim-executive-director-2027": "临时执行总监兼联席首席执行官",
     "bttf-tour-wigs-hair-makeup-assistant-2027": "假发、发型与化妆助理",
     "sassy-create-regional-voiceover-2027": "英国电视宣传片地区口音配音",
-    "sports-commercial-remote-narrator-2026": "体育电视广告远程旁白"
+    "sports-commercial-remote-narrator-2026": "体育电视广告远程旁白",
+    "atg-production-coordinator-london": "舞台制作协调员"
   }
 }

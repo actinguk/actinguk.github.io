@@ -30,7 +30,7 @@ CARD = re.compile(r'(<article\b[^>]*>)(.*?)</article>', re.S)
 HEADING = re.compile(r'<h3\b[^>]*>(.*?)</h3>', re.S)
 KEY = re.compile(r'[a-z0-9][a-z0-9-]{1,95}\Z')
 MONEY = re.compile(r'£[0-9,.]+(?:[–-]£[0-9,.]+)?')
-HUB_ONLY = {"cft-seasonal-backstage-stage-2027","notebook-backstage-team"}
+HUB_ONLY = {"cft-seasonal-backstage-stage-2027","notebook-backstage-team","cft-seasonal-lighting-2027","cft-seasonal-sound-2027"}
 YEAR = {"theatre503-interim-executive-director-2027","rada-wigs-hair-makeup-supervisor","theatre-peckham-technical-production-manager","theatre-peckham-technical-operations-manager","camden-stages-of-change-producer","polka-assistant-producer","derby-sound-technician","new-wolsey-data-revenue-manager","orange-tree-artistic-director-co-ceo"}
 FTE = {"theatre503-interim-executive-director-2027","theatre-peckham-technical-production-manager","theatre-peckham-technical-operations-manager"}
 TERMS = {"bttf-tour-wigs-hair-makeup-assistant-2027":"UK Theatre/BECTU", "sports-commercial-remote-narrator-2026":"US$1,500", "sfp-john-proctor-head-hair-makeup":"SOLT/BECTU", "pride-sound":"SOLT/BECTU", "pride-stage":"SOLT/BECTU", "popinjay-stage-crew":"SOLT/BECTU", "ssco-indian-dance-performer":"ITC", "bristol-old-vic-stage-management-call":"Equity", "jamie-wilson-mrs-doubtfire-asm-book-cover":"Equity"}
@@ -125,6 +125,9 @@ def pay_label(x, locale):
     m=MONEY.search(txt)
     labs=LOCAL[locale]
     key=x["id"]
+    if key=="phantom-peak-townsperson-2027": return f"£15.62 / {labs[13]}"
+    if key=="bymouth-wild-duck-voice-cast-2027": return "US$350–US$1,800"
+    if key=="smile-theatre-italy-school-tour-2027": return "€3,500 + €300"
     if key in TERMS: return TERMS[key]
     if key in HUB_ONLY:return {"en":"See each role","de":"Je nach Stelle","fr":"Selon le poste","es":"Según el puesto","it":"Secondo il ruolo","uk":"Залежить від посади","ja":"職種による","ko":"직무별 상이","zh-cn":"因岗位而异"}[locale]
     if x["kind"]=="participation" and key not in MISC_MONEY:

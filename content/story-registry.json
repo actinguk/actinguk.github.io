@@ -2896,6 +2896,43 @@
       "subjectKey": "organisation:new-actors-centre",
       "developmentKey": "equity-london-north-membership-invitation-december-2026",
       "status": "published"
+    },
+    {
+      "url": "/news/last-wild-unicorn-national-theatre-cast.html",
+      "date": "2026-12-17",
+      "title": "The Unicorn names a six-strong cast for The Last Wild",
+      "description": "The Unicorn and National Theatre’s first co-production will open in London before touring England.",
+      "category": "Stage casting",
+      "source": "https://www.unicorntheatre.com/news/unicorn-theatre-announces-full-casting-for-the-world-premiere-of-the-last-wild-in-co-production-with-the-national-theatre",
+      "storyKey": "production:the-last-wild-unicorn:2027-01-30/casting",
+      "subjectKey": "production:the-last-wild-unicorn:2027-01-30",
+      "developmentKey": "casting",
+      "status": "published"
+    },
+    {
+      "url": "/news/operation-mincemeat-2027-tour-cast.html",
+      "date": "2026-12-17",
+      "title": "Operation Mincemeat puts a former cover in its touring principal cast",
+      "description": "Jordan Pearson joins four new principals for the extended 2027 UK and Ireland tour of the five-performer musical.",
+      "category": "Stage casting",
+      "source": "https://www.bradford-theatres.co.uk/news/double-olivier-and-tony-awardr-winning-operation-mincemeat-unveils-new-principal-cast-for",
+      "storyKey": "production:operation-mincemeat-uk-ireland-tour:2027-02-23/casting",
+      "subjectKey": "production:operation-mincemeat-uk-ireland-tour:2027-02-23",
+      "developmentKey": "casting",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/parasocial-activity-briony-martha-borough.html",
+      "date": "2026-12-17",
+      "title": "Briony Martha brings a celebrity crush to Southwark’s Little stage",
+      "description": "The Edinburgh Fringe First-winning solo dark comedy plays Southwark Playhouse Borough from 13th January.",
+      "category": "Solo theatre",
+      "source": "https://southwarkplayhouse.co.uk/productions/parasocial-activity/",
+      "storyKey": "production:parasocial-activity-borough:2027-01-13/preview",
+      "subjectKey": "production:parasocial-activity-borough:2027-01-13",
+      "developmentKey": "preview",
+      "venue": "Southwark Playhouse Borough",
+      "status": "published"
     }
   ],
   "removed": [

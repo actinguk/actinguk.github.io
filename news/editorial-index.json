@@ -5818,13 +5818,14 @@
       "developmentKey": "casting",
       "storyKey": "production:operation-mincemeat-uk-ireland-tour:2027-02-23/casting",
       "image": {
-        "src": "https://actinguk.com/news/operation-mincemeat-2027-tour-cast-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/operation-mincemeat-2027-tour-cast.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Alhambra_Theatre%2C_Bradford_-_geograph.org.uk_-_8075885.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alhambra_Theatre,_Bradford_-_geograph.org.uk_-_8075885.jpg",
+        "width": 2172,
+        "height": 1772,
+        "alt": "The Alhambra Theatre in Bradford",
+        "credit": "Anthony Parkes / Geograph · CC BY-SA 2.0 · 2025 archive venue photograph, not a production still",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "kind": "contextual photograph"
       }
     },
     {
@@ -5952,13 +5953,14 @@
       "startDate": "2027-01-19",
       "endDate": "2027-01-31",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/diana-linus-karp-geri-allen-kings-head-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/diana-linus-karp-geri-allen-kings-head.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Diana,_Princess_of_Wales_1997_(2).jpg",
+        "width": 694,
+        "height": 928,
+        "alt": "Diana, Princess of Wales, in Washington in June 1997",
+        "credit": "John Mathew Smith & www.celebrity-photos.com · CC BY-SA 2.0 · 1997 archive portrait, not a production photograph",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "kind": "contextual photograph"
       }
     },
     {
@@ -5977,7 +5979,7 @@
       "image": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Finborough_Theatre%2C_near_Earl%27s_Court%2C_London.JPG/500px-Finborough_Theatre%2C_near_Earl%27s_Court%2C_London.JPG",
         "alt": "Finborough Theatre building near Earl’s Court",
-        "credit": "Kim Traynor",
+        "credit": "Kim Traynor · CC BY-SA 3.0 · archive venue photograph",
         "source": "https://commons.wikimedia.org/wiki/File:Finborough_Theatre,_near_Earl%27s_Court,_London.JPG",
         "license": "https://creativecommons.org/licenses/by-sa/3.0/",
         "width": 500,

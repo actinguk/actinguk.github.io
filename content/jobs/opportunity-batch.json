@@ -1418,6 +1418,90 @@
       "date": "2027-01-04",
       "time": "23:59",
       "added": "2026-12-17"
+    },
+    {
+      "id": "phantom-peak-townsperson-2027",
+      "organization": "Phantom Peak",
+      "location": "London",
+      "url": "https://www.backstage.com/casting/phantom-peak-immersive-theatre-all-roles-3350403/phantom-peak-townsperson-5696141/",
+      "date": "2027-01-03",
+      "time": null,
+      "kind": "casting",
+      "title": "Immersive performers for Phantom Peak",
+      "summary": "£15.62/hour, 22 hours a week guaranteed, plus paid holiday. Age 18+, substantial immersive theatre and audience improvisation experience; performance reel required. Rehearse 2–5 February; perform 12 February–23 May 2027. Paid Backstage membership required. Apply by 3 January; the platform gives no time zone.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "mage-films-student-laptop-campaign",
+      "organization": "Mage Films",
+      "location": "London",
+      "url": "https://www.backstage.com/casting/student-laptop-campaign-short-films-3351360/",
+      "date": "2026-12-24",
+      "time": null,
+      "kind": "casting",
+      "title": "Student laptop campaign short films",
+      "summary": "£2,750 flat including usage. Three leads: women 18–23 and 18–25, and a third role aged 18–25. Hold 18–21 January 2027 for London filming, likely 1–2 days per performer. Backstage membership required. Apply by 24 December; time zone not stated.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "hot-rock-peter-pan-ensemble-2027",
+      "organization": "Hot Rock Productions",
+      "location": "Billingham rehearsals; UK tour",
+      "url": "https://castingcallback.com/job/26120/peter-pan-adult-panto/33517/male-ensemble",
+      "date": "2026-12-22",
+      "time": "17:00",
+      "kind": "casting",
+      "title": "Male ensemble dancer for Peter Pan adult pantomime",
+      "summary": "£4,680 plus holiday pay. Male-identifying dancer aged 18–35. Rehearse 10–18 February; tour 18 February–9 July 2027. Travel and shared accommodation covered. Free Casting Callback account required.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "cft-seasonal-sound-2027",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-sound",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "kind": "job",
+      "title": "Seasonal backstage sound team",
+      "summary": "Contracts from mid-March. Weekly pay at an average 48 hours: sound no. 1 £901.25; senior sound technician £711; sound technician £659. Apply by email with CV and cover letter; put the role in the subject line.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "bymouth-wild-duck-voice-cast-2027",
+      "organization": "By Mouth",
+      "location": "Remote, including UK",
+      "url": "https://bymouth.org/audition-%22the-wild-duck%22",
+      "date": "2027-01-07",
+      "time": null,
+      "kind": "casting",
+      "title": "Voice roles for The Wild Duck",
+      "summary": "Six remote roles with US$350–US$1,800 flat, depending on role. British accents; check each audition pack for accent and voice requirements. Email the WAV audition as directed in the role pack. No platform subscription needed; the producer lists no cutoff time.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "smile-theatre-italy-school-tour-2027",
+      "organization": "Smile Theatre Society",
+      "location": "UK applicants; tour across Italy",
+      "url": "https://www.backstage.com/casting/theatre-in-education-tie-tour-3348680/actorperformer-5693724/",
+      "date": "2027-01-03",
+      "time": null,
+      "kind": "casting",
+      "title": "Performers for an Italian schools theatre tour",
+      "summary": "€3,500 for the tour plus €300 for rehearsals. Two men and one woman aged 18–40. Rehearse 7–17 January; tour 18 January–24 March 2027. Accommodation included; travel reimbursed after two weeks. Backstage membership required. Apply by 3 January; time zone not listed.",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "cft-seasonal-lighting-2027",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-lighting",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "kind": "job",
+      "title": "Seasonal backstage lighting team",
+      "summary": "Contracts from mid-March. Senior lighting technician £711/week and lighting technician £659/week, average 48 hours. Knowledge of ETC Eos required. Email a CV and cover letter with the role in the subject line.",
+      "added": "2026-12-17"
     }
   ]
 }

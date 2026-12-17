@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "caa84b505d22bab86458358067592ef316a7f15506531cd064953743cf7247a6",
+      "hash": "a43c49656ee45d330d35b642fd0e4d71799917cd484a1227ca9101b652b7eb44",
       "status": 200,
-      "at": "2026-12-16T14:29:54.799Z"
+      "at": "2026-12-17T09:58:12.671Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "980d9f5f9fdcceb6c11adcfda098c2724daf431b1c3b6401248c8a716f53e27d",
+      "hash": "18d036d8645526c3bb159774a33f33e5275692e90f4da77ed7316db4c180f4b7",
       "status": 200,
-      "at": "2026-12-16T14:29:54.799Z"
+      "at": "2026-12-17T09:58:12.671Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1220,12 +1220,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:30:59.490Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/cinderella-theatre-royal-plymouth-2026.html"
-    },
     {
       "at": "2026-12-09T23:30:59.493Z",
       "service": "live",
@@ -2816,6 +2810,15 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-17T09:58:12.670Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/casting-opportunities/"
+      ]
     }
   ]
 }

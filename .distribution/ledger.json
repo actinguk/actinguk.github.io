@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "41b0e3828c7349de64dfb31f3fb046b6860ac141b7e0a8ea00a286b9534d3ce8",
+      "hash": "f32506e324a27bfd385af2a578cf385e0bf1c7279d09fd6d376e7ca0b3cfd507",
       "status": 200,
-      "at": "2026-12-16T14:29:54.799Z"
+      "at": "2026-12-17T16:39:10.802Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "442872a1d2a0b6686a79b735267778a6fe2014baf85b5f6915ecc122641d3a91",
+      "hash": "6a46dc051a0e0f7dc046a3820b8640f6eadd6eaeef4b744cb92ae33004649693",
       "status": 200,
-      "at": "2026-12-16T14:29:54.799Z"
+      "at": "2026-12-17T16:39:10.802Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "cf54f6e3fca21d7fec2c463855a0354f17a95b2d0e0a7b82f18b66ac987cc499",
+      "hash": "ecfa40e289a0ecf8acef07a9fc271c6b391f68505246f802688487e296202347",
       "status": 200,
-      "at": "2026-12-16T14:29:54.799Z"
+      "at": "2026-12-17T16:39:10.802Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "a43c49656ee45d330d35b642fd0e4d71799917cd484a1227ca9101b652b7eb44",
+      "hash": "983c3aec273c6d77cf2824ae0c86ce0339b98cb30df2c5f2d5111df1919a2e0d",
       "status": 200,
-      "at": "2026-12-17T09:58:12.671Z"
+      "at": "2026-12-17T16:39:10.802Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "18d036d8645526c3bb159774a33f33e5275692e90f4da77ed7316db4c180f4b7",
@@ -1200,50 +1200,76 @@
       "hash": "31baf2d431ff966b940a08d789ac6479e5a0b60ec97976dd1b86c3931a03db72",
       "status": 200,
       "at": "2026-12-16T14:29:54.799Z"
+    },
+    "https://actinguk.com/news/operation-mincemeat-2027-tour-cast.html": {
+      "hash": "4922cc5bfbcbf6fca6516fa3495efdd44c76604c7aa7313c0eba54482877fdcb",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/news/last-wild-unicorn-national-theatre-cast.html": {
+      "hash": "59f8fd5c3db10f0b03ddae87ceb724423bd95bf4d84bf2637c3cef1a90df57c7",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/news/criminal-prime-video-january-two-part-launch.html": {
+      "hash": "dadd5f21e916a6b6873c62fb0641712a9afa90e66c5bc4c85a238b4d46f1b0cb",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/parasocial-activity-briony-martha-borough.html": {
+      "hash": "cc61ee705cae0c02cdfb1005b3b878e01b3fff76ec9ce39aea2857a93651c5d6",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/news/alexia-khadime-nanny-of-the-maroons-belgrade.html": {
+      "hash": "3a140bf1266cfe0b134f494799277f83151bd85ff1be81c99c5cee6d298d29b5",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/news/rina-fatania-thousand-splendid-suns-cast-tour.html": {
+      "hash": "adbacd34c6548f330b7f5e0ac6d2f8c85b198702dfef2947843b0ee36bc0f20e",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/radium-girls-southwark-playhouse-musical.html": {
+      "hash": "4f07022c6a5dad4f2dab4a2ed7dd9ac388f48b1aad356597fee2ab667a390993",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/bluebirds-finborough-theatre-new-brunswick.html": {
+      "hash": "c142804d45fa5f3813b9b62717271ccf94fabc5e933fb6ec02929e190b4f5e6f",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/diana-linus-karp-geri-allen-kings-head.html": {
+      "hash": "23450a5eb6587f5e51581ae5709ae4cf6bbfc1221d6e0f51bc06354bf6df2b5a",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/two-names-that-meet-and-part-arcola.html": {
+      "hash": "572e2f2b398d35b97e7566fa34fe64904db89a2f861a49e40560aa91d397a72e",
+      "status": 200,
+      "at": "2026-12-17T16:39:10.802Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "613b1716504045033d6b9b20c43f5e2d351e7e1406c2c80906a0ff48425543d6",
+      "hash": "1a0f125766a5ec33598e8d2d02315c422cee8e1451163194ebe0818a14664f5d",
       "status": 204,
-      "at": "2026-12-16T14:29:55.777Z"
+      "at": "2026-12-17T16:39:11.842Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "25c3848df363a523c98da15156cd32a97642bdb4fb31f6eb367d02c6ac78d2a9",
+      "hash": "0fc2b9d0bcf626a601b8bb20b5b5259b109cc9c4bb9a9328c02c4b0b39ca8ecd",
       "status": 204,
-      "at": "2026-12-16T14:29:56.583Z"
+      "at": "2026-12-17T16:39:13.042Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "062a2feb8b839ca6fd851c8400cb5698acf15130565f0c62c03dab04029b7298",
+      "hash": "2acaf0dfcdca1edb918f63df0aea3ee1ada3e710720214ee31937bafeaa4dacd",
       "status": 204,
-      "at": "2026-12-16T14:29:57.556Z"
+      "at": "2026-12-17T16:39:14.364Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-09T23:30:59.493Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/northern-broadsides-crime-and-punishment-tour-2027.html"
-    },
-    {
-      "at": "2026-12-09T23:30:59.633Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/dog-man-musical-uk-tour-cast-2027.html"
-    },
-    {
-      "at": "2026-12-09T23:30:59.686Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027.html"
-    },
-    {
-      "at": "2026-12-09T23:30:59.686Z",
-      "service": "IndexNow",
-      "status": "queued",
-      "detail": 134
-    },
     {
       "at": "2026-12-10T02:03:27.647Z",
       "service": "live",
@@ -2819,6 +2845,45 @@
         "https://actinguk.com/london-fringe-theatre/calendar/",
         "https://actinguk.com/casting-opportunities/"
       ]
+    },
+    {
+      "at": "2026-12-17T16:39:10.801Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/operation-mincemeat-2027-tour-cast.html",
+        "https://actinguk.com/news/last-wild-unicorn-national-theatre-cast.html",
+        "https://actinguk.com/news/criminal-prime-video-january-two-part-launch.html",
+        "https://actinguk.com/london-fringe-theatre/parasocial-activity-briony-martha-borough.html",
+        "https://actinguk.com/news/alexia-khadime-nanny-of-the-maroons-belgrade.html",
+        "https://actinguk.com/news/rina-fatania-thousand-splendid-suns-cast-tour.html",
+        "https://actinguk.com/london-fringe-theatre/radium-girls-southwark-playhouse-musical.html",
+        "https://actinguk.com/london-fringe-theatre/bluebirds-finborough-theatre-new-brunswick.html",
+        "https://actinguk.com/london-fringe-theatre/diana-linus-karp-geri-allen-kings-head.html",
+        "https://actinguk.com/london-fringe-theatre/two-names-that-meet-and-part-arcola.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/london-fringe-theatre/"
+      ]
+    },
+    {
+      "at": "2026-12-17T16:39:11.841Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-17T16:39:13.042Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-17T16:39:14.364Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

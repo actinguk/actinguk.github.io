@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "983c3aec273c6d77cf2824ae0c86ce0339b98cb30df2c5f2d5111df1919a2e0d",
+      "hash": "e7fe25dc4412d1bf04f1fd718d3b5977127f6cbdaf70fb675b84ce0ae4522a69",
       "status": 200,
-      "at": "2026-12-17T16:39:10.802Z"
+      "at": "2026-12-18T06:41:27.383Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "18d036d8645526c3bb159774a33f33e5275692e90f4da77ed7316db4c180f4b7",
+      "hash": "90a3547be31c7c0eda152669fefabf2a325c7704d7c9936063ec4efce0fc286f",
       "status": 200,
-      "at": "2026-12-17T09:58:12.671Z"
+      "at": "2026-12-18T06:41:27.383Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1270,12 +1270,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:03:27.647Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/making-noise-evelyn-glennie-film-manchester.html"
-    },
     {
       "at": "2026-12-10T02:03:27.650Z",
       "service": "live",
@@ -2884,6 +2878,15 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-18T06:41:27.382Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/casting-opportunities/"
+      ]
     }
   ]
 }

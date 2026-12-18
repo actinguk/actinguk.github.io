@@ -3045,6 +3045,44 @@
       "subjectKey": "production:happy-days-pitlochry-lyric-2027",
       "developmentKey": "london-transfer-cast",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/the-dying-wish-drayton-arms-2027.html",
+      "date": "2026-12-18",
+      "title": "The Dying Wish moves from Lambeth Fringe to the Drayton Arms",
+      "description": "Mauro Fazion’s play about two hangmen returns for five performances in January.",
+      "category": "London fringe",
+      "source": "https://thedraytonarmstheatre.co.uk/the-dying-wish-1",
+      "storyKey": "production:the-dying-wish-drayton-2027/transfer",
+      "subjectKey": "production:the-dying-wish-drayton-2027",
+      "developmentKey": "transfer",
+      "venue": "Drayton Arms Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/e-motions-fruitcake-divine-dalston.html",
+      "date": "2026-12-18",
+      "title": "E-Motions brings a trans romcom to a Dalston basement",
+      "description": "Fruitcake Productions UK takes Tori Rudkowsky’s comedy to The Divine for three January performances.",
+      "category": "London fringe",
+      "source": "https://thedivine.co.uk/emotionsfirstnight/",
+      "storyKey": "production:e-motions-divine-2027/dalston-run",
+      "subjectKey": "production:e-motions-divine-2027",
+      "developmentKey": "dalston-run",
+      "venue": "The Divine",
+      "status": "published"
+    },
+    {
+      "url": "/news/death-note-barbican-may-extension.html",
+      "date": "2026-12-18",
+      "title": "Death Note adds a fortnight to its Barbican return",
+      "description": "The manga adaptation is now scheduled to run through the 29th of May, with three April performances due to be filmed.",
+      "category": "Musical theatre",
+      "source": "https://www.barbican.org.uk/whats-on/2027/event/death-note-the-musical",
+      "storyKey": "production:death-note-barbican-2027/may-extension",
+      "subjectKey": "production:death-note-barbican-2027",
+      "developmentKey": "may-extension",
+      "status": "published"
     }
   ],
   "removed": [

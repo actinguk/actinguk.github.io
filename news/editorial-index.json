@@ -6050,6 +6050,75 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/the-dying-wish-drayton-arms-2027.html",
+      "date": "2026-12-18",
+      "title": "The Dying Wish moves from Lambeth Fringe to the Drayton Arms",
+      "description": "Mauro Fazion’s play about two hangmen returns for five performances in January.",
+      "category": "London fringe",
+      "source": "https://thedraytonarmstheatre.co.uk/the-dying-wish-1",
+      "subjectKey": "production:the-dying-wish-drayton-2027",
+      "developmentKey": "transfer",
+      "storyKey": "production:the-dying-wish-drayton-2027/transfer",
+      "venue": "Drayton Arms Theatre",
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-23",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_Drayton_Arms._Old_Brompton_Road_London_-_geograph.org.uk_-_3076249.jpg/960px-The_Drayton_Arms._Old_Brompton_Road_London_-_geograph.org.uk_-_3076249.jpg",
+        "alt": "The Drayton Arms on Old Brompton Road in 2012",
+        "credit": "Archive venue photograph: Paul Farmer, 2012 (resized)",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Drayton_Arms._Old_Brompton_Road_London_-_geograph.org.uk_-_3076249.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 720,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/e-motions-fruitcake-divine-dalston.html",
+      "date": "2026-12-18",
+      "title": "E-Motions brings a trans romcom to a Dalston basement",
+      "description": "Fruitcake Productions UK takes Tori Rudkowsky’s comedy to The Divine for three January performances.",
+      "category": "London fringe",
+      "source": "https://thedivine.co.uk/emotionsfirstnight/",
+      "subjectKey": "production:e-motions-divine-2027",
+      "developmentKey": "dalston-run",
+      "storyKey": "production:e-motions-divine-2027/dalston-run",
+      "venue": "The Divine",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-09",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Divine%2C_Dalston%2C_N16.jpg/960px-Divine%2C_Dalston%2C_N16.jpg",
+        "alt": "The Divine bar on Stoke Newington Road, Dalston",
+        "credit": "Archive venue photograph: Ewan Munro (Ewan-M), 2025 (resized)",
+        "source": "https://commons.wikimedia.org/wiki/File:Divine,_Dalston,_N16.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 718,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/death-note-barbican-may-extension.html",
+      "date": "2026-12-18",
+      "title": "Death Note adds a fortnight to its Barbican return",
+      "description": "The manga adaptation is now scheduled to run through the 29th of May, with three April performances due to be filmed.",
+      "category": "Musical theatre",
+      "source": "https://www.barbican.org.uk/whats-on/2027/event/death-note-the-musical",
+      "subjectKey": "production:death-note-barbican-2027",
+      "developmentKey": "may-extension",
+      "storyKey": "production:death-note-barbican-2027/may-extension",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Barbican_Centre_%28facade%29.jpg/960px-Barbican_Centre_%28facade%29.jpg",
+        "alt": "The concrete facade of the Barbican Centre",
+        "credit": "Archive venue photograph: Nachomaans, 2014 (resized)",
+        "source": "https://commons.wikimedia.org/wiki/File:Barbican_Centre_(facade).jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 640,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

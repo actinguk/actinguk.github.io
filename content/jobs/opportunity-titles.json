@@ -108,7 +108,9 @@
     "cft-seasonal-sound-2027": "Saisonteam Tontechnik",
     "bymouth-wild-duck-voice-cast-2027": "Sprechrollen für Die Wildente",
     "smile-theatre-italy-school-tour-2027": "Darstellende für eine Schultheatertour in Italien",
-    "cft-seasonal-lighting-2027": "Saisonteam Beleuchtung"
+    "cft-seasonal-lighting-2027": "Saisonteam Beleuchtung",
+    "nt-music-theatre-project-manager-2027": "Projektleitung Musiktheater",
+    "northern-ballet-head-of-workshop-2027": "Werkstattleitung"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -219,7 +221,9 @@
     "cft-seasonal-sound-2027": "Équipe son saisonnière",
     "bymouth-wild-duck-voice-cast-2027": "Rôles voix pour Le Canard sauvage",
     "smile-theatre-italy-school-tour-2027": "Interprètes pour une tournée scolaire en Italie",
-    "cft-seasonal-lighting-2027": "Équipe lumière saisonnière"
+    "cft-seasonal-lighting-2027": "Équipe lumière saisonnière",
+    "nt-music-theatre-project-manager-2027": "Responsable de projet en théâtre musical",
+    "northern-ballet-head-of-workshop-2027": "Responsable de l’atelier de décors"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -330,7 +334,9 @@
     "cft-seasonal-sound-2027": "Equipo de sonido de temporada",
     "bymouth-wild-duck-voice-cast-2027": "Papeles de voz para El pato salvaje",
     "smile-theatre-italy-school-tour-2027": "Intérpretes para una gira escolar en Italia",
-    "cft-seasonal-lighting-2027": "Equipo técnico de iluminación de temporada"
+    "cft-seasonal-lighting-2027": "Equipo técnico de iluminación de temporada",
+    "nt-music-theatre-project-manager-2027": "Responsable de proyectos de teatro musical",
+    "northern-ballet-head-of-workshop-2027": "Jefe o jefa de taller"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -464,7 +470,9 @@
     "cft-seasonal-sound-2027": "Squadra audio stagionale",
     "bymouth-wild-duck-voice-cast-2027": "Ruoli vocali per L’anitra selvatica",
     "smile-theatre-italy-school-tour-2027": "Interpreti per una tournée scolastica in Italia",
-    "cft-seasonal-lighting-2027": "Squadra luci stagionale"
+    "cft-seasonal-lighting-2027": "Squadra luci stagionale",
+    "nt-music-theatre-project-manager-2027": "Responsabile del progetto di teatro musicale",
+    "northern-ballet-head-of-workshop-2027": "Responsabile del laboratorio scenografico"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -598,7 +606,9 @@
     "cft-seasonal-sound-2027": "Сезонна команда звуку",
     "bymouth-wild-duck-voice-cast-2027": "Ролі озвучення «Дикої качки»",
     "smile-theatre-italy-school-tour-2027": "Актори для шкільних гастролей Італією",
-    "cft-seasonal-lighting-2027": "Сезонна команда освітлення"
+    "cft-seasonal-lighting-2027": "Сезонна команда освітлення",
+    "nt-music-theatre-project-manager-2027": "Керівник або керівниця проєкту музичного театру",
+    "northern-ballet-head-of-workshop-2027": "Керівник або керівниця майстерні декорацій"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -732,7 +742,9 @@
     "cft-seasonal-sound-2027": "シーズン音響スタッフ",
     "bymouth-wild-duck-voice-cast-2027": "『野鴨』の声の出演",
     "smile-theatre-italy-school-tour-2027": "イタリアの学校巡演に出演する俳優",
-    "cft-seasonal-lighting-2027": "シーズン照明スタッフ"
+    "cft-seasonal-lighting-2027": "シーズン照明スタッフ",
+    "nt-music-theatre-project-manager-2027": "音楽劇プロジェクトマネージャー",
+    "northern-ballet-head-of-workshop-2027": "舞台美術工房責任者"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -866,7 +878,9 @@
     "cft-seasonal-sound-2027": "시즌 음향팀",
     "bymouth-wild-duck-voice-cast-2027": "들오리 음성 배역",
     "smile-theatre-italy-school-tour-2027": "이탈리아 학교 순회극 배우",
-    "cft-seasonal-lighting-2027": "시즌 조명팀"
+    "cft-seasonal-lighting-2027": "시즌 조명팀",
+    "nt-music-theatre-project-manager-2027": "음악극 프로젝트 매니저",
+    "northern-ballet-head-of-workshop-2027": "무대 제작 공방 책임자"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -1000,6 +1014,8 @@
     "cft-seasonal-sound-2027": "演出季音响团队",
     "bymouth-wild-duck-voice-cast-2027": "《野鸭》配音角色",
     "smile-theatre-italy-school-tour-2027": "意大利校园戏剧巡演招募演员",
-    "cft-seasonal-lighting-2027": "演出季灯光团队"
+    "cft-seasonal-lighting-2027": "演出季灯光团队",
+    "nt-music-theatre-project-manager-2027": "音乐戏剧项目经理",
+    "northern-ballet-head-of-workshop-2027": "舞台制作工坊主管"
   }
 }

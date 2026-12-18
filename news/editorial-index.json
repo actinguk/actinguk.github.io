@@ -6022,13 +6022,14 @@
       "developmentKey": "tour-date",
       "storyKey": "production:krapps-last-tape-westhead-durham:2027-01-17/tour-date",
       "image": {
-        "src": "https://actinguk.com/news/david-westhead-krapps-last-tape-durham-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/david-westhead-krapps-last-tape-durham.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Redhills_Durham_Miners_Hall_-_June_2021.jpg/960px-Redhills_Durham_Miners_Hall_-_June_2021.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Redhills_Durham_Miners_Hall_-_June_2021.jpg",
+        "width": 960,
+        "height": 640,
+        "alt": "Redhills Durham Miners Hall in June 2021",
+        "credit": "BLloydT / Wikimedia Commons · CC BY-SA 4.0 · 2021 archive venue photograph (resized), not a production still",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "kind": "contextual photograph"
       }
     },
     {
@@ -6042,13 +6043,14 @@
       "developmentKey": "london-transfer-cast",
       "storyKey": "production:happy-days-pitlochry-lyric-2027/london-transfer-cast",
       "image": {
-        "src": "https://actinguk.com/news/happy-days-redmond-masson-lyric-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/happy-days-redmond-masson-lyric.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lyric_Theatre%2C_Hammersmith_-_geograph.org.uk_-_7981045.jpg/960px-Lyric_Theatre%2C_Hammersmith_-_geograph.org.uk_-_7981045.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Lyric_Theatre%2C_Hammersmith_-_geograph.org.uk_-_7981045.jpg",
+        "width": 960,
+        "height": 721,
+        "alt": "The Lyric Theatre in Hammersmith in February 2025",
+        "credit": "Alan Hughes / Geograph · CC BY-SA 2.0 · 2025 archive venue photograph (resized), not a production still",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "kind": "contextual photograph"
       }
     },
     {
@@ -6124,7 +6126,7 @@
       "url": "/news/uncle-glens-menagerie-duchess-first-cast.html",
       "date": "2026-12-18",
       "title": "Mathew Baynton and Sophia Di Martino take scripts for Uncle Glen’s West End debut",
-      "description": "The Duchess Theatre’s 1st January bill pairs actors working from a script with improvisers who have not seen it.",
+      "description": "The Duchess Theatre’s opening line-up pairs actors working from a script with improvisers who have not seen it.",
       "category": "Theatre casting",
       "source": "https://nimaxtheatres.com/shows/uncle-glens-menagerie/",
       "subjectKey": "production:uncle-glens-menagerie-duchess-2027",

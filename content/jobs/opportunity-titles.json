@@ -14,7 +14,6 @@
     "sadlers-wells-technical-manager-lilian-baylis": "Technische Leitung für das Lilian Baylis Studio und Veranstaltungen",
     "young-vic-head-of-lighting": "Leitung Beleuchtung",
     "theatre-peckham-technical-production-manager": "Technische Leitung und Produktionsleitung",
-    "theatre-peckham-technical-operations-manager": "Technische Leitung und Betriebsleitung",
     "liverpool-everyman-head-producing-programming": "Leitung Produktion und Programmgestaltung",
     "bury-youth-theatre-assistant-leader": "Assistenz für die Leitung des Jugendtheaters",
     "royal-derngate-deputy-lighting-sound": "Stellvertretende Leitung Beleuchtung und Ton im Royal",
@@ -110,7 +109,13 @@
     "smile-theatre-italy-school-tour-2027": "Darstellende für eine Schultheatertour in Italien",
     "cft-seasonal-lighting-2027": "Saisonteam Beleuchtung",
     "nt-music-theatre-project-manager-2027": "Projektleitung Musiktheater",
-    "northern-ballet-head-of-workshop-2027": "Werkstattleitung"
+    "northern-ballet-head-of-workshop-2027": "Werkstattleitung",
+    "bicycles-omnibus-reading": "Zwei Hauptrollen für die Lesung Bicycles",
+    "live-history-shows-2027-uk": "Darsteller für Live History Shows 2027",
+    "nusa-engineering-brand-film": "Drei Hauptrollen für einen Markenfilm",
+    "medtech-immersive-voice-roles": "Sieben Sprechrollen für ein Medizintechnikprojekt",
+    "jersey-boys-deputy-head-of-sound": "Stellvertretende Tonleitung für Jersey Boys",
+    "paranormal-activity-technical-asm": "Technische Assistenz der Bühnenleitung für Paranormal Activity"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -127,7 +132,6 @@
     "sadlers-wells-technical-manager-lilian-baylis": "Responsable technique du Lilian Baylis Studio et des événements",
     "young-vic-head-of-lighting": "Responsable de l’éclairage",
     "theatre-peckham-technical-production-manager": "Responsable technique et de production",
-    "theatre-peckham-technical-operations-manager": "Responsable technique et des opérations",
     "liverpool-everyman-head-producing-programming": "Direction de la production et de la programmation",
     "bury-youth-theatre-assistant-leader": "Assistant ou assistante à l’encadrement du théâtre jeunesse",
     "royal-derngate-deputy-lighting-sound": "Responsable adjoint ou adjointe de l’éclairage et du son au Royal",
@@ -223,7 +227,13 @@
     "smile-theatre-italy-school-tour-2027": "Interprètes pour une tournée scolaire en Italie",
     "cft-seasonal-lighting-2027": "Équipe lumière saisonnière",
     "nt-music-theatre-project-manager-2027": "Responsable de projet en théâtre musical",
-    "northern-ballet-head-of-workshop-2027": "Responsable de l’atelier de décors"
+    "northern-ballet-head-of-workshop-2027": "Responsable de l’atelier de décors",
+    "bicycles-omnibus-reading": "Deux rôles principaux pour la lecture de Bicycles",
+    "live-history-shows-2027-uk": "Interprètes pour Live History Shows 2027",
+    "nusa-engineering-brand-film": "Trois rôles principaux pour un film de marque",
+    "medtech-immersive-voice-roles": "Sept rôles vocaux pour un projet médical",
+    "jersey-boys-deputy-head-of-sound": "Responsable adjoint du son pour Jersey Boys",
+    "paranormal-activity-technical-asm": "Assistance technique à la régie de Paranormal Activity"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -240,7 +250,6 @@
     "sadlers-wells-technical-manager-lilian-baylis": "Responsable técnico/a del Lilian Baylis Studio y de eventos",
     "young-vic-head-of-lighting": "Jefatura de iluminación",
     "theatre-peckham-technical-production-manager": "Responsable de técnica y producción",
-    "theatre-peckham-technical-operations-manager": "Responsable de técnica y operaciones",
     "liverpool-everyman-head-producing-programming": "Dirección de producción y programación",
     "bury-youth-theatre-assistant-leader": "Asistente de coordinación de teatro juvenil",
     "royal-derngate-deputy-lighting-sound": "Jefatura adjunta de iluminación y sonido del Royal",
@@ -336,7 +345,13 @@
     "smile-theatre-italy-school-tour-2027": "Intérpretes para una gira escolar en Italia",
     "cft-seasonal-lighting-2027": "Equipo técnico de iluminación de temporada",
     "nt-music-theatre-project-manager-2027": "Responsable de proyectos de teatro musical",
-    "northern-ballet-head-of-workshop-2027": "Jefe o jefa de taller"
+    "northern-ballet-head-of-workshop-2027": "Jefe o jefa de taller",
+    "bicycles-omnibus-reading": "Dos protagonistas para la lectura de Bicycles",
+    "live-history-shows-2027-uk": "Intérpretes para Live History Shows 2027",
+    "nusa-engineering-brand-film": "Tres protagonistas para un vídeo de marca",
+    "medtech-immersive-voice-roles": "Siete papeles de voz para un proyecto médico",
+    "jersey-boys-deputy-head-of-sound": "Segundo responsable de sonido para Jersey Boys",
+    "paranormal-activity-technical-asm": "Asistente técnico de regiduría para Paranormal Activity"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -378,7 +393,6 @@
     "theatre-peckham-technical-production-manager": "Responsabile tecnico e di produzione",
     "liverpool-everyman-head-producing-programming": "Responsabile produzione e programmazione",
     "yard-executive-director-co-ceo": "Direttore esecutivo e co-amministratore delegato",
-    "theatre-peckham-technical-operations-manager": "Responsabile tecnico e operativo",
     "bury-youth-theatre-assistant-leader": "Assistente alla guida del teatro giovanile",
     "tair-rafiq-syd-hedgehog": "Due interpreti per The Ballad of Syd the Hedgehog",
     "camden-stages-of-change-producer": "Produttore per Stages of Change",
@@ -472,7 +486,13 @@
     "smile-theatre-italy-school-tour-2027": "Interpreti per una tournée scolastica in Italia",
     "cft-seasonal-lighting-2027": "Squadra luci stagionale",
     "nt-music-theatre-project-manager-2027": "Responsabile del progetto di teatro musicale",
-    "northern-ballet-head-of-workshop-2027": "Responsabile del laboratorio scenografico"
+    "northern-ballet-head-of-workshop-2027": "Responsabile del laboratorio scenografico",
+    "bicycles-omnibus-reading": "Due protagonisti per la lettura di Bicycles",
+    "live-history-shows-2027-uk": "Interpreti per Live History Shows 2027",
+    "nusa-engineering-brand-film": "Tre protagonisti in un film di marca",
+    "medtech-immersive-voice-roles": "Sette ruoli vocali per un progetto medtech",
+    "jersey-boys-deputy-head-of-sound": "Vice responsabile del suono per Jersey Boys",
+    "paranormal-activity-technical-asm": "Assistente tecnico di scena per Paranormal Activity"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -514,7 +534,6 @@
     "theatre-peckham-technical-production-manager": "Керівник технічної та виробничої служб",
     "liverpool-everyman-head-producing-programming": "Керівник виробництва та програмування",
     "yard-executive-director-co-ceo": "Виконавчий директор і співгенеральний директор",
-    "theatre-peckham-technical-operations-manager": "Технічний та операційний керівник",
     "bury-youth-theatre-assistant-leader": "Асистент керівника молодіжного театру",
     "tair-rafiq-syd-hedgehog": "Двоє виконавців для The Ballad of Syd the Hedgehog",
     "camden-stages-of-change-producer": "Продюсер проєкту Stages of Change",
@@ -608,7 +627,13 @@
     "smile-theatre-italy-school-tour-2027": "Актори для шкільних гастролей Італією",
     "cft-seasonal-lighting-2027": "Сезонна команда освітлення",
     "nt-music-theatre-project-manager-2027": "Керівник або керівниця проєкту музичного театру",
-    "northern-ballet-head-of-workshop-2027": "Керівник або керівниця майстерні декорацій"
+    "northern-ballet-head-of-workshop-2027": "Керівник або керівниця майстерні декорацій",
+    "bicycles-omnibus-reading": "Дві головні ролі для читки Bicycles",
+    "live-history-shows-2027-uk": "Виконавці для Live History Shows 2027",
+    "nusa-engineering-brand-film": "Три головні ролі в іміджевому відео",
+    "medtech-immersive-voice-roles": "Сім ролей озвучення для медичного проєкту",
+    "jersey-boys-deputy-head-of-sound": "Заступник керівника звукослужби Jersey Boys",
+    "paranormal-activity-technical-asm": "Технічний асистент менеджера сцени Paranormal Activity"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -650,7 +675,6 @@
     "theatre-peckham-technical-production-manager": "技術・制作マネージャー",
     "liverpool-everyman-head-producing-programming": "制作・公演編成責任者",
     "yard-executive-director-co-ceo": "エグゼクティブ・ディレクター兼共同CEO",
-    "theatre-peckham-technical-operations-manager": "技術・運営マネージャー",
     "bury-youth-theatre-assistant-leader": "ユースシアター指導補助",
     "tair-rafiq-syd-hedgehog": "『The Ballad of Syd the Hedgehog』出演者2名",
     "camden-stages-of-change-producer": "Stages of Change プロデューサー",
@@ -744,7 +768,13 @@
     "smile-theatre-italy-school-tour-2027": "イタリアの学校巡演に出演する俳優",
     "cft-seasonal-lighting-2027": "シーズン照明スタッフ",
     "nt-music-theatre-project-manager-2027": "音楽劇プロジェクトマネージャー",
-    "northern-ballet-head-of-workshop-2027": "舞台美術工房責任者"
+    "northern-ballet-head-of-workshop-2027": "舞台美術工房責任者",
+    "bicycles-omnibus-reading": "Bicyclesの朗読公演で主演2名募集",
+    "live-history-shows-2027-uk": "Live History Shows 2027 出演者募集",
+    "nusa-engineering-brand-film": "企業映像の主演3名募集",
+    "medtech-immersive-voice-roles": "医療音声作品の出演者7名",
+    "jersey-boys-deputy-head-of-sound": "Jersey Boys 音響副責任者",
+    "paranormal-activity-technical-asm": "Paranormal Activity 技術担当の舞台監督助手"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -786,7 +816,6 @@
     "theatre-peckham-technical-production-manager": "기술·제작 매니저",
     "liverpool-everyman-head-producing-programming": "제작·공연 편성 책임자",
     "yard-executive-director-co-ceo": "상임이사 겸 공동 CEO",
-    "theatre-peckham-technical-operations-manager": "기술·운영 매니저",
     "bury-youth-theatre-assistant-leader": "청소년 연극 지도 보조",
     "tair-rafiq-syd-hedgehog": "《The Ballad of Syd the Hedgehog》 출연자 2명",
     "camden-stages-of-change-producer": "Stages of Change 프로듀서",
@@ -880,7 +909,13 @@
     "smile-theatre-italy-school-tour-2027": "이탈리아 학교 순회극 배우",
     "cft-seasonal-lighting-2027": "시즌 조명팀",
     "nt-music-theatre-project-manager-2027": "음악극 프로젝트 매니저",
-    "northern-ballet-head-of-workshop-2027": "무대 제작 공방 책임자"
+    "northern-ballet-head-of-workshop-2027": "무대 제작 공방 책임자",
+    "bicycles-omnibus-reading": "Bicycles 낭독극 주연 2명",
+    "live-history-shows-2027-uk": "Live History Shows 2027 출연 배우",
+    "nusa-engineering-brand-film": "브랜드 영상 주연 3명",
+    "medtech-immersive-voice-roles": "의료 오디오 배역 7개",
+    "jersey-boys-deputy-head-of-sound": "Jersey Boys 음향 부책임자",
+    "paranormal-activity-technical-asm": "Paranormal Activity 기술 무대감독 보조"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -922,7 +957,6 @@
     "theatre-peckham-technical-production-manager": "技术与制作经理",
     "liverpool-everyman-head-producing-programming": "制作与演出策划主管",
     "yard-executive-director-co-ceo": "执行总监兼联席首席执行官",
-    "theatre-peckham-technical-operations-manager": "技术与运营经理",
     "bury-youth-theatre-assistant-leader": "青少年戏剧指导助理",
     "tair-rafiq-syd-hedgehog": "《The Ballad of Syd the Hedgehog》两名演员",
     "camden-stages-of-change-producer": "Stages of Change 制作人",
@@ -1016,6 +1050,12 @@
     "smile-theatre-italy-school-tour-2027": "意大利校园戏剧巡演招募演员",
     "cft-seasonal-lighting-2027": "演出季灯光团队",
     "nt-music-theatre-project-manager-2027": "音乐戏剧项目经理",
-    "northern-ballet-head-of-workshop-2027": "舞台制作工坊主管"
+    "northern-ballet-head-of-workshop-2027": "舞台制作工坊主管",
+    "bicycles-omnibus-reading": "Bicycles剧本朗读招募两名主演",
+    "live-history-shows-2027-uk": "Live History Shows 2027演员招募",
+    "nusa-engineering-brand-film": "工程品牌短片招募三名主演",
+    "medtech-immersive-voice-roles": "医疗音频项目七个配音角色",
+    "jersey-boys-deputy-head-of-sound": "Jersey Boys副音响主管",
+    "paranormal-activity-technical-asm": "Paranormal Activity技术助理舞台监督"
   }
 }

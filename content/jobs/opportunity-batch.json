@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13",
+  "checked": "2026-12-18",
   "records": [
     {
       "id": "reallynice-seesaw",
@@ -432,17 +432,6 @@
       "time": "10:00"
     },
     {
-      "id": "theatre-peckham-technical-operations-manager",
-      "kind": "job",
-      "title": "Technical and Operations Manager",
-      "organization": "Theatre Peckham",
-      "location": "Peckham and Canada Water, London",
-      "summary": "The position is 28 hours a week, paid pro rata against a £33,000 full-time salary.",
-      "url": "https://theatrepeckham.co.uk/vacancies/",
-      "date": "2027-01-04",
-      "time": "10:00"
-    },
-    {
       "id": "bury-youth-theatre-assistant-leader",
       "kind": "job",
       "title": "Youth Theatre Assistant Leader",
@@ -547,10 +536,10 @@
       "title": "Associate Artist or Director for Same Team",
       "organization": "Wonder Fools",
       "location": "Dundee, Glasgow and Scottish tour",
-      "summary": "The fee is £8,074 plus travel and accommodation. No closing hour has been confirmed.",
-      "url": "https://ytas.org.uk/opportunities/wonder-fools-associate-artist-director/",
+      "summary": "£8,074 plus travel and accommodation.",
+      "url": "https://www.wonderfools.org/backstage/work-with-us-associate-director-artist-same-team/",
       "date": "2027-01-08",
-      "time": null
+      "time": "12:00"
     },
     {
       "id": "manchester-opera-house-head-of-stage",
@@ -1525,6 +1514,78 @@
       "url": "https://www.northernballet.com/vacancy/2027/head-of-workshop",
       "date": "2027-01-22",
       "time": "17:00",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "bicycles-omnibus-reading",
+      "kind": "casting",
+      "title": "Two leads for a rehearsed reading of Bicycles",
+      "organization": "Joseph Irwin",
+      "location": "Clapham, London",
+      "summary": "£300 per role. Male leads aged 18–25 and 25–40. Rehearse 9 January; read 10 January at 14:00 at Omnibus Theatre. Apply by 1 January via paid Backstage membership (time zone not stated).",
+      "url": "https://www.backstage.com/casting/bicycles-3332375/",
+      "date": "2027-01-01",
+      "time": null,
+      "added": "2026-12-18"
+    },
+    {
+      "id": "live-history-shows-2027-uk",
+      "kind": "casting",
+      "title": "Performers for Live History Shows 2027",
+      "organization": "Live History Shows",
+      "location": "UK nationwide",
+      "summary": "Paid per confirmed show day; rate not published and no work guaranteed. Age 21+, professional CV and strong improvisation. Apply by 24 December via paid Backstage membership (time zone not given).",
+      "url": "https://www.backstage.com/casting/live-history-shows-2027-uk-audition-call-3344211/actor-live-history-shows-2027-uk-5687235/",
+      "date": "2026-12-24",
+      "time": null,
+      "added": "2026-12-18"
+    },
+    {
+      "id": "nusa-engineering-brand-film",
+      "kind": "casting",
+      "title": "Three leads for an engineering brand film",
+      "organization": "Nusa Films",
+      "location": "London and within the M25",
+      "summary": "Woman 35–45 £600; man 35–45 £800; girl 7–10 £800 on camera or £1,000 with voiceover. £15 travel per shoot day. Provisional London shoot 9–10 February. Apply by 10 January via paid Backstage membership (time zone not stated).",
+      "url": "https://www.backstage.com/casting/engineering-company-brand-film-3351885/",
+      "date": "2027-01-10",
+      "time": null,
+      "added": "2026-12-18"
+    },
+    {
+      "id": "medtech-immersive-voice-roles",
+      "kind": "casting",
+      "title": "Seven voice roles for a medtech audio project",
+      "organization": "Confidential employer via Backstage",
+      "location": "Altrincham",
+      "summary": "£250 flat per role; ages 30–70 depending on role. Provisional online read 12 January, 08:00–10:00 UK; record 14 January in Altrincham. Apply by 9 January via paid Backstage membership (time zone not stated).",
+      "url": "https://www.backstage.com/casting/med-tech-company-immersive-audio-experience-3351478/",
+      "date": "2027-01-09",
+      "time": null,
+      "added": "2026-12-18"
+    },
+    {
+      "id": "jersey-boys-deputy-head-of-sound",
+      "kind": "job",
+      "title": "Deputy Head of Sound for Jersey Boys",
+      "organization": "Dodger UK Productions",
+      "location": "UK and Ireland tour",
+      "summary": "£40,000–£50,000 a year. Full-time, fixed-term tour. Large-scale musical sound and mixing experience required. Send a CV and cover letter to the email in the advert.",
+      "url": "https://www.artsjobs.org.uk/jobs/search/88422",
+      "date": "2026-12-31",
+      "time": "18:00",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "paranormal-activity-technical-asm",
+      "kind": "job",
+      "title": "Technical Assistant Stage Manager for Paranormal Activity",
+      "organization": "Melting Pot Entertainment",
+      "location": "UK and Ireland tour",
+      "summary": "£750 per week plus touring allowance and travel. Tour through June 2027. Similar-scale production, flying and illusion effects experience required. Apply by 19 December via paid Backstage membership (time zone not stated).",
+      "url": "https://www.backstage.com/casting/paranormal-activity-uk-and-ireland-tour-3342235/technical-assistant-stage-manager-5684478/",
+      "date": "2026-12-19",
+      "time": null,
       "added": "2026-12-18"
     }
   ]

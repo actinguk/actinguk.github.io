@@ -6030,6 +6030,26 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/happy-days-redmond-masson-lyric.html",
+      "date": "2026-12-18",
+      "title": "Siobhán Redmond and Forbes Masson bring Happy Days to Hammersmith",
+      "description": "Roxana Silbert’s Pitlochry production of Beckett transfers to the Lyric in March.",
+      "category": "Stage casting",
+      "source": "https://lyric.co.uk/shows/happy-days/",
+      "subjectKey": "production:happy-days-pitlochry-lyric-2027",
+      "developmentKey": "london-transfer-cast",
+      "storyKey": "production:happy-days-pitlochry-lyric-2027/london-transfer-cast",
+      "image": {
+        "src": "https://actinguk.com/news/happy-days-redmond-masson-lyric-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/happy-days-redmond-masson-lyric.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

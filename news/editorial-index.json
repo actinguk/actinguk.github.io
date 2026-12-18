@@ -6161,6 +6161,78 @@
         "height": 720,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/third-class-russell-lucas-jack-studio.html",
+      "date": "2026-12-18",
+      "title": "Russell Lucas brings a Titanic survivor’s solo story to Brockley",
+      "description": "Third Class follows Edward Dorking from a third-class passage to the American vaudeville stage.",
+      "category": "London fringe",
+      "source": "https://brockleyjack.co.uk/jackstudio-entry/third-class-a-titanic-story/",
+      "subjectKey": "production:third-class-jack-studio-2027",
+      "developmentKey": "brockley-run",
+      "storyKey": "production:third-class-jack-studio-2027/brockley-run",
+      "venue": "Jack Studio Theatre",
+      "startDate": "2027-01-26",
+      "endDate": "2027-01-30",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/The_Brockley_Jack_pub%2C_Crofton_Park.jpg",
+        "alt": "The Brockley Jack pub, home of the Jack Studio in Crofton Park",
+        "credit": "Archive venue photograph: Brockleygrover, 2013",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Brockley_Jack_pub,_Crofton_Park.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 500,
+        "height": 375,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/happily-ever-after-amita-fearon-cockpit.html",
+      "date": "2026-12-18",
+      "title": "Happily, Ever After pairs a solo play with a public conversation at the Cockpit",
+      "description": "A play drawn from Amita Fearon’s life comes to Marylebone for two January evenings, each followed by a panel.",
+      "category": "London fringe",
+      "source": "https://www.thecockpit.org.uk/show/happily_ever_after",
+      "subjectKey": "production:happily-ever-after-cockpit-2027",
+      "developmentKey": "january-premiere",
+      "storyKey": "production:happily-ever-after-cockpit-2027/january-premiere",
+      "venue": "The Cockpit",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-21",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/The_Cockpit_Theatre%2C_Samford_Street_NW8_-_geograph.org.uk_-_3280263.jpg",
+        "alt": "The exterior of the Cockpit Theatre in Marylebone",
+        "credit": "Archive venue photograph: Robin Sones",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Cockpit_Theatre,_Samford_Street_NW8_-_geograph.org.uk_-_3280263.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/collective-fringe-2027-holloway.html",
+      "date": "2026-12-18",
+      "title": "Collective Fringe returns to Holloway with four premieres",
+      "description": "A five-day programme gives developing shows a short public run and shares ticket income with the artists.",
+      "category": "London fringe",
+      "source": "https://collectiveactingstudio.co.uk/collective-fringe/",
+      "subjectKey": "festival:collective-fringe-holloway-2027",
+      "developmentKey": "january-programme",
+      "storyKey": "festival:collective-fringe-holloway-2027/january-programme",
+      "venue": "Collective Theatre",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-24",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Holloway_Road_-_geograph.org.uk_-_4594.jpg",
+        "alt": "Holloway Road in Islington in 2005",
+        "credit": "Archive neighbourhood photograph: Vicky Ayech / Holloway Road, 2005 (not the venue)",
+        "source": "https://commons.wikimedia.org/wiki/File:Holloway_Road_-_geograph.org.uk_-_4594.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 640,
+        "height": 480,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

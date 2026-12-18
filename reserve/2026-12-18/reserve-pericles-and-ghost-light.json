@@ -1,0 +1,62 @@
+[
+  {
+    "verifiedOn": "2026-12-18",
+    "publishFrom": "2026-12-19",
+    "expiresOn": "2026-12-23",
+    "section": "news",
+    "slug": "pericles-prince-of-lebanon-fia-hadeed-2027",
+    "title": "Fia Hadeed joins Pericles, Prince of Lebanon as Marina",
+    "description": "English Touring Theatre lists Hadeed alongside Amer Hlehel in Sami Ibrahim’s adaptation, opening at Bristol Old Vic in February.",
+    "category": "Theatre production",
+    "subjectKey": "production:ett-pericles-prince-of-lebanon-2027",
+    "developmentKey": "fia-hadeed-marina-cast-confirmed",
+    "source": "https://ett.org.uk/our-work/pericles/",
+    "sources": [
+      "https://bristololdvic.org.uk/whats-on/pericles-prince-of-lebanon-2027"
+    ],
+    "paragraphs": [
+      "English Touring Theatre lists Fia Hadeed as Marina in Pericles, Prince of Lebanon, with Amer Hlehel playing her father. Sami Ibrahim reworks Shakespeare’s story for the production, which begins at Bristol Old Vic on 25th February and runs there to 20th March 2027. The company also lists a Luxembourg engagement from 14th to 16th April.",
+      "Richard Twyman directs. This version follows a father and daughter separated by war and moved across borders. Rapper and singer Osloob supplies an original score and is part of the ensemble. Marina’s casting is the news here: Hadeed joins an international company, and the producer identifies her role explicitly. The current announcement does not invite performers to submit for the production.",
+      "For actors looking again at Pericles, the father and daughter are a reminder that a recognition scene has to work before the characters are certain of what they see. Who is willing to believe the resemblance, and who has practical reasons to refuse it? The new score gives the production another way to organise that hesitation, without requiring every change of feeling to be explained in dialogue. The published dates are in Bristol and Luxembourg; the source does not list a London engagement."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Bristol_Old_Vic_-_DSC_8487.jpg",
+      "alt": "Bristol Old Vic exterior in an archive photograph, not a production image",
+      "credit": "Tadeusz Hare / Wikimedia Commons (May 2026 archive photograph, CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Bristol_Old_Vic_-_DSC_8487.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 5593,
+      "height": 3877
+    }
+  },
+  {
+    "verifiedOn": "2026-12-18",
+    "publishFrom": "2026-12-19",
+    "expiresOn": "2026-12-23",
+    "section": "london-fringe-theatre",
+    "slug": "ghost-light-orange-works-jack-studio-january-2027",
+    "title": "Ghost Light brings a lantern-lit Victorian mystery to Brockley",
+    "description": "Orange Works stages Ian Tucker-Bell’s M. R. James-inspired ghost story at the Jack Studio Theatre.",
+    "category": "London fringe preview",
+    "subjectKey": "production:ghost-light-orange-works-jack-studio-2027",
+    "developmentKey": "brockley-january-engagement",
+    "venue": "Jack Studio Theatre",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-23",
+    "source": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
+    "paragraphs": [
+      "Orange Works brings Ghost Light to the Jack Studio Theatre from 19th to 23rd January 2027. Ian Tucker-Bell wrote the play from a story devised with director Philip Holden. It begins in 1865, when Henry Webster joins the London Ghost Club hoping to encounter Charles Dickens and finds himself investigating a lodging-house haunting instead.",
+      "The venue says hand-held lanterns provide nearly all of the light. That makes the source of the glow part of the scene: a character can reveal someone’s face, interrupt a private exchange or suddenly have nowhere safe to look. The story draws on M. R. James, but the small room in Brockley offers a different experience from reading a ghost story by yourself. In a theatre, the audience can notice where another person is looking before it sees what they have seen.",
+      "Performances begin at 7.30pm. The venue lists £17 tickets and £15 concessions, with a recommended age of 14 and over. Its content note flags unsettling horror themes and references to domestic abuse. For actors interested in suspense, it’s a chance to watch how much a performer can communicate when a scene holds back both a clear view and a verbal explanation."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/%22Brockley_Jack%22_public_house_and_studio_theatre_%28built_1898%29_-_geograph.org.uk_-_4238974.jpg",
+      "alt": "The Brockley Jack pub and studio theatre, photographed in 2014",
+      "credit": "Jim Osley / Geograph via Wikimedia Commons (2014 archive photograph, CC BY-SA 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:%22Brockley_Jack%22_public_house_and_studio_theatre_(built_1898)_-_geograph.org.uk_-_4238974.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 993,
+      "height": 1200
+    }
+  }
+]

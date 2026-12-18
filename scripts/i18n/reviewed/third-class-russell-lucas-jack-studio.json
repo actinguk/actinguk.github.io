@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/third-class-russell-lucas-jack-studio.html",
+  "source_sha256": "4b64fb8ebcd08bd1330f87b92a7f22324b9ea631e8d7df18671a9a19e1703822",
+  "translations": {
+    "de": {
+      "title": "Russell Lucas bringt die Geschichte eines Titanic-Überlebenden nach Brockley",
+      "description": "Third Class folgt Edward Dorking von seiner Überfahrt in der dritten Klasse bis auf die amerikanische Varietébühne.",
+      "category": "Londoner Fringe",
+      "image_alt": "Der Pub Brockley Jack, in dem das Jack Studio in Crofton Park untergebracht ist",
+      "paragraphs": [
+        "Russell Lucas bringt Third Class: A Titanic Story vom 26. bis 30. Januar 2027 ans Jack Studio Theatre. Er hat das 70-minütige Solo geschrieben und spielt es selbst. Es erzählt von Edward Dorking, einem schwulen Passagier der dritten Klasse, der den Untergang überlebte und später auf amerikanischen Vaudeville-Bühnen davon berichtete.",
+        "Das Theater beschreibt einen jungen Mann, den seine Eltern über den Atlantik schickten, weil sie hofften, Verwandte in Amerika würden ihn verändern. Lucas erzählt, was auf diese Entscheidung folgte, von der Überfahrt bis zu dem Leben, das Dorking sich in New York aufbaute. Entscheidend für die Form des Stücks ist, dass Dorking selbst Bühnenkünstler wurde. Das Solo fragt also nicht nur, was ihm geschah, sondern auch, wie er seine Geschichte erzählen wollte.",
+        "Das Jack Studio nennt neben dem gesprochenen Text Musik, Bewegung und Projektionen. Nach der Vorstellung am Mittwoch, dem 27. Januar, beantwortet Lucas Fragen. Die Vorstellungen beginnen jeweils um 19.30 Uhr."
+      ],
+      "display_date": "18. Dezember 2026",
+      "takeaway": null
+    },
+    "fr": {
+      "title": "Russell Lucas raconte en solo l’histoire d’un rescapé du Titanic à Brockley",
+      "description": "Third Class suit Edward Dorking de la troisième classe du paquebot aux scènes du vaudeville américain.",
+      "category": "Théâtre fringe londonien",
+      "image_alt": "Le pub Brockley Jack, qui abrite le Jack Studio à Crofton Park",
+      "paragraphs": [
+        "Russell Lucas présente Third Class: A Titanic Story au Jack Studio Theatre du 26 au 30 janvier 2027. Il écrit et interprète ce solo de 70 minutes inspiré d’Edward Dorking, un passager gay de troisième classe qui a survécu au naufrage et raconté son histoire sur les scènes du vaudeville américain.",
+        "Le théâtre évoque un jeune homme que ses parents envoient de l’autre côté de l’Atlantique dans l’espoir que sa famille américaine le fasse changer. Lucas suit les conséquences de cette décision, de la traversée à la vie que Dorking se construit à New York. Un détail donne sa forme au spectacle : Dorking est devenu lui-même artiste de scène. Le solo s’intéresse donc autant à sa manière de raconter les faits qu’à ce qu’il a vécu.",
+        "Le Jack Studio annonce de la musique, du mouvement et des projections en plus du texte parlé. Lucas répondra aux questions après la représentation du mercredi 27 janvier. Les spectacles du soir débutent à 19 h 30."
+      ],
+      "display_date": "18 décembre 2026",
+      "takeaway": null
+    },
+    "es": {
+      "title": "Russell Lucas lleva a Brockley el monólogo de un superviviente del Titanic",
+      "description": "Third Class sigue a Edward Dorking desde su travesía en tercera clase hasta los escenarios del vodevil estadounidense.",
+      "category": "Teatro independiente de Londres",
+      "image_alt": "El pub The Brockley Jack, sede del Jack Studio en Crofton Park",
+      "paragraphs": [
+        "Russell Lucas presenta Third Class: A Titanic Story en el Jack Studio Theatre del 26 al 30 de enero de 2027. Lucas escribe e interpreta este monólogo de 70 minutos, inspirado en Edward Dorking, un pasajero gay de tercera clase que sobrevivió al naufragio y más tarde lo contó al público en el circuito del vodevil estadounidense.",
+        "El teatro cuenta que sus padres enviaron al joven al otro lado del Atlántico, con la esperanza de que unos familiares en Estados Unidos lo cambiaran. Lucas sigue lo que ocurre tras esa decisión y da espacio tanto a la travesía como a la vida que Dorking construyó en Nueva York. El dato histórico que da forma al espectáculo es que Dorking acabó dedicándose él mismo a la interpretación. Por eso el monólogo trata tanto de cómo un superviviente decide contar lo sucedido como de lo que le ocurrió.",
+        "El Jack Studio anuncia música, movimiento y proyecciones junto a la interpretación hablada. Lucas se quedará para responder preguntas tras la función del miércoles 27 de enero. Las funciones de tarde comienzan a las 19:30."
+      ],
+      "takeaway": null,
+      "display_date": "18 de diciembre de 2026"
+    },
+    "it": {
+      "title": "Russell Lucas porta a Brockley il monologo di un sopravvissuto al Titanic",
+      "description": "Third Class segue Edward Dorking dalla traversata in terza classe fino ai palcoscenici del vaudeville americano.",
+      "category": "Fringe londinese",
+      "image_alt": "Il pub The Brockley Jack, sede del Jack Studio a Crofton Park",
+      "paragraphs": [
+        "Russell Lucas porta Third Class: A Titanic Story al Jack Studio Theatre dal 26 al 30 gennaio 2027. Scrive e interpreta il monologo di 70 minuti, ispirato a Edward Dorking, un passeggero gay di terza classe che sopravvisse al naufragio e poi lo raccontò al pubblico del vaudeville americano.",
+        "Nella ricostruzione del teatro, i genitori del giovane lo mandarono oltreoceano sperando che i parenti in America lo cambiassero. Lucas segue le conseguenze di quella decisione, dando spazio sia alla traversata sia alla vita che Dorking costruì una volta arrivato a New York. Il dato storico che dà forma allo spettacolo è che Dorking divenne a sua volta un interprete. Il monologo racconta quindi non soltanto che cosa gli accadde, ma anche come un sopravvissuto sceglie di raccontare la sua storia.",
+        "Il Jack Studio indica musica, movimento e proiezioni accanto alla recitazione. Dopo la replica di mercoledì 27 gennaio, Lucas si fermerà per rispondere alle domande del pubblico. Le repliche serali cominciano alle 19:30."
+      ],
+      "takeaway": null,
+      "display_date": "18 dicembre 2026"
+    },
+    "ko": {
+      "title": "러셀 루커스, 타이태닉 생존자의 이야기를 브로클리에서 독연으로",
+      "description": "《서드 클래스》는 3등 객실에서 미국 보드빌 무대까지 에드워드 도킹의 여정을 따라간다.",
+      "category": "런던 프린지",
+      "image_alt": "크로프턴 파크 잭 스튜디오가 자리한 브로클리 잭 펍",
+      "display_date": "2026년 12월 18일",
+      "takeaway": null,
+      "paragraphs": [
+        "러셀 루커스가 2027년 1월 26일부터 30일까지 잭 스튜디오 시어터에서 《서드 클래스: 타이태닉 이야기》를 공연한다. 루커스가 쓰고 연기하는 70분 독연의 주인공은 침몰에서 살아남은 게이 3등 승객 에드워드 도킹이다. 도킹은 훗날 미국 보드빌 순회 무대에서 관객에게 자신의 경험을 이야기했다.",
+        "극장 소개에 따르면 도킹의 부모는 미국에 있는 친척들이 아들을 바꿀 수 있으리라 믿고 그를 대서양 건너편으로 보냈다. 루커스는 그 결정 이후에 주목한다. 항해뿐 아니라 뉴욕에 도착한 도킹이 꾸린 삶도 담는다. 작품의 형태를 결정하는 역사적 사실은 도킹 자신이 공연자가 됐다는 점이다. 따라서 이 독연은 그에게 무슨 일이 있었는지만큼이나 생존자가 그 일을 어떻게 말하기로 했는지에 관한 작품이다.",
+        "잭 스튜디오는 대사와 함께 음악, 움직임, 영상 투사가 쓰인다고 안내한다. 루커스는 1월 27일 수요일 공연 뒤 관객과 질의응답을 진행한다. 저녁 공연은 오후 7시 30분에 시작한다."
+      ]
+    },
+    "ja": {
+      "title": "ラッセル・ルーカス、タイタニック号の生存者を描く一人芝居をブロックリーへ",
+      "description": "『サード・クラス』は、三等船客だったエドワード・ドーキングが米国のヴォードヴィルの舞台に立つまでを追う。",
+      "category": "ロンドン・フリンジ",
+      "image_alt": "クロフトン・パークのジャック・スタジオが入るパブ、ブロックリー・ジャック",
+      "display_date": "2026年12月18日",
+      "takeaway": null,
+      "paragraphs": [
+        "ラッセル・ルーカスは2027年1月26日から30日まで、ジャック・スタジオ・シアターで『サード・クラス：あるタイタニックの物語』を上演する。自身が書き、演じる70分の一人芝居。主人公のエドワード・ドーキングは、沈没を生き延びたゲイの三等船客で、後に米国のヴォードヴィルを巡り、観客に自分の体験を語った。",
+        "劇場の紹介では、両親は米国の親戚なら息子を変えてくれると考え、若いドーキングを大西洋の向こうへ送った。ルーカスはその決断の先を追い、航海だけでなく、ニューヨークに着いた彼が築いた人生にも目を向ける。作品の形を決めているのは、ドーキング自身が演じ手になったという事実だ。何が起きたかだけでなく、生存者がそれをどう語ることを選んだかを描く。",
+        "ジャック・スタジオによれば、語りに加えて音楽、身体表現、映像投影も使われる。1月27日水曜日は、終演後にルーカスが質疑応答に参加する。夜公演は午後7時30分開演。"
+      ]
+    },
+    "zh-cn": {
+      "title": "拉塞尔·卢卡斯把泰坦尼克号幸存者的独角戏带到布罗克利",
+      "description": "《三等舱》讲述爱德华·多金从三等舱乘客走上美国杂耍舞台的经历。",
+      "category": "伦敦艺穗",
+      "image_alt": "克罗夫顿公园的布罗克利杰克酒吧，是杰克工作室剧院所在地",
+      "paragraphs": [
+        "2027年1月26日至30日，拉塞尔·卢卡斯将把《三等舱：泰坦尼克号的故事》带到杰克工作室剧院。这部70分钟的独角戏由他编写并演出，原型爱德华·多金是一名乘坐三等舱的男同性恋乘客。他在沉船事故中生还，后来在美国杂耍巡演中向观众讲述这段经历。",
+        "剧院介绍说，这个年轻人被父母送往大西洋另一端，他们希望美国的亲戚能改变他。卢卡斯追踪这一决定的后果，既写横渡大西洋的旅程，也写多金到纽约后建立的新生活。作品的关键史实是多金后来自己成了表演者。因此，这出独角戏关心的不只是幸存者遭遇了什么，也包括他选择怎样讲述。",
+        "杰克工作室表示，演出除了台词，还有音乐、动作和投影。1月27日星期三场次结束后，卢卡斯将留下参加问答。夜场晚7点半开始。"
+      ],
+      "takeaway": null,
+      "display_date": "2026年12月18日"
+    },
+    "uk": {
+      "title": "Рассел Лукас привозить до Броклі моновиставу про пасажира, який пережив загибель «Титаніка»",
+      "description": "Third Class простежує шлях Едварда Доркінґа від третього класу на судні до американської естради.",
+      "category": "Незалежний театр Лондона",
+      "image_alt": "Паб Brockley Jack у Крофтон-Парку, де працює театр Jack Studio",
+      "paragraphs": [
+        "Рассел Лукас представить Third Class: A Titanic Story у Jack Studio Theatre з 26 до 30 січня 2027 року. Він написав і виконує цю 70-хвилинну моновиставу про Едварда Доркінґа, пасажира третього класу й гея, який пережив катастрофу, а згодом розповідав про неї на гастролях американської естради.",
+        "За описом театру, батьки відправили юнака через Атлантику, сподіваючись, що родичі в Америці його змінять. Лукас простежує наслідки цього рішення: і саму подорож, і життя, яке Доркінґ побудував після прибуття до Нью-Йорка. Форму вистави визначає історична деталь: Доркінґ сам став виконавцем. Тож моновистава не лише про те, що сталося з людиною, яка вижила, а й про те, як вона вирішила це переповісти.",
+        "Jack Studio зазначає, що поряд зі словом у виставі є музика, пластика та проєкції. У середу 27 січня після вистави Лукас залишиться, щоб відповісти на запитання. Вечірні вистави починаються о 19:30."
+      ],
+      "takeaway": null,
+      "display_date": "18 грудня 2026 року"
+    }
+  }
+}

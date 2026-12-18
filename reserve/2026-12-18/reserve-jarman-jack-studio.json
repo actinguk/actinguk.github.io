@@ -1,0 +1,32 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "category": "London fringe preview",
+    "verifiedOn": "2026-12-18",
+    "publishFrom": "2026-12-19",
+    "expiresOn": "2026-12-23",
+    "developmentKey": "new-jack-studio-engagement",
+    "slug": "jarman-mark-farrelly-jack-studio-january-2027",
+    "title": "Mark Farrelly brings his solo Jarman to the Jack Studio",
+    "description": "Sarah-Louise Young directs the play about the film-maker, artist and activist for a four-night Brockley run.",
+    "subjectKey": "production:jarman-mark-farrelly-jack-studio-2027",
+    "venue": "Jack Studio Theatre",
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-16",
+    "source": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
+    "paragraphs": [
+      "Mark Farrelly will perform Jarman, his one-person play about Derek Jarman, at the Jack Studio Theatre from 13th to 16th January 2027. Sarah-Louise Young directs. The Brockley venue lists four evening performances, each beginning at 7.30pm and running for 75 minutes without an interval.",
+      "The play follows more than a film career. The venue’s description puts Jarman’s painting, writing, activism and garden at Prospect Cottage alongside the screen work, and traces the distance between Dungeness and Soho. Farrelly also wrote the piece, which the venue notes was nominated in the solo performance category at the 2023 Offies. The January dates are a new engagement for an existing production, not a world premiere.",
+      "When the subject of a solo play is someone whose public image is so well documented, an impression can set the audience at ease without necessarily giving the actor anywhere to go. It is worth watching for the smaller shifts: whether a change of place changes who the performer seems to be speaking to, or whether an affectionate recollection suddenly asks something harder of the listener. The venue lists tickets at £17 or £15 concessions and advises an audience aged 14 and over."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/The_Brockley_Jack_pub%2C_Crofton_Park.jpg",
+      "alt": "The Brockley Jack pub in Crofton Park, archive photograph of the building adjoining the Jack Studio Theatre",
+      "credit": "Brockleygrover / Wikimedia Commons (archive photograph, CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Brockley_Jack_pub,_Crofton_Park.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "width": 500,
+      "height": 375
+    }
+  }
+]

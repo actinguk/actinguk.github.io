@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "route": "/news/david-westhead-krapps-last-tape-durham.html",
+  "source_sha256": "b41244e1608a9c4a4a992297fb52f925c9c1c4829ce0f13c5b779a56bc9bf3bb",
+  "translations": {
+    "de": {
+      "title": "David Westhead spielt Beckett in Durhams Miners’ Hall",
+      "description": "Stockard Channings Inszenierung von Krapp’s Last Tape gastiert am 17. Januar in Redhills.",
+      "category": "Theaternachrichten",
+      "image_alt": "Redaktionelle Illustration einer Filmklappe",
+      "paragraphs": [
+        "Eine Theatertournee muss nicht die üblichen Spielstätten abklappern. Am 17. Januar 2027 spielt David Westhead Samuel Becketts Krapp’s Last Tape in der Redhills Durham Miners’ Hall. Stockard Channing führt Regie. Der Veranstaltungsort gibt für das Stück selbst eine Spielzeit von 50 Minuten an.",
+        "Westhead spielt einen 69-jährigen Mann, der Aufnahmen seines jüngeren Ichs hört. Aus schauspielerischer Sicht ist Becketts Ausgangslage reizvoll: Der Soloauftritt ist zugleich ein Gespräch, dessen anderer Teilnehmer eine Stimme aus einer früheren Phase desselben Lebens ist. Das Zuhören wird so wichtig wie das Sprechen.",
+        "Redhills beschreibt eine Produktion, die international unterwegs war und an ungewöhnlichen Orten gespielt hat. Ein so konzentriertes Stück von einem Gebäude ins nächste zu tragen verändert die Beziehung zwischen Schauspieler, Publikum und den Pausen im Text. Zugleich eröffnet die Inszenierung eine Möglichkeit für Tourneen jenseits herkömmlicher Theaterspielpläne.",
+        "In Durham findet die Vorstellung am Nachmittag statt. Neben regulären Karten und Solidaritätstickets bietet der Veranstaltungsort einen ermäßigten Preis ohne Berechtigungsnachweis an. Wer sich für sparsames Erzählen und die Kunst interessiert, allein eine Bühne zu tragen, kann sich den Termin vormerken."
+      ],
+      "display_date": "18. Dezember 2026",
+      "takeaway": null
+    },
+    "fr": {
+      "title": "David Westhead joue Beckett au Miners’ Hall de Durham",
+      "description": "La mise en scène de Krapp’s Last Tape par Stockard Channing passe par Redhills le 17 janvier.",
+      "category": "Actualité théâtrale",
+      "image_alt": "Illustration éditoriale représentant un clap de cinéma",
+      "paragraphs": [
+        "Une tournée n’a rien d’obligatoire à suivre le circuit habituel des salles. Le 17 janvier 2027, David Westhead joue Krapp’s Last Tape, de Samuel Beckett, au Redhills Durham Miners’ Hall dans une mise en scène de Stockard Channing. Le lieu annonce une durée de 50 minutes pour la pièce elle-même.",
+        "Westhead incarne un homme de 69 ans confronté à des enregistrements de sa jeunesse. Pour un acteur, le point de départ de Beckett a ceci de singulier : ce solo est aussi une conversation, et l’autre interlocuteur est une voix conservée d’une période antérieure de la même vie. Écouter devient aussi important que parler.",
+        "Redhills présente une production qui a tourné à l’international dans des lieux inhabituels. Faire passer une pièce aussi concentrée d’un bâtiment à l’autre modifie les relations entre l’acteur, le public et les silences du texte. Cela ouvre aussi une piste pour les tournées en dehors des programmations théâtrales habituelles.",
+        "La représentation de Durham a lieu l’après-midi. Le lieu propose un tarif réduit sans justificatif, en plus du tarif standard et du billet de soutien. Un rendez-vous pour les acteurs qui s’intéressent à l’économie du récit et à la discipline qu’exige le fait de tenir seul un plateau."
+      ],
+      "display_date": "18 décembre 2026",
+      "takeaway": null
+    },
+    "es": {
+      "title": "David Westhead lleva a Beckett a la sede de los mineros de Durham",
+      "description": "El montaje de La última cinta de Krapp que dirige Stockard Channing visita Redhills el 17 de enero.",
+      "category": "Actualidad teatral",
+      "image_alt": "Ilustración editorial de una claqueta de cine",
+      "paragraphs": [
+        "Una gira teatral no tiene por qué seguir el circuito habitual de auditorios. El 17 de enero de 2027, David Westhead interpretará La última cinta de Krapp, de Samuel Beckett, en Redhills Durham Miners’ Hall. La producción está dirigida por Stockard Channing. Según el recinto, la obra dura 50 minutos.",
+        "Westhead interpreta a un hombre de 69 años que se enfrenta a grabaciones de sí mismo en su juventud. Para un actor, lo intrigante de la premisa de Beckett es que el monólogo también es una conversación: el otro interlocutor es una voz conservada de otra época de la misma vida. Escuchar adquiere tanta importancia como hablar.",
+        "Redhills presenta un montaje que ha viajado por varios países y ocupado espacios poco convencionales. Nos interesa lo que ese planteamiento ofrece a los intérpretes. Trasladar una pieza tan concentrada de un edificio a otro altera la relación entre el actor, el público y los silencios que marcan el texto. También sugiere un modelo de gira fuera de la programación teatral habitual.",
+        "En Durham habrá una función de tarde. Además de las entradas estándar y solidarias, el recinto ofrece una tarifa reducida sin requisitos de acceso. Es una fecha que merece estar en la agenda de los actores interesados en narrar con pocos recursos y en la disciplina de sostener un escenario en solitario."
+      ],
+      "takeaway": null,
+      "display_date": "18 de diciembre de 2026"
+    },
+    "it": {
+      "title": "David Westhead porta Beckett alla Miners’ Hall di Durham",
+      "description": "Lo spettacolo L’ultimo nastro di Krapp, diretto da Stockard Channing, arriva a Redhills il 17 gennaio.",
+      "category": "Notizie teatrali",
+      "image_alt": "Illustrazione editoriale di un ciak cinematografico",
+      "paragraphs": [
+        "Una tournée teatrale non deve per forza seguire il consueto circuito delle sale. Il 17 gennaio 2027 David Westhead sarà alla Redhills Durham Miners’ Hall con L’ultimo nastro di Krapp di Samuel Beckett, per la regia di Stockard Channing. La sede indica una durata di 50 minuti per lo spettacolo.",
+        "Westhead interpreta un uomo di 69 anni alle prese con le registrazioni di sé da giovane. Per un attore, l’aspetto intrigante della premessa di Beckett è che un assolo è anche un dialogo: l’altro interlocutore è una voce rimasta intatta da un periodo diverso della stessa vita. Ascoltare diventa importante quanto parlare.",
+        "Redhills presenta uno spettacolo che ha viaggiato in più paesi ed è stato messo in scena in spazi insoliti. Ci interessa che cosa offra agli interpreti un approccio simile. Spostare un lavoro così concentrato da un edificio all’altro cambia il rapporto tra l’attore, il pubblico e i silenzi che scandiscono il testo. Suggerisce anche un modello di tournée al di fuori della programmazione teatrale tradizionale.",
+        "A Durham è prevista una replica pomeridiana. Accanto ai biglietti ordinari e solidali, la sede pubblicizza una tariffa ridotta senza requisiti specifici. È un appuntamento da segnare per chi si interessa all’economia del racconto e alla disciplina necessaria per reggere il palcoscenico da soli."
+      ],
+      "takeaway": null,
+      "display_date": "18 dicembre 2026"
+    },
+    "ko": {
+      "title": "데이비드 웨스트헤드, 베케트 작품으로 더럼 광부회관 무대에",
+      "description": "스토커드 채닝이 연출한 《크라프의 마지막 테이프》가 1월 17일 레드힐스를 찾는다.",
+      "category": "연극 소식",
+      "image_alt": "영화 슬레이트를 그린 편집 삽화",
+      "display_date": "2026년 12월 18일",
+      "takeaway": null,
+      "paragraphs": [
+        "연극 투어가 늘 익숙한 극장만 도는 것은 아니다. 데이비드 웨스트헤드는 2027년 1월 17일 더럼의 레드힐스 광부회관에서 새뮤얼 베케트의 《크라프의 마지막 테이프》를 공연한다. 연출은 스토커드 채닝이 맡았다. 회관이 안내한 연극 본편의 길이는 50분이다.",
+        "웨스트헤드가 연기하는 인물은 과거의 자기 목소리를 녹음한 테이프와 마주하는 69세 남자다. 배우에게 흥미로운 것은 베케트의 이 설정이 독연을 대화로 바꾼다는 점이다. 대화 상대는 같은 인생의 다른 시기에 남겨 둔 목소리다. 듣는 일이 말하는 일만큼 중요해진다.",
+        "레드힐스에 따르면 이 작품은 여러 나라를 돌며 일반적인 극장이 아닌 공간에서도 공연됐다. 이런 방식이 배우에게 열어 주는 가능성이 눈에 띈다. 고도로 응축된 작품이 건물을 옮길 때마다 배우와 관객, 대사 사이의 침묵이 맺는 관계도 달라진다. 기존 극장 편성의 틀을 벗어나는 순회 방식이기도 하다.",
+        "더럼 공연은 오후에 열린다. 회관은 일반권과 연대권 외에도 자격 확인이 필요 없는 할인권을 안내한다. 절제된 이야기 전달과 혼자 무대를 지탱하는 연기에 관심 있는 배우라면 눈여겨볼 만한 일정이다."
+      ]
+    },
+    "ja": {
+      "title": "デイヴィッド・ウェストヘッド、ダラムの炭鉱労働者会館でベケットを上演",
+      "description": "ストッカード・チャニング演出の『クラップの最後のテープ』が1月17日にレッドヒルズへ。",
+      "category": "演劇ニュース",
+      "image_alt": "映画のカチンコを描いた編集部のイラスト",
+      "display_date": "2026年12月18日",
+      "takeaway": null,
+      "paragraphs": [
+        "演劇のツアーがいつも見慣れた劇場を巡るとは限らない。2027年1月17日、デイヴィッド・ウェストヘッドがダラムのレッドヒルズ炭鉱労働者会館で、サミュエル・ベケットの『クラップの最後のテープ』を演じる。演出はストッカード・チャニング。会場の案内では、本編は50分。",
+        "ウェストヘッドが演じるのは、かつての自分の録音に向き合う69歳の男だ。俳優にとってこの設定が面白いのは、一人芝居が会話でもあること。相手は、同じ人生の別の時期から残された声だ。話すことと同じくらい、聴くことが重要になる。",
+        "レッドヒルズによると、この舞台は国外も巡り、通常の劇場とは異なる空間でも上演されてきた。その方法が演じ手にもたらすものに注目したい。ぎりぎりまで凝縮された作品を別の建物に移すだけで、俳優、観客、台詞の間に差し挟まれる沈黙の関係が変わる。既存の劇場プログラムにとらわれない巡演の形でもある。",
+        "ダラム公演は午後に行われる。会場は通常券と連帯支援券に加え、資格確認のない割引券も案内している。無駄を削いだ語りや、一人で舞台を支える技術に関心のある俳優なら、予定に入れておきたい一日だ。"
+      ]
+    },
+    "zh-cn": {
+      "title": "戴维·韦斯特黑德把贝克特带到达勒姆矿工会堂",
+      "description": "斯托卡德·钱宁执导的《克拉普最后的录音》将于1月17日来到雷德希尔斯。",
+      "category": "戏剧新闻",
+      "image_alt": "电影场记板的编辑插图",
+      "paragraphs": [
+        "戏剧巡演不一定非要沿着传统剧院的路线走。2027年1月17日，戴维·韦斯特黑德将在雷德希尔斯达勒姆矿工会堂出演塞缪尔·贝克特的《克拉普最后的录音》，由斯托卡德·钱宁执导。场地方标明正剧时长50分钟。",
+        "韦斯特黑德饰演一个69岁的男人，面对年轻时的自己留下的录音。对演员来说，贝克特这个设定最耐人寻味的地方，是独角戏同时也是一场对话：另一个参与者是同一个人生命中另一个时期留存的声音。听与说同样重要。",
+        "雷德希尔斯介绍，这部作品曾在国际间巡演，也曾在非传统空间上演。我们感兴趣的是这种做法为表演者提供了什么。把一部高度凝练的作品搬进不同建筑，会改变演员、观众与文本中停顿之间的关系，也提示了传统剧院排期以外的巡演模式。",
+        "达勒姆站为下午场。场地除标准票和支持票外，还提供无需审核资格的优惠票。对关心如何以少胜多讲故事、如何独自撑起舞台的演员来说，这个日期值得记下来。"
+      ],
+      "takeaway": null,
+      "display_date": "2026年12月18日"
+    },
+    "uk": {
+      "title": "Девід Вестгед привозить Беккета до Шахтарської зали Дарема",
+      "description": "Постановку Стокард Ченнінґ «Остання стрічка Креппа» покажуть у Редгіллз 17 січня.",
+      "category": "Театральні новини",
+      "image_alt": "Редакційна ілюстрація із зображенням кінематографічної хлопавки",
+      "paragraphs": [
+        "Театральний тур не обов’язково має йти звичним маршрутом великих залів. 17 січня 2027 року Девід Вестгед виконає «Останню стрічку Креппа» Семюела Беккета в Шахтарській залі Редгіллз у Даремі. Режисерка постановки — Стокард Ченнінґ. За інформацією майданчика, сама вистава триває 50 хвилин.",
+        "Вестгед грає 69-річного чоловіка, який слухає записи самого себе в молодші роки. Для актора цікавість задуму Беккета в тому, що моновистава водночас є діалогом: другим його учасником стає голос з іншого періоду того самого життя. Слухати тут так само важливо, як і говорити.",
+        "Редгіллз повідомляє, що постановка гастролювала за кордоном і гралася в нетипових просторах. Нас цікавить, що це дає виконавцеві. Перенесення такої зосередженої п’єси з однієї будівлі до іншої змінює взаємини між актором, публікою та паузами, якими розмічено текст. Це також приклад гастролей поза звичним театральним репертуаром.",
+        "У Даремі виставу зіграють удень. Поряд зі стандартними квитками й квитками солідарності є пільгові без перевірки права на знижку. Для акторів, яких цікавить лаконічна оповідь і вміння тримати сцену наодинці, цю дату варто занотувати."
+      ],
+      "takeaway": null,
+      "display_date": "18 грудня 2026 року"
+    }
+  }
+}

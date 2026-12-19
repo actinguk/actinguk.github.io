@@ -3158,6 +3158,31 @@
       "subjectKey": "production:redcliffe-criterion-2027",
       "developmentKey": "full-cast",
       "status": "published"
+    },
+    {
+      "url": "/news/london-short-film-festival-industry-ica-january-2027.html",
+      "date": "2026-12-19",
+      "title": "London Short Film Festival sets out five days of industry events",
+      "description": "January’s industry programme starts at Erased Tapes Sound Gallery before moving to the ICA.",
+      "category": "Film",
+      "source": "https://www.shortfilms.org.uk/industry",
+      "storyKey": "festival:london-short-film-festival-2027/industry-programme-access-and-events",
+      "subjectKey": "festival:london-short-film-festival-2027",
+      "developmentKey": "industry-programme-access-and-events",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/riya-rajeev-to-die-for-hope-theatre-january-2027.html",
+      "date": "2026-12-19",
+      "title": "Riya Rajeev puts a prison kitchen on stage at the Hope Theatre",
+      "description": "To Die For makes the audience a chef’s successor in a short Islington run in January.",
+      "category": "London Fringe",
+      "source": "https://www.thehopetheatre.com/todiefor",
+      "storyKey": "production:riya-rajeev-to-die-for-hope-2027/islington-january-run",
+      "subjectKey": "production:riya-rajeev-to-die-for-hope-2027",
+      "developmentKey": "islington-january-run",
+      "venue": "The Hope Theatre, Islington",
+      "status": "published"
     }
   ],
   "removed": [

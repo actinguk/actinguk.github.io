@@ -115,7 +115,10 @@
     "nusa-engineering-brand-film": "Drei Hauptrollen für einen Markenfilm",
     "medtech-immersive-voice-roles": "Sieben Sprechrollen für ein Medizintechnikprojekt",
     "jersey-boys-deputy-head-of-sound": "Stellvertretende Tonleitung für Jersey Boys",
-    "paranormal-activity-technical-asm": "Technische Assistenz der Bühnenleitung für Paranormal Activity"
+    "paranormal-activity-technical-asm": "Technische Assistenz der Bühnenleitung für Paranormal Activity",
+    "popinjay-follow-spot": "Verfolger-Operator:in für The Popinjay Cavalier",
+    "atg-ticketing-operations-associate": "Mitarbeit im Ticketing",
+    "young-vic-head-of-sound": "Leitung Ton"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -233,7 +236,10 @@
     "nusa-engineering-brand-film": "Trois rôles principaux pour un film de marque",
     "medtech-immersive-voice-roles": "Sept rôles vocaux pour un projet médical",
     "jersey-boys-deputy-head-of-sound": "Responsable adjoint du son pour Jersey Boys",
-    "paranormal-activity-technical-asm": "Assistance technique à la régie de Paranormal Activity"
+    "paranormal-activity-technical-asm": "Assistance technique à la régie de Paranormal Activity",
+    "popinjay-follow-spot": "Poursuiteur ou poursuiteuse pour The Popinjay Cavalier",
+    "atg-ticketing-operations-associate": "Chargé ou chargée des opérations de billetterie",
+    "young-vic-head-of-sound": "Responsable du son"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -351,7 +357,10 @@
     "nusa-engineering-brand-film": "Tres protagonistas para un vídeo de marca",
     "medtech-immersive-voice-roles": "Siete papeles de voz para un proyecto médico",
     "jersey-boys-deputy-head-of-sound": "Segundo responsable de sonido para Jersey Boys",
-    "paranormal-activity-technical-asm": "Asistente técnico de regiduría para Paranormal Activity"
+    "paranormal-activity-technical-asm": "Asistente técnico de regiduría para Paranormal Activity",
+    "popinjay-follow-spot": "Operador/a de cañón de seguimiento para The Popinjay Cavalier",
+    "atg-ticketing-operations-associate": "Técnico/a de operaciones de venta de entradas",
+    "young-vic-head-of-sound": "Jefatura de sonido"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -492,7 +501,10 @@
     "nusa-engineering-brand-film": "Tre protagonisti in un film di marca",
     "medtech-immersive-voice-roles": "Sette ruoli vocali per un progetto medtech",
     "jersey-boys-deputy-head-of-sound": "Vice responsabile del suono per Jersey Boys",
-    "paranormal-activity-technical-asm": "Assistente tecnico di scena per Paranormal Activity"
+    "paranormal-activity-technical-asm": "Assistente tecnico di scena per Paranormal Activity",
+    "popinjay-follow-spot": "Operatore o operatrice di seguipersona per The Popinjay Cavalier",
+    "atg-ticketing-operations-associate": "Addetto o addetta alle operazioni di biglietteria",
+    "young-vic-head-of-sound": "Responsabile del suono"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -633,7 +645,10 @@
     "nusa-engineering-brand-film": "Три головні ролі в іміджевому відео",
     "medtech-immersive-voice-roles": "Сім ролей озвучення для медичного проєкту",
     "jersey-boys-deputy-head-of-sound": "Заступник керівника звукослужби Jersey Boys",
-    "paranormal-activity-technical-asm": "Технічний асистент менеджера сцени Paranormal Activity"
+    "paranormal-activity-technical-asm": "Технічний асистент менеджера сцени Paranormal Activity",
+    "popinjay-follow-spot": "Оператор прожектора супроводу для The Popinjay Cavalier",
+    "atg-ticketing-operations-associate": "Фахівець з продажу квитків",
+    "young-vic-head-of-sound": "Керівник звукової служби"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -774,7 +789,10 @@
     "nusa-engineering-brand-film": "企業映像の主演3名募集",
     "medtech-immersive-voice-roles": "医療音声作品の出演者7名",
     "jersey-boys-deputy-head-of-sound": "Jersey Boys 音響副責任者",
-    "paranormal-activity-technical-asm": "Paranormal Activity 技術担当の舞台監督助手"
+    "paranormal-activity-technical-asm": "Paranormal Activity 技術担当の舞台監督助手",
+    "popinjay-follow-spot": "『The Popinjay Cavalier』のフォロースポット操作担当",
+    "atg-ticketing-operations-associate": "チケット販売システム運用担当",
+    "young-vic-head-of-sound": "音響部門責任者"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -915,7 +933,10 @@
     "nusa-engineering-brand-film": "브랜드 영상 주연 3명",
     "medtech-immersive-voice-roles": "의료 오디오 배역 7개",
     "jersey-boys-deputy-head-of-sound": "Jersey Boys 음향 부책임자",
-    "paranormal-activity-technical-asm": "Paranormal Activity 기술 무대감독 보조"
+    "paranormal-activity-technical-asm": "Paranormal Activity 기술 무대감독 보조",
+    "popinjay-follow-spot": "The Popinjay Cavalier 팔로우 스폿 조명 오퍼레이터",
+    "atg-ticketing-operations-associate": "티켓 판매 시스템 운영 담당자",
+    "young-vic-head-of-sound": "음향팀 책임자"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -1056,6 +1077,9 @@
     "nusa-engineering-brand-film": "工程品牌短片招募三名主演",
     "medtech-immersive-voice-roles": "医疗音频项目七个配音角色",
     "jersey-boys-deputy-head-of-sound": "Jersey Boys副音响主管",
-    "paranormal-activity-technical-asm": "Paranormal Activity技术助理舞台监督"
+    "paranormal-activity-technical-asm": "Paranormal Activity技术助理舞台监督",
+    "popinjay-follow-spot": "《The Popinjay Cavalier》追光灯操作员",
+    "atg-ticketing-operations-associate": "票务运营专员",
+    "young-vic-head-of-sound": "音响主管"
   }
 }

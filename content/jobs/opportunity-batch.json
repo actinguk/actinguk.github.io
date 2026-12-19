@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "records": [
     {
       "id": "reallynice-seesaw",
@@ -175,7 +175,7 @@
       "location": "Liverpool",
       "summary": "The position pays £38,500 a year.",
       "url": "https://uk-careers.atgentertainment.com/job-search/job-detail.html?jobid=331983",
-      "date": "2026-12-16",
+      "date": "2027-01-05",
       "time": "23:59"
     },
     {
@@ -1587,6 +1587,42 @@
       "date": "2026-12-19",
       "time": null,
       "added": "2026-12-18"
+    },
+    {
+      "id": "popinjay-follow-spot",
+      "title": "Follow spot operator for The Popinjay Cavalier",
+      "organization": "Sonia Friedman Productions",
+      "location": "West End, London",
+      "summary": "Full-time, fixed-term role at the SOLT/BECTU weekly rate. Large-scale West End follow spot experience and experience with remote follow spots are required.",
+      "url": "https://uk-careers.atgentertainment.com/job-search/job-detail.html?jobid=333930",
+      "date": "2026-12-22",
+      "time": "12:00",
+      "kind": "job",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "atg-ticketing-operations-associate",
+      "title": "Ticketing Operations Associate",
+      "organization": "ATG Entertainment",
+      "location": "London",
+      "summary": "£28,000 a year, permanent and full-time. Set up events, prices and offers on ATG’s ticketing system and troubleshoot problems after tickets go on sale.",
+      "url": "https://uk-careers.atgentertainment.com/job-search/job-detail.html?jobid=333259",
+      "date": "2027-01-03",
+      "time": "23:59",
+      "kind": "job",
+      "added": "2026-12-19"
+    },
+    {
+      "id": "young-vic-head-of-sound",
+      "title": "Head of Sound",
+      "organization": "Young Vic",
+      "location": "Waterloo, London",
+      "summary": "£47,741 a year plus overtime, permanent and full-time. Lead sound operations and staff, and deliver sound for productions and events.",
+      "url": "https://www.youngvic.org/about-us/jobs-opportunities/head-of-sound/",
+      "date": "2027-01-11",
+      "time": "10:00",
+      "kind": "job",
+      "added": "2026-12-19"
     }
   ]
 }

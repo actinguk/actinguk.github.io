@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/news/london-short-film-festival-industry-ica-january-2027.html",
+  "source_sha256": "22908656bae46b2ccfd6a5a11630cd38e00f80f589a63573d4ab40c9a22dda78",
+  "translations": {
+    "de": {
+      "title": "Das London Short Film Festival plant fünf Tage für die Branche",
+      "description": "Das Branchenprogramm im Januar beginnt in der Erased Tapes Sound Gallery und wechselt anschließend ans ICA.",
+      "category": "Kino",
+      "display_date": "19. Dezember 2026",
+      "image_alt": "Archivfoto des BFI Southbank, eines Spielorts im öffentlichen Festivalprogramm",
+      "takeaway": null,
+      "paragraphs": [
+        "Das Branchenprogramm des London Short Film Festival läuft vom 25. bis zum 29. Januar 2027. Der Auftakt findet in der Erased Tapes Sound Gallery in Victoria Park Village statt, der Rest im Institute of Contemporary Arts an der Mall. Geplant sind Workshops, Vorführungen, Gespräche und Gelegenheiten zum Kennenlernen. Auf der Themenliste stehen unter anderem fachübergreifendes Arbeiten und Barrierefreiheit.",
+        "Daneben läuft das öffentliche Programm. Für Schauspielende ist Imagined Truths: Rising Fiction Directors am 28. Januar im ICA besonders interessant: eine Vorführung mit Gespräch mit Filmschaffenden aus der engeren Auswahl der Arts Foundation Futures Awards 2027. Eine Einzelbuchung im Publikumsprogramm ist nicht dasselbe wie ein Branchenpass, bei dem der Zugang zu einzelnen Veranstaltungen laut Festival von der Kapazität abhängt.",
+        "Wer von der Bühne zum Film wechselt, kann aus einem Gespräch über Kurzfilme mehr mitnehmen als aus einem Abend voller ausgetauschter Kontakte. Wer die Arbeit zuerst gesehen hat, kann konkret fragen: Wie wurde die Anlage der Szene vor dem Dreh vermittelt? Was hat sich im Schnitt verändert? Die Antworten verraten über eine mögliche Zusammenarbeit oft mehr als ein getauschter Lebenslauf."
+      ]
+    },
+    "fr": {
+      "title": "Cinq journées professionnelles au London Short Film Festival",
+      "description": "En janvier, le programme professionnel débutera à l’Erased Tapes Sound Gallery avant de se poursuivre à l’ICA.",
+      "category": "Cinéma",
+      "display_date": "19 décembre 2026",
+      "image_alt": "Photo d’archives du BFI Southbank, qui accueille une partie du programme public",
+      "takeaway": null,
+      "paragraphs": [
+        "Le programme professionnel du London Short Film Festival se déroulera du 25 au 29 janvier 2027. La première journée aura lieu à l’Erased Tapes Sound Gallery, à Victoria Park Village; les suivantes à l’Institute of Contemporary Arts, sur The Mall. Le festival prévoit des ateliers, des projections, des rencontres et des échanges, notamment sur le travail entre disciplines et la place de l’accessibilité dans la création.",
+        "Le programme public se tient en parallèle. À l’ICA, le 28 janvier, Imagined Truths: Rising Fiction Directors retiendra l’attention des interprètes : la projection sera suivie d’un échange avec des cinéastes présélectionnés pour les Arts Foundation Futures Awards 2027. Réserver une séance publique ne revient pas à acheter un pass professionnel, dont l’accès aux séances est soumis aux places disponibles.",
+        "Pour qui passe de la scène à l’écran, une discussion autour d’un court métrage peut être plus utile qu’une soirée à échanger des coordonnées. Voir le travail d’abord permet de poser des questions concrètes. Comment la scène a-t-elle été expliquée avant le tournage ? Qu’a changé le montage ? Les réponses en disent parfois plus sur une collaboration possible qu’un échange de CV."
+      ]
+    },
+    "es": {
+      "title": "El London Short Film Festival programa cinco jornadas para profesionales",
+      "description": "El programa de enero empieza en Erased Tapes Sound Gallery y después pasa al ICA.",
+      "category": "Cine",
+      "image_alt": "Fotografía de archivo de BFI Southbank, una de las sedes del programa abierto al público",
+      "paragraphs": [
+        "El programa profesional del London Short Film Festival tendrá lugar del 25 al 29 de enero de 2027. La primera jornada se celebra en Erased Tapes Sound Gallery, en Victoria Park Village. Las demás pasan al Institute of Contemporary Arts (ICA), en The Mall. Habrá talleres, proyecciones, charlas y encuentros profesionales, con temas como el trabajo entre distintas disciplinas y la integración de la accesibilidad en los proyectos.",
+        "El programa abierto al público se celebra en paralelo. Una cita de especial interés para intérpretes es Imagined Truths: Rising Fiction Directors, el 28 de enero en el ICA. El festival anuncia una proyección y un coloquio con cineastas finalistas de los Arts Foundation Futures Awards de 2027. No es lo mismo reservar una actividad pública por separado que comprar un pase profesional: el acceso a cada sesión con el pase está sujeto al aforo.",
+        "Para quien pasa del teatro a la pantalla, un coloquio sobre cortometrajes puede resultar más útil que una noche intercambiando contactos. Ver primero el trabajo de quien dirige te da algo concreto que preguntar. ¿Cómo explicó la estructura de una escena antes del rodaje? ¿Qué cambió durante el montaje? Las respuestas dicen más de una posible colaboración que un intercambio impecable de currículos."
+      ],
+      "takeaway": null,
+      "display_date": "19 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "런던단편영화제, 닷새간의 업계 프로그램 공개",
+      "description": "1월 업계 프로그램은 이레이즈드 테이프스 사운드 갤러리에서 시작한 뒤 ICA로 자리를 옮긴다.",
+      "category": "영화",
+      "display_date": "2026년 12월 19일",
+      "image_alt": "영화제 일반 프로그램이 열리는 곳 중 하나인 BFI 사우스뱅크의 자료 사진",
+      "takeaway": null,
+      "paragraphs": [
+        "런던단편영화제의 업계 프로그램은 2027년 1월 25일부터 29일까지 열린다. 첫날은 빅토리아 파크 빌리지의 이레이즈드 테이프스 사운드 갤러리에서, 나머지 일정은 더 몰에 있는 현대미술연구소(ICA)에서 진행된다. 워크숍, 상영, 강연과 교류 행사에서는 여러 분야가 협업하는 방법과 창작 과정에 접근성을 반영하는 방안 등을 다룬다.",
+        "일반 프로그램도 함께 열린다. 배우라면 1월 28일 ICA에서 열리는 《Imagined Truths: Rising Fiction Directors》에 주목할 만하다. 영화제는 2027년 아츠 파운데이션 퓨처스 어워즈 최종 후보에 오른 감독들의 작품을 상영하고 감독과 대화를 나누는 행사로 소개한다. 일반 행사의 개별 예매와 업계 패스 구매는 별개다. 주최 측에 따르면 패스가 있어도 각 행사에는 정원 제한이 있다.",
+        "무대에서 영상으로 활동 영역을 넓히려는 배우에게는 연락처만 주고받는 저녁보다 단편영화 상영 후의 대화가 더 유용할 수 있다. 감독의 작품을 먼저 보면 구체적으로 물어볼 거리가 생긴다. 촬영 전에 장면의 흐름을 어떻게 전달했는가? 편집에서 무엇이 달라졌는가? 그런 답을 들으면 이력서만 깔끔하게 교환할 때보다 함께 일하는 모습을 더 잘 상상할 수 있다."
+      ]
+    },
+    "zh-cn": {
+      "title": "伦敦短片电影节公布五天行业活动",
+      "description": "1月的行业单元先在 Erased Tapes Sound Gallery 举行，随后移至当代艺术学院。",
+      "category": "电影",
+      "display_date": "2026年12月19日",
+      "image_alt": "英国电影协会南岸影院的档案照片，该场地参与电影节公众单元",
+      "takeaway": null,
+      "paragraphs": [
+        "伦敦短片电影节行业单元将于2027年1月25日至29日举行。首日活动在维多利亚公园村的 Erased Tapes Sound Gallery 举行，余下活动移至林荫大道上的当代艺术学院（ICA）。电影节安排了工作坊、放映、讲座和交流活动，并将探讨跨领域合作，以及如何在创作中落实无障碍。",
+        "电影节还另设公众单元。演员尤其值得留意的是1月28日在ICA举行的《想象的真实：新锐剧情片导演》（Imagined Truths: Rising Fiction Directors）。据电影节介绍，这是一场放映及主创座谈，参与导演入围了2027年艺术基金会未来奖。公众单场活动门票和行业通票并不是一回事，主办方表示，后者能否进入各场活动取决于现场容量。",
+        "对正从舞台走向影视的演员来说，一场短片座谈也许比一晚交换联系方式更有收获。先看过导演的作品，就有具体问题可聊：开拍前他们怎样向演员传达一场戏的整体走向？剪辑时又改了什么？这些回答比互换一份整洁的履历更能说明彼此是否适合合作。"
+      ]
+    },
+    "ja": {
+      "title": "ロンドン短編映画祭、5日間の業界向けプログラムを発表",
+      "description": "1月の業界向け企画はErased Tapes Sound Galleryで始まり、ICAへ会場を移す。",
+      "category": "映画",
+      "display_date": "2026年12月19日",
+      "image_alt": "映画祭の一般向けプログラム会場の一つ、BFIサウスバンクの資料写真",
+      "takeaway": null,
+      "paragraphs": [
+        "ロンドン短編映画祭の業界向けプログラムは2027年1月25日から29日まで。初日はヴィクトリア・パーク・ヴィレッジのErased Tapes Sound Galleryで、以降はザ・マルにある現代美術協会（ICA）で開催される。ワークショップ、上映、トーク、交流会が予定され、分野を横断する仕事の進め方や、制作にアクセシビリティをどう組み込むかも議題となる。",
+        "一般向けプログラムも並行して行われる。俳優にとって注目したいのは、1月28日にICAで開かれる『Imagined Truths: Rising Fiction Directors』だ。映画祭は、2027年Arts Foundation Futures Awardsの最終候補に選ばれた監督の作品上映とトークを案内している。一般向けの個別イベント予約と業界パスの購入は別で、主催者によると業界パスでも各回の定員が適用される。",
+        "舞台から映像に活動を広げたい人には、名刺交換だけの一夜よりも短編映画をめぐる対話が役に立つことがある。監督の作品を先に見れば、具体的な質問ができる。撮影前に場面の流れをどう共有したか。編集で何が変わったか。履歴書を交換するだけでは見えにくい、協働の手がかりが答えに表れる。"
+      ]
+    },
+    "it": {
+      "title": "Il London Short Film Festival programma cinque giornate per il settore",
+      "description": "Il programma professionale di gennaio parte alla Erased Tapes Sound Gallery prima di spostarsi all’ICA.",
+      "category": "Cinema",
+      "image_alt": "Foto d’archivio del BFI Southbank, una delle sedi del programma aperto al pubblico",
+      "paragraphs": [
+        "Il programma professionale del London Short Film Festival si terrà dal 25 al 29 gennaio 2027. La prima giornata si svolge alla Erased Tapes Sound Gallery, a Victoria Park Village; le altre all’Institute of Contemporary Arts (ICA), su The Mall. Il festival prevede laboratori, proiezioni, incontri e occasioni per fare rete. Tra i temi, il lavoro fra discipline diverse e il modo di integrare l’accessibilità nella pratica creativa.",
+        "In parallelo c’è il programma aperto al pubblico. Un appuntamento di particolare interesse per chi recita è Imagined Truths: Rising Fiction Directors, all’ICA il 28 gennaio. Il festival annuncia una proiezione e un incontro con registe e registi finalisti agli Arts Foundation Futures Awards 2027. Conviene distinguere la prenotazione del singolo evento pubblico dal pass professionale: con il pass, l’accesso a ogni appuntamento dipende dai posti disponibili.",
+        "Per chi passa dal palcoscenico allo schermo, discutere di un cortometraggio può essere più utile di una serata passata a scambiarsi contatti. Vedere prima il lavoro di chi dirige dà qualcosa di concreto da chiedere. Come ha comunicato la struttura della scena prima delle riprese? Che cosa è cambiato in montaggio? Le risposte dicono di una possibile collaborazione più di uno scambio impeccabile di curriculum."
+      ],
+      "takeaway": null,
+      "display_date": "19 dicembre 2026"
+    },
+    "uk": {
+      "title": "Лондонський фестиваль короткометражного кіно оголосив п’ятиденну професійну програму",
+      "description": "Січнева програма почнеться в Erased Tapes Sound Gallery, а потім переїде до ICA.",
+      "category": "Кіно",
+      "image_alt": "Архівне фото BFI Southbank, одного з майданчиків публічної програми фестивалю",
+      "display_date": "19 грудня 2026 року",
+      "takeaway": null,
+      "paragraphs": [
+        "Професійна програма Лондонського фестивалю короткометражного кіно триватиме з 25 до 29 січня 2027 року. Перший день відбудеться в Erased Tapes Sound Gallery у Victoria Park Village, решта — в Інституті сучасного мистецтва (ICA) на вулиці Мелл. Фестиваль анонсує майстер-класи, покази, розмови й знайомства. Серед тем — співпраця між різними фахами та доступність як складова творчого процесу.",
+        "Паралельно відбуватиметься публічна програма. Акторів може зацікавити «Imagined Truths: Rising Fiction Directors» в ICA 28 січня. Це показ і розмова з режисерами, які увійшли до короткого списку Arts Foundation Futures Awards 2027. Квиток на окрему подію публічної програми — не те саме, що професійний абонемент: організатор попереджає, що кількість місць на окремих заходах обмежена.",
+        "Для тих, хто переходить зі сцени в кіно, розмова після короткометражки може бути кориснішою за вечір обміну контактами. Коли ви вже бачили роботу режисера, з’являються конкретні запитання. Як він пояснював, якою має бути сцена, перед зніманням? Що змінилося на монтажі? Відповіді можуть сказати про майбутню співпрацю більше, ніж обмін резюме."
+      ]
+    }
+  }
+}

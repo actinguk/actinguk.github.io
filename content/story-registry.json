@@ -3208,6 +3208,31 @@
       "developmentKey": "january-islington-run",
       "venue": "The Hope Theatre, Islington",
       "status": "published"
+    },
+    {
+      "url": "/news/christmas-carol-goes-wrong-wyndhams-december-2026.html",
+      "date": "2026-12-19",
+      "title": "Mischief brings its Christmas Carol back to Wyndham’s",
+      "description": "The West End run starts on the 18th of December, with original company members joining for its final January stretch.",
+      "category": "Theatre",
+      "source": "https://www.mischiefcomedy.com/whats-on/christmas-carol-goes-wrong/west-end/",
+      "storyKey": "production:christmas-carol-goes-wrong-wyndhams-2026/west-end-return",
+      "subjectKey": "production:christmas-carol-goes-wrong-wyndhams-2026",
+      "developmentKey": "west-end-return",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/wild-ghost-patriotic-omnibus-joyce-henderson-2027.html",
+      "date": "2026-12-19",
+      "title": "Wild Ghost takes a climate farce into the woods at Omnibus",
+      "description": "Joyce Henderson directs a new physical theatre production by Mark Knightley and Briony O’Callaghan in Clapham.",
+      "category": "London Fringe",
+      "source": "https://www.omnibus-clapham.org/whatson/theres-nothing-more-patriotic-than-to-die-for-your-country",
+      "storyKey": "production:wild-ghost-patriotic-omnibus-2027/clapham-run",
+      "subjectKey": "production:wild-ghost-patriotic-omnibus-2027",
+      "developmentKey": "clapham-run",
+      "venue": "Omnibus Theatre, Clapham",
+      "status": "published"
     }
   ],
   "removed": [

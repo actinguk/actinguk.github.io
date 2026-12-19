@@ -6345,6 +6345,51 @@
         "height": 3000,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/christmas-carol-goes-wrong-wyndhams-december-2026.html",
+      "date": "2026-12-19",
+      "title": "Mischief brings its Christmas Carol back to Wyndham’s",
+      "description": "The West End run starts on the 18th of December, with original company members joining for its final January stretch.",
+      "category": "Theatre",
+      "source": "https://www.mischiefcomedy.com/whats-on/christmas-carol-goes-wrong/west-end/",
+      "subjectKey": "production:christmas-carol-goes-wrong-wyndhams-2026",
+      "developmentKey": "west-end-return",
+      "storyKey": "production:christmas-carol-goes-wrong-wyndhams-2026/west-end-return",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Wyndhams_Theatre_London_2006-04-17.jpg",
+        "alt": "Archive photograph of Wyndham’s Theatre on Charing Cross Road, not a production image",
+        "credit": "Richard George / Wikimedia Commons (2006 archive photograph, CC BY 2.5)",
+        "source": "https://commons.wikimedia.org/wiki/File:Wyndhams_Theatre_London_2006-04-17.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.5/",
+        "width": 2272,
+        "height": 1704,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/wild-ghost-patriotic-omnibus-joyce-henderson-2027.html",
+      "date": "2026-12-19",
+      "title": "Wild Ghost takes a climate farce into the woods at Omnibus",
+      "description": "Joyce Henderson directs a new physical theatre production by Mark Knightley and Briony O’Callaghan in Clapham.",
+      "category": "London Fringe",
+      "source": "https://www.omnibus-clapham.org/whatson/theres-nothing-more-patriotic-than-to-die-for-your-country",
+      "subjectKey": "production:wild-ghost-patriotic-omnibus-2027",
+      "developmentKey": "clapham-run",
+      "storyKey": "production:wild-ghost-patriotic-omnibus-2027/clapham-run",
+      "venue": "Omnibus Theatre, Clapham",
+      "startDate": "2027-01-26",
+      "endDate": "2027-02-13",
+      "image": {
+        "src": "https://actinguk.com/assets/edition-2026-12-10/omnibus.webp",
+        "alt": "Archive photograph of the former Clapham library housing Omnibus Theatre",
+        "credit": "Reading Tom / Wikimedia Commons (archive photograph, CC BY 2.0, resized)",
+        "source": "https://commons.wikimedia.org/wiki/File:Former_Library_%288714311291%29.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1080,
+        "height": 810,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

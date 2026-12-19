@@ -3183,6 +3183,31 @@
       "developmentKey": "islington-january-run",
       "venue": "The Hope Theatre, Islington",
       "status": "published"
+    },
+    {
+      "url": "/news/black-plays-archive-nine-night-natasha-gordon.html",
+      "date": "2026-12-19",
+      "title": "The Black Plays Archive opens up Natasha Gordon’s Nine Night",
+      "description": "A free education pack for Gordon’s debut offers a way into the work before her adaptation of Mr Loverman opens at the National Theatre.",
+      "category": "Theatre",
+      "source": "https://shop.nationaltheatre.org.uk/blogs/behind-the-scenes/black-plays-archive-natasha-gordon-and-the-national-theatre",
+      "storyKey": "resource:black-plays-archive-nine-night-2026/education-pack-and-production-history",
+      "subjectKey": "resource:black-plays-archive-nine-night-2026",
+      "developmentKey": "education-pack-and-production-history",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/matriarchs-sophie-morgan-price-hope-theatre-2027.html",
+      "date": "2026-12-19",
+      "title": "Matriarchs brings a Welsh family wake to the Hope Theatre",
+      "description": "Sophie Morgan-Price’s comedy-drama plays three January evenings in Islington, with Sue Elliott-Nicholls as Nan.",
+      "category": "London Fringe",
+      "source": "https://www.thehopetheatre.com/matriarchs",
+      "storyKey": "production:matriarchs-sophie-morgan-price-hope-2027/january-islington-run",
+      "subjectKey": "production:matriarchs-sophie-morgan-price-hope-2027",
+      "developmentKey": "january-islington-run",
+      "venue": "The Hope Theatre, Islington",
+      "status": "published"
     }
   ],
   "removed": [

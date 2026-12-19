@@ -6300,6 +6300,51 @@
         "height": 1740,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/black-plays-archive-nine-night-natasha-gordon.html",
+      "date": "2026-12-19",
+      "title": "The Black Plays Archive opens up Natasha Gordon’s Nine Night",
+      "description": "A free education pack for Gordon’s debut offers a way into the work before her adaptation of Mr Loverman opens at the National Theatre.",
+      "category": "Theatre",
+      "source": "https://shop.nationaltheatre.org.uk/blogs/behind-the-scenes/black-plays-archive-natasha-gordon-and-the-national-theatre",
+      "subjectKey": "resource:black-plays-archive-nine-night-2026",
+      "developmentKey": "education-pack-and-production-history",
+      "storyKey": "resource:black-plays-archive-nine-night-2026/education-pack-and-production-history",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Royal_National_Theater.jpg/500px-Royal_National_Theater.jpg",
+        "alt": "Archive exterior of the National Theatre on London’s South Bank",
+        "credit": "Mattsjc / Wikimedia Commons (archive photograph, CC BY-SA 4.0, resized)",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_National_Theater.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 500,
+        "height": 667,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/matriarchs-sophie-morgan-price-hope-theatre-2027.html",
+      "date": "2026-12-19",
+      "title": "Matriarchs brings a Welsh family wake to the Hope Theatre",
+      "description": "Sophie Morgan-Price’s comedy-drama plays three January evenings in Islington, with Sue Elliott-Nicholls as Nan.",
+      "category": "London Fringe",
+      "source": "https://www.thehopetheatre.com/matriarchs",
+      "subjectKey": "production:matriarchs-sophie-morgan-price-hope-2027",
+      "developmentKey": "january-islington-run",
+      "storyKey": "production:matriarchs-sophie-morgan-price-hope-2027/january-islington-run",
+      "venue": "The Hope Theatre, Islington",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-15",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+        "alt": "Archive exterior of the Hope and Anchor pub, which houses the Hope Theatre",
+        "credit": "Philafrenzy / Wikimedia Commons (archive venue photograph, CC BY-SA 4.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 3000,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

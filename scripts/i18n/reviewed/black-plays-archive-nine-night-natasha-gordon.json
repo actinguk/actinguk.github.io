@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/news/black-plays-archive-nine-night-natasha-gordon.html",
+  "source_sha256": "6633072e0979e2304feb24bbbd904e0ba755eb93be1ae515c850f53ad4735604",
+  "translations": {
+    "de": {
+      "title": "Das Black Plays Archive erschließt Natasha Gordons Nine Night",
+      "description": "Ein kostenloses Unterrichtspaket zu Gordons Debüt bietet einen Einstieg, bevor ihre Adaption von Mr Loverman ans National Theatre kommt.",
+      "category": "Theater",
+      "display_date": "19. Dezember 2026",
+      "image_alt": "Historische Außenaufnahme des National Theatre am Londoner Südufer",
+      "takeaway": null,
+      "paragraphs": [
+        "Das Black Plays Archive hat kostenloses Unterrichtsmaterial zu Nine Night bereitgestellt. Natasha Gordons Stück handelt von einer jamaikanisch-britischen Familie, die nach einem Todesfall zusammenkommt. In einem Beitrag vom 18. Dezember 2026 verknüpft Archivkoordinatorin Rianna Simons die Inszenierung von 2018 mit Gordons Rückkehr ans National Theatre. Das Material ergänzt Pakete zu Stücken von Winsome Pinnock, Chinonyerem Odimba und anderen.",
+        "Nine Night war Gordons Debüt als Dramatikerin. Roy Alexander Weise inszenierte es am National Theatre, ehe es an die Trafalgar Studios wechselte. Das Archiv stellt die Produktionsgeschichte neben Analysen von Figuren und Szenen. Das National verweist zudem auf materielle Bestände wie das Regiebuch und die Kostümdokumentation. Das eine zeigt, was der Text verlangt, das andere, was ein bestimmtes Ensemble daraus gemacht hat.",
+        "Gordons Adaption von Bernardine Evaristos Mr Loverman ist vom 25. Februar bis 24. April 2027 im Lyttelton angesetzt, mit Paulette Randall in der Regie. Bis dahin bietet das Material eine Übung zu zweit: Spielen Sie ein Familiengespräch einmal mit dem Ritual, einmal mit dem persönlichen Konflikt im Vordergrund. Achten Sie darauf, welche Worte an Gewicht gewinnen oder verlieren, ohne ihre Bedeutung zu ändern."
+      ]
+    },
+    "fr": {
+      "title": "Le Black Plays Archive ouvre les portes de Nine Night, de Natasha Gordon",
+      "description": "Un dossier pédagogique gratuit permet de découvrir le premier texte de Gordon avant l’arrivée de son adaptation de Mr Loverman au National Theatre.",
+      "category": "Théâtre",
+      "display_date": "19 décembre 2026",
+      "image_alt": "Vue extérieure d’archives du National Theatre sur la rive sud de Londres",
+      "takeaway": null,
+      "paragraphs": [
+        "Le Black Plays Archive propose un dossier pédagogique gratuit sur Nine Night, où Natasha Gordon suit une famille jamaïcaine-britannique rassemblée après un décès. Dans un article daté du 18 décembre 2026, la coordinatrice Rianna Simons relie le spectacle de 2018 au retour de Gordon au National Theatre. Le dossier rejoint des ressources consacrées à Winsome Pinnock, Chinonyerem Odimba et d’autres dramaturges.",
+        "Nine Night est la première pièce de Gordon. Roy Alexander Weise l’a mise en scène au National Theatre avant son transfert aux Trafalgar Studios. Le dossier associe l’histoire de la production à l’analyse des personnages et des scènes. Le National signale aussi des documents conservés sur place, dont le texte annoté de régie et le dossier de costumes. Ces éléments n’éclairent pas la même chose : les exigences du texte d’un côté, les réponses d’une troupe donnée de l’autre.",
+        "L’adaptation de Mr Loverman, de Bernardine Evaristo, par Gordon est programmée au Lyttelton du 25 février au 24 avril 2027, dans une mise en scène de Paulette Randall. D’ici là, on peut essayer un exercice à deux : jouer un échange familial en donnant la priorité au rituel, puis au désaccord privé. Écoutez quels mots changent de force sans changer de sens."
+      ]
+    },
+    "es": {
+      "title": "El Black Plays Archive abre una puerta a Nine Night, de Natasha Gordon",
+      "description": "Un cuaderno didáctico gratuito sobre el debut de Gordon ofrece una forma de acercarse a su obra antes del estreno de su adaptación de Mr Loverman en el National Theatre.",
+      "category": "Teatro",
+      "image_alt": "Imagen de archivo del exterior del National Theatre en la orilla sur del Támesis",
+      "paragraphs": [
+        "El Black Plays Archive ha publicado un cuaderno didáctico gratuito sobre Nine Night, la obra de Natasha Gordon en la que una familia británica de origen jamaicano se reúne tras una muerte. En un texto del 18 de diciembre de 2026, la coordinadora del archivo, Rianna Simons, conecta el montaje de 2018 con el regreso de Gordon al National Theatre. El material se ofrece junto a otros cuadernos sobre obras de Winsome Pinnock y Chinonyerem Odimba, entre otras.",
+        "Nine Night fue el debut de Gordon como dramaturga. Roy Alexander Weise dirigió el montaje en el National Theatre antes de su traslado a Trafalgar Studios. Los recursos reúnen la historia de la producción y el análisis de personajes y escenas. El National también señala materiales de su colección física, entre ellos el libreto anotado de regiduría y el dosier de vestuario. Son testimonios distintos: uno habla de lo que pide el texto; el otro, de lo que hizo con él una compañía concreta.",
+        "La adaptación de Mr Loverman, de Bernardine Evaristo, firmada por Gordon y dirigida por Paulette Randall, está anunciada en el Lyttelton del 25 de febrero al 24 de abril de 2027. Mientras tanto, el cuaderno sugiere un ejercicio que vale la pena probar en pareja: interpretar un intercambio familiar primero dando prioridad al ritual y después al desacuerdo íntimo. Fíjate en qué palabras pierden o ganan fuerza sin cambiar de significado."
+      ],
+      "takeaway": null,
+      "display_date": "19 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "블랙 플레이스 아카이브, 나타샤 고든의 《Nine Night》를 들여다보다",
+      "description": "고든의 각색작 《Mr Loverman》이 내셔널 시어터에 오르기 전, 무료 교육 자료로 그의 데뷔작을 살펴볼 수 있다.",
+      "category": "연극",
+      "display_date": "2026년 12월 19일",
+      "image_alt": "런던 사우스뱅크에 있는 내셔널 시어터 외관의 자료 사진",
+      "takeaway": null,
+      "paragraphs": [
+        "블랙 플레이스 아카이브가 가족의 죽음 뒤 한자리에 모인 자메이카계 영국 가족을 그린 나타샤 고든의 《Nine Night》 교육 자료를 무료로 공개했다. 아카이브 코디네이터 리애나 사이먼스는 2026년 12월 18일자 글에서 2018년 공연을 고든의 내셔널 시어터 복귀와 연결해 소개했다. 자료는 윈섬 피녹, 치논예렘 오딤바 등의 희곡 교육 자료와 함께 열람할 수 있다.",
+        "《Nine Night》는 고든의 극작 데뷔작이다. 로이 알렉산더 바이스가 내셔널 시어터에서 연출했고, 이후 트래펄가 스튜디오스로 옮겨 공연했다. 교육 자료는 공연의 역사와 인물·장면 분석을 함께 다룬다. 내셔널 시어터는 큐와 지시 사항이 적힌 대본, 의상 자료집 등 실물 소장품도 소개한다. 한쪽은 텍스트가 무엇을 요구하는지 보여 주고, 다른 쪽은 특정 극단이 그 요구에 어떻게 응답했는지 보여 준다.",
+        "고든이 버나딘 에바리스토의 소설을 각색한 《Mr Loverman》은 폴렛 랜들의 연출로 2027년 2월 25일부터 4월 24일까지 리틀턴 극장에서 공연할 예정이다. 그전에 자료집을 활용해 상대 배우와 이런 연습을 해 볼 만하다. 가족의 대화를 골라 한 번은 의례를, 다른 한 번은 당사자 사이의 불화를 앞세워 연기해 보자. 뜻은 그대로인데 힘이 달라지는 말이 무엇인지 살펴보면 좋다."
+      ]
+    },
+    "zh-cn": {
+      "title": "黑人戏剧档案馆推出娜塔莎·戈登《九夜》的教学资料",
+      "description": "在戈登改编的《Mr Loverman》于国家剧院上演前，这套免费教学资料为读者提供了理解她首部剧作的入口。",
+      "category": "戏剧",
+      "display_date": "2026年12月19日",
+      "image_alt": "伦敦南岸国家剧院外观的档案照片",
+      "takeaway": null,
+      "paragraphs": [
+        "黑人戏剧档案馆推出了《九夜》（Nine Night）的免费教学资料。这部娜塔莎·戈登的剧作讲述一个牙买加裔英国家庭在亲人离世后相聚的故事。档案馆协调员里安娜·西蒙斯在2026年12月18日发表的文章中，将2018年的制作与戈登重返国家剧院联系起来。新资料与温萨姆·平诺克、奇农耶伦·奥迪姆巴等剧作家的教学资料一并列出。",
+        "《九夜》是戈登的剧作处女作，由罗伊·亚历山大·魏斯执导，先在国家剧院上演，后移演特拉法加工作室。资料把制作历史与人物和场景分析放在一起。国家剧院还介绍了馆藏的舞台监督提示本和服装资料册。两类材料各有所长：一类说明文本对演出提出什么要求，另一类展示某一个剧组如何应对。",
+        "戈登改编自伯纳丁·埃瓦里斯托小说的《Mr Loverman》将于2027年2月25日至4月24日在利特尔顿剧场演出，由波莱特·兰德尔执导。等候期间，演员可以从资料包里挑一个练习和搭档一起做：选一段家人间的对话，先以仪式为重演一遍，再把私下的分歧摆在首位演一遍。看看哪些词意思没变，说出来的分量却变了。"
+      ]
+    },
+    "ja": {
+      "title": "ブラック・プレイズ・アーカイブがナターシャ・ゴードンの『Nine Night』をひもとく",
+      "description": "ゴードンが脚色した『Mr Loverman』のナショナル・シアター開幕を前に、デビュー作を読み解く無料の学習資料が公開された。",
+      "category": "演劇",
+      "display_date": "2026年12月19日",
+      "image_alt": "ロンドンのサウスバンクにあるナショナル・シアターの外観を写した資料写真",
+      "takeaway": null,
+      "paragraphs": [
+        "ブラック・プレイズ・アーカイブは、ナターシャ・ゴードンの戯曲『Nine Night』の無料学習資料を公開した。身内を亡くして集まるジャマイカ系英国人の家族を描いた作品だ。2026年12月18日付の記事で、同アーカイブのコーディネーター、リアナ・シモンズは2018年の公演とゴードンのナショナル・シアターへの復帰を結びつけている。新資料はウィンサム・ピノックやチニョニェレム・オディンバらの戯曲の資料と並んで掲載されている。",
+        "『Nine Night』はゴードンの劇作家デビュー作。ロイ・アレクサンダー・ヴァイゼがナショナル・シアターで演出し、その後トラファルガー・スタジオに移った。資料には上演の経緯と、登場人物や場面の分析が収められている。劇場の現物コレクションには進行台本や衣装の詳細をまとめた資料もある。戯曲が俳優に何を求めるかと、ある上演でその要求にどう応えたかは、それぞれ別の資料から見えてくる。",
+        "ゴードンがバーナディン・エヴァリストの小説を脚色した『Mr Loverman』は、ポーレット・ランドールの演出で、2027年2月25日から4月24日までリトルトン劇場で上演予定だ。それまでに、家族のやりとりを一つ選び、一度は儀式を優先し、もう一度は個人的な対立を優先して演じてみたい。言葉の意味は同じでも、どの言葉の響きが変わるだろうか。"
+      ]
+    },
+    "it": {
+      "title": "Il Black Plays Archive apre una porta su Nine Night di Natasha Gordon",
+      "description": "Un dossier didattico gratuito sul debutto di Gordon aiuta ad avvicinarsi alla sua opera prima che il suo adattamento di Mr Loverman arrivi al National Theatre.",
+      "category": "Teatro",
+      "image_alt": "Foto d’archivio dell’esterno del National Theatre sulla South Bank di Londra",
+      "paragraphs": [
+        "Il Black Plays Archive ha reso disponibile un dossier didattico gratuito su Nine Night, il testo di Natasha Gordon in cui una famiglia britannica di origine giamaicana si riunisce dopo un lutto. In un articolo del 18 dicembre 2026, la coordinatrice dell’archivio Rianna Simons collega l’allestimento del 2018 al ritorno di Gordon al National Theatre. Il dossier affianca quelli dedicati, tra gli altri, ai testi di Winsome Pinnock e Chinonyerem Odimba.",
+        "Nine Night segnò il debutto di Gordon come drammaturga. Roy Alexander Weise lo diresse al National Theatre prima del trasferimento ai Trafalgar Studios. Le risorse dell’archivio accostano la storia della produzione all’analisi dei personaggi e delle scene. Il National segnala anche documenti della propria collezione fisica, fra cui il copione di scena annotato e il dossier dei costumi. Sono testimonianze diverse: una dice che cosa chiede il testo, l’altra che cosa ne ha fatto quella compagnia.",
+        "L’adattamento di Mr Loverman, tratto dal romanzo di Bernardine Evaristo e firmato da Gordon, è in programma al Lyttelton dal 25 febbraio al 24 aprile 2027, per la regia di Paulette Randall. Intanto il dossier offre un esercizio da provare in coppia: scegliete un dialogo familiare e recitatelo una volta dando la precedenza al rito, un’altra al dissenso privato. Notate quali parole cambiano forza senza cambiare significato."
+      ],
+      "takeaway": null,
+      "display_date": "19 dicembre 2026"
+    },
+    "uk": {
+      "title": "Black Plays Archive відкриває доступ до матеріалів про «Nine Night» Наташі Ґордон",
+      "description": "Безкоштовний навчальний комплект знайомить із дебютною п’єсою Ґордон напередодні прем’єри її адаптації «Mr Loverman» у Національному театрі.",
+      "category": "Театр",
+      "image_alt": "Архівний вигляд Національного театру на південному березі Темзи в Лондоні",
+      "paragraphs": [
+        "Black Plays Archive оприлюднив безкоштовний навчальний комплект до «Nine Night», п’єси Наташі Ґордон про британську родину ямайського походження, яка збирається після смерті близької людини. У матеріалі від 18 грудня 2026 року координаторка архіву Ріанна Саймонс пов’язує постановку 2018 року з поверненням Ґордон до Національного театру. Комплект доповнює матеріали про п’єси Вінсом Піннок, Чіноньєрем Одімби та інших драматургів.",
+        "«Nine Night» — драматургічний дебют Ґордон. Рой Александер Вайз поставив п’єсу в Національному театрі, звідки вона переїхала до Trafalgar Studios. Матеріали архіву поєднують історію постановки з аналізом персонажів і сцен. Театр також нагадує про фізичні фонди, де є примірник п’єси з постановочними позначками та альбом костюмів. Це різні джерела: одне підказує, чого вимагає текст, інше показує, як із цим упоралася конкретна трупа.",
+        "Адаптацію роману Бернардін Еварісто «Mr Loverman», яку зробила Ґордон, покажуть у Lyttelton з 25 лютого до 24 квітня 2027 року. Режисерка — Полетт Рендалл. Тим часом матеріал дає нагоду для вправи: зіграйте родинну розмову спочатку так, щоб найважливішим був обряд, а потім так, щоб на перший план вийшла особиста незгода. Зверніть увагу, які слова набувають іншої сили, не змінюючи значення."
+      ],
+      "takeaway": null,
+      "display_date": "19 грудня 2026 року"
+    }
+  }
+}

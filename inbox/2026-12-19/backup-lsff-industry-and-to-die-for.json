@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-12-19",
+    "section": "news",
+    "slug": "london-short-film-festival-industry-ica-january-2027",
+    "title": "London Short Film Festival sets out five days of industry events",
+    "description": "January’s industry programme starts at Erased Tapes Sound Gallery before moving to the ICA.",
+    "category": "Film",
+    "subjectKey": "festival:london-short-film-festival-2027",
+    "developmentKey": "industry-programme-access-and-events",
+    "source": "https://www.shortfilms.org.uk/industry",
+    "sources": [
+      "https://www.shortfilms.org.uk/programme"
+    ],
+    "paragraphs": [
+      "London Short Film Festival’s industry programme will run from the 25th to the 29th of January 2027. The first day takes place at Erased Tapes Sound Gallery in Victoria Park Village. The rest moves to the Institute of Contemporary Arts on The Mall. The festival lists workshops, screenings, talks and networking, with working across different disciplines and building accessibility into the work among the topics it plans to address.",
+      "The public programme sits alongside it. One event of particular interest to actors is Imagined Truths: Rising Fiction Directors, at the ICA on the 28th of January. The festival lists it as a screening and filmmaker discussion featuring directors shortlisted for the 2027 Arts Foundation Futures Awards. We would distinguish between booking an individual public event and buying an industry pass, which the organiser says is subject to capacity at individual sessions.",
+      "For anyone moving from stage work to screen, a short-film discussion can be more useful than an evening spent swapping contacts. Seeing a director’s work first gives you something concrete to ask about. How did they communicate the shape of a scene before shooting? What changed in the edit? Those answers can tell you more about a possible collaboration than a neat exchange of CVs."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/BFI_Southbank.jpeg",
+      "alt": "Archive photograph of BFI Southbank, a venue in the festival’s public programme",
+      "credit": "Sophers87 / Wikimedia Commons (archive photograph, CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:BFI_Southbank.jpeg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 430,
+      "height": 322
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "section": "london-fringe-theatre",
+    "slug": "riya-rajeev-to-die-for-hope-theatre-january-2027",
+    "title": "Riya Rajeev puts a prison kitchen on stage at the Hope Theatre",
+    "description": "To Die For makes the audience a chef’s successor in a short Islington run in January.",
+    "category": "London Fringe",
+    "subjectKey": "production:riya-rajeev-to-die-for-hope-2027",
+    "developmentKey": "islington-january-run",
+    "source": "https://www.thehopetheatre.com/todiefor",
+    "venue": "The Hope Theatre, Islington",
+    "startDate": "2027-01-19",
+    "endDate": "2027-01-21",
+    "paragraphs": [
+      "Riya Rajeev’s To Die For is listed at the Hope Theatre in Islington from the 19th to the 21st of January 2027. Rajeev writes, directs and performs as Chef, who prepares final meals in an imagined Essex prison. The venue lists three evening performances, a running time of 75 minutes and an 18-plus age restriction.",
+      "The audience has a job in the room: Chef is training them to take over her kitchen. Her instructions are dependable until a request recalls her Keralan heritage and a friend whom she last saw at a protest. The decision she is left with is not whether she can cook the meal, but whether she can keep treating the work as if it has nothing to do with her. The production credits include recorded voices and movement direction by Jasmine Chiu and Sango Tajima.",
+      "What interests us is the promise the opening makes to the audience. A lesson gives the actor a reason to address strangers directly and the strangers something to do with their attention. A change in a recipe can then register as a change in the relationship rather than a signal that it is time for a speech about the past."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hope_and_Anchor%2C_Islington%2C_N1_-_2008-02-10.jpg",
+      "alt": "Archive exterior of the Hope and Anchor, home of the upstairs Hope Theatre",
+      "credit": "Ewan-M (Ewan Munro) / Wikimedia Commons (archive photograph, CC BY-SA 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Hope_and_Anchor,_Islington,_N1_-_2008-02-10.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 1501,
+      "height": 1740
+    }
+  }
+]

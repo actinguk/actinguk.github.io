@@ -1,0 +1,59 @@
+[
+  {
+    "verifiedOn": "2026-12-19",
+    "publishFrom": "2026-12-21",
+    "expiresOn": "2026-12-24",
+    "section": "news",
+    "slug": "rachel-uyigue-lamda-tony-warren-bursary-2026",
+    "title": "ITV’s Tony Warren bursary backs LAMDA student Rachel Uyigue",
+    "description": "The ninth recipient came through LAMDA’s Pathways programme and began her professional acting degree in September.",
+    "category": "Training",
+    "subjectKey": "training:itv-tony-warren-bursary-2026",
+    "developmentKey": "rachel-uyigue-award",
+    "source": "https://www.itv.com/presscentre/presscentre/media-releases/itv-studios-announce-ninth-recipient-tony-warren-drama-bursary",
+    "paragraphs": [
+      "ITV Studios named Rachel Enodolomwanyi Uyigue the ninth recipient of the Tony Warren Drama Student Bursary on the 10th of December 2026. Uyigue began the BA Professional Acting course at the London Academy of Music and Dramatic Art in September. LAMDA says it first met her through its Pathways programme, before her audition for the degree.",
+      "The bursary was launched in 2018 in memory of Tony Warren, who acted professionally before creating Coronation Street. ITV says it supports a student from the North West through drama training. In its announcement Uyigue spoke about the cost of fees and living in London, and the difference the award makes to how much attention she can give the course. The award has already been made; the announcement gives no new application date.",
+      "That distinction matters if you are weighing up training for next year. An award attached to a particular student is evidence that support exists, not that it will cover your own course. Ask the schools on your shortlist who considers you for their bursaries, whether you have to apply separately and when you get a decision. A funding answer that comes after a deposit is due is a different proposition from one you can build a budget around."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/LAMDA_building.jpg",
+      "alt": "Archive photograph of LAMDA’s Talgarth Road building, not a portrait of the bursary recipient",
+      "credit": "Charles Yarnold / Wikimedia Commons (archive photograph, CC BY-SA 2.5)",
+      "source": "https://commons.wikimedia.org/wiki/File:LAMDA_building.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "width": 750,
+      "height": 563
+    }
+  },
+  {
+    "verifiedOn": "2026-12-19",
+    "publishFrom": "2026-12-21",
+    "expiresOn": "2026-12-24",
+    "section": "london-fringe-theatre",
+    "slug": "till-death-becomes-him-hope-theatre-january-2027",
+    "title": "Till Death Becomes Him brings a grief comedy to the Hope Theatre",
+    "description": "Maia Mackenzie and Tomás Azocar-Nevin write and perform a science-fiction two-hander about friends trying to avoid a goodbye.",
+    "category": "London Fringe",
+    "subjectKey": "production:till-death-becomes-him-hope-theatre-2027",
+    "developmentKey": "january-run",
+    "source": "https://www.thehopetheatre.com/tilldeathbecomeshim",
+    "venue": "The Hope Theatre, Islington",
+    "startDate": "2027-01-20",
+    "endDate": "2027-01-23",
+    "paragraphs": [
+      "The Hope Theatre in Islington has scheduled Till Death Becomes Him for the 20th to the 23rd of January 2027. Maia Mackenzie and Tomás Azocar-Nevin wrote and perform the hour-long comedy, directed by Felix Kai. The venue lists the performances at 7pm, with tickets priced from £10 to £12 and an 18-plus age restriction.",
+      "The show follows best friends Eve and Felix as they enter a clinic promising a way around grief. Felix is dying, and Eve is not ready to say goodbye. The experiment is meant to preserve him in another body. The person it produces instead makes both friends question what could actually survive the process. The clinic’s certainty about what it can measure sits uneasily beside a friendship neither of them can reduce to a list of traits.",
+      "For performers, the unusual proposition is a useful test of what an audience recognises as a relationship. A familiar expression or mannerism might tell Eve who she is looking at; the failure to notice when she needs help might tell her something more important. It is a premise worth seeing in a small room, where a tiny change in how someone responds can carry more weight than the explanation of the technology."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hope_and_Anchor%2C_Islington%2C_N1_-_2008-02-10.jpg",
+      "alt": "Archive exterior of the Hope and Anchor pub in Islington, home of the Hope Theatre",
+      "credit": "Ewan-M (Ewan Munro) / Wikimedia Commons (archive photograph, CC BY-SA 2.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Hope_and_Anchor,_Islington,_N1_-_2008-02-10.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 1501,
+      "height": 1740
+    }
+  }
+]

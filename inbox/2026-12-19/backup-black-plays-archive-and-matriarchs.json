@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-12-19",
+    "section": "news",
+    "slug": "black-plays-archive-nine-night-natasha-gordon",
+    "title": "The Black Plays Archive opens up Natasha Gordon’s Nine Night",
+    "description": "A free education pack for Gordon’s debut offers a way into the work before her adaptation of Mr Loverman opens at the National Theatre.",
+    "category": "Theatre",
+    "subjectKey": "resource:black-plays-archive-nine-night-2026",
+    "developmentKey": "education-pack-and-production-history",
+    "source": "https://shop.nationaltheatre.org.uk/blogs/behind-the-scenes/black-plays-archive-natasha-gordon-and-the-national-theatre",
+    "sources": [
+      "https://www.blackplaysarchive.org.uk/education-resource-packs/"
+    ],
+    "paragraphs": [
+      "The Black Plays Archive has made a free education pack available for Nine Night, Natasha Gordon’s play about a Jamaican-British family gathering after a death. In a piece dated the 18th of December 2026, the archive’s coordinator Rianna Simons connects the 2018 production with Gordon’s return to the National Theatre. The archive lists the new material alongside packs for plays by Winsome Pinnock, Chinonyerem Odimba and others.",
+      "Nine Night was Gordon’s debut as a playwright. Roy Alexander Weise directed it at the National Theatre before it transferred to Trafalgar Studios. The archive’s resources put the production history alongside character and scene analysis. The National also points to items in its physical collection, including the prompt script and costume bible. Those are different kinds of evidence: one tells you about the demands of the text, the other what a particular company did with them.",
+      "Gordon’s adaptation of Bernardine Evaristo’s Mr Loverman is listed at the Lyttelton from the 25th of February to the 24th of April 2027, directed by Paulette Randall. In the meantime, the pack offers actors an exercise worth doing with a partner: choose a family exchange, play it once with the ritual uppermost and once with the private disagreement uppermost. Notice which words change their force without changing their meaning."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Royal_National_Theater.jpg/500px-Royal_National_Theater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Royal_National_Theater.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 500,
+      "height": 667,
+      "alt": "Archive exterior of the National Theatre on London’s South Bank",
+      "credit": "Mattsjc / Wikimedia Commons (archive photograph, CC BY-SA 4.0, resized)"
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "section": "london-fringe-theatre",
+    "slug": "matriarchs-sophie-morgan-price-hope-theatre-2027",
+    "title": "Matriarchs brings a Welsh family wake to the Hope Theatre",
+    "description": "Sophie Morgan-Price’s comedy-drama plays three January evenings in Islington, with Sue Elliott-Nicholls as Nan.",
+    "category": "London Fringe",
+    "subjectKey": "production:matriarchs-sophie-morgan-price-hope-2027",
+    "developmentKey": "january-islington-run",
+    "source": "https://www.thehopetheatre.com/matriarchs",
+    "venue": "The Hope Theatre, Islington",
+    "startDate": "2027-01-13",
+    "endDate": "2027-01-15",
+    "paragraphs": [
+      "Sophie Morgan-Price’s Matriarchs runs at the Hope Theatre from the 13th to the 15th of January 2027. Ella Faye Donley directs the hour-long comedy-drama. The venue lists Sue Elliott-Nicholls as Nan and Morgan-Price as Lillian, with the performances at 7pm upstairs at the Hope and Anchor in Islington.",
+      "The setting is a family wake in a terraced house in the Welsh Valleys. Nan turns up without knowing the funeral is hers. The people gathered to say goodbye have their own problems with one another, and the missing ring she was meant to wear in her coffin gives them something they can argue about without naming the larger trouble. The premise lets practical worries and questions of family loyalty share the same sofa.",
+      "What draws us to this one is the distribution of information. Nan doesn’t know the central fact about herself, and the rest of the family don’t know she is there. In an ensemble, that is more interesting than asking everyone to play the same mood. One person can be trying to spare someone’s feelings, another to find the ring, and the scene can be funny precisely because neither will agree about which job is urgent."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+      "alt": "Archive exterior of the Hope and Anchor pub, which houses the Hope Theatre",
+      "credit": "Philafrenzy / Wikimedia Commons (archive venue photograph, CC BY-SA 4.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 4000,
+      "height": 3000
+    }
+  }
+]

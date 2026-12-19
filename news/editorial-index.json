@@ -6390,6 +6390,75 @@
         "height": 810,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/bookish-crown-of-destiny-mark-gatiss-december-2026.html",
+      "date": "2026-12-19",
+      "title": "Bookish gives Mark Gatiss a Christmas case before its third series",
+      "description": "The two-part Crown of Destiny brings Gabriel Book back to Archangel Lane while a further series is lined up for 2027.",
+      "category": "Television",
+      "source": "https://corporate.uktv.co.uk/newsroom/uandalibi-re-commissions-bookish-for-christmas-special-and-series-3?pubDate=20260819",
+      "subjectKey": "production:bookish-uktv",
+      "developmentKey": "crown-of-destiny-festive-special",
+      "storyKey": "production:bookish-uktv/crown-of-destiny-festive-special",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Mark_Gatiss_2013.jpg",
+        "alt": "Mark Gatiss at San Diego Comic-Con in 2013, not a still from Bookish",
+        "credit": "Gage Skidmore / Wikimedia Commons (archive photograph, CC BY-SA 2.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Mark_Gatiss_2013.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 4752,
+        "height": 3168,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/bon-iver-fights-a-bear-drayton-charlotte-conybeare.html",
+      "date": "2026-12-19",
+      "title": "Bon Iver Fights a Bear brings a folk-music two-hander to the Drayton",
+      "description": "Charlotte Conybeare directs Douglas Williams’s offbeat comedy for two January performances above the Earl’s Court pub.",
+      "category": "London Fringe",
+      "source": "https://www.thedraytonarmstheatre.co.uk/bon-iver-fights-a-bear",
+      "subjectKey": "production:bon-iver-fights-a-bear-drayton-2027",
+      "developmentKey": "january-two-performance-run",
+      "storyKey": "production:bon-iver-fights-a-bear-drayton-2027/january-two-performance-run",
+      "venue": "Drayton Arms Theatre, Earl’s Court",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-11",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/The_Drayton_Arms._Old_Brompton_Road_London_-_geograph.org.uk_-_3076249.jpg",
+        "alt": "Archive exterior of the Drayton Arms on Old Brompton Road, not a production photograph",
+        "credit": "Paul Farmer / Geograph via Wikimedia Commons (2012 archive photograph, CC BY-SA 2.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Drayton_Arms._Old_Brompton_Road_London_-_geograph.org.uk_-_3076249.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 3264,
+        "height": 2448,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/tattooed-on-my-leg-russell-young-drayton-january-2027.html",
+      "date": "2026-12-19",
+      "title": "Tattooed On My Leg puts two brothers in the same room after a death",
+      "description": "Will B. Russell and Adam Young co-direct and perform the Drayton Arms run, with poetry by George Russell.",
+      "category": "London Fringe",
+      "source": "https://www.thedraytonarmstheatre.co.uk/tattooed-on-my-leg",
+      "subjectKey": "production:tattooed-on-my-leg-drayton-2027",
+      "developmentKey": "january-run",
+      "storyKey": "production:tattooed-on-my-leg-drayton-2027/january-run",
+      "venue": "Drayton Arms Theatre, Earl’s Court",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-16",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/View_of_the_Drayton_Arms_pub_from_Old_Brompton_Road_-_geograph.org.uk_-_4026631.jpg",
+        "alt": "Archive view of the Drayton Arms from Old Brompton Road",
+        "credit": "Robert Lamb / Geograph via Wikimedia Commons (2014 archive photograph, CC BY-SA 2.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Drayton_Arms_pub_from_Old_Brompton_Road_-_geograph.org.uk_-_4026631.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 3872,
+        "height": 2592,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

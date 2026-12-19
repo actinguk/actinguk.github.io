@@ -3233,6 +3233,44 @@
       "developmentKey": "clapham-run",
       "venue": "Omnibus Theatre, Clapham",
       "status": "published"
+    },
+    {
+      "url": "/news/bookish-crown-of-destiny-mark-gatiss-december-2026.html",
+      "date": "2026-12-19",
+      "title": "Bookish gives Mark Gatiss a Christmas case before its third series",
+      "description": "The two-part Crown of Destiny brings Gabriel Book back to Archangel Lane while a further series is lined up for 2027.",
+      "category": "Television",
+      "source": "https://corporate.uktv.co.uk/newsroom/uandalibi-re-commissions-bookish-for-christmas-special-and-series-3?pubDate=20260819",
+      "storyKey": "production:bookish-uktv/crown-of-destiny-festive-special",
+      "subjectKey": "production:bookish-uktv",
+      "developmentKey": "crown-of-destiny-festive-special",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/bon-iver-fights-a-bear-drayton-charlotte-conybeare.html",
+      "date": "2026-12-19",
+      "title": "Bon Iver Fights a Bear brings a folk-music two-hander to the Drayton",
+      "description": "Charlotte Conybeare directs Douglas Williams’s offbeat comedy for two January performances above the Earl’s Court pub.",
+      "category": "London Fringe",
+      "source": "https://www.thedraytonarmstheatre.co.uk/bon-iver-fights-a-bear",
+      "storyKey": "production:bon-iver-fights-a-bear-drayton-2027/january-two-performance-run",
+      "subjectKey": "production:bon-iver-fights-a-bear-drayton-2027",
+      "developmentKey": "january-two-performance-run",
+      "venue": "Drayton Arms Theatre, Earl’s Court",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/tattooed-on-my-leg-russell-young-drayton-january-2027.html",
+      "date": "2026-12-19",
+      "title": "Tattooed On My Leg puts two brothers in the same room after a death",
+      "description": "Will B. Russell and Adam Young co-direct and perform the Drayton Arms run, with poetry by George Russell.",
+      "category": "London Fringe",
+      "source": "https://www.thedraytonarmstheatre.co.uk/tattooed-on-my-leg",
+      "storyKey": "production:tattooed-on-my-leg-drayton-2027/january-run",
+      "subjectKey": "production:tattooed-on-my-leg-drayton-2027",
+      "developmentKey": "january-run",
+      "venue": "Drayton Arms Theatre, Earl’s Court",
+      "status": "published"
     }
   ],
   "removed": [

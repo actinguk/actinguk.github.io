@@ -1,0 +1,58 @@
+[
+  {
+    "date": "2026-12-19",
+    "section": "news",
+    "slug": "christmas-carol-goes-wrong-wyndhams-december-2026",
+    "title": "Mischief brings its Christmas Carol back to Wyndham’s",
+    "description": "The West End run starts on the 18th of December, with original company members joining for its final January stretch.",
+    "category": "Theatre",
+    "subjectKey": "production:christmas-carol-goes-wrong-wyndhams-2026",
+    "developmentKey": "west-end-return",
+    "source": "https://www.mischiefcomedy.com/whats-on/christmas-carol-goes-wrong/west-end/",
+    "sources": [
+      "https://www.mischiefcomedy.com/news/henry-lewis-and-jonathan-sayer-join-christmas-carol-goes-wrong-for-two-weeks-only/"
+    ],
+    "paragraphs": [
+      "Christmas Carol Goes Wrong returned to the West End on the 18th of December 2026, for a run at Wyndham’s Theatre through the 23rd of January 2027. Matt DiCarlo directs the Mischief production, written by Henry Lewis, Jonathan Sayer and Henry Shields. The company lists Dave Hearn as Max and says Lewis and Sayer will join the run from the 14th to the 23rd of January.",
+      "The play is about a company attempting to stage Dickens, rather than a parody that simply gives Scrooge better jokes. The fictional Cornley players have a production to get through, a row over the lead and a set that will not do what it is supposed to. That distinction is the source of the acting challenge: the real performers have to make the fictional performance fail without losing the precision that keeps the evening moving.",
+      "We would watch the people trying to fix things, not only the person whose mistake got the laugh. A performer who quietly helps a colleague back into the scene can make a mishap look larger by taking it seriously. In rehearsal, try giving each member of a comedy ensemble a different idea of what a successful rescue looks like. The argument often plays more clearly when no one is trying to be funny."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/Wyndhams_Theatre_London_2006-04-17.jpg",
+      "alt": "Archive photograph of Wyndham’s Theatre on Charing Cross Road, not a production image",
+      "credit": "Richard George / Wikimedia Commons (2006 archive photograph, CC BY 2.5)",
+      "source": "https://commons.wikimedia.org/wiki/File:Wyndhams_Theatre_London_2006-04-17.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.5/",
+      "width": 2272,
+      "height": 1704
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "section": "london-fringe-theatre",
+    "slug": "wild-ghost-patriotic-omnibus-joyce-henderson-2027",
+    "title": "Wild Ghost takes a climate farce into the woods at Omnibus",
+    "description": "Joyce Henderson directs a new physical theatre production by Mark Knightley and Briony O’Callaghan in Clapham.",
+    "category": "London Fringe",
+    "subjectKey": "production:wild-ghost-patriotic-omnibus-2027",
+    "developmentKey": "clapham-run",
+    "source": "https://www.omnibus-clapham.org/whatson/theres-nothing-more-patriotic-than-to-die-for-your-country",
+    "venue": "Omnibus Theatre, Clapham",
+    "startDate": "2027-01-26",
+    "endDate": "2027-02-13",
+    "paragraphs": [
+      "Omnibus Theatre in Clapham has scheduled There’s Nothing More Patriotic Than To Die For Your Country from the 26th of January to the 13th of February 2027. Wild Ghost presents the production, written by Mark Knightley and co-created with Briony O’Callaghan. Joyce Henderson, a Complicité associate artist, directs. The venue describes a 70-minute piece combining dialogue, physical theatre and puppetry.",
+      "In the story, an oil executive and his wife retreat to their woodland cottage following the death of a protester. A bereaved friend is already staying there. What begins as an attempt to get him out turns into a struggle over the ground beneath all three, with a deer among the complications. The shared setting is a useful feature of the premise: it deprives the characters of the option of simply going their separate ways.",
+      "For actors interested in devised work, the question is what the puppet gets to do that a human character cannot. An animal on stage can stop a scene dead without making an argument. We would look at how the human performers share their attention in those moments. The audience needs little explanation if everyone in the room behaves as though the intruder has made their previous plan impossible."
+    ],
+    "image": {
+      "src": "https://actinguk.com/assets/edition-2026-12-10/omnibus.webp",
+      "alt": "Archive photograph of the former Clapham library housing Omnibus Theatre",
+      "credit": "Reading Tom / Wikimedia Commons (archive photograph, CC BY 2.0, resized)",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Library_%288714311291%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 1080,
+      "height": 810
+    }
+  }
+]

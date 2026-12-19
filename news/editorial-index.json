@@ -6247,13 +6247,14 @@
       "developmentKey": "full-cast",
       "storyKey": "production:redcliffe-criterion-2027/full-cast",
       "image": {
-        "src": "https://actinguk.com/news/redcliffe-criterion-sharif-afifi-cast-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/redcliffe-criterion-sharif-afifi-cast.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Criterion.theatre.london.arp.jpg",
+        "alt": "Archive photograph of the Criterion Theatre at Piccadilly Circus in 2005",
+        "credit": "Archive venue photograph: Adrian Pingstone, 2005 (public domain)",
+        "source": "https://commons.wikimedia.org/wiki/File:Criterion.theatre.london.arp.jpg",
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "width": 1400,
+        "height": 1108,
+        "kind": "archive photograph"
       }
     },
     {

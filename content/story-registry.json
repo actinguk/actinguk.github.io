@@ -3146,6 +3146,18 @@
       "developmentKey": "january-programme",
       "venue": "Collective Theatre",
       "status": "published"
+    },
+    {
+      "url": "/news/redcliffe-criterion-sharif-afifi-cast.html",
+      "date": "2026-12-19",
+      "title": "Sharif Afifi joins Jordan Luke Gage for Redcliffe’s West End transfer",
+      "description": "The new British musical moves from Southwark Playhouse to the Criterion in January with its company now announced.",
+      "category": "Theatre casting",
+      "source": "https://www.kenwright.com/productions/redcliffe/",
+      "storyKey": "production:redcliffe-criterion-2027/full-cast",
+      "subjectKey": "production:redcliffe-criterion-2027",
+      "developmentKey": "full-cast",
+      "status": "published"
     }
   ],
   "removed": [

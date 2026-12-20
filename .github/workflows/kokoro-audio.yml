@@ -163,6 +163,11 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_render_opportunity_batch.py'
           python3 scripts/render-opportunity-batch.py --source . --site _site
           python scripts/expire_jobs.py --source . --site _site
+      - name: Remove editorial reference panels from public pages
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_remove_public_sources.py'
+          python3 scripts/remove_public_sources.py --site _site
+          python3 scripts/remove_public_sources.py --site _site --check
       - name: Install and verify shared favicons
         run: python scripts/install_favicons.py --site _site
       - name: Install privacy-conscious analytics on all published pages

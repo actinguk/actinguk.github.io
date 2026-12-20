@@ -3383,6 +3383,19 @@
       "subjectKey": "production:ray-gunn-brad-bird-2026",
       "developmentKey": "netflix-release-voice-cast",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/school-for-scandal-strut-and-fret-tabard-january-2027.html",
+      "date": "2026-12-20",
+      "title": "Eight actors will play more than 20 parts in the Tabard’s School for Scandal",
+      "description": "Strut & Fret moves Sheridan’s comedy into the 1950s for a January run in Chiswick.",
+      "category": "London Fringe",
+      "source": "https://www.tabard.org.uk/news/ealing-comedy",
+      "storyKey": "production:school-for-scandal-tabard-2027/anniversary-revival-preview",
+      "subjectKey": "production:school-for-scandal-tabard-2027",
+      "developmentKey": "anniversary-revival-preview",
+      "venue": "Tabard Theatre, Chiswick",
+      "status": "published"
     }
   ],
   "removed": [

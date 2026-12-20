@@ -6661,6 +6661,30 @@
         "height": 2272,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/school-for-scandal-strut-and-fret-tabard-january-2027.html",
+      "date": "2026-12-20",
+      "title": "Eight actors will play more than 20 parts in the Tabard’s School for Scandal",
+      "description": "Strut & Fret moves Sheridan’s comedy into the 1950s for a January run in Chiswick.",
+      "category": "London Fringe",
+      "source": "https://www.tabard.org.uk/news/ealing-comedy",
+      "subjectKey": "production:school-for-scandal-tabard-2027",
+      "developmentKey": "anniversary-revival-preview",
+      "storyKey": "production:school-for-scandal-tabard-2027/anniversary-revival-preview",
+      "venue": "Tabard Theatre, Chiswick",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-30",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/The_Tabard_pub_Chiswick735.JPG",
+        "alt": "Exterior of the Tabard pub and theatre in Chiswick; archive venue photograph",
+        "credit": "Patche99z · CC BY-SA 3.0 · contextual photograph",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Tabard_pub_Chiswick735.JPG",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 3920,
+        "height": 2613,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

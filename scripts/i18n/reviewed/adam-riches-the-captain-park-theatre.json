@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "route": "/london-fringe-theatre/adam-riches-the-captain-park-theatre.html",
-  "source_sha256": "a54f776a19876f958cbea3d94581a7a2d691c186df927b18657f4b43b650bf3b",
+  "source_sha256": "06f097ea78295eb5b64f196516aff0d19e3f4cbbaeaa73019a6669b9afad0ef1",
   "reviewed": true,
   "translations": {
     "de": {
@@ -9,7 +9,7 @@
       "description": "Das mit einem Fringe First ausgezeichnete Solostück über Matthew Webb kommt im Januar nach Finsbury Park. Regie führt Tom Parry.",
       "category": "Stückvorschau",
       "display_date": "20. Dezember 2026",
-      "image_alt": "Redaktionelle Illustration einer leeren Bühne im Scheinwerferlicht",
+      "image_alt": "Außenansicht des Park Theatre in Finsbury Park, fotografiert 2018",
       "takeaway": null,
       "paragraphs": [
         "Eine Ausdauerleistung auf die Bühne zu bringen, ist eine eigentümliche Herausforderung: Der Erfolg bemisst sich in Stunden, doch das Publikum muss von einer Minute zur nächsten einen Grund haben, dranzubleiben. Adam Riches stellt sich dieser Aufgabe in The Captain, einem Stück über Matthew Webb, der als Erster den Ärmelkanal durchschwamm. In der Regie von Tom Parry kommt es vom 12. bis 23. Januar 2027 ans Park Theatre.",
@@ -23,7 +23,7 @@
       "description": "Primé au Fringe First, ce seul-en-scène sur Matthew Webb arrive en janvier à Finsbury Park dans une mise en scène de Tom Parry.",
       "category": "Avant-première théâtrale",
       "display_date": "20 décembre 2026",
-      "image_alt": "Illustration éditoriale d’une scène vide sous un projecteur",
+      "image_alt": "Façade du Park Theatre à Finsbury Park, photographiée en 2018",
       "takeaway": null,
       "paragraphs": [
         "Porter un exploit d’endurance à la scène pose une drôle de difficulté : il se mesure en heures, mais il faut donner au public une raison de rester attentif de minute en minute. Adam Riches relève le défi dans The Captain, consacré à Matthew Webb, le premier homme à avoir traversé la Manche à la nage. Mis en scène par Tom Parry, le spectacle sera au Park Theatre du 12 au 23 janvier 2027.",
@@ -36,7 +36,7 @@
       "title": "Adam Riches lleva al Park Theatre al primer nadador que cruzó el canal de la Mancha",
       "description": "El monólogo sobre Matthew Webb, ganador de un Fringe First, llega en enero a Finsbury Park bajo la dirección de Tom Parry.",
       "category": "Previa de producción",
-      "image_alt": "Ilustración editorial de un escenario vacío bajo un foco",
+      "image_alt": "Exterior del Park Theatre en Finsbury Park, fotografiado en 2018",
       "display_date": "20 de diciembre de 2026",
       "takeaway": null,
       "paragraphs": [
@@ -51,7 +51,7 @@
       "description": "톰 패리가 연출한 매슈 웹 이야기. 프린지 퍼스트 수상작인 이 1인극은 1월 핀즈버리 파크에서 공연된다.",
       "category": "공연 프리뷰",
       "display_date": "2026년 12월 20일",
-      "image_alt": "스포트라이트가 비치는 빈 무대의 편집용 삽화",
+      "image_alt": "핀즈버리 파크의 파크 시어터 외관, 2018년 촬영",
       "takeaway": null,
       "paragraphs": [
         "인내력이 필요한 스포츠를 무대에 올리려면 독특한 난관이 따른다. 기록은 시간 단위로 재지만 관객의 관심은 매 순간 붙잡아야 하기 때문이다. 애덤 리치스는 영국해협을 처음 헤엄쳐 건넌 매슈 웹을 다룬 연극 《더 캡틴》에서 이 과제에 도전한다. 톰 패리가 연출하며 2027년 1월 12일부터 23일까지 파크 극장에서 공연된다.",
@@ -65,7 +65,7 @@
       "description": "汤姆·帕里执导的独角戏讲述马修·韦布的故事，曾获 Fringe First 奖，将于1月在芬斯伯里公园上演。",
       "category": "演出预告",
       "display_date": "2026年12月20日",
-      "image_alt": "聚光灯下空舞台的编辑插图",
+      "image_alt": "2018年拍摄的芬斯伯里公园 Park Theatre 剧院外观",
       "takeaway": null,
       "paragraphs": [
         "把耐力挑战搬上舞台，有个特别的难题：壮举以小时计，观众却得每一分钟都有理由继续看下去。亚当·里奇斯用《船长》迎接这个挑战，讲述第一位游泳横渡英吉利海峡的马修·韦布。该剧由汤姆·帕里执导，2027年1月12日至23日在公园剧院上演。",
@@ -79,7 +79,7 @@
       "description": "マシュー・ウェッブを描くフリンジ・ファースト賞受賞の一人芝居。トム・パリー演出で1月にフィンズベリー・パークへ。",
       "category": "公演プレビュー",
       "display_date": "2026年12月20日",
-      "image_alt": "スポットライトが当たる無人の舞台を描いた編集部制作のイラスト",
+      "image_alt": "フィンズベリー・パークにあるパーク・シアターの外観（2018年撮影）",
       "takeaway": null,
       "paragraphs": [
         "長時間に及ぶ挑戦を芝居にするのは難しい。記録は時間単位で測られるが、舞台では観客を一分一秒引きつけなくてはならない。アダム・リッチズが『The Captain』で描くのは、英仏海峡を初めて泳いで渡ったマシュー・ウェッブだ。トム・パリー演出で、2027年1月12日から23日までパーク・シアターで上演される。",
@@ -92,7 +92,7 @@
       "title": "Adam Riches porta al Park Theatre il primo nuotatore della Manica",
       "description": "Il monologo su Matthew Webb, premiato con un Fringe First, arriva a Finsbury Park a gennaio con la regia di Tom Parry.",
       "category": "Anteprima teatrale",
-      "image_alt": "Illustrazione editoriale di un palco vuoto illuminato da un riflettore",
+      "image_alt": "Esterno del Park Theatre a Finsbury Park, fotografato nel 2018",
       "display_date": "20 dicembre 2026",
       "takeaway": null,
       "paragraphs": [
@@ -106,7 +106,7 @@
       "title": "Адам Річез зіграє першого підкорювача Ла-Маншу в Park Theatre",
       "description": "Моновистава про Метью Вебба, відзначена Fringe First, іде у Фінсбері-Парку в січні. Режисер — Том Перрі.",
       "category": "Анонс вистави",
-      "image_alt": "Редакційна ілюстрація порожньої сцени під прожектором",
+      "image_alt": "Зовнішній вигляд Park Theatre у Фінсбері-Парку, фото 2018 року",
       "display_date": "20 грудня 2026 року",
       "takeaway": null,
       "paragraphs": [

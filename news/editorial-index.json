@@ -6474,13 +6474,14 @@
       "deadline": "2026-12-22",
       "applicationUrl": "https://northernballet.wufoo.com/forms/px66ys91w9vmqj/",
       "image": {
-        "src": "https://actinguk.com/news/northern-ballet-company-dancer-auditions-december-2026-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/northern-ballet-company-dancer-auditions-december-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://s0.geograph.org.uk/geophotos/02/53/38/2533813_3dfe1c81.jpg",
+        "alt": "Exterior of the Northern Ballet and Phoenix Dance Theatre building in Leeds, photographed in 2011",
+        "credit": "Derek Harper / Geograph (2011 archive venue photograph, CC BY-SA 2.0)",
+        "source": "https://www.geograph.org.uk/photo/2533813",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 480,
+        "height": 640,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -6497,13 +6498,14 @@
       "startDate": "2027-01-12",
       "endDate": "2027-01-23",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/adam-riches-the-captain-park-theatre-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/adam-riches-the-captain-park-theatre.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Park_Theatre%2C_Finsbury_Park_-_geograph.org.uk_-_5919057.jpg",
+        "alt": "Exterior of Park Theatre in Finsbury Park, photographed in 2018",
+        "credit": "Jim Osley / Geograph (2018 archive venue photograph, CC BY-SA 2.0)",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_Theatre,_Finsbury_Park_-_geograph.org.uk_-_5919057.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 987,
+        "height": 1600,
+        "kind": "contextual photograph"
       }
     },
     {

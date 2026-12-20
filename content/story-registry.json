@@ -3296,6 +3296,93 @@
       "developmentKey": "preview",
       "venue": "Park Theatre, Park200",
       "status": "published"
+    },
+    {
+      "url": "/news/stephen-crocker-regional-independent-theatre-alliance-2027.html",
+      "date": "2026-12-20",
+      "title": "Norwich Theatre’s Stephen Crocker to lead six-venue alliance",
+      "description": "The Regional Independent Theatre Alliance names its first chair as it makes the case for investment in venues and local training.",
+      "category": "Theatre news",
+      "source": "https://norwichtheatre.org/built-to-last-stephen-crocker-to-lead-national-alliance-of-independent-regional-theatres/",
+      "storyKey": "organisation:regional-independent-theatre-alliance/first-chair-stephen-crocker",
+      "subjectKey": "organisation:regional-independent-theatre-alliance",
+      "developmentKey": "first-chair-stephen-crocker",
+      "status": "published"
+    },
+    {
+      "url": "/news/norwich-peter-pan-panto-carol-service-december-2026.html",
+      "date": "2026-12-20",
+      "title": "Norwich’s Peter Pan cast steps out of panto for a carol service",
+      "description": "Performers from Norwich Theatre Royal will join a community service at St Peter Mancroft on the 22nd of December.",
+      "category": "Theatre news",
+      "source": "https://norwichtheatre.org/join-the-all-new-adventures-of-peter-pan-cast-for-christmas-carols-at-st-peter-mancroft/",
+      "storyKey": "production:norwich-peter-pan-2026/st-peter-mancroft-community-carol-service",
+      "subjectKey": "production:norwich-peter-pan-2026",
+      "developmentKey": "st-peter-mancroft-community-carol-service",
+      "status": "published"
+    },
+    {
+      "url": "/news/two-birds-sheridan-smith-itv-western-australia-2027.html",
+      "date": "2026-12-20",
+      "title": "Sheridan Smith’s Two Birds joins ITV’s winter drama line-up",
+      "description": "Jacki Weaver plays opposite Smith in a six-part British–Australian thriller shot in Perth and Kalgoorlie.",
+      "category": "Screen news",
+      "source": "https://www.itv.com/presscentre/media-packs/itvs-winter-highlights-2027",
+      "storyKey": "production:two-birds-itv-stan-2027/winter-schedule-preview",
+      "subjectKey": "production:two-birds-itv-stan-2027",
+      "developmentKey": "winter-schedule-preview",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/antique-hunter-jack-reitman-hope-theatre-january.html",
+      "date": "2026-12-20",
+      "title": "Jack Reitman puts a talking jug on daytime television at the Hope",
+      "description": "The Antique Hunter brings an unruly village-hall competition to the Islington theatre for one January performance.",
+      "category": "London Fringe",
+      "source": "https://www.thehopetheatre.com/theantiquehunter",
+      "storyKey": "production:antique-hunter-jack-reitman-2027/hope-theatre-january-performance",
+      "subjectKey": "production:antique-hunter-jack-reitman-2027",
+      "developmentKey": "hope-theatre-january-performance",
+      "venue": "The Hope Theatre, Islington",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/dwelling-jack-flammiger-arcola-studio-two.html",
+      "date": "2026-12-20",
+      "title": "Jack Flammiger’s Dwelling puts grief in a house being emptied",
+      "description": "Lucy Skilbeck directs the comedy-drama in Arcola’s Studio 2, where a paid job brings three people into an uneasy intimacy.",
+      "category": "London Fringe",
+      "source": "https://www.arcolatheatre.com/event/dwelling/",
+      "storyKey": "production:dwelling-jack-flammiger-arcola-2027/studio-two-run",
+      "subjectKey": "production:dwelling-jack-flammiger-arcola-2027",
+      "developmentKey": "studio-two-run",
+      "venue": "Arcola Theatre, Dalston",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/robyn-hood-bridge-house-penge-pantomime-2026.html",
+      "date": "2026-12-20",
+      "title": "Penge’s Robyn Hood sends Marian and Freya Tuck into Sherwood",
+      "description": "Lizzie Burder leads the Bridge House Theatre’s in-house panto, which plays upstairs at the Penge pub into January.",
+      "category": "Pantomime",
+      "source": "https://thebridgehousetheatre.co.uk/shows/robyn-hood/",
+      "storyKey": "production:robyn-hood-bridge-house-2026/penge-festive-run",
+      "subjectKey": "production:robyn-hood-bridge-house-2026",
+      "developmentKey": "penge-festive-run",
+      "venue": "Bridge House Theatre, Penge",
+      "status": "published"
+    },
+    {
+      "url": "/news/ray-gunn-voice-cast-matt-berry-kathryn-hunter-netflix.html",
+      "date": "2026-12-20",
+      "title": "Matt Berry and Kathryn Hunter lend their voices to Ray Gunn",
+      "description": "Brad Bird’s animated detective story has reached Netflix after its London Film Festival premiere, with two very different voices in its underworld.",
+      "category": "Screen news",
+      "source": "https://www.netflix.com/tudum/articles/ray-gunn-first-look",
+      "storyKey": "production:ray-gunn-brad-bird-2026/netflix-release-voice-cast",
+      "subjectKey": "production:ray-gunn-brad-bird-2026",
+      "developmentKey": "netflix-release-voice-cast",
+      "status": "published"
     }
   ],
   "removed": [

@@ -1,0 +1,67 @@
+[
+  {
+    "verifiedOn": "2026-12-20",
+    "publishFrom": "2026-12-21",
+    "expiresOn": "2026-12-24",
+    "section": "news",
+    "slug": "saviour-anjli-mohindra-itv-legal-drama-2027",
+    "title": "Anjli Mohindra leads ITV’s Liverpool-made legal drama Saviour",
+    "description": "Imran Mahmood’s six-part series follows a defence solicitor whose first major case at the Old Bailey threatens her life outside court.",
+    "category": "Screen news",
+    "subjectKey": "production:saviour-itv-2027",
+    "developmentKey": "winter-preview-liverpool-production",
+    "source": "https://www.itv.com/presscentre/media-releases/first-look-anjli-mohindra-leads-cast-itvs-high-stakes-legal-thriller-saviour-coming",
+    "sources": [
+      "https://www.itv.com/presscentre/presscentre/presscentre/presscentre/presscentre/presscentre/media-packs/itvs-winter-highlights-2027",
+      "https://www.liverpoolcityregion-ca.gov.uk/news/first-look-at-saviour-the-lcr-production-fund-investment-for-itv"
+    ],
+    "paragraphs": [
+      "ITV’s 2027 preview, issued on the 3rd of December 2026, includes Saviour, a six-part legal drama starring Anjli Mohindra. She plays Indy Sangar, a criminal defence solicitor newly entitled to appear in the higher courts. At the Old Bailey she represents Ben, played by Archie Fisher, who has been accused of murder. Shaun Parkes plays the detective investigating the case and Aidan Gillen plays Ben’s father. ITV has given the series a 2027 window but no exact transmission date in its listings for the drama.",
+      "It was made in and around Liverpool with backing from the Liverpool City Region Production Fund, even though the central case takes Indy into a London courtroom. Parti Productions and Drama Republic made the series in association with Banijay Rights. Leanne Welham and Annetta Laufer direct, and the supporting cast includes Nethra Tilakumara, Adjani Salmon and Precious Wura Alabi.",
+      "Imran Mahmood, who created the series, is a practising criminal barrister. For actors, the premise offers a useful distinction: Indy can be certain about what her client needs from her without being certain about what happened. The detective and the father are under different pressures again. It is the kind of scene work where knowing what each person cannot afford to admit can be more useful than deciding who is right."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Aidan_Gillen.jpg",
+      "alt": "Aidan Gillen in Singapore in 2012, in an archive photograph unrelated to the filming of Saviour",
+      "credit": "Raura / Wikimedia Commons (2012 archive photograph, CC BY-SA 3.0)",
+      "source": "https://commons.wikimedia.org/wiki/File:Aidan_Gillen.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "width": 502,
+      "height": 600
+    }
+  },
+  {
+    "verifiedOn": "2026-12-20",
+    "publishFrom": "2026-12-21",
+    "expiresOn": "2026-12-24",
+    "section": "london-fringe-theatre",
+    "slug": "minus-ai-siobhan-cran-etcetera-january-2027",
+    "title": "Siobhán Cran brings a solo sketch hour to Camden",
+    "description": "Minus AI plays three late evenings at Etcetera Theatre, with one performer and sketches that stay under five minutes.",
+    "category": "London Fringe",
+    "subjectKey": "production:minus-ai-siobhan-cran-etcetera-2027",
+    "developmentKey": "camden-january-run",
+    "source": "https://www.etceteratheatrecamden.com/events/minus-ai-a-100-human-sketch-show",
+    "sources": [
+      "https://www.etceteratheatrecamden.com/events/minus-ai-a-100-human-sketch-show-4h6gm",
+      "https://www.etceteratheatrecamden.com/events/minus-ai-a-100-human-sketch-show-4h6gm-fedlt"
+    ],
+    "venue": "Etcetera Theatre, Camden",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-13",
+    "paragraphs": [
+      "Siobhán Cran brings Minus AI to Etcetera Theatre on the 11th, 12th and 13th of January 2027. All three performances are listed for 9pm in the upstairs Camden venue. The hour is her first solo sketch show, and the listing sets one clear constraint: no sketch runs longer than five minutes. The title refers to how the work was made, down to a poster the company describes as handmade.",
+      "Cran has performed with the Canadian troupe Tik Tok Boom, which reached the quarter-finals of Sketch to the Death, and has appeared at sketch festivals in Toronto and Montréal. She has also performed in NewsRevue in London. This time she is working alone, without another performer to signal when a scene has changed or help bring a sketch to its close.",
+      "For actors who write their own material, the format is worth a look. A short sketch leaves little time to establish who has the upper hand or why the situation matters. A change in stance, pace or where a performer looks can save several lines of explanation. An hour of short pieces also makes it easier to notice which characters need a backstory and which are clear the moment they enter."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Oxford_Arms%2C_Jamestown_Road%2C_London_NW1_-_geograph.org.uk_-_975262.jpg",
+      "alt": "The Oxford Arms in Camden in a 2008 archive photograph; the Etcetera Theatre is upstairs",
+      "source": "https://commons.wikimedia.org/wiki/File:Oxford_Arms,_Jamestown_Road,_London_NW1_-_geograph.org.uk_-_975262.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 479,
+      "height": 640,
+      "credit": "Christine Matthews / Geograph (2008 archive venue photograph, CC BY-SA 2.0)"
+    }
+  }
+]

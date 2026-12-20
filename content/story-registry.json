@@ -3283,6 +3283,19 @@
       "subjectKey": "northern-ballet-company-dancers-2027",
       "developmentKey": "december-2026-professional-company-auditions",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/adam-riches-the-captain-park-theatre.html",
+      "date": "2026-12-20",
+      "title": "Adam Riches takes the first Channel swimmer to Park Theatre",
+      "description": "The Fringe First-winning solo play about Matthew Webb comes to Finsbury Park in January, directed by Tom Parry.",
+      "category": "Production preview",
+      "source": "https://parktheatre.co.uk/events/the-captain-2/",
+      "storyKey": "production:the-captain:2027-01-12/preview",
+      "subjectKey": "production:the-captain:2027-01-12",
+      "developmentKey": "preview",
+      "venue": "Park Theatre, Park200",
+      "status": "published"
     }
   ],
   "removed": [

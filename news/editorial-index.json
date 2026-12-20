@@ -6482,6 +6482,29 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/adam-riches-the-captain-park-theatre.html",
+      "date": "2026-12-20",
+      "title": "Adam Riches takes the first Channel swimmer to Park Theatre",
+      "description": "The Fringe First-winning solo play about Matthew Webb comes to Finsbury Park in January, directed by Tom Parry.",
+      "category": "Production preview",
+      "source": "https://parktheatre.co.uk/events/the-captain-2/",
+      "subjectKey": "production:the-captain:2027-01-12",
+      "developmentKey": "preview",
+      "storyKey": "production:the-captain:2027-01-12/preview",
+      "venue": "Park Theatre, Park200",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-23",
+      "image": {
+        "src": "https://actinguk.com/london-fringe-theatre/adam-riches-the-captain-park-theatre-illustration.svg",
+        "alt": "Editorial illustration of an empty stage under a spotlight",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/london-fringe-theatre/adam-riches-the-captain-park-theatre.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

@@ -43,6 +43,7 @@ LEGACY_ID = {
     "dominion-box-office-clerk": "2026-12-15T00:00:00Z",
 }
 LEGACY_HREF = {
+    "https://northernballet.wufoo.com/forms/px66ys91w9vmqj/": "2026-12-22T13:00:00Z",
     "https://www.thisisreallynice.org/about-4": "2026-12-13T22:00:00Z",
     "https://littlefishtheatre.co.uk/recruitment/": "2026-12-18T21:00:00Z",
     "https://tairrafiq.wixsite.com/terrificwriter/post/open-casting-call": "2027-01-04T12:00:00Z",

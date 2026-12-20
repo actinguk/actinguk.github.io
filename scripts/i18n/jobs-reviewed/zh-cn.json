@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "route": "/casting-opportunities/",
-  "source_sha256": "7e5560e24aca8ffbbddb6be0501c62f846dd786ad5c20d37244798c22848bd60",
+  "source_sha256": "4394eb182e835a0f9466ad4edfdebc0d98de3ef84cd29e2512f1049b73dbed01",
   "locale": "zh-cn",
   "reviewed": true,
   "translations": {
@@ -101,7 +101,6 @@
     "7237a0d66ff26351183d": "请于 2027 年 1 月 18 日上午 11 点前申请。",
     "72a56af2798e4d4cc901": "电视 · 英国 · 2026年12月12日",
     "74491b648359b4961632": "在整个 2027 演出季为剧院的技术团队和制作团队提供支持。",
-    "7559a3a57335b75e991a": "2026年12月19日",
     "7626aa12b7c56fddba34": "Screen Scotland 证实，这部以格拉斯哥为背景的喜剧剧集已开拍，由 Raisah Ahmed 编剧并执导。Hiftu Quasem 和 Tobias Jowett 主演，由 Channel X Hopscotch 制作，将在 BBC iPlayer 和 YouTube 播出。",
     "7a40e1cafb6e43234273": "统筹 2027 演出季的服装规划与执行。",
     "7b0eff4dc30f4bfe1003": "英国选角与剧场招聘",
@@ -185,6 +184,20 @@
     "fa369daad8606dc7c5f3": "请于 2026 年 12 月 18 日中午前申请。",
     "fade3913da88efb39a32": "制作会计助理",
     "fb0c79b6ce260ba9d33e": "假发、发型及化妆组主管",
-    "feceb125bbf875ad29a3": "Renee Maria Osubu 的这部短片以一处难民中心为背景，是 BFI 与 Film4 的 Future Takes 基金资助的五个项目之一。公布的制作团队包括制作人 Saba Kia 和执行制片人 Scott O’Donnell。基金给出的是全部项目从 2026 年末至 2027 年春季的大致拍摄窗口，并非本片的具体拍摄日期或地点。"
+    "feceb125bbf875ad29a3": "Renee Maria Osubu 的这部短片以一处难民中心为背景，是 BFI 与 Film4 的 Future Takes 基金资助的五个项目之一。公布的制作团队包括制作人 Saba Kia 和执行制片人 Scott O’Donnell。基金给出的是全部项目从 2026 年末至 2027 年春季的大致拍摄窗口，并非本片的具体拍摄日期或地点。",
+    "97ae2bdb4f0065513074": "2026年12月20日",
+    "882ef75fd588184502b6": "截止：2026年12月22日",
+    "d8e0aa9a9be5ae11737c": "戏剧 · 格林尼治",
+    "47cffaa8fd67ebf5110d": "格林尼治剧院已安排卡伦·科根的剧作在其工作室剧场上演。",
+    "ce9d23a2c09f8b54239f": "剧院尚未公布表演者或选角导演。可留意演出名单更新，目前没有公开招募。",
+    "3cb2f6cd0268270132f2": "格林尼治剧院演出信息",
+    "ea13af2f5d239ea619e9": "音乐剧 · 英国巡演",
+    "8729890c98e4b78b8158": "巡演新增布赖顿等站点，迈拉·杜波依斯将在部分场馆饰演露丝。",
+    "f42c1e0aabca67ccd75b": "可关注巡演官网公布的新增场馆及演员阵容，目前没有公开申请。",
+    "bdbb8ef9641625120b64": "官方巡演日期",
+    "1f570360bc840aef7b16": "北方芭蕾舞团招募群舞、独舞和首席舞者",
+    "13c7f9ee2f324054dbda": "北方芭蕾舞团招募以利兹为基地并参加巡演的职业舞者，截止时间为12月22日下午 1时（GMT）。",
+    "ceb6a09cdea1694dd2cf": "Titaníque",
+    "5cb67ba51411818bd375": "The Half of It"
   }
 }

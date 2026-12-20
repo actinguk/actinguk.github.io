@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "records": [
     {
       "id": "reallynice-seesaw",
@@ -1805,6 +1805,54 @@
       "date": "2027-01-13",
       "time": null,
       "event": true
+    },
+    {
+      "id": "miss-saigon-deputy-wardrobe-2027",
+      "kind": "job",
+      "title": "Deputy Head of Wardrobe for Miss Saigon",
+      "organization": "Cameron Mackintosh",
+      "location": "London",
+      "summary": "Contract on the London musical production. Pay and the closing hour are not published.",
+      "url": "https://careers.cameronmackintosh.com/en/postings/179050da-f403-426c-bb30-201aa684f180",
+      "date": "2027-01-03",
+      "time": null,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "miss-saigon-automation-assistant-2027",
+      "kind": "job",
+      "title": "Automation Assistant (No. 3) for Miss Saigon",
+      "organization": "Cameron Mackintosh",
+      "location": "London",
+      "summary": "Contract on the London musical production. Pay and the closing hour are not published.",
+      "url": "https://careers.cameronmackintosh.com/en/postings/ab581345-d125-44ef-8569-fc8b985900a8",
+      "date": "2027-01-03",
+      "time": null,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "miss-saigon-deputy-automation-2027",
+      "kind": "job",
+      "title": "Deputy Head of Automation for Miss Saigon",
+      "organization": "Cameron Mackintosh",
+      "location": "London",
+      "summary": "Contract on the London musical production. Pay and the closing hour are not published.",
+      "url": "https://careers.cameronmackintosh.com/en/postings/fc9f285a-7807-47c3-81e1-978d3d6bc366",
+      "date": "2027-01-03",
+      "time": null,
+      "added": "2026-12-20"
+    },
+    {
+      "id": "miss-saigon-deputy-sound-2027",
+      "kind": "job",
+      "title": "Deputy Head of Sound for Miss Saigon",
+      "organization": "Cameron Mackintosh",
+      "location": "London",
+      "summary": "Contract on the London musical production. Pay and the closing hour are not published.",
+      "url": "https://careers.cameronmackintosh.com/en/postings/c0d7b057-6f44-45f8-a57a-f3263ff9e919",
+      "date": "2027-01-03",
+      "time": null,
+      "added": "2026-12-20"
     }
   ]
 }

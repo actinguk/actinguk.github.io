@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "es",
   "reviewed": true,
-  "source_sha256": "7e5560e24aca8ffbbddb6be0501c62f846dd786ad5c20d37244798c22848bd60",
+  "source_sha256": "4394eb182e835a0f9466ad4edfdebc0d98de3ef84cd29e2512f1049b73dbed01",
   "translations": {
     "00b6507834641373cbc4": ", que atribuye a Jane Doe, entre las cinco obras que llegarán al Harold Pinter Theatre en el verano de 2027. Hugh Jackman y Sonia Friedman cofundaron TOGETHER; Ian Rickson dirige artísticamente la temporada londinense. La productora no identifica a ningún intérprete ni a quien dirige el casting de esta obra.",
     "00e72b58f0926e0e5c85": "Teatro · West End · 10 de diciembre de 2026",
@@ -101,7 +101,6 @@
     "7237a0d66ff26351183d": "Presenta la candidatura antes de las 11 de la mañana del 18 de enero de 2027.",
     "72a56af2798e4d4cc901": "Televisión · Reino Unido · 12 de diciembre de 2026",
     "74491b648359b4961632": "Apoya a los equipos técnicos y de producción del teatro durante la temporada 2027.",
-    "7559a3a57335b75e991a": "19 de diciembre de 2026",
     "7626aa12b7c56fddba34": "Screen Scotland confirma el rodaje de esta comedia dramática ambientada en Glasgow, escrita y dirigida por Raisah Ahmed. Hiftu Quasem y Tobias Jowett protagonizan la serie de Channel X Hopscotch para BBC iPlayer y YouTube.",
     "7a40e1cafb6e43234273": "Dirige la planificación y el funcionamiento de vestuario durante la temporada 2027.",
     "7b0eff4dc30f4bfe1003": "Castings y empleo teatral en el Reino Unido",
@@ -185,6 +184,20 @@
     "fa369daad8606dc7c5f3": "Presenta la candidatura antes del mediodía del 18 de diciembre de 2026.",
     "fade3913da88efb39a32": "Asistencia de contabilidad de producción",
     "fb0c79b6ce260ba9d33e": "Jefatura de pelucas, peluquería y maquillaje",
-    "feceb125bbf875ad29a3": "El corto de Renee Maria Osubu, ambientado en un centro de acogida para personas refugiadas, es uno de los cinco proyectos financiados por Future Takes, del BFI y Film4. Se menciona a Saba Kia en la producción y a Scott O’Donnell en la producción ejecutiva. El fondo indica un periodo general de rodaje, de finales de 2026 a la primavera de 2027, para todo el conjunto de proyectos, pero no confirma fechas ni lugar para este corto."
+    "feceb125bbf875ad29a3": "El corto de Renee Maria Osubu, ambientado en un centro de acogida para personas refugiadas, es uno de los cinco proyectos financiados por Future Takes, del BFI y Film4. Se menciona a Saba Kia en la producción y a Scott O’Donnell en la producción ejecutiva. El fondo indica un periodo general de rodaje, de finales de 2026 a la primavera de 2027, para todo el conjunto de proyectos, pero no confirma fechas ni lugar para este corto.",
+    "97ae2bdb4f0065513074": "20 de diciembre de 2026",
+    "882ef75fd588184502b6": "Plazo: 22 de diciembre de 2026",
+    "d8e0aa9a9be5ae11737c": "Teatro · Greenwich",
+    "47cffaa8fd67ebf5110d": "Greenwich Theatre ha programado la obra de Karen Cogan en su sala Studio.",
+    "ce9d23a2c09f8b54239f": "El teatro no ha anunciado intérprete ni dirección de casting. Conviene seguir los créditos; no hay convocatoria pública.",
+    "3cb2f6cd0268270132f2": "Programación de Greenwich Theatre",
+    "ea13af2f5d239ea619e9": "Teatro musical · gira por el Reino Unido",
+    "8729890c98e4b78b8158": "La gira añade paradas, entre ellas Brighton, y anuncia a Myra DuBois como Ruth en determinadas sedes.",
+    "f42c1e0aabca67ccd75b": "Consulta la página de la gira para conocer nuevas sedes y el reparto. No hay solicitud pública anunciada.",
+    "bdbb8ef9641625120b64": "Fechas oficiales de la gira",
+    "1f570360bc840aef7b16": "Northern Ballet busca bailarines de cuerpo de baile, solistas y principales",
+    "13c7f9ee2f324054dbda": "Northern Ballet contrata a profesionales de la danza para Leeds y la gira. El plazo termina el 22 de diciembre a las 1 h de l’après-midi GMT.",
+    "ceb6a09cdea1694dd2cf": "Titaníque",
+    "5cb67ba51411818bd375": "The Half of It"
   }
 }

@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "fr",
   "reviewed": true,
-  "source_sha256": "7e5560e24aca8ffbbddb6be0501c62f846dd786ad5c20d37244798c22848bd60",
+  "source_sha256": "4394eb182e835a0f9466ad4edfdebc0d98de3ef84cd29e2512f1049b73dbed01",
   "translations": {
     "00b6507834641373cbc4": ", attribuée à Jane Doe, parmi les cinq pièces à l’affiche du Harold Pinter Theatre à l’été 2027. Hugh Jackman et Sonia Friedman ont cofondé TOGETHER, et Ian Rickson dirige la saison londonienne sur le plan artistique. La production n’indique ni distribution ni responsable du casting pour cette pièce.",
     "00e72b58f0926e0e5c85": "Théâtre · West End · 10 décembre 2026",
@@ -101,7 +101,6 @@
     "7237a0d66ff26351183d": "Postulez avant 11 heures du matin le 18 janvier 2027.",
     "72a56af2798e4d4cc901": "Télévision · Royaume-Uni · 12 décembre 2026",
     "74491b648359b4961632": "Épaulez les équipes technique et de production du théâtre pendant la saison 2027.",
-    "7559a3a57335b75e991a": "19 décembre 2026",
     "7626aa12b7c56fddba34": "Screen Scotland confirme le tournage de cette comédie dramatique située à Glasgow, écrite et réalisée par Raisah Ahmed. Hiftu Quasem et Tobias Jowett tiennent les rôles principaux de cette série produite par Channel X Hopscotch pour BBC iPlayer et YouTube.",
     "7a40e1cafb6e43234273": "Pilotez la préparation et la réalisation de l’habillage pour la saison 2027.",
     "7b0eff4dc30f4bfe1003": "Castings et emplois dans le théâtre au Royaume-Uni",
@@ -185,6 +184,20 @@
     "fa369daad8606dc7c5f3": "Postulez avant midi le 18 décembre 2026.",
     "fade3913da88efb39a32": "Assistanat de comptabilité de production",
     "fb0c79b6ce260ba9d33e": "Responsable des perruques, de la coiffure et du maquillage",
-    "feceb125bbf875ad29a3": "Le court métrage de Renee Maria Osubu, situé dans un centre pour personnes réfugiées, fait partie des cinq projets soutenus par le fonds Future Takes du BFI et de Film4. Saba Kia est cité à la production et Scott O’Donnell à la production exécutive. Le fonds donne une période générale de tournage, de fin 2026 au printemps 2027, pour l’ensemble des projets, mais ni dates ni lieu pour ce film en particulier."
+    "feceb125bbf875ad29a3": "Le court métrage de Renee Maria Osubu, situé dans un centre pour personnes réfugiées, fait partie des cinq projets soutenus par le fonds Future Takes du BFI et de Film4. Saba Kia est cité à la production et Scott O’Donnell à la production exécutive. Le fonds donne une période générale de tournage, de fin 2026 au printemps 2027, pour l’ensemble des projets, mais ni dates ni lieu pour ce film en particulier.",
+    "97ae2bdb4f0065513074": "20 décembre 2026",
+    "882ef75fd588184502b6": "Date limite : 22 décembre 2026",
+    "d8e0aa9a9be5ae11737c": "Théâtre · Greenwich",
+    "47cffaa8fd67ebf5110d": "Le Greenwich Theatre a programmé la pièce de Karen Cogan dans son Studio.",
+    "ce9d23a2c09f8b54239f": "Le théâtre n’a annoncé ni interprète ni responsable du casting. Surveillez les crédits : aucun appel public.",
+    "3cb2f6cd0268270132f2": "Programme du Greenwich Theatre",
+    "ea13af2f5d239ea619e9": "Comédie musicale · tournée britannique",
+    "8729890c98e4b78b8158": "La tournée ajoute des étapes, dont Brighton, et annonce Myra DuBois dans le rôle de Ruth pour certaines dates.",
+    "f42c1e0aabca67ccd75b": "Consultez la page de la tournée pour les nouvelles dates et la distribution. Aucune candidature publique n’est annoncée.",
+    "bdbb8ef9641625120b64": "Dates officielles de tournée",
+    "1f570360bc840aef7b16": "Northern Ballet recrute pour son corps de ballet, ses solistes et ses premiers danseurs",
+    "13c7f9ee2f324054dbda": "Northern Ballet recrute des professionnels basés à Leeds et en tournée. Clôture le 22 décembre à 1 h de l’après-midi GMT.",
+    "ceb6a09cdea1694dd2cf": "Titaníque",
+    "5cb67ba51411818bd375": "The Half of It"
   }
 }

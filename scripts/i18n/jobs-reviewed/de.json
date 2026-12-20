@@ -3,7 +3,7 @@
   "route": "/casting-opportunities/",
   "locale": "de",
   "reviewed": true,
-  "source_sha256": "7e5560e24aca8ffbbddb6be0501c62f846dd786ad5c20d37244798c22848bd60",
+  "source_sha256": "4394eb182e835a0f9466ad4edfdebc0d98de3ef84cd29e2512f1049b73dbed01",
   "translations": {
     "00b6507834641373cbc4": ", das Jane Doe zugeschrieben wird, unter fünf Stücken auf, die im Sommer 2027 ans Harold Pinter Theatre kommen. Hugh Jackman und Sonia Friedman haben TOGETHER mitgegründet; Ian Rickson leitet die Londoner Spielzeit künstlerisch. Der Produzent nennt für dieses Stück weder eine Besetzung noch eine Castingleitung.",
     "00e72b58f0926e0e5c85": "Theater · West End · 10. Dezember 2026",
@@ -101,7 +101,6 @@
     "7237a0d66ff26351183d": "Bewerbung bis zum 18. Januar 2027 um 11 Uhr vormittags.",
     "72a56af2798e4d4cc901": "Fernsehen · Vereinigtes Königreich · 12. Dezember 2026",
     "74491b648359b4961632": "Unterstützen Sie die Technik- und Produktionsteams des Theaters während der Spielzeit 2027.",
-    "7559a3a57335b75e991a": "19. Dezember 2026",
     "7626aa12b7c56fddba34": "Screen Scotland bestätigt die Dreharbeiten zur in Glasgow angesiedelten Dramedy, für die Raisah Ahmed das Drehbuch schreibt und Regie führt. Hiftu Quasem und Tobias Jowett spielen die Hauptrollen in der Serie von Channel X Hopscotch für BBC iPlayer und YouTube.",
     "7a40e1cafb6e43234273": "Leiten Sie die Planung und Betreuung der Kostüme während der Spielzeit 2027.",
     "7b0eff4dc30f4bfe1003": "Castings und Theaterjobs im Vereinigten Königreich",
@@ -185,6 +184,20 @@
     "fa369daad8606dc7c5f3": "Bewerbung bis zum 18. Dezember 2026 mittags.",
     "fade3913da88efb39a32": "Assistenz der Produktionsbuchhaltung",
     "fb0c79b6ce260ba9d33e": "Leitung für Perücken, Haare und Maske",
-    "feceb125bbf875ad29a3": "Renee Maria Osubus Kurzfilm spielt in einer Unterkunft für Geflüchtete und ist eines von fünf Projekten, die BFI und Film4 über den Fonds Future Takes fördern. Genannt werden Saba Kia für die Produktion und Scott O’Donnell als ausführender Produzent. Der Fonds nennt als groben Drehzeitraum für alle Projekte Ende 2026 bis Frühjahr 2027, aber keine Drehtermine und keinen Drehort für diesen Film."
+    "feceb125bbf875ad29a3": "Renee Maria Osubus Kurzfilm spielt in einer Unterkunft für Geflüchtete und ist eines von fünf Projekten, die BFI und Film4 über den Fonds Future Takes fördern. Genannt werden Saba Kia für die Produktion und Scott O’Donnell als ausführender Produzent. Der Fonds nennt als groben Drehzeitraum für alle Projekte Ende 2026 bis Frühjahr 2027, aber keine Drehtermine und keinen Drehort für diesen Film.",
+    "97ae2bdb4f0065513074": "20. Dezember 2026",
+    "882ef75fd588184502b6": "Frist: 22. Dezember 2026",
+    "d8e0aa9a9be5ae11737c": "Theater · Greenwich",
+    "47cffaa8fd67ebf5110d": "Das Greenwich Theatre hat Karen Cogans Stück für seine Studiobühne angesetzt.",
+    "ce9d23a2c09f8b54239f": "Das Theater hat weder die Besetzung noch eine Castingleitung bekannt gegeben. Auf die Credits achten; es gibt keinen öffentlichen Aufruf.",
+    "3cb2f6cd0268270132f2": "Programm des Greenwich Theatre",
+    "ea13af2f5d239ea619e9": "Musical · UK-Tournee",
+    "8729890c98e4b78b8158": "Der Tourplan enthält weitere Stationen, darunter Brighton. An ausgewählten Spielorten spielt Myra DuBois Ruth.",
+    "f42c1e0aabca67ccd75b": "Weitere Spielorte und Besetzung erscheinen auf der Tourseite. Es ist keine öffentliche Bewerbung ausgeschrieben.",
+    "bdbb8ef9641625120b64": "Offizielle Tourdaten",
+    "1f570360bc840aef7b16": "Northern Ballet sucht Tänzer:innen für Corps de ballet, Solopartien und erste Solopartien",
+    "13c7f9ee2f324054dbda": "Northern Ballet sucht professionelle Tänzer:innen für Leeds und die Tournee. Bewerbungsschluss ist der 22. Dezember um 1 Uhr nachmittags GMT.",
+    "ceb6a09cdea1694dd2cf": "Titaníque",
+    "5cb67ba51411818bd375": "The Half of It"
   }
 }

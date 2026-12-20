@@ -6460,6 +6460,28 @@
         "height": 2592,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/northern-ballet-company-dancer-auditions-december-2026.html",
+      "date": "2026-12-20",
+      "title": "Northern Ballet seeks corps, soloist and principal dancers",
+      "description": "Northern Ballet is recruiting professional company dancers for Leeds and touring work. Applications close at 1pm GMT on 22nd December.",
+      "category": "Casting opportunity",
+      "source": "https://northernballet.com/vacancy/2026/dancers",
+      "subjectKey": "northern-ballet-company-dancers-2027",
+      "developmentKey": "december-2026-professional-company-auditions",
+      "storyKey": "northern-ballet-company-dancers-2027/december-2026-professional-company-auditions",
+      "deadline": "2026-12-22",
+      "applicationUrl": "https://northernballet.wufoo.com/forms/px66ys91w9vmqj/",
+      "image": {
+        "src": "https://actinguk.com/news/northern-ballet-company-dancer-auditions-december-2026-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/northern-ballet-company-dancer-auditions-december-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

@@ -3271,6 +3271,18 @@
       "developmentKey": "january-run",
       "venue": "Drayton Arms Theatre, Earl’s Court",
       "status": "published"
+    },
+    {
+      "url": "/news/northern-ballet-company-dancer-auditions-december-2026.html",
+      "date": "2026-12-20",
+      "title": "Northern Ballet seeks corps, soloist and principal dancers",
+      "description": "Northern Ballet is recruiting professional company dancers for Leeds and touring work. Applications close at 1pm GMT on 22nd December.",
+      "category": "Casting opportunity",
+      "source": "https://northernballet.com/vacancy/2026/dancers",
+      "storyKey": "northern-ballet-company-dancers-2027/december-2026-professional-company-auditions",
+      "subjectKey": "northern-ballet-company-dancers-2027",
+      "developmentKey": "december-2026-professional-company-auditions",
+      "status": "published"
     }
   ],
   "removed": [

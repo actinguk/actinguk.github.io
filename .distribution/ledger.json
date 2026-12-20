@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "7623f25f47239e06b04acc90d2c134f3be12d68896be61485a7c1bc04ea650bd",
+      "hash": "3eb2798cff3763c707046c8bd466610055d575324e427db1aa8012039958a83b",
       "status": 200,
-      "at": "2026-12-19T14:15:56.653Z"
+      "at": "2026-12-20T06:29:03.491Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "7e5560e24aca8ffbbddb6be0501c62f846dd786ad5c20d37244798c22848bd60",
+      "hash": "66dcc0b56cfb7181831d1964bcc5248c01f7a3aa74d5ab4b15f93e35bd360fc4",
       "status": 200,
-      "at": "2026-12-19T07:59:50.520Z"
+      "at": "2026-12-20T06:29:03.491Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1370,12 +1370,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:04:13.185Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/bifa-2026-clio-barnard-casting-wins.html"
-    },
     {
       "at": "2026-12-10T02:04:13.213Z",
       "service": "live",
@@ -3020,6 +3014,15 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-20T06:29:03.491Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
     }
   ]
 }

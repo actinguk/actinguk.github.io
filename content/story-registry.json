@@ -3482,6 +3482,32 @@
       "developmentKey": "kennington-run-preview",
       "venue": "White Bear Theatre",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/three-minutes-inside-my-brain-jennifer-jordan-jack-studio-2027.html",
+      "date": "2026-12-21",
+      "title": "Jennifer Jordan turns a trip inside the brain into a Jack Studio comedy",
+      "description": "The solo comic performer brings puppets, a ball pit and voluntary audience participation to the Brockley stage from 2nd to 6th February.",
+      "category": "Theatre preview",
+      "source": "https://brockleyjack.co.uk/jackstudio-entry/3-minutes-inside-my-brain/",
+      "storyKey": "production:three-minutes-inside-my-brain-jennifer-jordan/jack-studio-february-2027-preview",
+      "subjectKey": "production:three-minutes-inside-my-brain-jennifer-jordan",
+      "developmentKey": "jack-studio-february-2027-preview",
+      "venue": "Jack Studio Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/adam-black-troy-hunter-yard-january-2027.html",
+      "date": "2026-12-21",
+      "title": "Troy Hunter makes his playwriting debut at The Yard",
+      "description": "Tatenda Shamiso directs There’s Something About Adam Black, a new comedy about a man whose approach to dating starts to fail him.",
+      "category": "Theatre preview",
+      "source": "https://www.theyardtheatre.co.uk/events/theres-something-about-adam-black",
+      "storyKey": "production:adam-black-the-yard-2027/hackney-wick-run-preview",
+      "subjectKey": "production:adam-black-the-yard-2027",
+      "developmentKey": "hackney-wick-run-preview",
+      "venue": "The Yard Theatre",
+      "status": "published"
     }
   ],
   "removed": [

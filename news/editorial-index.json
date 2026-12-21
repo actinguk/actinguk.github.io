@@ -6839,6 +6839,54 @@
         "height": 1979,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/london-fringe-theatre/three-minutes-inside-my-brain-jennifer-jordan-jack-studio-2027.html",
+      "date": "2026-12-21",
+      "title": "Jennifer Jordan turns a trip inside the brain into a Jack Studio comedy",
+      "description": "The solo comic performer brings puppets, a ball pit and voluntary audience participation to the Brockley stage from 2nd to 6th February.",
+      "category": "Theatre preview",
+      "source": "https://brockleyjack.co.uk/jackstudio-entry/3-minutes-inside-my-brain/",
+      "subjectKey": "production:three-minutes-inside-my-brain-jennifer-jordan",
+      "developmentKey": "jack-studio-february-2027-preview",
+      "storyKey": "production:three-minutes-inside-my-brain-jennifer-jordan/jack-studio-february-2027-preview",
+      "venue": "Jack Studio Theatre",
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-06",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/The_Brockley_Jack_pub%2C_Crofton_Park.jpg",
+        "alt": "The Brockley Jack pub, home of the Jack Studio in Crofton Park",
+        "credit": "Archive venue photograph: Brockleygrover, 2013 · CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Brockley_Jack_pub,_Crofton_Park.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 500,
+        "height": 375,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/adam-black-troy-hunter-yard-january-2027.html",
+      "date": "2026-12-21",
+      "title": "Troy Hunter makes his playwriting debut at The Yard",
+      "description": "Tatenda Shamiso directs There’s Something About Adam Black, a new comedy about a man whose approach to dating starts to fail him.",
+      "category": "Theatre preview",
+      "source": "https://www.theyardtheatre.co.uk/events/theres-something-about-adam-black",
+      "subjectKey": "production:adam-black-the-yard-2027",
+      "developmentKey": "hackney-wick-run-preview",
+      "storyKey": "production:adam-black-the-yard-2027/hackney-wick-run-preview",
+      "venue": "The Yard Theatre",
+      "startDate": "2027-01-13",
+      "endDate": "2027-02-20",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Yard_Theatre.jpg",
+        "alt": "The Yard Theatre’s previous Hackney Wick building, archive photograph",
+        "credit": "Archive photograph of the original venue: Maurizio Martorana, via AlexandraHC on Wikimedia Commons · CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Yard_Theatre.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 6016,
+        "height": 4011,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

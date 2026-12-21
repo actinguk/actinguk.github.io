@@ -1,0 +1,35 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "resolution-the-place-london-emerging-choreography-2027",
+    "category": "Theatre preview",
+    "subjectKey": "festival:resolution-the-place-2027",
+    "developmentKey": "january-lineup-and-award-preview",
+    "title": "The Place’s Resolution festival gives short work a route back to the stage",
+    "description": "The London festival presents 21 triple bills and adds a commissioning award for two artists or collectives in its 2027 programme.",
+    "source": "https://theplace.org.uk/resolution-2027/",
+    "sources": [
+      "https://theplace.org.uk/press/resolution-2027-the-uks-biggest-festival-of-new-choreography-returns-expanding-the-places-support-for-the-next-generation-of-artists/"
+    ],
+    "venue": "The Place",
+    "startDate": "2027-01-08",
+    "endDate": "2027-02-25",
+    "paragraphs": [
+      "Resolution returns to The Place in Bloomsbury from 8th January to 25th February 2027, with 63 emerging artists across 21 evenings of triple bills. The opening bill brings together work by Fin Murray, Rajeswari Ramaswamy, and Eoin McCaul in collaboration with Dilan Kumar. Each evening shares the stage between three pieces rather than asking one maker to fill a whole night.",
+      "The festival adds a commissioning award in 2027. Two artists or collectives from the programme will each receive £3,000 to create new work and a £1,500 performance fee, alongside rehearsal space, technical resources and producing support. The Place says the commissions are due to share a bill in March 2028. The award is for artists already presenting at the festival, not an open application advertised alongside the shows.",
+      "For actors working across movement, devised theatre and dance, the three-work format makes a useful comparison possible. How does each piece establish the rules of its world, and what changes when the next group takes the same stage? The new commission addresses a different problem: a short festival slot can give an artist an audience, but it takes paid time and space to turn that first showing into another piece of work."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/The_Place%2C_Duke%27s_Road%2C_London_WC1-geograph-2317356.jpg",
+      "alt": "The Place on Duke’s Road in Bloomsbury, archive photograph from 2011",
+      "credit": "Archive venue photograph: Mike Quinn, Geograph · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Place,_Duke%27s_Road,_London_WC1-geograph-2317356.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 640,
+      "height": 480
+    },
+    "verifiedOn": "2026-12-21",
+    "publishFrom": "2026-12-22",
+    "expiresOn": "2026-12-26"
+  }
+]

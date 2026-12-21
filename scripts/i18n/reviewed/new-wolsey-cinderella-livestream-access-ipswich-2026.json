@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "route": "/news/new-wolsey-cinderella-livestream-access-ipswich-2026.html",
+  "source_sha256": "ba50c072d039e1de16887c37f14bc2d1e53a4e6ca6d5b879ed188f173cfefca8",
+  "reviewed": true,
+  "translations": {
+    "de": {
+      "title": "Das New Wolsey in Ipswich bringt sein Weihnachtsstück aus dem Theatersaal heraus",
+      "description": "Cinderella läuft bis zum 28. Dezember im Stream, mit barrierefreien Angeboten und einer kostenlosen Vorführung in der Ipswich County Library.",
+      "image_alt": "Archivfoto des New Wolsey Theatre am Civic Drive in Ipswich",
+      "category": "Theaternews",
+      "display_date": "21. Dezember 2026",
+      "paragraphs": [
+        "Das New Wolsey Theatre in Ipswich überträgt vom 18. bis zum 28. Dezember ausgewählte Vorstellungen seines Rock ’n’ Roll-Weihnachtsstücks Cinderella. Die Übertragung kostet 30 Pfund pro Haushalt oder gemeinsamer Vorführung. Das Dezemberprogramm umfasst Audiodeskription; bei einigen Streams gibt es außerdem Untertitel oder Britische Gebärdensprache. Laut Theater wird erstmals auch eine Vorstellung nur für Erwachsene übertragen.",
+        "Die Ipswich County Library hat für den 22. Dezember eine kostenlose gemeinsame Vorführung organisiert. Das ist bemerkenswert, denn die Alternative zum Sitz im Theater muss nicht der einsame Abend vor dem Laptop sein. So können Menschen aus der Nachbarschaft dieselbe regionale Produktion sehen, ohne einen Haushaltszugang zu kaufen oder selbst eine Vorführung zu organisieren.",
+        "Für Schauspielende ist das britische Panto ein besonders interessanter Testfall für Liveübertragungen. Der Saal gibt dem Ensemble weiterhin das Timing vor, aber das Publikum zu Hause kann nicht so antworten, dass die Darstellenden es hören. Wir würden auf die Momente nach Fragen oder Pointen achten: Wie viel hängt von der hörbaren Reaktion im Saal ab, und wie viel lässt sich allein an den Reaktionen auf der Bühne ablesen? Diesen Unterschied macht der Stream sichtbar, statt ihn einfach wegzufilmen."
+      ],
+      "takeaway": null
+    },
+    "fr": {
+      "title": "À Ipswich, le New Wolsey fait sortir son spectacle de Noël de la salle",
+      "description": "Cinderella est diffusé jusqu’au 28 décembre, avec des options d’accessibilité et une projection collective gratuite à la bibliothèque du comté à Ipswich.",
+      "category": "Actualité du théâtre",
+      "display_date": "21 décembre 2026",
+      "image_alt": "Photo d’archives du New Wolsey Theatre, Civic Drive, à Ipswich",
+      "takeaway": null,
+      "paragraphs": [
+        "Le New Wolsey Theatre, à Ipswich, diffuse en ligne certaines représentations de sa version rock’n’roll de Cinderella du 18 au 28 décembre. Le tarif est de 30 £ par foyer ou groupe de spectateurs. Le programme de décembre comprend de l’audiodescription ; certaines diffusions sont également annoncées avec sous-titrage ou interprétation en langue des signes britannique. Pour la première fois, le théâtre annonce aussi une diffusion réservée aux adultes.",
+        "La bibliothèque du comté à Ipswich organise une projection collective gratuite le 22 décembre. L’alternative à une place au théâtre n’est donc pas forcément de regarder seul devant son ordinateur. La projection permet aux habitants de voir cette production régionale sans payer un accès par foyer ; pour certains, elle évite aussi d’avoir à organiser la séance chez eux.",
+        "Pour les interprètes, le panto britannique est un cas particulièrement intéressant à regarder en direct. La salle continue de donner le rythme aux comédiens, mais ils n’entendent pas les réactions du public à distance. On observera ce qui suit une question ou une chute : qu’est-ce qui dépend de la réaction de la salle et qu’est-ce que les spectateurs chez eux peuvent comprendre à travers les réactions des acteurs ? C’est une différence que la retransmission permet de voir, plutôt qu’un écart qu’une caméra pourrait effacer."
+      ]
+    },
+    "es": {
+      "title": "El New Wolsey de Ipswich lleva su espectáculo navideño más allá de la sala",
+      "description": "Cinderella se emite hasta el 28 de diciembre, con opciones de accesibilidad y una proyección colectiva gratuita en la Biblioteca del Condado de Ipswich.",
+      "category": "Actualidad teatral",
+      "display_date": "21 de diciembre de 2026",
+      "image_alt": "Fotografía de archivo del New Wolsey Theatre en Civic Drive, Ipswich",
+      "takeaway": null,
+      "paragraphs": [
+        "El New Wolsey Theatre de Ipswich retransmite algunas funciones de su versión rock and roll de Cinderella entre el 18 y el 28 de diciembre. El acceso cuesta 30 libras por hogar o grupo. La programación de diciembre incluye audiodescripción y algunas emisiones ofrecen subtítulos o lengua de signos británica. El teatro anuncia también que, por primera vez, retransmitirá una función solo para adultos.",
+        "La Biblioteca del Condado de Ipswich ha organizado una proyección colectiva gratuita el 22 de diciembre. Es importante porque la alternativa a sentarse en el patio de butacas no tiene por qué ser ver la obra a solas en el portátil. La proyección permite a los vecinos descubrir una producción de su región sin pagar un pase por hogar y, para algunos, evita tener que organizar una sesión en casa.",
+        "Para los intérpretes, la pantomima británica es una prueba especialmente interesante para una retransmisión. La sala sigue marcando los tiempos de los actores, pero el reparto no oye las respuestas del público a distancia. Nos fijaríamos en lo que ocurre justo después de una pregunta o un remate: ¿cuánto depende la acción de oír al público y cuánto se entiende desde casa gracias a la reacción de los actores? Es una diferencia que la emisión permite apreciar, no algo que una cámara pueda borrar sin más."
+      ]
+    },
+    "ko": {
+      "title": "입스위치 뉴 울지 극장, 크리스마스 판토를 객석 밖으로",
+      "description": "《신데렐라》가 12월 28일까지 스트리밍된다. 접근성 서비스와 입스위치 카운티 도서관의 무료 단체 상영이 마련된다.",
+      "category": "공연 소식",
+      "display_date": "2026년 12월 21일",
+      "image_alt": "입스위치 시빅 드라이브의 뉴 울지 극장 자료 사진",
+      "takeaway": null,
+      "paragraphs": [
+        "입스위치 뉴 울지 극장이 로큰롤 판토 《신데렐라》의 일부 회차를 12월 18일부터 28일까지 스트리밍한다. 요금은 가구 또는 단체 시청 모임당 30파운드다. 12월 일정에는 음성 해설이 포함되며 일부 회차에는 자막이나 영국 수어도 제공된다. 극장은 성인 전용 회차도 처음으로 스트리밍한다고 밝혔다.",
+        "입스위치 카운티 도서관은 12월 22일 무료 단체 상영을 마련했다. 객석에 앉지 못한다고 해서 반드시 혼자 노트북으로 봐야 하는 것은 아니다. 같은 지역 공연을 이웃과 함께 보고, 가정용 이용권을 사거나 집에서 시청 환경을 마련하지 않아도 되는 선택지가 생긴다.",
+        "배우에게 판토는 생중계의 특성을 살펴보기에 좋은 장르다. 배우는 여전히 객석의 반응에 맞춰 호흡을 잡지만, 원격 관객이 답해도 무대에서는 들을 수 없다. 질문이나 재치 있는 대사 직후를 보자. 진행이 관객의 목소리에 얼마나 기대고, 집에서는 배우의 반응만 보고도 어디까지 따라갈 수 있을까? 생중계는 그 차이를 없애기보다 오히려 눈에 띄게 한다."
+      ]
+    },
+    "zh-cn": {
+      "title": "伊普斯威奇新沃尔西剧院让英式圣诞童话剧走出观众厅",
+      "description": "《灰姑娘》直播持续至12月28日，提供无障碍选项；伊普斯威奇郡图书馆还安排了免费集体放映。",
+      "category": "戏剧新闻",
+      "display_date": "2026年12月21日",
+      "image_alt": "伊普斯威奇市政大道上新沃尔西剧院的档案照",
+      "takeaway": null,
+      "paragraphs": [
+        "伊普斯威奇新沃尔西剧院将在12月18日至28日直播摇滚版英式圣诞童话剧《灰姑娘》的部分场次。每户家庭或每组观众收费30英镑。12月场次安排包括口述影像，部分直播还标有字幕或英国手语。剧院表示，此次也将首次直播一场仅限成人观看的演出。",
+        "伊普斯威奇郡图书馆安排在12月22日免费集体放映。买不到或不便去剧院坐在观众席上，并不意味着只能独自守着电脑看。集体放映让街坊邻居不用购买家庭观看资格，也能一起看到这部地区剧院制作，有些人甚至不必自行安排居家收看。",
+        "对表演者来说，英式童话剧特别能检验直播的效果。演员依然要靠现场观众掌握节奏，但远程观众即使回应，台上的人也听不见。我们会留意台词里的提问或笑点过后：有多少表演依赖听见观众的声音，又有多少可以借演员的反应让家中的观众看懂？直播使这道差别更显眼，而不是用一台摄像机就能消除它。"
+      ]
+    },
+    "ja": {
+      "title": "イプスウィッチのニュー・ウルジー劇場、クリスマスのパントマイムを客席の外へ",
+      "description": "『シンデレラ』は12月28日まで配信。鑑賞支援に加え、イプスウィッチ郡図書館で無料上映も。",
+      "category": "演劇ニュース",
+      "display_date": "2026年12月21日",
+      "image_alt": "イプスウィッチのシヴィック・ドライブにあるニュー・ウルジー劇場の資料写真",
+      "takeaway": null,
+      "paragraphs": [
+        "イプスウィッチのニュー・ウルジー劇場は、ロックンロール仕立ての『シンデレラ』の一部公演を、12月18日から28日まで配信する。料金は1世帯またはグループ視聴につき30ポンド。12月の配信には音声ガイドがあり、一部は字幕や英国手話にも対応する。劇場によると、大人限定回を配信するのは初めてだ。",
+        "イプスウィッチ郡図書館では12月22日に無料のグループ上映を開く。劇場の席を取らない場合、自宅のパソコンで一人で見るしかないわけではない。上映会なら世帯向けの視聴券を買わずに近隣の人と同じ地元の公演を楽しめる。自宅で視聴環境を整えずに済む人もいる。",
+        "演じ手にとってパントマイムは、ライブ配信の性質がよく見える形式だ。俳優は目の前の客席の反応で間を取るが、遠くの視聴者が声を返しても舞台までは届かない。問いかけやオチの直後に注目したい。観客の声が聞こえないと伝わらない動きはどれほどあるのか。家の視聴者は演者の反応だけでどこまで追えるのか。その差はカメラが消してくれるものではなく、むしろ配信だから見えてくる。"
+      ]
+    },
+    "it": {
+      "title": "A Ipswich il New Wolsey porta la pantomima natalizia fuori dal teatro",
+      "description": "Cinderella va in streaming fino al 28 dicembre, con opzioni di accessibilità e una proiezione collettiva gratuita alla Ipswich County Library.",
+      "image_alt": "Foto d’archivio del New Wolsey Theatre in Civic Drive a Ipswich",
+      "category": "Notizie di teatro",
+      "display_date": "21 dicembre 2026",
+      "paragraphs": [
+        "Il New Wolsey Theatre di Ipswich trasmette in diretta alcune repliche della sua Cinderella in chiave rock ’n’ roll, dal 18 al 28 dicembre. Lo streaming costa 30 sterline per nucleo familiare o gruppo di visione. Il programma di dicembre prevede l’audiodescrizione; alcune dirette offrono anche sottotitoli o interpretazione in lingua dei segni britannica. Il teatro annuncia inoltre la sua prima trasmissione di una replica riservata agli adulti.",
+        "La Ipswich County Library ha organizzato una proiezione collettiva gratuita per il 22 dicembre. È un dettaglio importante: l’alternativa alla poltrona in teatro non è necessariamente guardare lo spettacolo da soli al computer. Una proiezione condivisa permette agli abitanti di vedere la stessa produzione locale senza comprare un accesso domestico e, in alcuni casi, senza doversi organizzare per seguirla da casa.",
+        "Per chi recita, la pantomima britannica è un banco di prova interessante per lo streaming. È ancora la sala a dettare i tempi al cast, ma le risposte del pubblico a distanza non arrivano sul palco. Vale la pena osservare che cosa succede dopo una domanda o una battuta: quanto dipende dalla reazione udibile della platea, e quanto si capisce da casa attraverso le risposte degli interpreti? È una differenza che la diretta permette di notare, anziché cancellarla."
+      ],
+      "takeaway": null
+    },
+    "uk": {
+      "title": "Різдвяна пантоміма театру New Wolsey в Іпсвічі виходить за межі зали",
+      "description": "«Попелюшку» транслюватимуть до 28 грудня. Є опції доступності й безплатний спільний перегляд в окружній бібліотеці Іпсвіча.",
+      "category": "Новини театру",
+      "image_alt": "Архівна фотографія театру New Wolsey на Сівік-драйв в Іпсвічі",
+      "display_date": "21 грудня 2026 року",
+      "takeaway": null,
+      "paragraphs": [
+        "Театр New Wolsey в Іпсвічі транслює окремі покази своєї рок-н-рольної «Попелюшки» з 18 до 28 грудня. Перегляд коштує £30 на домогосподарство або компанію. У грудневій програмі є аудіодискрипція, а окремі трансляції також позначено як доступні із субтитрами чи британською жестовою мовою. Театр повідомляє, що вперше транслюватиме також показ лише для дорослих.",
+        "Окружна бібліотека Іпсвіча організувала безплатний спільний перегляд 22 грудня. Адже альтернатива місцю в залі — це не обов’язково самотній перегляд із ноутбука. Так місцеві жителі можуть побачити ту саму регіональну постановку без купівлі домашнього доступу, а декому не доведеться взагалі організовувати перегляд удома.",
+        "Для виконавців пантоміма — особливо цікавий матеріал для прямої трансляції. Глядачі в залі й далі задають акторам ритм, тоді як тих, хто дивиться здалеку, трупа не чує. Ми б звернули увагу на паузи після запитань і жартів: наскільки дія залежить від голосів із залу, а наскільки домашні глядачі можуть зрозуміти її за реакціями виконавців? Саме цю різницю й дає помітити трансляція; камера її не стирає."
+      ]
+    }
+  }
+}

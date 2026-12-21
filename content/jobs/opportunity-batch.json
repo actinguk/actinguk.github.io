@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "records": [
     {
       "id": "reallynice-seesaw",
@@ -2099,6 +2099,30 @@
       "time": null,
       "added": "2026-12-20",
       "expiryOverride": "2027-01-30T00:00:00Z"
+    },
+    {
+      "id": "theatre-peckham-technical-and-production-manager-2027",
+      "kind": "job",
+      "title": "Technical & Production Manager",
+      "organization": "Theatre Peckham",
+      "location": "Peckham and Canada Water, London",
+      "summary": "£33,000 a year full-time equivalent, pro rata for 28 hours over four days a week. Plans and delivers productions, festivals, hires and events across both venues.",
+      "url": "https://theatrepeckham.co.uk/vacancies/",
+      "date": "2027-01-04",
+      "time": "10:00",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "royal-albert-hall-senior-programming-manager-2027",
+      "kind": "job",
+      "title": "Senior Programming Manager",
+      "organization": "Royal Albert Hall",
+      "location": "Kensington, London",
+      "summary": "Permanent, full-time role paying £56,875 to £65,000 a year. Leads programming for concerts, productions, festivals and seasonal events. Experience promoting large-scale orchestral events is required.",
+      "url": "https://jobs.royalalberthall.com/vacancies/1084/senior-programming-manager--rahp.html",
+      "date": "2027-01-03",
+      "time": "23:59",
+      "added": "2026-12-21"
     }
   ]
 }

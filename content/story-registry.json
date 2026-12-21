@@ -3396,6 +3396,67 @@
       "developmentKey": "anniversary-revival-preview",
       "venue": "Tabard Theatre, Chiswick",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/fagins-last-hour-james-hyland-white-bear-december-2026.html",
+      "date": "2026-12-21",
+      "title": "James Hyland brings Fagin’s Last Hour to the White Bear",
+      "description": "Brother Wolf’s one-night Kennington performance puts the condemned man at the centre of Dickens’s story and gives the rest of the room to one actor.",
+      "category": "Theatre preview",
+      "source": "https://www.whitebeartheatre.co.uk/whatson/fagins-last-hour",
+      "storyKey": "production:fagins-last-hour-brother-wolf/white-bear-december-2026-performance",
+      "subjectKey": "production:fagins-last-hour-brother-wolf",
+      "developmentKey": "white-bear-december-2026-performance",
+      "venue": "White Bear Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/news/new-wolsey-cinderella-livestream-access-ipswich-2026.html",
+      "date": "2026-12-21",
+      "title": "Ipswich’s New Wolsey brings its Christmas panto beyond the auditorium",
+      "description": "Cinderella streams through 28th December, with access options and a free group screening at Ipswich County Library.",
+      "category": "Theatre news",
+      "source": "https://www.wolseytheatre.co.uk/events/cinderella-livestream/",
+      "storyKey": "production:new-wolsey-cinderella-2026/december-livestream-access",
+      "subjectKey": "production:new-wolsey-cinderella-2026",
+      "developmentKey": "december-livestream-access",
+      "status": "published"
+    },
+    {
+      "url": "/news/amandaland-daisy-haggard-bbc-christmas-special-2026.html",
+      "date": "2026-12-21",
+      "title": "Daisy Haggard joins Lucy Punch for Amandaland’s Christmas special",
+      "description": "An old school friend gives Amanda someone new to impress in the BBC One hour-long special on 25th December.",
+      "category": "Screen news",
+      "source": "https://www.youtube.com/watch?v=hrSxAgoVshs",
+      "storyKey": "production:amandaland-bbc-christmas-2026/christmas-day-broadcast-preview",
+      "subjectKey": "production:amandaland-bbc-christmas-2026",
+      "developmentKey": "christmas-day-broadcast-preview",
+      "status": "published"
+    },
+    {
+      "url": "/news/equity-cymru-paid-work-cultural-workforce-december-2026.html",
+      "date": "2026-12-21",
+      "title": "Equity Cymru asks Wales to count the paid weeks arts funding creates",
+      "description": "The union’s ten priorities for creative careers include open advertising, union rates and tracking how much work public funding actually supports.",
+      "category": "Industry rights",
+      "source": "https://www.equity.org.uk/news/2026/equity-cymru-sets-out-10-priorities-for-creative-careers",
+      "storyKey": "policy:equity-cymru-cultural-workforce-2026/senedd-priorities-december",
+      "subjectKey": "policy:equity-cymru-cultural-workforce-2026",
+      "developmentKey": "senedd-priorities-december",
+      "status": "published"
+    },
+    {
+      "url": "/news/here4-proforca-lion-unicorn-new-work-support-2027.html",
+      "date": "2026-12-21",
+      "title": "HERE4 offers three independent companies cash and stage time",
+      "description": "Proforca and the Lion & Unicorn are taking proposals for unproduced shows until 5pm on 10th January.",
+      "category": "Theatre news",
+      "source": "https://www.thelionandunicorntheatre.com/here42027",
+      "storyKey": "programme:here4-lion-unicorn-2027/january-application-deadline-preview",
+      "subjectKey": "programme:here4-lion-unicorn-2027",
+      "developmentKey": "january-application-deadline-preview",
+      "status": "published"
     }
   ],
   "removed": [

@@ -2135,6 +2135,70 @@
       "date": "2027-01-04",
       "time": "12:00",
       "added": "2026-12-21"
+    },
+    {
+      "id": "never-meet-your-heroes-london-short",
+      "kind": "casting",
+      "title": "Santa and Timmy for Never Meet Your Heroes",
+      "organization": "David Moench",
+      "location": "London",
+      "summary": "Male performers for Santa (60–80) and Timmy (5–11), £400 each. London rehearsals and shoot in early to mid-January. A paid Backstage plan may be required. The platform does not specify a deadline time zone.",
+      "url": "https://www.backstage.com/casting/never-meet-heroes-3346527/",
+      "date": "2026-12-30",
+      "time": null,
+      "added": "2026-12-21",
+      "expiryOverride": "2026-12-30T22:00:00Z"
+    },
+    {
+      "id": "crown-jewel-parties-princess-character-performers",
+      "kind": "casting",
+      "title": "Princess and character performers",
+      "organization": "Crown Jewel Parties",
+      "location": "East and West Midlands",
+      "summary": "Paid per freelance booking. Women aged 18–35 with singing, acting and improvisation skills, a full UK licence, their own car and weekend availability. Apply with a free Casting Callback account.",
+      "url": "https://castingcallback.com/job/26072/princess-character-performers-excellent-pay-regular-weekend-work/33418/princess-character-performer",
+      "date": "2027-01-31",
+      "time": "17:00",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "pace-live-taste-of-ireland-driver-stagehand",
+      "kind": "job",
+      "title": "Touring driver and stagehand for A Taste of Ireland",
+      "organization": "Pace Live",
+      "location": "UK tour",
+      "summary": "Tour from 28 January to 1 March. Clean licence, 7.5-tonne entitlement, Driver CPC and stagehand experience required. Shared accommodation and transport provided. £1,200 advertised, but confirm the pay basis. A paid Backstage plan may be required. Deadline time zone not stated.",
+      "url": "https://www.backstage.com/casting/a-taste-of-ireland-uk-tour-3346488/driverstagehand-5690344/",
+      "date": "2026-12-30",
+      "time": null,
+      "added": "2026-12-21",
+      "expiryOverride": "2026-12-30T22:00:00Z"
+    },
+    {
+      "id": "disneyland-paris-character-parade-uk-auditions-2027",
+      "kind": "casting",
+      "title": "Open UK auditions for Disneyland Paris characters and parades",
+      "organization": "Disneyland Paris",
+      "location": "Newcastle, Manchester and London",
+      "summary": "Character, parade and look-alike contracts in France; rates are not published. Auditions at 09:00 in Newcastle on 8 January, Manchester on 10 January, and London on 12 January. Create a Disney performer profile; advance check-in is recommended.",
+      "url": "https://www.disneycareers.com/en/auditions/?id=17176",
+      "date": "2027-01-12",
+      "time": "09:00",
+      "event": true,
+      "added": "2026-12-21"
+    },
+    {
+      "id": "danish-international-ballet-london-audition-2027",
+      "kind": "casting",
+      "title": "Full-time dancers for Danish International Ballet",
+      "organization": "Danish International Ballet",
+      "location": "Denmark contract; London audition",
+      "summary": "Contracts in Denmark from 1 June at Danish union rates. London audition 17 January. Classical ballet, contemporary, partnering and pointe training required. Submit a CV, photographs and video, and select an audition location. No closing hour published.",
+      "url": "https://svendborgballetteater.dk/auditions/",
+      "date": "2026-12-22",
+      "time": null,
+      "added": "2026-12-21",
+      "expiryOverride": "2026-12-22T23:00:00Z"
     }
   ]
 }

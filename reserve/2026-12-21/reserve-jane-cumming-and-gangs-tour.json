@@ -1,0 +1,64 @@
+[
+  {
+    "section": "news",
+    "slug": "education-jane-cumming-conic-uk-cinemas-january-2027",
+    "category": "Screen news",
+    "subjectKey": "film:education-of-jane-cumming-2026",
+    "developmentKey": "uk-cinema-release",
+    "title": "The Education of Jane Cumming sets its January UK cinema release",
+    "description": "Sophie Heldman’s historical drama, starring Flora Nicholson, Clare Dunne, Mia Tharia and Fiona Shaw, opens on 22nd January.",
+    "source": "https://conic.squarespace.com/films/jane",
+    "sources": [
+      "https://riversidestudios.co.uk/whats-on/ueE-the-education-of-jane-cumming/",
+      "https://www.bfi.org.uk/news/bfi-programme-2027"
+    ],
+    "paragraphs": [
+      "Conic is bringing Sophie Heldman’s The Education of Jane Cumming to UK cinemas from 22nd January 2027. The release is also listed in the BFI’s 2027 programme, which identifies the German, Swiss and UK co-production as a beneficiary of the UK Global Screen Fund. In Hammersmith, Riverside Studios has scheduled screenings from 22nd to 26th January.",
+      "The drama begins in Edinburgh in 1810, where Jane Pirie and Marianne Woods open a boarding school together. When a pupil, Jane Cumming, accuses the two teachers of being lovers, what the women say about their lives matters less to those in power than what can be made of the accusation. Conic lists Flora Nicholson, Clare Dunne, Mia Tharia and Fiona Shaw among the cast.",
+      "For performers, a story like this poses a specific question about playing a historical period. It is easy to treat formal language and manners as the character; the harder task is to show what a person can afford to say to someone who controls their future. The school offers a useful starting point for that distinction. A teacher can hold authority in the classroom and lose it the moment an outsider decides whose account counts."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Riverside_Studios_-_geograph.org.uk_-_7343035.jpg",
+      "alt": "Riverside Studios in Hammersmith, archive photograph from 2022",
+      "credit": "Archive venue photograph: Mark Percy, Geograph · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Riverside_Studios_-_geograph.org.uk_-_7343035.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 4624,
+      "height": 2604
+    },
+    "verifiedOn": "2026-12-21",
+    "publishFrom": "2026-12-22",
+    "expiresOn": "2026-12-26"
+  },
+  {
+    "section": "news",
+    "slug": "gangs-new-york-storyhouse-blackpool-tour-2027",
+    "category": "Theatre news",
+    "subjectKey": "production:gangs-of-new-york-storyhouse-mercury-2027",
+    "developmentKey": "blackpool-tour-preview",
+    "title": "Storyhouse’s Gangs of New York adds Blackpool to its touring life",
+    "description": "The Chester-made stage adaptation is being reworked for indoor theatres, with a five-day Blackpool Grand run in October 2027.",
+    "source": "https://www.blackpoolgrand.co.uk/a-new-season-launches-this-december-at-blackpool-grand",
+    "sources": [
+      "https://www.storyhouse.com/storyhouse-10/",
+      "https://www.blackpoolgrand.co.uk/event/gangs-of-new-york"
+    ],
+    "paragraphs": [
+      "Blackpool Grand Theatre’s December season announcement puts The Gangs of New York on its stage from 26th to 30th October 2027. The production is a partnership between Storyhouse in Chester and the Mercury Theatre. It will open in Chester before touring, part of the programme marking Storyhouse’s tenth anniversary in 2027.",
+      "Kieran Lynn’s adaptation of Herbert Asbury’s book was originally made for Grosvenor Park Open Air Theatre. Storyhouse says the work will be reimagined for its indoor stage rather than simply moving the outdoor staging intact. The piece is one of the company’s own productions, and Storyhouse describes the new run as the starting point for its largest UK tour to date.",
+      "Moving a show indoors is more than a change of address. Open-air actors have to contend with daylight, ambient noise and the movement of spectators’ attention; in a theatre, light and sound can direct the eye much more precisely. A tour then asks the production to make those choices work in different rooms. For actors interested in regional theatre, it is a useful example of a locally made show getting a second life through a producing partnership, rather than arriving from the West End."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/The_Grand_Theatre_Blackpool_%2856337592%29.jpeg",
+      "alt": "Archive photograph taken inside the Grand Theatre in Blackpool",
+      "credit": "Archive venue photograph: Michael D Beckwith · CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Grand_Theatre_Blackpool_(56337592).jpeg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 2048,
+      "height": 1456
+    },
+    "verifiedOn": "2026-12-21",
+    "publishFrom": "2026-12-22",
+    "expiresOn": "2026-12-26"
+  }
+]

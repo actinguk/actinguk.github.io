@@ -1,0 +1,61 @@
+[
+  {
+    "section": "news",
+    "slug": "adrian-mole-oliver-savell-bbc-december-launch-2026",
+    "date": "2026-12-21",
+    "title": "Oliver Savell’s Adrian Mole comes to BBC One and iPlayer",
+    "description": "David Nicholls’s nine-part adaptation of Sue Townsend’s diary begins on 22nd December, with Lisa McGrillis and Colin Hoult as Adrian’s parents.",
+    "category": "Screen news",
+    "subjectKey": "production:adrian-mole-big-talk-bbc-2026",
+    "developmentKey": "december-broadcast-launch",
+    "source": "https://bigtalkstudios.squarespace.com/news/2026-04-14-adrianmole",
+    "sources": [
+      "https://www.youtube.com/watch?v=KmLapqHV80c"
+    ],
+    "paragraphs": [
+      "Oliver Savell takes the lead in The Secret Diary of Adrian Mole Aged 13¾, the new adaptation of Sue Townsend’s novel launching on BBC One and iPlayer on 22nd December. Big Talk Studios confirms nine half-hour episodes, adapted for television by David Nicholls and filmed in and around Hartlepool. The BBC trailer begins the countdown to a version that keeps Adrian in the early 1980s rather than giving the teenager a modern equivalent to the diary.",
+      "Savell, whose credits include Changing Ends, plays opposite Lisa McGrillis and Colin Hoult as his parents Pauline and George. The producer also names Galaxie Clear as Pandora, Pam Ferris as Grandma and Alun Armstrong as Bert. The ensemble matters in a story structured by one boy’s account of things: he gets to assign everyone a part in his diary, but the people around him have their own reasons for behaving as they do.",
+      "For actors, that difference is a good reason to watch the adaptation. A diary can tell us who a teenager thinks he is; the other actors can show us how he comes across without spelling out that gap. The danger is to play the gap as a joke all the time. Adrian has to take his own ambitions seriously for us to find either the comedy or the occasional hurt in them."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Headland,_Hartlepool,_aerial_2018_-_geograph.org.uk_-_5908395.jpg",
+      "alt": "An aerial view of Hartlepool Headland in 2018, not a production still",
+      "credit": "Contextual archive photograph of Hartlepool: Chris, Geograph · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Headland,_Hartlepool,_aerial_2018_-_geograph.org.uk_-_5908395.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 800,
+      "height": 533
+    }
+  },
+  {
+    "section": "london-fringe-theatre",
+    "slug": "wznowienie-revival-maciej-wojtyszko-white-bear-2027",
+    "date": "2026-12-21",
+    "title": "The Revival brings a Polish play about rehearsal and power to Kennington",
+    "description": "Broken Nose Theatre presents Maciej Wojtyszko’s Wznowienie at the White Bear in Polish with surtitles.",
+    "category": "Theatre preview",
+    "subjectKey": "production:wznowienie-broken-nose-theatre-white-bear-2027",
+    "developmentKey": "kennington-run-preview",
+    "source": "https://www.tickettailor.com/events/brokennosetheatre/2351937",
+    "sources": [
+      "https://instytutpolski.pl/london/2026/12/02/wznowienie-the-revival-by-maciej-wojtyszko-at-the-white-bear-theatre/",
+      "https://www.whitebeartheatre.co.uk/whatson/the-revival"
+    ],
+    "venue": "White Bear Theatre",
+    "endDate": "2027-01-09",
+    "paragraphs": [
+      "Broken Nose Theatre stages Maciej Wojtyszko’s Wznowienie (The Revival) at the White Bear Theatre in Kennington in January, with performances listed through 9th January. The play is performed in Polish with surtitles. The company lists Kirill Ivanov as director, with support from Wojtyszko, and credits Karolina Martin as designer. Urszula Malka is among the performers named by the company.",
+      "Two actors get back into a rehearsal room to restage the last production by a now-dead director. Their task is a puppet show, but what looks like a practical reconstruction hands them a harder problem. As they return to his work, they have to account for their different memories of him and of his death. The same technique or instruction can carry fondness for one person and the memory of manipulation for another.",
+      "We are interested in what this premise asks of the two performers. They have to show the audience a rehearsal that is intelligible in its own right while letting the history underneath it interrupt the work. An ordinary disagreement about how something was done can become a disagreement about who had the right to decide."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/White_Bear_theatre%2C_Kennington_2014-12-28.jpg",
+      "alt": "Archive photograph of the White Bear theatre in Kennington in 2014",
+      "credit": "Archive venue photograph: grassrootsgroundswell · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:White_Bear_theatre,_Kennington_2014-12-28.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 2199,
+      "height": 1979
+    }
+  }
+]

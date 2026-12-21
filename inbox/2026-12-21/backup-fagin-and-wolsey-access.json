@@ -1,0 +1,63 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "fagins-last-hour-james-hyland-white-bear-december-2026",
+    "date": "2026-12-21",
+    "title": "James Hyland brings Fagin’s Last Hour to the White Bear",
+    "description": "Brother Wolf’s one-night Kennington performance puts the condemned man at the centre of Dickens’s story and gives the rest of the room to one actor.",
+    "category": "Theatre preview",
+    "subjectKey": "production:fagins-last-hour-brother-wolf",
+    "developmentKey": "white-bear-december-2026-performance",
+    "source": "https://www.whitebeartheatre.co.uk/whatson/fagins-last-hour",
+    "sources": [
+      "https://www.brotherwolf.org.uk/fagins-last-hour",
+      "https://www.brotherwolf.org.uk/theatre-performances"
+    ],
+    "venue": "White Bear Theatre",
+    "startDate": "2026-12-29",
+    "endDate": "2026-12-29",
+    "paragraphs": [
+      "Brother Wolf brings Fagin’s Last Hour to the White Bear Theatre in Kennington for one performance on 29th December at 7.30pm. James Hyland adapts and performs the solo version of Oliver Twist, directed by Phil Lowe. The premise is narrower than Dickens’s novel: Fagin is awaiting execution, and the story is told from his point of view.",
+      "That choice changes what an audience is asked to pay attention to. A character introduced to most readers through Oliver now has the floor to himself, but a turn in perspective does not make him a trustworthy narrator. A solo actor has to maintain that tension while making the other people in the story distinct enough to matter in their own right, not simply letting them become extensions of the person remembering them.",
+      "For performers working on monologues, this is a chance to think about how a scene with several characters can stay legible with only one body on stage. A change in stance, a different placement of the voice or a shift in whom the speaker addresses can do the work of an entrance. The company recommends the show for ages 12 and over."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/The_White_Bear_-_geograph.org.uk_-_7259094.jpg",
+      "alt": "Archive photograph of the White Bear in Kennington in 2022",
+      "credit": "Archive venue photograph: JThomas, Geograph · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_White_Bear_-_geograph.org.uk_-_7259094.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 610,
+      "height": 800
+    }
+  },
+  {
+    "section": "news",
+    "slug": "new-wolsey-cinderella-livestream-access-ipswich-2026",
+    "date": "2026-12-21",
+    "title": "Ipswich’s New Wolsey brings its Christmas panto beyond the auditorium",
+    "description": "Cinderella streams through 28th December, with access options and a free group screening at Ipswich County Library.",
+    "category": "Theatre news",
+    "subjectKey": "production:new-wolsey-cinderella-2026",
+    "developmentKey": "december-livestream-access",
+    "source": "https://www.wolseytheatre.co.uk/events/cinderella-livestream/",
+    "sources": [
+      "https://www.wolseytheatre.co.uk/events/cinderella-panto/",
+      "https://suffolkcommunitylibraries.co.uk/events/cinderella-panto-livestream.2027/"
+    ],
+    "paragraphs": [
+      "The New Wolsey Theatre in Ipswich is streaming selected performances of its rock ’n’ roll Cinderella from 18th to 28th December. The theatre charges £30 per household or watch party. Its December schedule includes audio description, with some streams also marked for captioning or British Sign Language. The venue says it is also streaming an adults-only performance for the first time.",
+      "Ipswich County Library has arranged a free group screening for 22nd December. That matters because the alternative to a seat in the auditorium is not necessarily watching alone on a laptop. A shared screening gives neighbours another way to encounter the same regional production without buying a household pass, and for some people it removes the need to organise a home viewing altogether.",
+      "For performers, panto is an especially interesting test of a live stream. The room still gives the actors their timing, but a remote audience cannot answer back in a way the cast can hear. We would watch the moments after questions or punchlines: how much of the action depends on hearing the crowd, and how much can a viewer at home follow through the players’ responses? That difference is part of what the stream lets us notice, rather than something a camera can simply erase."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/New_Wolsey_Theatre%2C_Civic_Drive_Ipswich_-_geograph.org.uk_-_1875477.jpg",
+      "alt": "Archive photograph of the New Wolsey Theatre on Civic Drive in Ipswich",
+      "credit": "Archive venue photograph: Paul Farmer, Geograph · CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Wolsey_Theatre,_Civic_Drive_Ipswich_-_geograph.org.uk_-_1875477.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 4000,
+      "height": 3000
+    }
+  }
+]

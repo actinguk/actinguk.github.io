@@ -1,0 +1,30 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "airlock-dungeons-dragons-soho-downstairs-2027",
+    "date": "2026-12-21",
+    "title": "At Soho Theatre, Airlock lets the audience invent the supporting cast",
+    "description": "Hot Singles In Your Area Play D&D brings a one-hour improvised fantasy comedy to Soho Downstairs on 23rd January.",
+    "category": "Theatre preview",
+    "subjectKey": "production:airlock-dnd-soho-2027",
+    "developmentKey": "january-soho-return",
+    "source": "https://sohotheatre.com/events/hot-singles-in-your-area-play-dd-6/",
+    "venue": "Soho Theatre, Soho Downstairs",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "paragraphs": [
+      "Airlock Theatre brings Hot Singles In Your Area Play D&D to Soho Downstairs on 23rd January 2027. The comedy starts from a recognisable fantasy set-up: a group of adventurers has an urgent quest and plenty of reasons to get on with it. Its players would rather get to know the characters they meet along the way, so the distractions become the story.",
+      "The audience is asked to help the Dungeon Master invent some of those characters. You do not need to know how to play Dungeons & Dragons to follow the show; a suggestion from the room is simply new information for the performers to use. The listing puts the running time at an hour, with an age recommendation of 18 and over.",
+      "For actors interested in improvisation, that basic structure is worth noticing. The quest gives the performers somewhere to go back to when an unexpected encounter is over. It also gives the audience a reason to understand the detour as a choice, rather than a string of disconnected jokes. We would watch what the players do immediately after someone in the audience supplies a detail. The useful move is often to make the detail matter to a character before reaching for the next punchline."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Soho_Theatre_at_night_in_2006.jpg",
+      "alt": "Soho Theatre on Dean Street at night, archive photograph from 2006",
+      "credit": "Archive venue photograph: Mark Kobayashi-Hillary · CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Soho_Theatre_at_night_in_2006.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 1600,
+      "height": 1200
+    }
+  }
+]

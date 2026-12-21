@@ -1,0 +1,30 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "adam-black-troy-hunter-yard-january-2027",
+    "date": "2026-12-21",
+    "title": "Troy Hunter makes his playwriting debut at The Yard",
+    "description": "Tatenda Shamiso directs There’s Something About Adam Black, a new comedy about a man whose approach to dating starts to fail him.",
+    "category": "Theatre preview",
+    "subjectKey": "production:adam-black-the-yard-2027",
+    "developmentKey": "hackney-wick-run-preview",
+    "source": "https://www.theyardtheatre.co.uk/events/theres-something-about-adam-black",
+    "venue": "The Yard Theatre",
+    "startDate": "2027-01-13",
+    "endDate": "2027-02-20",
+    "paragraphs": [
+      "Troy Hunter’s first play, There’s Something About Adam Black, comes to The Yard in Hackney Wick from 13th January to 20th February 2027. Tatenda Shamiso directs. The theatre describes a man who is skilled at arranging dates through Grindr without letting them turn into relationships. Then he meets Daniel, a poet from Yorkshire, and finds his routine more difficult to keep up.",
+      "It is a useful premise for a stage comedy because Adam already has a way of doing things. An actor has something concrete to play before the story asks him to change: how quickly he makes a decision, what he tells a stranger and what he can leave out. Daniel does not have to arrive as a grand romantic answer. He only has to make that system stop working, at least for the length of a scene.",
+      "The Yard lists previews from 13th to 19th January. Hunter’s credits include Sex Education and Shamiso’s directing credits include Choir Boy. For an audience interested in how contemporary dating translates to a stage, the question is less whether the app appears on a screen than what happens when an exchange that could end with a swipe has to continue between two people in the same room."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Yard_Theatre.jpg",
+      "alt": "The Yard Theatre’s previous Hackney Wick building, archive photograph",
+      "credit": "Archive photograph of the original venue: Maurizio Martorana, via AlexandraHC on Wikimedia Commons · CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Yard_Theatre.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 6016,
+      "height": 4011
+    }
+  }
+]

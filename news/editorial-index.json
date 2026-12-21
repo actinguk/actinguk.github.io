@@ -6795,6 +6795,50 @@
         "height": 2363,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/adrian-mole-oliver-savell-bbc-december-launch-2026.html",
+      "date": "2026-12-21",
+      "title": "Oliver Savell’s Adrian Mole comes to BBC One and iPlayer",
+      "description": "David Nicholls’s nine-part adaptation of Sue Townsend’s diary begins on 22nd December, with Lisa McGrillis and Colin Hoult as Adrian’s parents.",
+      "category": "Screen news",
+      "source": "https://bigtalkstudios.squarespace.com/news/2026-04-14-adrianmole",
+      "subjectKey": "production:adrian-mole-big-talk-bbc-2026",
+      "developmentKey": "december-broadcast-launch",
+      "storyKey": "production:adrian-mole-big-talk-bbc-2026/december-broadcast-launch",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/The_Headland,_Hartlepool,_aerial_2018_-_geograph.org.uk_-_5908395.jpg",
+        "alt": "An aerial view of Hartlepool Headland in 2018, not a production still",
+        "credit": "Contextual archive photograph of Hartlepool: Chris, Geograph · CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Headland,_Hartlepool,_aerial_2018_-_geograph.org.uk_-_5908395.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 800,
+        "height": 533,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/london-fringe-theatre/wznowienie-revival-maciej-wojtyszko-white-bear-2027.html",
+      "date": "2026-12-21",
+      "title": "The Revival brings a Polish play about rehearsal and power to Kennington",
+      "description": "Broken Nose Theatre presents Maciej Wojtyszko’s Wznowienie at the White Bear in Polish with surtitles.",
+      "category": "Theatre preview",
+      "source": "https://www.tickettailor.com/events/brokennosetheatre/2351937",
+      "subjectKey": "production:wznowienie-broken-nose-theatre-white-bear-2027",
+      "developmentKey": "kennington-run-preview",
+      "storyKey": "production:wznowienie-broken-nose-theatre-white-bear-2027/kennington-run-preview",
+      "venue": "White Bear Theatre",
+      "endDate": "2027-01-09",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/White_Bear_theatre%2C_Kennington_2014-12-28.jpg",
+        "alt": "Archive photograph of the White Bear theatre in Kennington in 2014",
+        "credit": "Archive venue photograph: grassrootsgroundswell · CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:White_Bear_theatre,_Kennington_2014-12-28.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 2199,
+        "height": 1979,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

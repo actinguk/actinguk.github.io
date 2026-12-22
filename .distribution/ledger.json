@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "0010c861524f3947242999efbf0ca617dc1e65465b3cb8b05c7ab4cf5d685f09",
+      "hash": "2565df74afe8efd43c204c6514393be293cf9247a46e964d024642a533d038a3",
       "status": 200,
-      "at": "2026-12-21T19:06:04.286Z"
+      "at": "2026-12-22T09:01:24.111Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "97c305ae28323d508faf2af4767c1d6919e18620fccce91d6648e568dabb2591",
+      "hash": "8500446939a053150af767e88009f27ed6ea6eaee0007535eef1fae5f4562d19",
       "status": 200,
-      "at": "2026-12-21T09:01:53.476Z"
+      "at": "2026-12-22T09:01:24.111Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1470,12 +1470,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:05:44.180Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/barbican-theatre-open-lab-2027-applications.html"
-    },
     {
       "at": "2026-12-10T02:05:44.192Z",
       "service": "live",
@@ -3157,6 +3151,15 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-22T09:01:24.111Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
     }
   ]
 }

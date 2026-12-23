@@ -7132,6 +7132,28 @@
         "height": 2592,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/clint-eastwood-before-hollywood-career.html",
+      "date": "2026-12-23",
+      "title": "Before the legend: how Clint Eastwood became an actor",
+      "description": "From a lifeguard’s job and evening acting classes to Rawhide, Sergio Leone and the director’s chair, Eastwood’s route into cinema was anything but inevitable.",
+      "category": "Screen news",
+      "source": "https://brightlightsfilm.com/plant-your-feet-and-tell-the-truth-an-interview-with-clint-eastwood/amp/",
+      "subjectKey": "career:clint-eastwood",
+      "developmentKey": "career-feature",
+      "storyKey": "career:clint-eastwood/career-feature",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Eastwood_Publicity_Still_1960s.jpg",
+        "alt": "Black-and-white publicity portrait of Clint Eastwood in the 1960s",
+        "credit": "Archive photograph: Unknown photographer, 1960s / Wikimedia Commons (US public domain)",
+        "source": "https://commons.wikimedia.org/wiki/File:Eastwood_Publicity_Still_1960s.jpg",
+        "license": "https://commons.wikimedia.org/wiki/Template:PD-US-no_notice",
+        "width": 567,
+        "height": 850,
+        "kind": "contextual photograph"
+      },
+      "editorialSupplement": true
     }
   ]
 }

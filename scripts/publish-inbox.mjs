@@ -61,7 +61,7 @@ const [inbox,flag,reserve,...extra]=process.argv.slice(2);if(!inbox||extra.lengt
 const index=json('news/editorial-index.json'),registry=json('content/story-registry.json');const baseline=validate(index,registry);if(baseline.length)throw Error('Existing editorial state invalid: '+baseline.join('; '));
 const approved=process.env.ACTINGUK_APPROVED_ID;
 if(approved && (!/^[a-f0-9-]{36}$/.test(approved)||reserve))throw Error("Invalid approval");
-const counts=Object.fromEntries(sections.map(s=>[s,index.articles.filter(a=>a.date===day&&!a.url.startsWith(`/${s}/submission-`)&&a.url.startsWith('/'+s+'/')).length]));
+const counts=Object.fromEntries(sections.map(s=>[s,index.articles.filter(a=>a.date===day&&a.editorialSupplement!==true&&!a.url.startsWith(`/${s}/submission-`)&&a.url.startsWith('/'+s+'/')).length]));
 if(!approved&&sections.some(s=>counts[s]>quota[s]))throw Error('Existing quota exceeded; refusing additional writes');
 if(!approved&&sections.every(s=>counts[s]===quota[s])){console.log('Quota already complete',counts);process.exit(0)}
 const directory=path.join(inbox,day),accepted=[];

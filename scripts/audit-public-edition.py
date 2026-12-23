@@ -73,7 +73,7 @@ def audit(day, quota):
     indexed = {row["url"]: row for row in rows}
     if len(rows) != len(indexed) or any(not ARTICLE.fullmatch(url) for url in indexed):
         return ["Invalid or duplicate current-day public article URL"]
-    counts = {section: sum(url.startswith(f"/{section}/") for url in indexed) for section in quota}
+    counts = {section: sum(url.startswith(f"/{section}/") and row.get("editorialSupplement") is not True for url, row in indexed.items()) for section in quota}
     gaps = [f"{s}: {counts[s]}/{n}" for s,n in quota.items() if counts[s] != n]
     if gaps:
         return ["Public story count: " + ", ".join(gaps)]

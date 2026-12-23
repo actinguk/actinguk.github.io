@@ -32,7 +32,7 @@ function valid(a,newRow){
   if(newRow&&!canonicalSource(a.source))e.push("new reports require a direct real-world source URL");
   return e;
 }
-function record(a){return {...Object.fromEntries(["url","date","title","description","category","source","storyKey","subjectKey","developmentKey","venue"].filter(k=>a[k]!=null).map(k=>[k,a[k]])),status:"published"};}
+function record(a){return {...Object.fromEntries(["url","date","title","description","category","source","storyKey","subjectKey","developmentKey","venue","editorialSupplement"].filter(k=>a[k]!=null).map(k=>[k,a[k]])),status:"published"};}
 export function validate(index,registry,opts={}){
   const errors=[], registered=registry.stories.filter(x=>x.status==="published"),retired=registry.removed||[], byUrl=new Map(registered.map(r=>[r.url,r])),seen=new Set(),proposed=[];
   for(const r of index.articles){
@@ -42,7 +42,7 @@ export function validate(index,registry,opts={}){
     const existing=byUrl.get(r.url);
     errors.push(...valid(r,!existing).map(x=>r.url+": "+x));
     if(existing){
-      for(const k of ["date","title","description","source","storyKey","subjectKey","developmentKey"])
+      for(const k of ["date","title","description","source","storyKey","subjectKey","developmentKey","editorialSupplement"])
         if(String(existing[k]||"")!==String(r[k]||""))errors.push("Registry mismatch "+r.url+" "+k);
     }else if(opts.sync)proposed.push(r);
     else errors.push("Unregistered article "+r.url+"; run --sync before committing");

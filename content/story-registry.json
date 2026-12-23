@@ -3646,6 +3646,19 @@
       "subjectKey": "production:rsc-coriolanus-elizabeth-freestone-2027",
       "developmentKey": "full-company-and-stratford-season-confirmed",
       "status": "published"
+    },
+    {
+      "url": "/news/clint-eastwood-before-hollywood-career.html",
+      "date": "2026-12-23",
+      "title": "Before the legend: how Clint Eastwood became an actor",
+      "description": "From a lifeguard’s job and evening acting classes to Rawhide, Sergio Leone and the director’s chair, Eastwood’s route into cinema was anything but inevitable.",
+      "category": "Screen news",
+      "source": "https://brightlightsfilm.com/plant-your-feet-and-tell-the-truth-an-interview-with-clint-eastwood/amp/",
+      "storyKey": "career:clint-eastwood/career-feature",
+      "subjectKey": "career:clint-eastwood",
+      "developmentKey": "career-feature",
+      "editorialSupplement": true,
+      "status": "published"
     }
   ],
   "removed": [

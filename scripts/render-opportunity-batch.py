@@ -125,6 +125,13 @@ def pay_label(x, locale):
     m=MONEY.search(txt)
     labs=LOCAL[locale]
     key=x["id"]
+    if key in {"pearson-virgin-comedy-2027","pearson-virgin-singers-2027","pearson-virgin-dancers-2027"}:
+        pay={"pearson-virgin-comedy-2027":"US$1,200+","pearson-virgin-singers-2027":"US$1,100–1,500","pearson-virgin-dancers-2027":"US$1,000"}[key]
+        return f"{pay} / {labs[15]}"
+    if key in {"popinjay-stage-lx-2027","john-proctor-dresser-2027"}:
+        return "SOLT/BECTU"
+    if key in {"barbican-open-lab-2027","lion-unicorn-here4-2027"}:
+        return m[0] if m else labs[11]
     if key=="phantom-peak-townsperson-2027": return f"£15.62 / {labs[13]}"
     if key=="bymouth-wild-duck-voice-cast-2027": return "US$350–US$1,800"
     if key=="smile-theatre-italy-school-tour-2027": return "€3,500 + €300"

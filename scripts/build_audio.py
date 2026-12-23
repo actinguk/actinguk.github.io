@@ -62,9 +62,14 @@ def extract(path):
 def narration_parts(parts):
     return [normalise_text(part, speech=True) for part in parts]
 
-def needs_regeneration(original, spoken, prior):
+def needs_regeneration(original, spoken, prior, approved_revision=None):
     if prior is None:
         return True
+    # Only an explicitly approved body revision may replace settled narration.
+    # Match the exact spoken digest and preserve the previous direct MP3 link.
+    desired=key_for(spoken)
+    if approved_revision == desired:
+        return not prior.get("audio", "").endswith("/"+desired+".mp3")
     old_policy = prior.get("ordinal_policy")
     if old_policy == ORDINAL_POLICY:
         return False
@@ -217,6 +222,8 @@ def main():
             match=next((item for item in eligible if item[0].parent.name==section),None)
             if match: selected.append(match)
         eligible=selected[:args.limit]
+    revision_path=ROOT/"content/audio-revisions.json"
+    approved_revisions=json.loads(revision_path.read_text()) if revision_path.exists() else {}
     regenerated=0
     reviewed_unchanged=0
     def write_player(soup,hero,path,row):
@@ -240,7 +247,7 @@ def main():
         article_url="/"+str(path.relative_to(args.site))
         prior=preserved.get(article_url)
         parts=narration_parts(original)
-        if not needs_regeneration(original,parts,prior):
+        if not needs_regeneration(original,parts,prior,approved_revisions.get(article_url)):
             row=dict(prior)
             if row.get("ordinal_policy")!=ORDINAL_POLICY:
                 reviewed_unchanged+=1

@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "2032aa47b40c40f00c1dab6fea3be62757c945c435d5e86ae434f5f0fc7f6b9a",
+      "hash": "1b2b7d0b25ca900206bd4d3954aea51a64e822de93e683a3c551fa68d664808c",
       "status": 200,
-      "at": "2026-12-21T19:06:04.286Z"
+      "at": "2026-12-23T02:29:33.889Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "db44a9d81005f50242104c5c0f81ebb331082cea874fdfcb89fa0f4a0c1bcf51",
+      "hash": "a6b4201f9a624979d2e5c048fa5f73200aa6f8dc26fa09d4e990a5f92415c3ee",
       "status": 200,
-      "at": "2026-12-21T19:06:04.286Z"
+      "at": "2026-12-23T02:29:33.889Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "ecc956f2650b049471508db1ddc4524cb2de4ac0b9681561f59c74181477b6d9",
+      "hash": "65a76dc7f1904920b49f9ab7d83651155d10c0771214263eac6c3e3f6a57eae4",
       "status": 200,
-      "at": "2026-12-21T19:06:04.286Z"
+      "at": "2026-12-23T02:29:33.889Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "2565df74afe8efd43c204c6514393be293cf9247a46e964d024642a533d038a3",
+      "hash": "a825dee19a055d559044cecebfcbebb75645584c77b2a00aaf119e6f7303b28e",
       "status": 200,
-      "at": "2026-12-22T09:01:24.111Z"
+      "at": "2026-12-23T02:29:33.889Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "8500446939a053150af767e88009f27ed6ea6eaee0007535eef1fae5f4562d19",
+      "hash": "c7cb39ff87457291a5e084a475840277dc5c0fb6d3d515a4a44dc59964fb0acb",
       "status": 200,
-      "at": "2026-12-22T09:01:24.111Z"
+      "at": "2026-12-23T02:29:33.889Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1450,50 +1450,81 @@
       "hash": "fe5df928eeb42f8e79865bc4531e22c136ab25844e8b72cb866e5763f91a148a",
       "status": 200,
       "at": "2026-12-21T19:06:04.286Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/two-character-play-etcetera-south-asian-williams-2027.html": {
+      "hash": "0e4bbaac0a20f36e330444e3ad30d42ce92616c0acb94fe00d145966b9b64522",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/news/matthew-morrison-show-up-uk-concert-booking-2027.html": {
+      "hash": "2dc59591641cb666da2384e308f1bb500bdbf8107e827c403b7e9a7826bae9ea",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/spitfire-girls-katherine-senior-park-theatre-2027.html": {
+      "hash": "7f1e8eea0698c91f7b8f1ad218d58d905bcc8dbcb4b851a7eaffd992229f9e0e",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/hope-theatre-amex-gob-write-club-january-2027.html": {
+      "hash": "42c67d0881ed013a11cc8b53e9454acdbb8f7b8f5f71b6dd8dc36910b47e0523",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/elf-lyons-woman-on-the-edge-walthamstow-2027.html": {
+      "hash": "e3f723f408613ae48a325ac5c4e1358e01552a46fcf579bab0582b147e83f833",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/anna-gray-womanchild-etcetera-theatre-2027.html": {
+      "hash": "d00ab8dcaa35f9644b30189c47090a6c26de3c4ec57c065e1015375a189bf478",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/news/equity-spotlight-appeal-judgment-december-2026.html": {
+      "hash": "fc59ded77fc184b33183844869331d7a0717f36505027521bd81a8195e993b5f",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/news/clint-eastwood-before-hollywood-career.html": {
+      "hash": "1eaa4cb37cf702e53ea4b91ad2eea8de215b61fe93052d9618b6ec0a5bba3b9d",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/news/rsc-coriolanus-damien-molony-sinead-cusack-2027.html": {
+      "hash": "86d75ad7b575cef55f359573a471b70e80e382819d97869fe09154464189ca29",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/news/patience-channel-four-third-series-january-2027.html": {
+      "hash": "9c861b3acb1f0263816d751efe8c5c1fb26861ea0c1ed7de91b0c6f322cdc8e5",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/news/bfi-islands-in-the-light-caribbean-cinema-2027.html": {
+      "hash": "f85a43c966bd3209a700e99feedab44af7de5aa3dd00c34158de250dd3396c11",
+      "status": 200,
+      "at": "2026-12-23T02:29:33.889Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "d7678ebef32f46108dd2953d8ab9ef5f87dbac7c596ca14e2d6cda372607c268",
+      "hash": "6472d5baf04422b06005f86b6ce742dca3edf64632c99ebbf2896d5ed1157120",
       "status": 204,
-      "at": "2026-12-21T19:06:05.257Z"
+      "at": "2026-12-23T02:29:34.761Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "c8d8533718ee1d314ef682bfcc600e1fdc65fcd166d4ff3421d4c10801684449",
+      "hash": "e116dabcea2ad813734f62dc0839afcaef82bd0e2ff64d847806b66ec9439905",
       "status": 204,
-      "at": "2026-12-21T19:06:06.116Z"
+      "at": "2026-12-23T02:29:35.772Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "ceb74b156c9924c8bba2cfb22ba10212758ccbfb88e23e73253a4bd9b08a4e4e",
+      "hash": "8b2746a773b5b80ae0cb75bb8bcf0ce0b12aca35a3a2771f0e46c424d45b8289",
       "status": 204,
-      "at": "2026-12-21T19:06:06.993Z"
+      "at": "2026-12-23T02:29:36.864Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:05:44.192Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/throbbin-hood-union-theatre-december-2026.html"
-    },
-    {
-      "at": "2026-12-10T02:05:44.194Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/spencer-jones-dogs-soho-december-2026.html"
-    },
-    {
-      "at": "2026-12-10T02:05:44.197Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/three-little-pigs-jacksons-lane-stuff-nonsense-2026.html"
-    },
-    {
-      "at": "2026-12-10T02:06:29.504Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/sami-abu-wardeh-hates-you-park90-2026.html"
-    },
     {
       "at": "2026-12-10T02:06:29.504Z",
       "service": "live",
@@ -3160,6 +3191,47 @@
         "https://actinguk.com/casting-opportunities/",
         "https://actinguk.com/london-fringe-theatre/calendar/"
       ]
+    },
+    {
+      "at": "2026-12-23T02:29:33.889Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/two-character-play-etcetera-south-asian-williams-2027.html",
+        "https://actinguk.com/news/matthew-morrison-show-up-uk-concert-booking-2027.html",
+        "https://actinguk.com/london-fringe-theatre/spitfire-girls-katherine-senior-park-theatre-2027.html",
+        "https://actinguk.com/london-fringe-theatre/hope-theatre-amex-gob-write-club-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/elf-lyons-woman-on-the-edge-walthamstow-2027.html",
+        "https://actinguk.com/london-fringe-theatre/anna-gray-womanchild-etcetera-theatre-2027.html",
+        "https://actinguk.com/news/equity-spotlight-appeal-judgment-december-2026.html",
+        "https://actinguk.com/news/clint-eastwood-before-hollywood-career.html",
+        "https://actinguk.com/news/rsc-coriolanus-damien-molony-sinead-cusack-2027.html",
+        "https://actinguk.com/news/patience-channel-four-third-series-january-2027.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/news/bfi-islands-in-the-light-caribbean-cinema-2027.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-23T02:29:34.761Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-23T02:29:35.772Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-23T02:29:36.864Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

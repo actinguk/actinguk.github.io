@@ -1,0 +1,62 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "luisa-omielan-god-is-a-woman-kings-head-2027",
+    "category": "Theatre preview",
+    "subjectKey": "production:god-is-a-woman-the-musical-luisa-omielan-2027",
+    "developmentKey": "kings-head-january-engagement",
+    "title": "Luisa Omielan makes the pitch itself a performance at King's Head",
+    "description": "The comedian's one-woman play with music takes Mary Magdalene as its central character during a five-night engagement in Islington.",
+    "source": "https://www.kingsheadtheatre.com/whats-on/god-is-a-woman-the-musical-nckf",
+    "venue": "King's Head Theatre",
+    "startDate": "2027-01-05",
+    "endDate": "2027-01-09",
+    "paragraphs": [
+      "Luisa Omielan brings God Is A Woman The Musical to the main house at King's Head Theatre from 5th to 9th January 2027. The title is a deliberate invitation to expect one thing and encounter another. Omielan presents the evening as a solo play with music and a proposal for a larger musical: its subject is Mary Magdalene, and its premise asks how a story might change according to who has been given the authority to tell it.",
+      "The comedian has spent a year developing the work in the United States. King's Head advertises an extended engagement and extra seating after the initial allocation sold out. The planned running time is two and a half hours including an interval, with an age recommendation of 18 and over. The performer anticipates participation from the audience.",
+      "There is a particular interest here for actors making their own work. A pitch generally puts the most difficult creative decisions into the future: it invites someone else to agree that a piece could exist. Omielan puts some of that uncertainty to work in front of a paying audience. The performer must sustain a story long enough for it to develop its own shape while leaving room for the spontaneity that is central to live comedy. For anyone wondering how a solo project might travel between stand-up and theatre, that choice of form is worth considering in its own right."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/The_King%27s_Head%2C_Islington_-_geograph.org.uk_-_1952062.jpg",
+      "alt": "The historic King's Head pub and original theatre home on Upper Street, photographed in 2010; the current production is in the newer theatre",
+      "credit": "Archive photograph: The King's Head, Islington by Stephen McKay, Geograph / Wikimedia Commons, CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_King%27s_Head,_Islington_-_geograph.org.uk_-_1952062.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 960,
+      "height": 1280
+    },
+    "verifiedOn": "2026-12-23",
+    "publishFrom": "2026-12-24",
+    "expiresOn": "2026-12-26"
+  },
+  {
+    "section": "london-fringe-theatre",
+    "slug": "clive-oseman-easy-money-etcetera-camden-2027",
+    "category": "Theatre preview",
+    "subjectKey": "production:easy-money-clive-oseman-2027",
+    "developmentKey": "etcetera-january-performance",
+    "title": "Clive Oseman gives a novelist a nightmarish television assignment",
+    "description": "Easy Money brings a comedy about literary vanity and a haunted-house challenge to a one-hour fringe slot in Camden.",
+    "source": "https://www.etceteratheatrecamden.com/events/easy-money",
+    "venue": "Etcetera Theatre",
+    "startDate": "2027-01-21",
+    "endDate": "2027-01-21",
+    "paragraphs": [
+      "Easy Money, by spoken-word performer and comic writer Clive Oseman, is scheduled for a single evening at Camden's Etcetera Theatre on 21st January 2027. Its central figure, Mickey Shipp, is a successful novelist whose reputation for self-importance is less flattering than his sales figures. A television team issues a challenge: spend a week in a haunted building under a prescribed set of rules. It is the sort of offer a character accepts because he imagines himself already in possession of the reward.",
+      "The promise of the premise is the friction between two kinds of performance. Shipp is accustomed to controlling the story on the page, but the television exercise requires him to become someone else's subject. A haunted-house comedy can reverse a character's power simply by making him react to a sound, a delay or an inexplicable detail in the room. The stronger the character's belief that he is in charge, the more room there is for the comic reversal.",
+      "For working actors, this makes an interesting writing problem as well as a performance one. A visible change in a character's status can be more persuasive than an elaborate explanation of how frightened he has become. Comedy also benefits from a performer taking the mundane rules of an absurd situation completely seriously. Etcetera lists the show from 7 to 8pm and recommends it for audiences aged 12 and over; it includes comic references to death and murder. The venue also advertises a livestream ticket option."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Oxford_Arms%2C_Camden_Town%2C_NW1_%282630819364%29.jpg",
+      "alt": "Oxford Arms at 265 Camden High Street, home of the Etcetera Theatre upstairs, in a 2008 photograph",
+      "credit": "Archive venue photograph, not a production still: Ewan Munro / Wikimedia Commons, CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Oxford_Arms,_Camden_Town,_NW1_(2630819364).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 960,
+      "height": 1280
+    },
+    "verifiedOn": "2026-12-23",
+    "publishFrom": "2026-12-24",
+    "expiresOn": "2026-12-26"
+  }
+]

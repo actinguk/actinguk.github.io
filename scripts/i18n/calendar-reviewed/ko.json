@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "d24f9c81b2d9485c139931463a0097f4048bfcfe1b2209a61a7e28cd0262759e",
-    "data": "d402af066e2d35634a544a1509e64f31c1b924cdeee45d05bfa8a880e5507e51"
+    "html": "8fbf5310c3664911a9c153b45e528bc56299e8f3c8b5aa410b103897932774b4",
+    "data": "770f3d16d2768fdbd35e3a286cb9817e8649ede55f13c9be20996b61dee6bc61"
   },
   "ui": {
     "eyebrow": "배우 신문 / 주요 일정",
@@ -285,6 +285,26 @@
     "chop-chop-extras": {
       "title": "유급 보조출연: 리버풀 촬영에 전문 요리 기술을 갖춘 사람 모집",
       "summary": "촬영은 2월 4~10일입니다. 의상 피팅은 12월로 공고되었으니 지금 모집 안내를 확인하세요."
+    },
+    "soho-rising-2027": {
+      "title": "Soho Rising 공연 신청 마감",
+      "summary": "Soho Theatre Labs의 현·전 참여자는 2027년 6월 축제에 약 1시간 분량의 기존 공연을 제출할 수 있습니다."
+    },
+    "pleasance-charlie-hartill-theatre-2027": {
+      "title": "Pleasance Charlie Hartill 연극 기금 신청 마감",
+      "summary": "두 연극 지원 부문에서 Edinburgh Fringe에 참가하는 영국 기반 극단의 적격 작품에 최대 £10,000을 지원합니다."
+    },
+    "contact-gm-incubator-2027": {
+      "title": "Contact Greater Manchester Incubator 신청 마감",
+      "summary": "Contact는 이번 창작 개발 프로그램에 자격을 갖춘 그레이터맨체스터의 예술가나 단체에 £2,000과 2주간의 스튜디오 이용을 제공합니다."
+    },
+    "theatrefest-ticketed-applications-2027": {
+      "title": "Fringe TheatreFest 유료 공연장 신청 마감",
+      "summary": "6월 반스터플 축제의 유료 공연장 참가 신청은 자정에 마감되며, 공연 기회는 추첨으로 배정됩니다."
+    },
+    "theatrefest-alternative-applications-2027": {
+      "title": "Fringe TheatreFest 대안 공간 신청 마감",
+      "summary": "반스터플 축제는 비전통적 공연 공간에 대한 제안을 선착순으로 접수하며 마감 전에 자리가 찰 수 있습니다."
     }
   },
   "locale": "ko",

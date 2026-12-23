@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "d24f9c81b2d9485c139931463a0097f4048bfcfe1b2209a61a7e28cd0262759e",
-    "data": "d402af066e2d35634a544a1509e64f31c1b924cdeee45d05bfa8a880e5507e51"
+    "html": "8fbf5310c3664911a9c153b45e528bc56299e8f3c8b5aa410b103897932774b4",
+    "data": "770f3d16d2768fdbd35e3a286cb9817e8649ede55f13c9be20996b61dee6bc61"
   },
   "ui": {
     "eyebrow": "El periódico de los actores / Fechas clave",
@@ -285,6 +285,26 @@
     "chop-chop-extras": {
       "title": "Figuración remunerada: conocimientos especializados de cocina para un rodaje en Liverpool",
       "summary": "El rodaje será del 4 al 10 de febrero. Las pruebas de vestuario están anunciadas para diciembre, así que consulta ya la convocatoria."
+    },
+    "soho-rising-2027": {
+      "title": "Cierre de solicitudes a Soho Rising",
+      "summary": "Participantes y antiguos alumnos de Soho Theatre Labs pueden presentar un espectáculo ya creado de aproximadamente una hora para el festival de junio de 2027."
+    },
+    "pleasance-charlie-hartill-theatre-2027": {
+      "title": "Cierre del fondo teatral Charlie Hartill de Pleasance",
+      "summary": "Dos líneas de financiación teatral apoyan a compañías del Reino Unido en Edinburgh Fringe, con hasta £10,000 para proyectos elegibles."
+    },
+    "contact-gm-incubator-2027": {
+      "title": "Cierre de solicitudes para Greater Manchester Incubator de Contact",
+      "summary": "Contact ofrece £2,000 y dos semanas de estudio a artistas o compañías elegibles de Greater Manchester en esta convocatoria de desarrollo."
+    },
+    "theatrefest-ticketed-applications-2027": {
+      "title": "Cierre de candidaturas para salas con venta de entradas de Fringe TheatreFest",
+      "summary": "Las solicitudes para actuar en salas con venta de entradas del festival de junio en Barnstaple cierran a medianoche; las plazas se sortean."
+    },
+    "theatrefest-alternative-applications-2027": {
+      "title": "Cierre de candidaturas para espacios alternativos de Fringe TheatreFest",
+      "summary": "El festival de Barnstaple admite propuestas de espacios no convencionales por orden de llegada; las plazas pueden agotarse antes del cierre."
     }
   },
   "locale": "es",

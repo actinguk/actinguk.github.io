@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {execFileSync} from 'node:child_process';
 import {fringeSchedule,publicEditorialRows,londonDay,isDate,https} from './fringe-schedule.mjs';
 import {ordinalDateLabel as fmt} from './editorial-date-labels.mjs';
 const generate=function generate(index,rss,day,industryJobs='',productionWatch='',verifiedCasting=[]){
@@ -43,4 +44,11 @@ for(const x of verifiedCasting){
    throw Error('Invalid verified Jobs register entry');
  manualIds.add(x.id);
 }
-for(const [p,s] of Object.entries(generate(index,fs.readFileSync('rss.xml','utf8'),day,industryJobs,productionWatch,verifiedCasting))){fs.mkdirSync(path.dirname(p),{recursive:true});fs.writeFileSync(p,s);}
+for(const [p,s] of Object.entries(generate(index,fs.readFileSync('rss.xml','utf8'),day,industryJobs,productionWatch,verifiedCasting))){
+ fs.mkdirSync(path.dirname(p),{recursive:true});
+ if(p==='casting-opportunities/index.html'&&fs.existsSync(p)){
+  execFileSync('python3',['scripts/i18n/refresh_jobs_date.py',p,'scripts/i18n/jobs-reviewed'],
+    {input:s,stdio:['pipe','inherit','inherit']});
+ }
+ fs.writeFileSync(p,s);
+}

@@ -562,7 +562,7 @@
       "date": "2027-06-16",
       "type": "festival",
       "title": "Raindance Film Festival",
-      "source": "https://raindance.org/festival/about/",
+      "source": "https://raindance.org/volunteers/",
       "summary": "The London festival combines independent screenings, industry panels and networking.",
       "whatToDo": "When tickets go live, choose a panel relevant to your next project and a screening where you can hear from its team.",
       "end": "2027-06-25",
@@ -746,6 +746,67 @@
       "whatItIs": "The agency lists a PACT/Equity agreement and seeks people aged 17–60 with genuinely advanced culinary knife skills. Its availability windows, not a closing deadline, anchor this calendar entry.",
       "whyItMatters": "Specialist skills can be useful for supporting work. Be precise about your experience and do not claim you can safely perform an activity that you have not actually practised.",
       "howToApply": "Check the official listing now for filming and the 7th–18th December fitting window, then use its application route. Ask which days are needed if invited; a date range is not a guarantee of work across the whole window."
+    },
+    {
+      "id": "soho-rising-2027",
+      "date": "2027-01-03",
+      "type": "apply",
+      "title": "Soho Rising show applications close",
+      "source": "https://sohotheatre.com/project/soho-rising-2027/",
+      "summary": "Soho Theatre Labs participants and alumni can submit an existing show of about one hour for the June 2027 festival.",
+      "whatToDo": "Check eligibility, select a show recording and make sure the video link works.",
+      "whatItIs": "Soho Rising programmes work by current and former Soho Theatre Labs participants across two weeks in June. It is not a casting call.",
+      "whyItMatters": "An existing solo or ensemble show can reach audiences in the Upstairs theatre. You need work that is already made, rather than a proposal for an unwritten piece.",
+      "howToApply": "Apply through the organiser's form with a working video link. Previous Soho Rising performers cannot submit another show. Check the detailed Labs and running-time criteria."
+    },
+    {
+      "id": "pleasance-charlie-hartill-theatre-2027",
+      "date": "2027-01-10",
+      "type": "apply",
+      "time": "10:00",
+      "title": "Pleasance Charlie Hartill Theatre Fund closes",
+      "source": "https://www.pleasance.co.uk/charlie-fund",
+      "summary": "Two theatre funding strands support UK-based companies at Edinburgh Fringe, with up to £10,000 for eligible work.",
+      "whatToDo": "Check the separate eligibility criteria for theatre ensembles and the Global Majority strand.",
+      "whatItIs": "The theatre fund offers funding and programming support for an early-career ensemble or an eligible Global Majority-led production. Comedy applications use a separate timetable.",
+      "whyItMatters": "If you make work with a company, it can support the cost of bringing a production to Edinburgh. A performer seeking a role cannot apply simply to be cast.",
+      "howToApply": "Use the official strand-specific form before 10 a.m. UK time. Review cast size, premiere requirements and the London selection dates before committing."
+    },
+    {
+      "id": "contact-gm-incubator-2027",
+      "date": "2027-01-11",
+      "type": "apply",
+      "title": "Contact Greater Manchester Incubator applications close",
+      "source": "https://contactmcr.com/get-involved/artistic-development/opportunities",
+      "summary": "Contact offers £2,000 and two weeks of studio time for eligible Greater Manchester artists or companies in this development round.",
+      "whatToDo": "Read the Global Majority and female-identifying eligibility criteria before preparing an idea for development.",
+      "whatItIs": "A supported opportunity for theatre and live performance makers to test work and share it with audiences, not an audition.",
+      "whyItMatters": "If you develop your own performance work, protected studio time and technical support can let you test an idea before producing a finished show.",
+      "howToApply": "Communicate your practice, project idea, why Contact and examples of work using the application instructions. Written answers must fit two A4 pages; audio or video answers are capped at five minutes."
+    },
+    {
+      "id": "theatrefest-ticketed-applications-2027",
+      "date": "2027-02-05",
+      "type": "apply",
+      "title": "Fringe TheatreFest ticketed venue applications close",
+      "source": "https://www.theatrefest.co.uk/content/page/performers",
+      "summary": "Applications to perform in ticketed venues at the June festival in Barnstaple close at midnight; places are drawn by lot.",
+      "whatToDo": "Check venue suitability, travel and the £100 participation deposit or fee.",
+      "whatItIs": "The ticketed venue application is for companies proposing a production. The festival draws a ballot after applications close.",
+      "whyItMatters": "It is a way to bring an independently produced show to North Devon, but a successful ballot is not paid employment. Calculate costs and likely box office.",
+      "howToApply": "Submit through the official ticketed venue form. There is one application per company; successful applicants must send materials, sign the agreement and arrange the fee by the stated date."
+    },
+    {
+      "id": "theatrefest-alternative-applications-2027",
+      "date": "2027-03-01",
+      "type": "apply",
+      "title": "Fringe TheatreFest alternative spaces applications close",
+      "source": "https://www.theatrefest.co.uk/content/page/performers",
+      "summary": "The Barnstaple festival accepts proposals for non-traditional spaces on a first-come basis; places may fill before the deadline.",
+      "whatToDo": "Consider whether your show works in an open public place or an access-controlled space.",
+      "whatItIs": "An application route to perform in alternative locations at the June festival, separate from ticketed venue applications.",
+      "whyItMatters": "Small-scale, flexible work can reach audiences in the town without a conventional stage. Check technical equipment, access and the fee.",
+      "howToApply": "Use the official alternative spaces form with publicity copy, an image and your proposed performance setting. The organiser requests a £100 fee or deposit; apply early as slots can fill."
     }
   ]
 }

@@ -63,7 +63,7 @@ jobs:
             args=("$RUNNER_TEMP/newsroom-inbox/inbox")
             if [[ "$local_hhmm" > 1051 && "$local_hhmm" < 1121 ]]; then args+=(--reserve "$RUNNER_TEMP/newsroom-inbox/reserve"); fi
             node scripts/publish-inbox.mjs "${args[@]}"
-            git add -- news/ london-fringe-theatre/ content/story-registry.json index.html sitemap.xml news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml casting-opportunities/index.html follow/index.html
+            git add -- news/ london-fringe-theatre/ content/story-registry.json index.html sitemap.xml news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml casting-opportunities/index.html follow/index.html scripts/i18n/jobs-reviewed/
             if git diff --cached --quiet; then
               echo 'No new publication required or ready.'
               exit 0

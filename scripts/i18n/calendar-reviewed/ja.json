@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "d24f9c81b2d9485c139931463a0097f4048bfcfe1b2209a61a7e28cd0262759e",
-    "data": "d402af066e2d35634a544a1509e64f31c1b924cdeee45d05bfa8a880e5507e51"
+    "html": "8fbf5310c3664911a9c153b45e528bc56299e8f3c8b5aa410b103897932774b4",
+    "data": "770f3d16d2768fdbd35e3a286cb9817e8649ede55f13c9be20996b61dee6bc61"
   },
   "ui": {
     "eyebrow": "俳優のためのジャーナル／押さえておきたい日程",
@@ -285,6 +285,26 @@
     "chop-chop-extras": {
       "title": "有償エキストラ：リヴァプールでの撮影、専門的な調理技術が必要",
       "summary": "撮影は2月4日から10日まで。衣装合わせは12月の予定と案内されているため、募集要項を今のうちにご確認ください。"
+    },
+    "soho-rising-2027": {
+      "title": "Soho Risingの出演作品応募締切",
+      "summary": "Soho Theatre Labsの現役・修了参加者は、2027年6月のフェスティバルに向けて約1時間の既存作品を応募できます。"
+    },
+    "pleasance-charlie-hartill-theatre-2027": {
+      "title": "Pleasance Charlie Hartill演劇基金の応募締切",
+      "summary": "2つの演劇助成枠で、エディンバラ・フリンジに参加する英国拠点の劇団の対象作品に最大£10,000を支援します。"
+    },
+    "contact-gm-incubator-2027": {
+      "title": "ContactのGreater Manchester Incubator応募締切",
+      "summary": "Contactは今回の育成プログラムで、条件を満たすグレーター・マンチェスターのアーティストまたは団体に£2,000と2週間のスタジオ利用を提供します。"
+    },
+    "theatrefest-ticketed-applications-2027": {
+      "title": "Fringe TheatreFestの有料会場出演応募締切",
+      "summary": "バーンスタプルで6月に開かれるフェスティバルの有料会場への応募は深夜に締め切られ、出演枠は抽選で決まります。"
+    },
+    "theatrefest-alternative-applications-2027": {
+      "title": "Fringe TheatreFestの代替会場出演応募締切",
+      "summary": "バーンスタプルのフェスティバルは通常の劇場以外の会場での上演提案を先着順で受け付け、締切前に枠が埋まることがあります。"
     }
   },
   "locale": "ja",

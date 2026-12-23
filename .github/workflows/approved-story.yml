@@ -51,7 +51,7 @@ jobs:
             node scripts/publish-inbox.mjs "$RUNNER_TEMP/approved"
             node scripts/format_articles.mjs --check
             python3 scripts/validate_seo.py
-            git add -- news/ london-fringe-theatre/ content/story-registry.json index.html sitemap.xml news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml casting-opportunities/index.html follow/index.html
+            git add -- news/ london-fringe-theatre/ content/story-registry.json index.html sitemap.xml news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml casting-opportunities/index.html follow/index.html scripts/i18n/jobs-reviewed/
             git commit -m "Publish reviewed submission $ACTINGUK_APPROVED_ID"
             if git push origin HEAD:main; then
               gh workflow run kokoro-audio.yml --ref main

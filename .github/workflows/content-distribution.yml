@@ -65,7 +65,7 @@ jobs:
         run: |
           git config user.name "actinguk-distribution[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml london-fringe-theatre/calendar/index.html casting-opportunities/index.html follow/index.html
+          git add news-sitemap.xml rss.xml industry-rss.xml fringe-rss.xml london-fringe-theatre/calendar/index.html casting-opportunities/index.html follow/index.html scripts/i18n/jobs-reviewed/
           if ! git diff --cached --quiet; then
             git commit -m "Refresh newsroom discovery files"
             git push origin HEAD:main

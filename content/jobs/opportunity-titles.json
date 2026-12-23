@@ -195,7 +195,8 @@
     "capital-theatres-lx-technician": "Licht- und Tontechnik (LX)",
     "capital-theatres-engagement-coordinator": "Koordination kreativer Vermittlung",
     "eden-court-dance-engagement-producer": "Produktion für kulturelle Teilhabe (Tanz)",
-    "edfringe-programme-registration-assistant": "Assistenz für Programm und Registrierung"
+    "edfringe-programme-registration-assistant": "Assistenz für Programm und Registrierung",
+    "new-adventures-company-stage-manager-2027": "Leitung des Bühnenmanagements"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -393,7 +394,8 @@
     "capital-theatres-lx-technician": "Technicien·ne lumière et son (LX)",
     "capital-theatres-engagement-coordinator": "Coordination des projets de médiation artistique",
     "eden-court-dance-engagement-producer": "Production de projets de médiation (danse)",
-    "edfringe-programme-registration-assistant": "Assistant·e de programmation et d’inscription"
+    "edfringe-programme-registration-assistant": "Assistant·e de programmation et d’inscription",
+    "new-adventures-company-stage-manager-2027": "Régisseur général de compagnie"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -591,7 +593,8 @@
     "capital-theatres-lx-technician": "Técnico/a de iluminación y sonido (LX)",
     "capital-theatres-engagement-coordinator": "Coordinación de participación creativa",
     "eden-court-dance-engagement-producer": "Producción de participación artística (danza)",
-    "edfringe-programme-registration-assistant": "Asistente de programación e inscripciones"
+    "edfringe-programme-registration-assistant": "Asistente de programación e inscripciones",
+    "new-adventures-company-stage-manager-2027": "Responsable de regiduría de compañía"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -812,7 +815,8 @@
     "capital-theatres-lx-technician": "Tecnico/a luci e audio (LX)",
     "capital-theatres-engagement-coordinator": "Coordinamento della partecipazione creativa",
     "eden-court-dance-engagement-producer": "Produzione di iniziative partecipative (danza)",
-    "edfringe-programme-registration-assistant": "Assistente al programma e alle iscrizioni"
+    "edfringe-programme-registration-assistant": "Assistente al programma e alle iscrizioni",
+    "new-adventures-company-stage-manager-2027": "Direzione di scena della compagnia"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -1033,7 +1037,8 @@
     "capital-theatres-lx-technician": "Технік зі світла та звуку (LX)",
     "capital-theatres-engagement-coordinator": "Координатор творчої взаємодії",
     "eden-court-dance-engagement-producer": "Продюсер програм залучення (танець)",
-    "edfringe-programme-registration-assistant": "Асистент програми та реєстрації"
+    "edfringe-programme-registration-assistant": "Асистент програми та реєстрації",
+    "new-adventures-company-stage-manager-2027": "Керівник сценічної служби трупи"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -1254,7 +1259,8 @@
     "capital-theatres-lx-technician": "照明・音響技術者（LX）",
     "capital-theatres-engagement-coordinator": "創作参加活動コーディネーター",
     "eden-court-dance-engagement-producer": "参加型ダンス企画プロデューサー",
-    "edfringe-programme-registration-assistant": "公演プログラム・登録アシスタント"
+    "edfringe-programme-registration-assistant": "公演プログラム・登録アシスタント",
+    "new-adventures-company-stage-manager-2027": "カンパニー舞台監督"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -1475,7 +1481,8 @@
     "capital-theatres-lx-technician": "조명·음향 기술자(LX)",
     "capital-theatres-engagement-coordinator": "창작 참여 프로그램 코디네이터",
     "eden-court-dance-engagement-producer": "참여 프로그램 프로듀서(무용)",
-    "edfringe-programme-registration-assistant": "프로그램 및 등록 보조"
+    "edfringe-programme-registration-assistant": "프로그램 및 등록 보조",
+    "new-adventures-company-stage-manager-2027": "공연단 무대감독"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -1696,6 +1703,7 @@
     "capital-theatres-lx-technician": "灯光和音响技术员（LX）",
     "capital-theatres-engagement-coordinator": "创意参与项目协调员",
     "eden-court-dance-engagement-producer": "参与项目制作人（舞蹈）",
-    "edfringe-programme-registration-assistant": "节目与登记助理"
+    "edfringe-programme-registration-assistant": "节目与登记助理",
+    "new-adventures-company-stage-manager-2027": "剧团舞台监督"
   }
 }

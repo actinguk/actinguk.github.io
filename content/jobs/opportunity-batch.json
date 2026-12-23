@@ -1202,7 +1202,9 @@
       "url": "https://employmenthero.com/uk/jobs/position/opera-north-seasonal-wigs-hair-makeup-assistant-xtjzj/",
       "date": "2027-01-10",
       "time": "16:00",
-      "added": "2026-12-15"
+      "added": "2026-12-15",
+      "expiryOverride": "2026-12-23T12:39:00Z",
+      "statusNote": "Employer vacancy removed from current jobs and original application reports Job Not Found, confirmed 23 December 2026; original advertised deadline retained."
     },
     {
       "id": "dada-learning-community-engagement-producer",
@@ -2942,6 +2944,186 @@
       "url": "https://www.putneyartstheatre.org.uk/putney-theatre-company/auditions?EventListViewMode=1&EventViewMode=1",
       "date": "2027-01-16",
       "time": null
+    },
+    {
+      "id": "gullivers-experience-cast-members",
+      "kind": "casting",
+      "title": "Experience Cast Members",
+      "organization": "Gulliver’s Theme Park Resorts",
+      "location": "Warrington",
+      "summary": "Actors, dancers, presenters and event hosts for family entertainment. Flexible hours and year-round contracts available. Competitive salary; full training provided. Apply with CV and photo. No deadline published.",
+      "url": "https://careers.gulliversfun.co.uk/current-vacancies/experience-cast-members/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "hounds-the-butler-live-event",
+      "kind": "casting",
+      "title": "Traditional butler for a live event",
+      "organization": "Hounds Immersive Experiences",
+      "location": "Near Guildford",
+      "summary": "Male performer aged 50+, balding, for a filmed product launch near Guildford. £1,350 total; rehearsal 6 January, event 12–14 January 2027. Apply by 25 December, before the advertised expiry on 26 December at 00:00; time zone unspecified. Backstage subscription may be required.",
+      "url": "https://www.backstage.com/casting/the-butler-live-event-3344955/the-butler-5688237/",
+      "date": "2026-12-25",
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "road-safety-tinker-taylor-2026-12-31",
+      "kind": "casting",
+      "title": "Lead actors for road safety campaign",
+      "organization": "TINKER TAYLOR",
+      "location": "West Midlands",
+      "summary": "£600 flat each for about 9 hours. Male actor 45–60, female actor 18–25; full valid UK driving licence and willingness to wear injury special-effects make-up required. Filming January 2027 in the West Midlands. Backstage membership may be required. Advertised deadline 31 Dec 2026 00:00, timezone unspecified; apply by the preceding day.",
+      "url": "https://www.backstage.com/casting/road-safety-campaign-3344370/?role_id=5687532&role_id=5687534",
+      "date": "2026-12-30",
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "cleaning-wipes-sunday-treat-2026-12-27",
+      "kind": "casting",
+      "title": "Young dad in household cleaning wipes campaign",
+      "organization": "Sunday Treat",
+      "location": "South West London",
+      "summary": "£750 flat (£250 session + £500 usage). Male 28–45, any ethnicity; one shoot day 12–14 January 2027. One year of UK online, paid social, PPC and events usage. Video reel required. Backstage membership may be required. Advertised deadline 27 Dec 2026 00:00, timezone unspecified; apply by the preceding day.",
+      "url": "https://www.backstage.com/casting/household-cleaning-wipes-social-campaign-3345315/young-dad-5688670/",
+      "date": "2026-12-26",
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "milo-chip-spawnpoint-2026-12-28",
+      "kind": "casting",
+      "title": "Chip voice actor for Milo & Chip",
+      "organization": "Spawnpoint Media",
+      "location": "Remote, including UK",
+      "summary": "AU$70–130/hour, ongoing remote work, worldwide including UK. Male aged 18+ with youthful voice and American/Australian English accents. Professional home studio, live-directed recording and voice reel required. Backstage membership may be required. Advertised deadline 28 Dec 2026 00:00, timezone unspecified; apply by the preceding day.",
+      "url": "https://www.backstage.com/casting/milo-and-chip-3345584/",
+      "date": "2026-12-27",
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "woodhouse-drama-comedy-2027-03-01",
+      "kind": "casting",
+      "title": "Performers for drama/comedy feature film",
+      "organization": "Woodhouse",
+      "location": "UK nationwide",
+      "summary": "£2,500 flat for adult roles (about 3 days); £500 for child role (about 2 hours). Women 35–43 and 18 (playing 15–17), men 40–55 and 35–50 (latter requires general American accent), boy 5–8 (American accent). UK filming summer 2027. Backstage membership may be required. Advertised deadline 1 Mar 2027 00:00, timezone unspecified; apply by the preceding day.",
+      "url": "https://www.backstage.com/casting/dramacomedy-feature-film-3344463/?role_id=5687561&role_id=5687562&role_id=5687563",
+      "date": "2027-02-28",
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "other-palace-theatre-technician-sound",
+      "kind": "job",
+      "title": "Theatre Technician (Sound Bias)",
+      "organization": "The Other Palace",
+      "location": "Victoria, London SW1E 5JA",
+      "summary": "£32,032 per year plus BECTU house agreement rates. Permanent, 40 hours/week. Technical theatre, live sound mixing, lighting, QLab and safety experience required. Send CV, covering letter, notice period and availability to careers@theotherpalace.co.uk.",
+      "url": "https://theotherpalace.co.uk/wp-content/uploads/2026/12/TOP-Theatre-Technician-DEC-2026.pdf",
+      "date": "2027-01-15",
+      "time": "23:59",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "enb-employee-experience-lead",
+      "kind": "job",
+      "title": "Employee Experience Lead",
+      "organization": "English National Ballet",
+      "location": "Canning Town, London",
+      "summary": "From £50,000 per year. Permanent, full-time onsite. Experienced HR or L&D professional with staff training, facilitation, inclusion and project management skills. Apply online.",
+      "url": "https://careers.ballet.org.uk/postings/6e670692-eabb-4e1a-92a2-26773dee6175",
+      "date": "2027-01-03",
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "st-pauls-theatre-technician-ftc",
+      "kind": "job",
+      "title": "Theatre Technician (Fixed Term)",
+      "organization": "St Paul's School",
+      "location": "Barnes, London SW13 9JT",
+      "summary": "Competitive salary plus benefits; 35 hours/week, ASAP to 19 April 2027. Requires lighting and sound desk operation and safe working skills. Apply online.",
+      "url": "https://www.stpaulsschool.org.uk/about-st-pauls/work-with-us/current-opportunities/",
+      "date": "2027-01-04",
+      "time": "23:59",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "liminal-space-creative-production-coordinator",
+      "kind": "job",
+      "title": "Creative Production Coordinator",
+      "organization": "The Liminal Space",
+      "location": "Fleet Street, London / hybrid",
+      "summary": "£28,000–£32,000 FTE, 12 months, four or five days/week (32/40 hours); four days pro rata. Creative project experience, organisation and practical problem-solving. Apply with CV and three short answers.",
+      "url": "https://solt.co.uk/job_listing/creative-production-coordinator/",
+      "date": "2027-01-17",
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "solt-executive-assistant-partnerships-coordinator",
+      "kind": "job",
+      "title": "Executive Assistant & Partnerships Coordinator",
+      "organization": "SOLT & UK Theatre",
+      "location": "London",
+      "summary": "£28,000–£34,000 pro rata, full-time 35h/week, January–30 April 2027 including 10–11 April. Support the Olivier Awards, executive diary and partnerships. Apply with CV and covering letter to jobs@soltukt.co.uk.",
+      "url": "https://solt.co.uk/job_listing/executive-assistant-to-the-executive-director-partnerships-coordinator/",
+      "date": "2027-01-04",
+      "time": "12:00",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "atg-ticketing-operations-specialist-ftc",
+      "kind": "job",
+      "title": "Ticketing Operations Specialist (Fixed Term)",
+      "organization": "ATG Entertainment",
+      "location": "London WC2H 8AF",
+      "summary": "Competitive salary, 6-month contract with possible extension, 40 hours/week. AudienceView or similar ticketing experience essential. Apply online.",
+      "url": "https://uk-careers.atgentertainment.com/job-search/job-detail.html?jobid=333578",
+      "date": "2027-01-08",
+      "time": "23:59",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "sandpit-theatre-technician-20261223",
+      "kind": "job",
+      "title": "Theatre Technician",
+      "organization": "Sandringham School / SandPit Theatre",
+      "location": "St Albans, Hertfordshire",
+      "summary": "Permanent part-time theatre production and maintenance, 15 hours/week term time, £9,800–£10,600 actual (£28,906–£31,267 FTE). Technical theatre experience, flexible evenings/weekends, existing UK work rights and enhanced DBS required.",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/theatre-technician-sandringham-school-st-albans-hertfordshire",
+      "date": "2027-01-06",
+      "time": "09:00",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "borough-abergavenny-theatre-technician-20261223",
+      "kind": "job",
+      "title": "Theatre Technician",
+      "organization": "Monmouthshire County Council / Borough Theatre",
+      "location": "Abergavenny, Wales",
+      "summary": "Permanent full-time (37 hours/week), £33,119–£35,570 a year. Lighting, sound and stage management for touring and community productions; technical and customer-service skills. Welsh desirable.",
+      "url": "https://www.monmouthshire.gov.uk/job-details-external/?jobId=5423&jobTitle=Theatre+Technician",
+      "date": "2027-01-20",
+      "time": null,
+      "added": "2026-12-23"
+    },
+    {
+      "id": "production-garden-freelance-crew-pool-20261223",
+      "kind": "participation",
+      "title": "Freelance crew pool: Stage Manager / Relighter / Show Operator",
+      "organization": "The Production Garden Ltd",
+      "location": "Bath/Bristol; UK touring",
+      "summary": "Bath/Bristol-based freelancers, UK touring; £30,000–£40,000 advertised pro rata, actual day fee unconfirmed. Tour/show operating experience, clean UK driving licence and age 25+ (hire insurance). Expression of interest only; no work guaranteed.",
+      "url": "https://www.artsjobs.org.uk/jobs/search/88331",
+      "date": "2026-12-31",
+      "time": "17:00",
+      "added": "2026-12-23"
     }
   ]
 }

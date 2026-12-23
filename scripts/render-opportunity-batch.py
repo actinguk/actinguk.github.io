@@ -125,6 +125,19 @@ def pay_label(x, locale):
     m=MONEY.search(txt)
     labs=LOCAL[locale]
     key=x["id"]
+    if key=="milo-chip-spawnpoint-2026-12-28":
+        return f"AU$70–130 / {labs[13]}"
+    if key=="woodhouse-drama-comedy-2027-03-01":
+        return "£500–£2,500"
+    if key=="enb-employee-experience-lead":
+        prefix={"en":"From","de":"Ab","fr":"Dès","es":"Desde","it":"Da","uk":"Від","ja":"下限","ko":"최소","zh-cn":"起薪"}[locale]
+        return f"{prefix} £50,000 / {labs[16]}"
+    if key=="liminal-space-creative-production-coordinator":
+        return f"£28,000–£32,000 / {labs[16]} (FTE)"
+    if key=="sandpit-theatre-technician-20261223":
+        return f"£9,800–£10,600 / {labs[16]}"
+    if key=="production-garden-freelance-crew-pool-20261223":
+        return {"en":"Pool; fee unconfirmed","de":"Pool; Honorar offen","fr":"Vivier ; tarif non confirmé","es":"Bolsa; tarifa sin confirmar","it":"Elenco; tariffa non confermata","uk":"База; ставка невідома","ja":"人材登録・報酬未確定","ko":"인력풀·요율 미확정","zh-cn":"人才库；报酬未确认"}[locale]
     if key in {"pearson-virgin-comedy-2027","pearson-virgin-singers-2027","pearson-virgin-dancers-2027"}:
         pay={"pearson-virgin-comedy-2027":"US$1,200+","pearson-virgin-singers-2027":"US$1,100–1,500","pearson-virgin-dancers-2027":"US$1,000"}[key]
         return f"{pay} / {labs[15]}"

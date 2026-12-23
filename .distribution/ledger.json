@@ -1487,9 +1487,9 @@
       "at": "2026-12-23T02:29:33.889Z"
     },
     "https://actinguk.com/news/clint-eastwood-before-hollywood-career.html": {
-      "hash": "1eaa4cb37cf702e53ea4b91ad2eea8de215b61fe93052d9618b6ec0a5bba3b9d",
+      "hash": "aed3b4181ed754a56947a3108795a3cc0e39e18a7b6cef7517b4d62a10468843",
       "status": 200,
-      "at": "2026-12-23T02:29:33.889Z"
+      "at": "2026-12-23T17:24:28.331Z"
     },
     "https://actinguk.com/news/rsc-coriolanus-damien-molony-sinead-cusack-2027.html": {
       "hash": "86d75ad7b575cef55f359573a471b70e80e382819d97869fe09154464189ca29",
@@ -1525,12 +1525,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:06:29.504Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/michael-caine-screen-acting-december-2026.html"
-    },
     {
       "at": "2026-12-10T02:06:29.507Z",
       "service": "live",
@@ -3232,6 +3226,14 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-23T17:24:28.331Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/clint-eastwood-before-hollywood-career.html"
+      ]
     }
   ]
 }

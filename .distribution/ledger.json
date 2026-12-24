@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "4242cd755465fff75d45c26b682ceaa526ae81387f9228005d9acce5633bc13a",
+      "hash": "4d015b7e3fecc26e5c95b92a6890aff0bd73263b0819a7e901b4d9cfb6dd8fb2",
       "status": 200,
-      "at": "2026-12-24T10:42:37.163Z"
+      "at": "2026-12-24T17:47:34.050Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "2d50112ac5b3e3fcc01c5eebe8a3396128d5c745d91a07d7da135944ff8b3942",
+      "hash": "6017df9498878ecf41b81410add92cd5e6a41a7cbfc7b88c288e78be38737c09",
       "status": 200,
-      "at": "2026-12-24T10:42:37.163Z"
+      "at": "2026-12-24T17:47:34.050Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "65a76dc7f1904920b49f9ab7d83651155d10c0771214263eac6c3e3f6a57eae4",
+      "hash": "37974d9a8f0798a42e73346dc27a71cddc90cf0e81d6979120e1028e4b6b0b0d",
       "status": 200,
-      "at": "2026-12-23T02:29:33.889Z"
+      "at": "2026-12-24T17:47:34.050Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "e6c728b95d0a5f0af9bdd50c8449ef8978578c065288091ed7f417eb39bd47e4",
+      "hash": "1fffb655bf50b6690b8c4f47442a5ee0c5d516feb126a160173df76af920ba49",
       "status": 200,
-      "at": "2026-12-24T10:42:37.163Z"
+      "at": "2026-12-24T17:47:34.050Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "48d693604125c3e169eac8f5d92f9f45dcde0a0717f307863d2cbd5936919785",
@@ -1507,53 +1507,74 @@
       "at": "2026-12-23T02:29:33.889Z"
     },
     "https://actinguk.com/news/talent-talks-biscuit-butler-london-host-2027.html": {
-      "hash": "6fef82d83ddedc64648c8e466da75ac8930bf67cca1101d14784b3aff0076d89",
+      "hash": "03700a7a6a06eb785f2b83ce9951e579e5d12772dca2d8e69e01f5b177d8ce1e",
       "status": 200,
-      "at": "2026-12-24T10:42:37.163Z"
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/news/bfi-audience-projects-fund-updated-guidance-december-2026.html": {
+      "hash": "cc9730c2a4f3c2e75857bbe970e698024d5571c1d8f48bdb0c6504ba5c8a8ff5",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/conor-dye-on-the-line-hope-theatre-reading-january-2027.html": {
+      "hash": "d0f1dd14b731b3fca47c59f4ea6203f5f6e7f6fbc3925ddc0163314ce026a59b",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/adam-riches-jimmy-connors-park-theatre-january-2027.html": {
+      "hash": "f393c897530d59d2575b66dd7a916e917f7309ccde238d6ec19833ac5aa416b8",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/clive-francis-pooh-tabard-january-2027.html": {
+      "hash": "d2a90b50360abf31c58ff8343ad23b61223e4c3094857ffcda835bcc9d4b62fa",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/brad-birch-black-mountain-jack-studio-february-2027.html": {
+      "hash": "28212f32ea063072fcef68dfe720fcf1b293464513167dc10f0b3aa7477e79dc",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/news/hulme-hippodrome-community-share-campaign-december-2026.html": {
+      "hash": "e4e0e32a9e5b1a287e24922cb70bcb1c7524e14ad4dfcb9dd5b80f446438bd01",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/news/carol-morley-seven-miles-out-bfi-distribution-2027.html": {
+      "hash": "689ae211b03a3425d96a612de0208f965b6be48237afcd0471b4f46e14661627",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/barber-of-seville-theatre-peckham-january-2027.html": {
+      "hash": "0cad4d26d72469fa6004b6c4e5ef1c881a056e38a825194b03e056fbf5635cce",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/news/alan-davies-as-yet-untitled-eighth-series-uktv-2027.html": {
+      "hash": "e356687b1e54859603807f2f942bab8fc9f287e9106282193ef61749d2ea50c8",
+      "status": 200,
+      "at": "2026-12-24T17:47:34.050Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "d74ec0fd54f0bb0fe6283659ed2399905b8ecd21ff52c6cd294936316da89f16",
+      "hash": "875f9c52a316a9238ea77439529af9b345ca68ad845afb3d44dd306020efe77d",
       "status": 204,
-      "at": "2026-12-24T10:42:38.165Z"
+      "at": "2026-12-24T17:47:35.253Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "8f2f40cb8b7a260df92a1c1523cd241168b774254b4db08f8da9f212ba90ed5f",
+      "hash": "80d3465e789e5b081f76cee720fc77fb4e9a186fb490887725668ddb6c69c86b",
       "status": 204,
-      "at": "2026-12-24T10:42:39.075Z"
+      "at": "2026-12-24T17:47:36.464Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "8b2746a773b5b80ae0cb75bb8bcf0ce0b12aca35a3a2771f0e46c424d45b8289",
+      "hash": "aaed8b4e2000b793b6ffda86a193436a09f525858964c493840179cc7ab2b894",
       "status": 204,
-      "at": "2026-12-23T02:29:36.864Z"
+      "at": "2026-12-24T17:47:37.557Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:06:29.581Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026.html"
-    },
-    {
-      "at": "2026-12-10T02:07:14.915Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/cinderella-theatre-royal-plymouth-2026.html"
-    },
-    {
-      "at": "2026-12-10T02:07:14.919Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/dog-man-musical-uk-tour-cast-2027.html"
-    },
-    {
-      "at": "2026-12-10T02:07:14.930Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/camp-as-christmas-purcell-room-december-2026.html"
-    },
     {
       "at": "2026-12-10T02:07:14.934Z",
       "service": "live",
@@ -3245,6 +3266,45 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-24T17:47:34.049Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/bfi-audience-projects-fund-updated-guidance-december-2026.html",
+        "https://actinguk.com/news/talent-talks-biscuit-butler-london-host-2027.html",
+        "https://actinguk.com/london-fringe-theatre/conor-dye-on-the-line-hope-theatre-reading-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/adam-riches-jimmy-connors-park-theatre-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/clive-francis-pooh-tabard-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/brad-birch-black-mountain-jack-studio-february-2027.html",
+        "https://actinguk.com/news/hulme-hippodrome-community-share-campaign-december-2026.html",
+        "https://actinguk.com/news/carol-morley-seven-miles-out-bfi-distribution-2027.html",
+        "https://actinguk.com/london-fringe-theatre/barber-of-seville-theatre-peckham-january-2027.html",
+        "https://actinguk.com/news/alan-davies-as-yet-untitled-eighth-series-uktv-2027.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/london-fringe-theatre/"
+      ]
+    },
+    {
+      "at": "2026-12-24T17:47:35.253Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-24T17:47:36.464Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-24T17:47:37.556Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

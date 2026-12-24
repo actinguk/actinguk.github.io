@@ -7177,6 +7177,28 @@
         "height": 675,
         "kind": "editorial illustration"
       }
+    },
+    {
+      "url": "/news/bfi-audience-projects-fund-updated-guidance-december-2026.html",
+      "date": "2026-12-24",
+      "title": "BFI’s updated audience fund guidance puts the cinema audience first",
+      "description": "Guidelines revised on 21st December set out support for independent film distribution and exhibition, including pilots and accessible screenings.",
+      "category": "Industry funding",
+      "source": "https://www.bfi.org.uk/get-funding-support/bring-film-wider-audience/bfi-national-lottery-audience-projects-fund/applying-bfi-national-lottery-audience-projects-fund",
+      "subjectKey": "industry:bfi-audience-projects-fund",
+      "developmentKey": "december-2026-guidance-update",
+      "storyKey": "industry:bfi-audience-projects-fund/december-2026-guidance-update",
+      "actorTakeaway": "Actor-producers should distinguish funding for making a film from support for reaching audiences after production.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/BFI_Southbank_2025-08-21.jpg",
+        "alt": "Archive photograph of BFI Southbank on London’s South Bank in 2025",
+        "credit": "Archive photograph (2025), Ewan Munro / Wikimedia Commons, CC BY-SA 4.0; unmodified",
+        "source": "https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3753,
+        "height": 2118,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

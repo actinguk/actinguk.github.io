@@ -3671,6 +3671,18 @@
       "subjectKey": "talent-talks-biscuit-butler-45954",
       "developmentKey": "public-performer-open-call",
       "status": "published"
+    },
+    {
+      "url": "/news/bfi-audience-projects-fund-updated-guidance-december-2026.html",
+      "date": "2026-12-24",
+      "title": "BFI’s updated audience fund guidance puts the cinema audience first",
+      "description": "Guidelines revised on 21st December set out support for independent film distribution and exhibition, including pilots and accessible screenings.",
+      "category": "Industry funding",
+      "source": "https://www.bfi.org.uk/get-funding-support/bring-film-wider-audience/bfi-national-lottery-audience-projects-fund/applying-bfi-national-lottery-audience-projects-fund",
+      "storyKey": "industry:bfi-audience-projects-fund/december-2026-guidance-update",
+      "subjectKey": "industry:bfi-audience-projects-fund",
+      "developmentKey": "december-2026-guidance-update",
+      "status": "published"
     }
   ],
   "removed": [

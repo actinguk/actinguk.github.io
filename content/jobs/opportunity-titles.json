@@ -241,7 +241,12 @@
     "atg-ticketing-operations-specialist-ftc": "Spezialist/in Ticketing (befristet)",
     "sandpit-theatre-technician-20261223": "Theatertechniker/in",
     "borough-abergavenny-theatre-technician-20261223": "Theatertechniker/in",
-    "production-garden-freelance-crew-pool-20261223": "Freelancer-Pool: Bühnenmanagement / Lichtanpassung / Showtechnik"
+    "production-garden-freelance-crew-pool-20261223": "Freelancer-Pool: Bühnenmanagement / Lichtanpassung / Showtechnik",
+    "eno-digital-content-manager": "Digital Content Manager/in",
+    "eno-lighting-resources-technician": "Techniker/in für Beleuchtungstechnik",
+    "eno-internal-communications-manager": "Manager/in für interne Kommunikation",
+    "bbc-eastenders-head-of-production": "Produktionsleitung EastEnders",
+    "film-london-screen-archives-membership-licensing-coordinator": "Koordinator/in für Mitgliedschaft und Lizenzierung bei LSA"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -485,7 +490,12 @@
     "atg-ticketing-operations-specialist-ftc": "Spécialiste des opérations de billetterie (CDD)",
     "sandpit-theatre-technician-20261223": "Technicien·ne de théâtre",
     "borough-abergavenny-theatre-technician-20261223": "Technicien·ne de théâtre",
-    "production-garden-freelance-crew-pool-20261223": "Vivier freelance : régie de scène / adaptation lumière / conduite de spectacle"
+    "production-garden-freelance-crew-pool-20261223": "Vivier freelance : régie de scène / adaptation lumière / conduite de spectacle",
+    "eno-digital-content-manager": "Responsable des contenus numériques",
+    "eno-lighting-resources-technician": "Technicien·ne des ressources d’éclairage",
+    "eno-internal-communications-manager": "Responsable de la communication interne",
+    "bbc-eastenders-head-of-production": "Direction de production, EastEnders",
+    "film-london-screen-archives-membership-licensing-coordinator": "Coordinateur·rice des adhésions et licences de LSA"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -729,7 +739,12 @@
     "atg-ticketing-operations-specialist-ftc": "Especialista en gestión de entradas (contrato temporal)",
     "sandpit-theatre-technician-20261223": "Técnico/a de teatro",
     "borough-abergavenny-theatre-technician-20261223": "Técnico/a de teatro",
-    "production-garden-freelance-crew-pool-20261223": "Bolsa freelance: regiduría / adaptación de luces / operación de espectáculo"
+    "production-garden-freelance-crew-pool-20261223": "Bolsa freelance: regiduría / adaptación de luces / operación de espectáculo",
+    "eno-digital-content-manager": "Responsable de contenidos digitales",
+    "eno-lighting-resources-technician": "Técnico/a de recursos de iluminación",
+    "eno-internal-communications-manager": "Responsable de comunicación interna",
+    "bbc-eastenders-head-of-production": "Dirección de producción de EastEnders",
+    "film-london-screen-archives-membership-licensing-coordinator": "Coordinador/a de membresía y licencias de LSA"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -996,7 +1011,12 @@
     "atg-ticketing-operations-specialist-ftc": "Specialista operazioni biglietteria (tempo determinato)",
     "sandpit-theatre-technician-20261223": "Tecnico/a teatrale",
     "borough-abergavenny-theatre-technician-20261223": "Tecnico/a teatrale",
-    "production-garden-freelance-crew-pool-20261223": "Elenco freelance: direzione di scena / adattamento luci / conduzione spettacolo"
+    "production-garden-freelance-crew-pool-20261223": "Elenco freelance: direzione di scena / adattamento luci / conduzione spettacolo",
+    "eno-digital-content-manager": "Responsabile dei contenuti digitali",
+    "eno-lighting-resources-technician": "Tecnico/a delle risorse illuminotecniche",
+    "eno-internal-communications-manager": "Responsabile della comunicazione interna",
+    "bbc-eastenders-head-of-production": "Responsabile della produzione di EastEnders",
+    "film-london-screen-archives-membership-licensing-coordinator": "Coordinatore/trice delle adesioni e licenze LSA"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -1263,7 +1283,12 @@
     "atg-ticketing-operations-specialist-ftc": "Фахівець із квиткових операцій (строковий контракт)",
     "sandpit-theatre-technician-20261223": "Театральний технік",
     "borough-abergavenny-theatre-technician-20261223": "Театральний технік",
-    "production-garden-freelance-crew-pool-20261223": "База фрилансерів: ведення сцени / адаптація світла / керування виставою"
+    "production-garden-freelance-crew-pool-20261223": "База фрилансерів: ведення сцени / адаптація світла / керування виставою",
+    "eno-digital-content-manager": "Менеджер/ка цифрового контенту",
+    "eno-lighting-resources-technician": "Технік/технікиня освітлювального обладнання",
+    "eno-internal-communications-manager": "Менеджер/ка внутрішніх комунікацій",
+    "bbc-eastenders-head-of-production": "Керівник/керівниця виробництва EastEnders",
+    "film-london-screen-archives-membership-licensing-coordinator": "Координатор/ка членства та ліцензування LSA"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -1530,7 +1555,12 @@
     "atg-ticketing-operations-specialist-ftc": "チケット運用スペシャリスト（有期契約）",
     "sandpit-theatre-technician-20261223": "劇場技術スタッフ",
     "borough-abergavenny-theatre-technician-20261223": "劇場技術スタッフ",
-    "production-garden-freelance-crew-pool-20261223": "フリーランス登録：舞台監督・照明調整・公演オペレーター"
+    "production-garden-freelance-crew-pool-20261223": "フリーランス登録：舞台監督・照明調整・公演オペレーター",
+    "eno-digital-content-manager": "デジタルコンテンツマネージャー",
+    "eno-lighting-resources-technician": "照明設備テクニシャン",
+    "eno-internal-communications-manager": "社内コミュニケーションマネージャー",
+    "bbc-eastenders-head-of-production": "『EastEnders』制作統括",
+    "film-london-screen-archives-membership-licensing-coordinator": "LSA会員・ライセンス担当コーディネーター"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -1797,7 +1827,12 @@
     "atg-ticketing-operations-specialist-ftc": "티켓 운영 전문가(기간제)",
     "sandpit-theatre-technician-20261223": "극장 기술 스태프",
     "borough-abergavenny-theatre-technician-20261223": "극장 기술 스태프",
-    "production-garden-freelance-crew-pool-20261223": "프리랜서 인력풀: 무대감독·조명 재설정·공연 오퍼레이터"
+    "production-garden-freelance-crew-pool-20261223": "프리랜서 인력풀: 무대감독·조명 재설정·공연 오퍼레이터",
+    "eno-digital-content-manager": "디지털 콘텐츠 매니저",
+    "eno-lighting-resources-technician": "조명 장비 테크니션",
+    "eno-internal-communications-manager": "내부 커뮤니케이션 매니저",
+    "bbc-eastenders-head-of-production": "EastEnders 제작 총괄",
+    "film-london-screen-archives-membership-licensing-coordinator": "LSA 회원 및 라이선싱 코디네이터"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -2064,6 +2099,11 @@
     "atg-ticketing-operations-specialist-ftc": "票务运营专员（固定期限）",
     "sandpit-theatre-technician-20261223": "剧场技术员",
     "borough-abergavenny-theatre-technician-20261223": "剧场技术员",
-    "production-garden-freelance-crew-pool-20261223": "自由职业人员库：舞台监督／灯光调整／演出操作"
+    "production-garden-freelance-crew-pool-20261223": "自由职业人员库：舞台监督／灯光调整／演出操作",
+    "eno-digital-content-manager": "数字内容经理",
+    "eno-lighting-resources-technician": "灯光设备技术员",
+    "eno-internal-communications-manager": "内部沟通经理",
+    "bbc-eastenders-head-of-production": "《EastEnders》制作主管",
+    "film-london-screen-archives-membership-licensing-coordinator": "LSA会员与许可协调员"
   }
 }

@@ -2166,15 +2166,15 @@
     {
       "id": "pace-live-taste-of-ireland-driver-stagehand",
       "kind": "job",
-      "title": "Touring driver and stagehand for A Taste of Ireland",
+      "title": "UK touring mechanic, driver and stagehand",
       "organization": "Pace Live",
       "location": "UK tour",
-      "summary": "Tour from 28 January to 1 March. Clean licence, 7.5-tonne entitlement, Driver CPC and stagehand experience required. Shared accommodation and transport provided. £1,200 advertised, but confirm the pay basis. A paid Backstage plan may be required. Deadline time zone not stated.",
-      "url": "https://www.backstage.com/casting/a-taste-of-ireland-uk-tour-3346488/driverstagehand-5690344/",
-      "date": "2026-12-30",
+      "summary": "£1,200 a week minimum, depending on experience. Immediate and 2027 UK tours; shared accommodation and travel provided. Clean driving licence, 7.5-tonne entitlement, Driver CPC and stagehand experience required. Direct employer application by email; no closing date published.",
+      "url": "https://pace-live.com/jobs/mech-driver-stagehand-uk/",
+      "date": null,
       "time": null,
       "added": "2026-12-21",
-      "expiryOverride": "2026-12-30T22:00:00Z"
+      "statusNote": "Direct Pace Live job verified 24 December 2026. Employer confirms wider UK touring recruitment, from £1,200 weekly, with no closing date. Previous third-party specific tour notice advertised 30 December; retained privately; rolling editorial review applies to the replacement direct call."
     },
     {
       "id": "disneyland-paris-character-parade-uk-auditions-2027",
@@ -3124,6 +3124,66 @@
       "date": "2026-12-31",
       "time": "17:00",
       "added": "2026-12-23"
+    },
+    {
+      "id": "eno-digital-content-manager",
+      "kind": "job",
+      "title": "Digital Content Manager",
+      "organization": "English National Opera",
+      "location": "London Coliseum; Greater Manchester travel when required",
+      "summary": "£38,000–£42,000 a year. Permanent, full-time. Create written, visual and short-form video content and grow digital audiences. Experience in social media, digital marketing or audience development required.",
+      "url": "https://careers.eno.org/jobs/8918895-digital-content-manager",
+      "date": "2027-01-11",
+      "time": "17:00",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "eno-lighting-resources-technician",
+      "kind": "job",
+      "title": "Lighting Resources Technician",
+      "organization": "English National Opera",
+      "location": "London Coliseum; other locations as required",
+      "summary": "£45,502.60 a year. Permanent, full-time, 43 hours/week. Support lighting equipment and installations for opera and visiting shows; requires automated fixture maintenance, digital networking and safe rigging experience.",
+      "url": "https://careers.eno.org/jobs/8925648-lighting-resources-technician",
+      "date": "2027-01-11",
+      "time": "17:00",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "eno-internal-communications-manager",
+      "kind": "job",
+      "title": "Internal Communications Manager",
+      "organization": "English National Opera",
+      "location": "London Coliseum",
+      "summary": "£40,000–£45,000 a year. Permanent, full-time. Lead internal communications planning, editorial channels and staff engagement. Experience in complex organisations, excellent writing and stakeholder management required.",
+      "url": "https://careers.eno.org/jobs/8912222-internal-communications-manager",
+      "date": "2027-01-11",
+      "time": "10:00",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "bbc-eastenders-head-of-production",
+      "kind": "job",
+      "title": "Head of Production, EastEnders",
+      "organization": "BBC Studios",
+      "location": "Elstree, London WD6 1JF",
+      "summary": "£124,000–£144,000 a year plus £5,523 London weighting and bonus. Continuing full-time, on-site. Senior operational leadership of the continuing drama; substantial production budgets, governance and workforce planning experience required. Closing hour not published.",
+      "url": "https://careers.bbc.co.uk/job/London-Head-of-Production,-EastEnders-WD6-1JF/57043-en_GB/",
+      "date": "2027-01-10",
+      "time": null,
+      "added": "2026-12-24"
+    },
+    {
+      "id": "film-london-screen-archives-membership-licensing-coordinator",
+      "kind": "job",
+      "title": "LSA Membership and Licensing Coordinator",
+      "organization": "Film London",
+      "location": "Finsbury Park and across London",
+      "summary": "£33,000 per year pro rata as advertised. Full-time, five days per week, standard 40-hour week including lunch breaks. Coordinate London’s Screen Archives membership and licensing, with travel and some evening/weekend work.",
+      "url": "https://filmlondon.org.uk/jobs/lsa-membership-and-licensing-coordinator",
+      "date": "2027-01-04",
+      "time": "09:00",
+      "added": "2026-12-24"
     }
   ]
 }

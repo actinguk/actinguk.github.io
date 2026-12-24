@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "route": "/casting-opportunities/",
-  "source_sha256": "3477689f44951dc276b50d1d1b3f707da293c8337670b71320afe082a69637d7",
+  "source_sha256": "48d693604125c3e169eac8f5d92f9f45dcde0a0717f307863d2cbd5936919785",
   "locale": "zh-cn",
   "reviewed": true,
   "translations": {
@@ -24,10 +24,13 @@
     "946c2f831cbaaed738aa": "了解已确认的艺术节及行业截止日期。",
     "2b89ef7442de071c356b": "Acting UK 核查日期：",
     "94823ab70c0cde52c619": "2026年12月24日",
+    "adb9f85e5662e991d618": "伦敦推广活动招募有偿的饼干管家（Biscuit Butler）",
+    "4a040ccc673a003d8402": "Talent Talks 正在公开招募有偿推广活动接待角色，报名截止日期为1月1日。",
+    "7d65d6eda62c65220798": "截止日期：2027年1月1日",
+    "bfab18d1fc1b9c3dd2b4": "官方申请入口",
     "acb6e633d04bc282d0e7": "罗瑟勒姆学校巡演招募两名付费演出人员",
     "e4106abd312618e2bc66": "Tair Rafiq 正为 The Ballad of Syd the Hedgehog 选角。巡演安排十个演出日，每位演出人员至少获酬 £3,585。申请于 1 月 4 日中午截止。",
     "e72dbd97e8a03edb9880": "截止日期：2027 年 1 月 4 日",
-    "bfab18d1fc1b9c3dd2b4": "官方申请入口",
     "b98518a5b36a9ee8647d": "申请前请核对原始通告、报名资格、报酬、地点和截止日期。切勿向未经核实的个人付款，以换取试镜机会。",
     "c23fb04bd342d7d20147": "如何辨别选角骗局",
     "cd54c9a350f6d32c5efc": "关注最新行业新闻",

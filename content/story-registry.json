@@ -3659,6 +3659,18 @@
       "developmentKey": "career-feature",
       "editorialSupplement": true,
       "status": "published"
+    },
+    {
+      "url": "/news/talent-talks-biscuit-butler-london-host-2027.html",
+      "date": "2026-12-24",
+      "title": "London promotional event calls for a paid Biscuit Butler",
+      "description": "Talent Talks is accepting open applications for a paid promotional host role, with a 1st January deadline.",
+      "category": "Casting opportunity",
+      "source": "https://www.talenttalks.co.uk/audition/45954/",
+      "storyKey": "talent-talks-biscuit-butler-45954/public-performer-open-call",
+      "subjectKey": "talent-talks-biscuit-butler-45954",
+      "developmentKey": "public-performer-open-call",
+      "status": "published"
     }
   ],
   "removed": [

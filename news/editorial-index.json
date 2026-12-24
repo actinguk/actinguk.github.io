@@ -7154,6 +7154,29 @@
         "kind": "contextual photograph"
       },
       "editorialSupplement": true
+    },
+    {
+      "url": "/news/talent-talks-biscuit-butler-london-host-2027.html",
+      "date": "2026-12-24",
+      "title": "London promotional event calls for a paid Biscuit Butler",
+      "description": "Talent Talks is accepting open applications for a paid promotional host role, with a 1st January deadline.",
+      "category": "Casting opportunity",
+      "source": "https://www.talenttalks.co.uk/audition/45954/",
+      "subjectKey": "talent-talks-biscuit-butler-45954",
+      "developmentKey": "public-performer-open-call",
+      "storyKey": "talent-talks-biscuit-butler-45954/public-performer-open-call",
+      "deadline": "2027-01-01",
+      "applicationUrl": "https://www.talenttalks.co.uk/audition/45954/",
+      "actorTakeaway": "The closing date is 1st January; check the separate usage terms before accepting, and apply through the role-specific open notice.",
+      "image": {
+        "src": "https://actinguk.com/news/talent-talks-biscuit-butler-london-host-2027-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/talent-talks-biscuit-butler-london-host-2027.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

@@ -21,6 +21,8 @@ VERSION = "kokoro-0.9.4-v1-0-64k-v2"
 ORDINAL_POLICY = "spoken-en-gb-ordinals-v2"
 RATE = 24000
 SECTIONS = ("news", "london-fringe-theatre")
+# The reserved, noindex technical publishing probe is not an editorial article.
+TECHNICAL_PROBE = "/news/automation-probe.html"
 RETENTION = 30
 MAX_BYTES = 850_000_000
 ROOT = Path(__file__).resolve().parents[1]
@@ -186,6 +188,9 @@ def main():
     errors=[]
     preserved={}
     for row in previous["articles"]:
+        if row["article"] == TECHNICAL_PROBE:
+            # Do not carry temporary test narration into the next live manifest.
+            continue
         if not re.fullmatch(r"/(?:news|london-fringe-theatre)/[a-z0-9-]+\.html", row["article"]):
             raise RuntimeError("Unexpected article URL")
         for entry in audio_records(row):
@@ -209,11 +214,13 @@ def main():
     eligible=[]
     for section in SECTIONS:
         for path in sorted((args.site/section).glob("*.html")):
+            article_url="/"+str(path.relative_to(args.site))
+            if article_url == TECHNICAL_PROBE:
+                continue
             item=extract(path)
             if not item: continue
             soup,hero,published,parts=item
             age=(args.today-published).days
-            article_url="/"+str(path.relative_to(args.site))
             if article_url in preserved or age==0:
                 eligible.append((path,soup,hero,published,parts))
     if args.limit:

@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/clive-francis-pooh-tabard-january-2027.html",
+  "source_sha256": "d2a90b50360abf31c58ff8343ad23b61223e4c3094857ffcda835bcc9d4b62fa",
+  "translations": {
+    "de": {
+      "title": "Clive Francis und Charles Miller kehren in den Hundertmorgenwald zurück",
+      "description": "Das Tabard Theatre feiert den hundertsten Geburtstag von A. A. Milnes beliebtem Bären mit Geschichten und eigens komponierter Musik.",
+      "category": "Erzähltheater",
+      "display_date": "24. Dezember 2026",
+      "image_alt": "Archivaufnahme des Tabard Pub und Theaters in Chiswick",
+      "takeaway": null,
+      "paragraphs": [
+        "Hundert Jahre nachdem Winnie-the-Pooh 1926 zum ersten Mal in Buchform erschien, bringen Clive Francis und der Pianist und Komponist Charles Miller die vertrauten Bewohner des Hundertmorgenwalds ans Tabard Theatre. A Pooh of Very Little Brain! versammelt Milnes Geschichten und Gedichte zur Originalmusik von Miller. Das Theater in Chiswick hat Vorstellungen am 3., 17. und 24. Januar 2027 angesetzt, jeweils sonntags um 15 und 18 Uhr.",
+        "Anstelle einer groß angelegten Bühnenadaption mit einem Schauspieler für jede Figur konzentriert das angekündigte Format das Vergnügen am Originaltext in einer Begegnung mit einem Erzähler und einem Musiker. Die Herausforderung für einen Darsteller dieser Form besteht darin, für jede Persönlichkeit eine eigene Welt entstehen zu lassen und zugleich die Intimität einer gemeinsam erlebten Geschichte zu bewahren. Der Konzertcharakter gibt der Musik zudem Raum, Atmosphäre anzudeuten, ohne jede emotionale Veränderung erklären zu müssen.",
+        "Für Schauspieler, die sich für Stimme und erzählerisches Spielen interessieren, bietet die Verbindung von vertrauten Figuren, gesprochenen Versen und Livebegleitung Anschauungsmaterial dafür, wie viel durch Rhythmus und aufmerksames Zuhören erreicht werden kann. Das Theater führt alle sechs Vorstellungen auf seiner eigenen Buchungsseite auf."
+      ]
+    },
+    "fr": {
+      "title": "Clive Francis et Charles Miller retournent dans la Forêt des Rêves Bleus",
+      "description": "Le Tabard Theatre célèbre le centenaire de l'ourson bien-aimé d'A. A. Milne avec des récits et de la musique nouvellement composée.",
+      "category": "Conte sur scène",
+      "display_date": "24 décembre 2026",
+      "image_alt": "Photographie d'archives du pub et théâtre Tabard à Chiswick",
+      "takeaway": null,
+      "paragraphs": [
+        "Cent ans après la première parution en livre de Winnie-the-Pooh en 1926, Clive Francis et le pianiste et compositeur Charles Miller emmènent les habitants familiers de la Forêt des Rêves Bleus au Tabard Theatre. A Pooh of Very Little Brain! rassemble des histoires et des poèmes de Milne, accompagnés de musique originale écrite par Miller. La salle de Chiswick a prévu des représentations les 3, 17 et 24 janvier 2027, chaque dimanche à 15 heures et 18 heures.",
+        "Plutôt qu'une adaptation à grand spectacle où chaque personnage aurait son propre comédien, la formule annoncée concentre le plaisir de l'écriture originale dans une rencontre avec un conteur et un musicien. Le défi pour un interprète de ce registre consiste à créer un univers distinct pour chaque personnalité tout en préservant l'intimité d'une histoire partagée. Le cadre du concert laisse aussi à la musique la possibilité de suggérer une atmosphère sans expliquer chaque inflexion émotionnelle.",
+        "Pour les comédiens intéressés par la voix et l'interprétation narrative, l'association de personnages familiers, de vers dits et d'accompagnement musical en direct offre un terrain d'observation de ce que le rythme et une écoute attentive permettent d'accomplir. La salle annonce les six représentations sur sa propre page de réservation."
+      ]
+    },
+    "es": {
+      "title": "Clive Francis y Charles Miller vuelven al Bosque de los Cien Acres",
+      "description": "El Tabard Theatre celebra el centenario del querido oso de A. A. Milne con narración y música de nueva composición.",
+      "category": "Narración oral",
+      "image_alt": "Fotografía de archivo del pub y teatro Tabard en Chiswick",
+      "takeaway": null,
+      "paragraphs": [
+        "Cien años después de la primera publicación de Winnie-the-Pooh en forma de libro en 1926, Clive Francis y el pianista y compositor Charles Miller llevan a los entrañables habitantes del Bosque de los Cien Acres al Tabard Theatre. A Pooh of Very Little Brain! reúne cuentos y versos de Milne, acompañados por música original de Miller. El recinto de Chiswick ha programado funciones los días 3, 17 y 24 de enero de 2027, a las 15:00 y a las 18:00 de cada domingo.",
+        "En vez de presentar una adaptación a gran escala con un actor distinto para cada personaje, el formato anunciado concentra el placer de la escritura original en un encuentro con un narrador y un músico. El reto para un intérprete que trabaja en este lenguaje consiste en crear un mundo diferenciado para cada personalidad sin perder la intimidad de un relato compartido. El formato de concierto también permite que la música sugiera atmósferas sin necesidad de explicar cada cambio emocional.",
+        "Para los actores interesados en la voz y la interpretación narrativa, la combinación de personajes familiares, versos recitados y acompañamiento en directo ofrece un estudio útil de cuanto puede lograrse mediante el ritmo y la escucha atenta. El recinto anuncia las seis funciones en su propia página de reservas."
+      ],
+      "display_date": "24 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "클라이브 프랜시스와 찰스 밀러, 백 에이커 숲으로 돌아온다",
+      "description": "태버드 극장이 이야기 낭독과 새로 작곡된 음악을 통해 A. A. 밀른의 사랑받는 곰 캐릭터 탄생 100주년을 기념한다.",
+      "category": "스토리텔링",
+      "display_date": "2026년 12월 24일",
+      "image_alt": "치즈윅의 태버드 펍과 극장 기록 사진",
+      "takeaway": null,
+      "paragraphs": [
+        "1926년 《곰돌이 푸》가 처음 책으로 출간된 지 100년이 지난 지금, 클라이브 프랜시스와 피아니스트 겸 작곡가 찰스 밀러가 백 에이커 숲의 익숙한 주민들을 태버드 극장으로 데려온다. 《A Pooh of Very Little Brain!》은 밀른의 이야기와 시에 밀러가 작곡한 음악을 더한 작품이다. 치즈윅의 극장은 2027년 1월 3일, 17일, 24일 일요일마다 오후 3시와 6시에 공연을 예정하고 있다.",
+        "등장인물마다 다른 배우를 배정하는 대규모 각색 대신, 이번 공연 형식은 이야기꾼과 음악가를 만나는 경험 속에 원작의 즐거움을 집중시킨다. 이런 양식에서 공연자가 풀어야 할 과제는 이야기를 공유하는 친밀함을 유지하면서 각 인물에게 구별되는 세계를 만들어 주는 것이다. 콘서트 형식은 감정의 변화를 일일이 설명하지 않고도 음악으로 분위기를 암시할 여유를 제공한다.",
+        "목소리와 서사적 공연에 관심 있는 배우에게 익숙한 캐릭터와 낭독되는 시, 라이브 반주의 결합은 리듬과 세심한 경청만으로 얼마나 많은 것을 표현할 수 있는지 연구할 좋은 기회다. 극장은 자체 예매 페이지에서 여섯 공연 모두를 안내하고 있다."
+      ]
+    },
+    "zh-cn": {
+      "title": "克莱夫·弗朗西斯与查尔斯·米勒重返百亩森林",
+      "description": "塔巴德剧院通过故事讲述和新创作音乐，庆祝A. A. 米尔恩笔下深受喜爱的小熊诞生百年。",
+      "category": "故事讲述",
+      "display_date": "2026年12月24日",
+      "image_alt": "奇西克塔巴德酒吧及剧院的档案照片",
+      "takeaway": null,
+      "paragraphs": [
+        "1926年，《小熊维尼》首次以图书形式问世。百年之后，克莱夫·弗朗西斯（Clive Francis）与钢琴家兼作曲家查尔斯·米勒（Charles Miller）将百亩森林中那些熟悉的角色带进塔巴德剧院（Tabard Theatre）。《A Pooh of Very Little Brain!》汇集米尔恩的故事与诗歌，配以米勒原创音乐。这家位于奇西克的剧院安排于2027年1月3日、17日和24日演出，每个星期日分别在下午3时和6时上演。",
+        "这一演出形式并不是由不同演员分别扮演每一角色的大规模改编，而是通过故事讲述者与音乐家的合作，将原著的乐趣浓缩在亲密的相遇中。在这种表演形式中，演员的挑战在于为每个角色营造独特的世界，同时维持共同倾听故事的亲近感。音乐会式的环境也为音乐留出营造氛围的空间，无须解释每一次情感的转变。",
+        "对于关注声音和叙事表演的演员，熟悉的人物、朗诵诗歌和现场伴奏的结合，为观察节奏及专注倾听所能达到的效果提供了良好范例。剧院已在自己的订票页面列出全部六场演出。"
+      ]
+    },
+    "ja": {
+      "title": "クライヴ・フランシスとチャールズ・ミラー、100エーカーの森に戻る",
+      "description": "タバード・シアターは、A・A・ミルンの愛されるクマの100周年を、朗読と新たに作曲された音楽で祝う。",
+      "category": "ストーリーテリング",
+      "display_date": "2026年12月24日",
+      "image_alt": "チズウィックのタバード・パブと劇場の記録写真",
+      "takeaway": null,
+      "paragraphs": [
+        "『クマのプーさん』が1926年に初めて単行本として刊行されてから100年。クライヴ・フランシスとピアニスト兼作曲家のチャールズ・ミラーが、100エーカーの森のおなじみの登場人物たちをタバード・シアターに連れてくる。『A Pooh of Very Little Brain!』は、ミルンの物語と詩を集め、ミラーのオリジナル曲を添えた作品だ。チズウィックの同劇場では、2027年1月3日、17日、24日の日曜に、午後3時と午後6時の公演を予定している。",
+        "登場人物ごとに別の俳優が演じる大規模な翻案ではなく、発表された形式では、原作の魅力を語り手と演奏家との出会いに凝縮する。この形式で演じる俳優には、物語を共有する親密さを保ちながら、それぞれの人物の個性による異なる世界を作り出すという課題がある。コンサート形式によって、音楽は感情の変化をいちいち説明することなく、雰囲気を醸し出す余地を得る。",
+        "声と物語を語る演技に関心のある俳優にとって、おなじみの登場人物、声に出して読む詩、生演奏の組み合わせは、リズムと注意深く聴くことによってどれほどの表現ができるかを学ぶ良い機会となる。劇場は全6公演を公式予約ページで案内している。"
+      ]
+    },
+    "it": {
+      "title": "Clive Francis e Charles Miller tornano nel Bosco dei Cento Acri",
+      "description": "Il Tabard Theatre celebra il centenario dell’amato orsetto di A. A. Milne attraverso la narrazione e musiche di nuova composizione.",
+      "category": "Narrazione",
+      "image_alt": "Fotografia d’archivio del pub e teatro Tabard a Chiswick",
+      "takeaway": null,
+      "paragraphs": [
+        "Cent’anni dopo la prima apparizione di Winnie-the-Pooh in volume nel 1926, Clive Francis e il pianista e compositore Charles Miller portano i familiari abitanti del Bosco dei Cento Acri al Tabard Theatre. A Pooh of Very Little Brain! è una raccolta di racconti e versi di Milne, accompagnati da musiche originali di Miller. Il teatro di Chiswick ha programmato rappresentazioni il 3, 17 e 24 gennaio 2027, alle 15:00 e alle 18:00 di ogni domenica.",
+        "Anziché proporre un adattamento su larga scala con un attore diverso per ciascun personaggio, il formato annunciato concentra il piacere della scrittura originale in un incontro con un narratore e un musicista. La sfida per un interprete che lavora in questo linguaggio è creare un mondo distinto per ogni personalità mantenendo l’intimità di un racconto condiviso. L’impostazione concertistica lascia inoltre alla musica lo spazio per suggerire atmosfere senza spiegare ogni mutamento emotivo.",
+        "Per gli attori interessati alla voce e alla performance narrativa, la combinazione di personaggi familiari, versi recitati e accompagnamento dal vivo offre un utile esempio di quanto si possa ottenere attraverso ritmo e ascolto attento. Il teatro pubblicizza tutte e sei le rappresentazioni sulla propria pagina di prenotazione."
+      ],
+      "display_date": "24 dicembre 2026"
+    },
+    "uk": {
+      "title": "Клайв Френсіс і Чарльз Міллер повертаються до Стоакрового лісу",
+      "description": "Театр Tabard відзначає сторіччя улюбленого ведмедика А. А. Мілна оповідями та спеціально створеною музикою.",
+      "category": "Мистецтво оповіді",
+      "display_date": "24 грудня 2026 року",
+      "image_alt": "Архівна фотографія пабу й театру Tabard у Чизіку",
+      "takeaway": null,
+      "paragraphs": [
+        "Через сто років після першого виходу книжки про Вінні-Пуха у 1926 році Клайв Френсіс і піаніст та композитор Чарльз Міллер приводять знайомих мешканців Стоакрового лісу до театру Tabard. A Pooh of Very Little Brain! — добірка оповідань і віршів Мілна в супроводі оригінальної музики, написаної Міллером. Театр у Чизіку запланував покази на 3, 17 та 24 січня 2027 року, о 15:00 та 18:00 кожної з цих неділь.",
+        "Замість масштабної адаптації з окремим актором для кожного персонажа анонсований формат зосереджує привабливість оригінальних текстів у зустрічі з оповідачем і музикантом. Завдання виконавця в цьому жанрі — створити особливий світ для кожного персонажа, зберігаючи камерність спільної історії. Концертний формат також дає музиці змогу підказувати атмосферу, не пояснюючи кожної емоційної зміни.",
+        "Для акторів, які цікавляться голосом і мистецтвом оповіді, поєднання знайомих персонажів, декламованих віршів і живого музичного супроводу дає змогу дослідити, як багато можна досягти завдяки ритму й уважному слуханню. На власній сторінці бронювання театр анонсує всі шість показів."
+      ]
+    }
+  }
+}

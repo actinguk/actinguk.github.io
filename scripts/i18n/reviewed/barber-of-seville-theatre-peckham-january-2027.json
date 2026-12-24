@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/barber-of-seville-theatre-peckham-january-2027.html",
+  "source_sha256": "0cad4d26d72469fa6004b6c4e5ef1c881a056e38a825194b03e056fbf5635cce",
+  "translations": {
+    "de": {
+      "title": "Rossinis Barbier bringt die komische Oper ans Theatre Peckham",
+      "description": "Ein junges professionelles Ensemble spielt die klassische Komödie auf Englisch bei einem einmaligen Gastspiel im Süden Londons.",
+      "category": "Musiktheater",
+      "display_date": "24. Dezember 2026",
+      "image_alt": "Historisches Porträtfoto von Gioachino Rossini von Nadar",
+      "takeaway": null,
+      "paragraphs": [
+        "Der Barbier von Sevilla kommt am 30. Januar 2027 ans Theatre Peckham, mit einer englischsprachigen Aufführung von Rossinis Komödie, gesungen von einem jungen professionellen Ensemble. Die Oper stellt den gewitzten Figaro mitten in den Kampf um Rosinas Zuneigung. Graf Almaviva möchte ihre Liebe gewinnen, während Doktor Bartolo eigene Pläne für ihre Zukunft hat. Figaros Einfälle verwandeln den daraus entstehenden Wettstreit in ein kunstvolles Spiel mit erfundenen Identitäten und Ablenkungsmanövern.",
+        "Zu den Freuden der komischen Oper gehört, wie ihre musikalische Struktur den erklärten Absichten einer Figur entgegenwirken kann. Ein Darsteller muss womöglich wachsenden Frust oder die Panik des Entdecktwerdens vermitteln und dabei das musikalische Timing genau einhalten. Statt die dramatische Dynamik zu unterbrechen, kann die Musik ihr eine neue Energie verleihen, wenn die Figuren versuchen, einander zu überlisten, ohne ihren Platz im Ensemble zu verlieren.",
+        "Der englische Text erleichtert einem Publikum, das eher mit Sprechtheater vertraut ist, den Zugang zum Genre. Für musikalisch interessierte Schauspieler bietet sich die Gelegenheit zu beobachten, wie eine bewährte komische Struktur durch Gesang, körperliche Entscheidungen und Aufmerksamkeit für Mitwirkende getragen wird. Die Vorstellung beginnt um 19 Uhr und dauert zwei Stunden und zwanzig Minuten einschließlich einer zwanzigminütigen Pause. Theatre Peckham empfiehlt sie ab elf Jahren."
+      ]
+    },
+    "fr": {
+      "title": "Le Barbier de Rossini amène l'opéra-comique au Theatre Peckham",
+      "description": "Une jeune distribution professionnelle interprète en anglais cette comédie classique, le temps d'une soirée dans le sud de Londres.",
+      "category": "Théâtre musical",
+      "display_date": "24 décembre 2026",
+      "image_alt": "Portrait photographique historique de Gioachino Rossini par Nadar",
+      "takeaway": null,
+      "paragraphs": [
+        "Le Barbier de Séville arrive au Theatre Peckham le 30 janvier 2027 avec une représentation en anglais de la comédie de Rossini, chantée par de jeunes professionnels. L'opéra place le vif d'esprit Figaro au cœur d'une rivalité pour gagner l'affection de Rosina. Le comte Almaviva veut conquérir son amour, tandis que le docteur Bartolo nourrit ses propres projets pour son avenir. Les stratagèmes de Figaro transforment la compétition en un jeu élaboré de fausses identités et de diversions.",
+        "L'un des plaisirs de l'opéra-comique tient à la façon dont sa construction musicale peut contredire les intentions déclarées d'un personnage. Un interprète doit parfois transmettre une frustration grandissante ou la panique d'être démasqué tout en respectant rigoureusement le rythme musical. Loin d'interrompre l'élan dramatique, la musique peut lui insuffler une énergie nouvelle, tandis que les personnages cherchent à se jouer les uns des autres sans perdre leur place dans l'ensemble.",
+        "Le texte anglais offre un accès aisé au genre pour les publics davantage familiers du théâtre parlé. Pour les comédiens sensibles à la musique, c'est l'occasion d'observer comment une structure comique éprouvée est soutenue par le chant, les choix corporels et l'attention aux partenaires. La représentation commence à 19 heures et dure deux heures vingt, dont un entracte de vingt minutes. Theatre Peckham la recommande à partir de onze ans."
+      ]
+    },
+    "es": {
+      "title": "El barbero de Rossini lleva la ópera cómica a Theatre Peckham",
+      "description": "Un reparto de jóvenes profesionales interpreta en inglés la comedia clásica en una única función en el sur de Londres.",
+      "category": "Teatro musical",
+      "image_alt": "Retrato fotográfico histórico de Gioachino Rossini realizado por Nadar",
+      "takeaway": null,
+      "paragraphs": [
+        "El barbero de Sevilla llega a Theatre Peckham el 30 de enero de 2027 con una representación en inglés de la comedia de Rossini, cantada por un reparto de jóvenes profesionales. La ópera sitúa al ingenioso Fígaro en medio de una lucha por el afecto de Rosina. El conde de Almaviva quiere conquistar su amor, mientras el doctor Bartolo tiene sus propios planes para el futuro de ella. Las intrigas de Fígaro convierten la rivalidad en un elaborado juego de identidades inventadas y engaños.",
+        "Uno de los placeres de la ópera cómica es la forma en que su construcción musical puede contradecir las intenciones declaradas de un personaje. Un intérprete quizá deba transmitir la frustración creciente o el pánico ante un descubrimiento sin perder la precisión musical. Lejos de interrumpir el impulso dramático, la música puede darle una nueva energía, mientras los personajes intentan burlarse unos de otros sin perder su lugar en el conjunto.",
+        "El texto en inglés ofrece un acceso al género a quienes quizá conozcan mejor el teatro hablado. Para los actores con intereses musicales, es una oportunidad de observar cómo se sostiene una estructura cómica establecida mediante el canto, las decisiones físicas y la reacción ante otros intérpretes. La función comienza a las 19:00 y dura dos horas y veinte minutos, incluido un descanso de veinte minutos. Theatre Peckham la recomienda a partir de los once años."
+      ],
+      "display_date": "24 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "로시니의 《세비야의 이발사》, 시어터 페컴에서 만나는 희극 오페라",
+      "description": "젊은 전문 성악가들이 런던 남부에서 단 하루 영어로 고전 희극을 공연한다.",
+      "category": "음악극",
+      "display_date": "2026년 12월 24일",
+      "image_alt": "나다르가 촬영한 조아키노 로시니의 역사적 인물 사진",
+      "takeaway": null,
+      "paragraphs": [
+        "2027년 1월 30일 시어터 페컴에서 젊은 전문 성악가들이 로시니의 희극 오페라 《세비야의 이발사》를 영어로 공연한다. 오페라는 로지나의 사랑을 얻기 위한 다툼 한가운데 기지 넘치는 피가로를 놓는다. 알마비바 백작은 그녀의 사랑을 얻으려 하지만 바르톨로 박사는 그녀의 미래에 대해 자신만의 계획을 세워 놓았다. 피가로의 계략으로 이 경쟁은 꾸며낸 신분과 속임수가 뒤엉킨 복잡한 게임으로 변한다.",
+        "희극 오페라의 즐거움 중 하나는 음악적 구성이 등장인물이 말로 드러내는 의도와 반대로 작용할 수 있다는 점이다. 공연자는 정확한 음악적 타이밍을 유지하면서 점점 커지는 좌절이나 정체가 드러날 때의 공포를 전달해야 할 수도 있다. 등장인물들이 합주 속 자신의 자리를 놓치지 않으면서 서로를 앞지르려 할 때 음악은 극적 흐름을 끊기는커녕 새로운 에너지를 부여할 수 있다.",
+        "영어 대본은 대사 중심 연극에 더 익숙한 관객도 이 장르에 쉽게 접근할 수 있게 한다. 음악적 관심이 있는 배우에게는 노래와 신체적 선택, 다른 공연자에 대한 반응을 통해 오랜 희극 구조가 유지되는 방식을 관찰할 기회다. 공연은 저녁 7시에 시작하며 20분 휴식 시간을 포함해 총 2시간 20분 동안 이어진다. 시어터 페컴은 11세 이상 관람을 권장한다."
+      ]
+    },
+    "zh-cn": {
+      "title": "罗西尼的《塞维利亚的理发师》将喜歌剧带到佩卡姆剧院",
+      "description": "一群年轻职业演员将以英语演绎这部经典喜剧，在南伦敦举行仅此一晚的演出。",
+      "category": "音乐戏剧",
+      "display_date": "2026年12月24日",
+      "image_alt": "纳达尔拍摄的焦阿基诺·罗西尼历史肖像照片",
+      "takeaway": null,
+      "paragraphs": [
+        "《塞维利亚的理发师》（The Barber of Seville）将于2027年1月30日登陆佩卡姆剧院（Theatre Peckham），由一群年轻职业演唱者以英语演绎罗西尼的经典喜剧。歌剧将机智的费加罗置于一场围绕罗西娜芳心展开的争夺之中。阿尔马维瓦伯爵希望赢得她的爱情，而巴尔托洛医生则另有打算。费加罗的计谋将这场竞争化作一局精巧的假冒身份与障眼法游戏。",
+        "喜歌剧的一大乐趣在于音乐结构能够与人物言明的意图形成反差。表演者或许需要表现日益增长的懊恼，或面临被揭穿时的慌乱，同时保持精确的音乐节奏。音乐不仅不打断戏剧的推进，还能赋予故事新的活力：人物试图智胜对方，却又不能打乱自己在合奏中的位置。",
+        "英语唱词为更熟悉话剧的观众提供了较易进入这一艺术形式的方式。对于具有音乐兴趣的演员，这是观察经典喜剧结构如何通过歌唱、肢体选择及对其他表演者的回应得以维持的机会。演出于晚上7时开始，全长两小时二十分钟，含二十分钟中场休息。佩卡姆剧院建议11岁及以上观众观看。"
+      ]
+    },
+    "ja": {
+      "title": "ロッシーニの『セビリアの理髪師』、シアター・ペッカムで喜歌劇を上演",
+      "description": "若手プロの出演者が古典喜劇を英語で歌い上げる、南ロンドンでの一夜限りの公演。",
+      "category": "音楽劇",
+      "display_date": "2026年12月24日",
+      "image_alt": "ナダール撮影によるジョアキーノ・ロッシーニの歴史的な肖像写真",
+      "takeaway": null,
+      "paragraphs": [
+        "ロッシーニの喜劇『セビリアの理髪師』が2027年1月30日、シアター・ペッカムで若手プロの出演者による英語上演で披露される。このオペラでは、機転の利くフィガロがロジーナの心を巡る争いの中心に立つ。アルマヴィーヴァ伯爵はロジーナの愛を得ようとし、医師バルトロは彼女の将来について別の思惑を抱いている。フィガロの策略によって、競争は偽の身分や巧みな目くらましを駆使する複雑な駆け引きへと発展する。",
+        "喜歌劇の面白さの一つは、音楽の構成が登場人物の口にする意図と相反することだ。出演者は正確な音楽的タイミングを保ちながら、募るいら立ちや正体が露見する恐怖を表現しなければならないこともある。音楽は劇の勢いを止めるどころか、出演者がアンサンブルの中で自らの役割を保ちつつ互いを出し抜こうとする場面に、新たな活力を与える。",
+        "英語の歌詞は、せりふによる演劇に親しんでいる観客にも、このジャンルへの入り口となる。音楽に関心のある俳優にとっては、確立された喜劇の構造が、歌唱、身体表現、共演者への反応を通じてどのように維持されるかを観察する機会だ。午後7時開演、上演時間は20分の休憩を含め2時間20分。劇場は11歳以上を推奨している。"
+      ]
+    },
+    "it": {
+      "title": "Il Barbiere di Rossini porta l’opera buffa al Theatre Peckham",
+      "description": "Un cast di giovani professionisti interpreta in inglese la commedia classica in un’unica serata nel sud di Londra.",
+      "category": "Teatro musicale",
+      "image_alt": "Ritratto fotografico storico di Gioachino Rossini realizzato da Nadar",
+      "takeaway": null,
+      "paragraphs": [
+        "Il Barbiere di Siviglia arriva al Theatre Peckham il 30 gennaio 2027 con una rappresentazione in inglese della commedia di Rossini, cantata da un cast di giovani professionisti. L’opera pone l’arguto Figaro al centro della contesa per l’affetto di Rosina. Il conte d’Almaviva vuole conquistarne l’amore, mentre il dottor Bartolo ha altri progetti per il suo futuro. Le macchinazioni di Figaro trasformano la rivalità in un elaborato gioco di identità inventate e inganni.",
+        "Uno dei piaceri dell’opera buffa è il modo in cui la sua costruzione musicale può contraddire le intenzioni dichiarate di un personaggio. Un interprete può dover comunicare una frustrazione crescente o il panico di una scoperta mantenendo una precisa scansione musicale. Anziché interrompere lo slancio drammatico, la musica può conferirgli una nuova energia, mentre i personaggi cercano di superarsi in astuzia senza perdere il proprio posto nell’insieme.",
+        "Il testo inglese offre un accesso al genere per chi conosce soprattutto il teatro di parola. Per gli attori con interessi musicali è un’occasione per osservare come una struttura comica consolidata venga sostenuta dal canto, dalle scelte fisiche e dalla capacità di reagire agli altri interpreti. La rappresentazione inizia alle 19:00 e dura due ore e venti minuti, compreso un intervallo di venti minuti. Il Theatre Peckham la consiglia dagli undici anni in su."
+      ],
+      "display_date": "24 dicembre 2026"
+    },
+    "uk": {
+      "title": "Комічна опера Россіні «Севільський цирульник» — у Theatre Peckham",
+      "description": "Молоді професійні виконавці представлять класичну комедію англійською мовою на єдиному вечірньому показі в південному Лондоні.",
+      "category": "Музичний театр",
+      "display_date": "24 грудня 2026 року",
+      "image_alt": "Історичний фотопортрет Джоаккіно Россіні роботи Надара",
+      "takeaway": null,
+      "paragraphs": [
+        "30 січня 2027 року до Theatre Peckham завітає «Севільський цирульник»: комічну оперу Россіні англійською мовою виконають молоді професійні співаки. Дотепний Фігаро опиняється в центрі боротьби за прихильність Розіни. Граф Альмавіва хоче завоювати її кохання, а доктор Бартоло має власні плани на її майбутнє. Хитрощі Фігаро перетворюють суперництво на складну гру з вигаданими особами й оманливими маневрами.",
+        "Одна з принад комічної опери полягає в тому, що її музична побудова може суперечити заявленим намірам персонажа. Виконавцеві іноді доводиться передавати наростання роздратування чи паніку викриття, точно витримуючи музичний ритм. Музика не перериває драматичного розвитку, а надає йому нової енергії: персонажі намагаються перехитрити одне одного, не втрачаючи свого місця в ансамблі.",
+        "Англійський текст полегшує знайомство з жанром глядачам, які більше звикли до драматичного театру. Для акторів, що цікавляться музикою, це можливість поспостерігати, як усталена комедійна структура підтримується співом, пластичними рішеннями та чутливою взаємодією з партнерами. Вистава починається о 19:00, триває дві години і двадцять хвилин, включно з двадцятихвилинним антрактом. Theatre Peckham рекомендує її глядачам від одинадцяти років."
+      ]
+    }
+  }
+}

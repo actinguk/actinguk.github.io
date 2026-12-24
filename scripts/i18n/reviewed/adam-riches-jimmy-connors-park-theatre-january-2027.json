@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/adam-riches-jimmy-connors-park-theatre-january-2027.html",
+  "source_sha256": "f393c897530d59d2575b66dd7a916e917f7309ccde238d6ec19833ac5aa416b8",
+  "translations": {
+    "de": {
+      "title": "Adam Riches kehrt am Park Theatre auf den Tennisplatz zurück",
+      "description": "Die Soloshow Jimmy erzählt Jimmy Connors’ berühmtes Comeback bei den US Open 1991 in einer körperlich anspruchsvollen Darbietung neu.",
+      "category": "Soloperformance",
+      "display_date": "24. Dezember 2026",
+      "image_alt": "Archivaufnahme von Jimmy Connors in Wimbledon 1991, nicht bei den US Open oder in der Bühnenproduktion",
+      "takeaway": null,
+      "paragraphs": [
+        "Adam Riches kehrt mit Jimmy, seinem Solostück über den amerikanischen Tennisstar Jimmy Connors, ans Park Theatre zurück. Zwischen dem 14. und 23. Januar 2027 sind sechs Vorstellungen vorgesehen. Tom Parry führt Regie bei dem 55-minütigen Stück, das nach seinem ausverkauften Gastspiel im Januar 2026 erneut an diesem Haus zu sehen ist.",
+        "Das Stück führt Connors zu den US Open 1991 zurück, als ein Spieler mit beeindruckender Vergangenheit in einem schwierigen Match eine außergewöhnliche Wende schaffte. Der sportliche Rahmen ist zugleich ein theatralischer: Ein Comeback fühlt sich anders an, wenn das Publikum nah genug sitzt, um die Anstrengung zu hören. Der Platz wird zu einem Ort, an dem sportlicher Ehrgeiz, persönliche Geschichte und die Weigerung, ein Ende zu akzeptieren, ebenso durch Bewegung wie durch Sprache ausgelotet werden.",
+        "Das bildet einen aufschlussreichen Kontrast zum konventionellen biografischen Drama, in dem ein Lebensweg durch aufeinanderfolgende Szenen rekonstruiert werden kann. Ein einziger Wettkampf kann dagegen eine ganze Geschichte umfassen, die der Darsteller vermitteln muss, während er die körperlichen Anforderungen des aktuellen Moments glaubwürdig macht. Riches spielt seinen eigenen Text unter Parrys Regie, eine Zusammenarbeit, die auch die Gestaltung des Solostücks selbst zu einem interessanten Gegenstand der Betrachtung macht. Die Abendvorstellungen beginnen laut Theater um 20.30 Uhr, die Karten kosten ab 20 Pfund und empfohlen ist ein Alter ab 16 Jahren."
+      ]
+    },
+    "fr": {
+      "title": "Adam Riches retrouve le court de tennis au Park Theatre",
+      "description": "Dans son seul-en-scène Jimmy, Adam Riches revisite le célèbre retour de Jimmy Connors à l'US Open 1991 à travers une performance physiquement exigeante.",
+      "category": "Seul-en-scène",
+      "display_date": "24 décembre 2026",
+      "image_alt": "Photographie d'archives de Jimmy Connors à Wimbledon en 1991, et non à l'US Open ou dans la production théâtrale",
+      "takeaway": null,
+      "paragraphs": [
+        "Adam Riches revient au Park Theatre avec Jimmy, son seul-en-scène consacré au champion de tennis américain Jimmy Connors. Six représentations sont prévues du 14 au 23 janvier 2027. Tom Parry met en scène cette pièce de 55 minutes, de retour après une série de représentations à guichets fermés en janvier 2026 dans la même salle.",
+        "La pièce ramène Connors à l'US Open 1991, lorsqu'un joueur au passé impressionnant, confronté à un match difficile, a opéré un retour extraordinaire. Ce cadre sportif est aussi théâtral : un tel retour prend une autre dimension quand le public est assez proche pour entendre l'effort. Le court devient un lieu où explorer, par le mouvement autant que par la parole, l'ambition sportive, l'histoire personnelle et le refus d'accepter la fin.",
+        "C'est un contraste éclairant avec le drame biographique traditionnel, où une vie peut être reconstituée par une succession de scènes. Une seule confrontation sportive peut au contraire contenir toute une histoire, que l'interprète doit transmettre tout en rendant crédibles les exigences physiques du présent. Riches joue son propre texte sous la direction de Parry, une collaboration qui rend la composition même du seul-en-scène intéressante à étudier. La salle annonce des représentations en soirée à 20 h 30, des billets à partir de 20 livres et un âge conseillé à partir de 16 ans."
+      ]
+    },
+    "es": {
+      "title": "Adam Riches regresa a la pista de tenis en el Park Theatre",
+      "description": "El espectáculo unipersonal Jimmy reimagina la célebre remontada de Jimmy Connors en el US Open de 1991 mediante una interpretación físicamente exigente.",
+      "category": "Espectáculo unipersonal",
+      "image_alt": "Fotografía de archivo de Jimmy Connors en Wimbledon en 1991, no del US Open ni de la producción teatral",
+      "takeaway": null,
+      "paragraphs": [
+        "Adam Riches regresa al Park Theatre con Jimmy, su obra unipersonal sobre el campeón estadounidense de tenis Jimmy Connors. Hay seis funciones programadas entre el 14 y el 23 de enero de 2027. Tom Parry dirige la pieza de 55 minutos, que vuelve tras agotar las entradas en el recinto en enero de 2026.",
+        "La obra lleva a Connors de vuelta al US Open de 1991, cuando un jugador con una trayectoria formidable se enfrentó a un partido difícil y protagonizó una remontada extraordinaria. Ese marco deportivo es también teatral: una remontada se percibe de otra manera cuando el público está lo suficientemente cerca para oír el esfuerzo. La pista se convierte en un lugar donde explorar la ambición deportiva, la historia personal y la negativa a aceptar un final tanto mediante el movimiento como mediante la palabra.",
+        "Es un contraste útil con el drama biográfico más convencional, en el que una vida puede reconstruirse mediante escenas sucesivas. Un único enfrentamiento puede contener una historia entera, y el intérprete debe transmitirla mientras hace convincentes las exigencias físicas del momento presente. Riches interpreta su propio texto bajo la dirección de Parry, una colaboración que convierte la propia construcción de la pieza unipersonal en un interesante objeto de estudio. El recinto anuncia funciones nocturnas a las 20:30, con entradas desde 20 libras y recomendación a partir de los 16 años."
+      ],
+      "display_date": "24 de diciembre de 2026"
+    },
+    "ko": {
+      "title": "애덤 리치스, 파크 극장의 테니스 코트로 돌아온다",
+      "description": "1인극 《Jimmy》는 지미 코너스의 유명한 1991년 US 오픈 역전 경기를 강도 높은 신체 연기로 재구성한다.",
+      "category": "1인극",
+      "display_date": "2026년 12월 24일",
+      "image_alt": "1991년 윔블던의 지미 코너스 기록 사진. US 오픈이나 무대 공연 사진이 아니다.",
+      "takeaway": null,
+      "paragraphs": [
+        "애덤 리치스가 미국 테니스 챔피언 지미 코너스를 다룬 1인극 《Jimmy》로 파크 극장에 돌아온다. 2027년 1월 14일부터 23일까지 총 여섯 차례 공연이 예정돼 있다. 톰 패리가 연출한 55분짜리 작품으로, 2026년 1월 이 극장에서 매진을 기록한 뒤 다시 무대에 오른다.",
+        "작품은 코너스를 1991년 US 오픈으로 데려간다. 화려한 경력을 지닌 선수는 힘든 경기에서 놀라운 역전을 이뤄냈다. 스포츠의 상황은 곧 연극적 상황이 된다. 관객이 선수의 거친 숨소리를 들을 수 있을 만큼 가까이 있으면 역전의 감각 또한 달라진다. 코트는 운동선수의 야망과 개인의 역사, 끝을 받아들이지 않는 태도를 말뿐 아니라 움직임으로도 탐구하는 공간이 된다.",
+        "한 사람의 삶을 연속되는 장면으로 재구성하는 전통적인 전기극과 대조해 볼 만하다. 단 한 번의 경기에 삶의 모든 역사가 담길 수도 있기 때문이다. 배우는 그 역사를 전달하면서 현재의 신체적 요구를 설득력 있게 표현해야 한다. 리치스는 패리의 연출 아래 자신이 쓴 작품을 연기하며, 이 협업은 1인극 자체를 어떻게 구성하는지 관찰할 흥미로운 연구 대상이 된다. 극장 안내에 따르면 저녁 8시 30분 공연, 티켓은 20파운드부터이며 16세 이상 관람을 권장한다."
+      ]
+    },
+    "zh-cn": {
+      "title": "亚当·里奇斯在公园剧院重返网球场",
+      "description": "独角戏《Jimmy》通过极具体力挑战的表演，重新演绎吉米·康纳斯在1991年美国网球公开赛上的著名逆转。",
+      "category": "独角戏",
+      "display_date": "2026年12月24日",
+      "image_alt": "吉米·康纳斯参加1991年温布尔登网球锦标赛的档案照片，非美国网球公开赛或舞台制作照片",
+      "takeaway": null,
+      "paragraphs": [
+        "亚当·里奇斯（Adam Riches）将带着关于美国网球冠军吉米·康纳斯（Jimmy Connors）的独角戏《Jimmy》重返公园剧院（Park Theatre）。2027年1月14日至23日期间安排了六场演出。这部55分钟的作品由汤姆·帕里（Tom Parry）执导，继2026年1月在同一剧院演出门票售罄后再次上演。",
+        "这部戏将康纳斯带回1991年的美国网球公开赛。这名曾有辉煌战绩的球员在一场艰难的比赛中上演了非凡逆转。这一体育背景同时也是舞台戏剧的框架：当观众近到能听见演员用力时的喘息声，逆转也带来了不同的感受。球场成为探索竞技雄心、个人经历及拒绝接受终局的地方，人物既通过语言，也通过动作表达自己。",
+        "这与传统传记剧形成了有益的对照，后者通常通过一系列场景重构人物一生。而单场比赛也能浓缩整段历史，演员既要让观众感受到这些经历，又得令人信服地展现当下的体力负荷。里奇斯在帕里的导演指导下表演自己创作的剧本，这一合作让独角戏本身的塑造过程也值得研究。剧院公布的晚场演出时间为晚上8时30分，票价20英镑起，建议16岁及以上观众观看。"
+      ]
+    },
+    "ja": {
+      "title": "アダム・リッチーズ、パーク・シアターでテニスコートに戻る",
+      "description": "一人芝居『Jimmy』は、ジミー・コナーズの1991年全米オープンでの名高い逆転劇を、身体的負荷の大きい演技で再構築する。",
+      "category": "一人芝居",
+      "display_date": "2026年12月24日",
+      "image_alt": "1991年ウィンブルドンでのジミー・コナーズの記録写真。全米オープンや舞台公演の写真ではない。",
+      "takeaway": null,
+      "paragraphs": [
+        "アダム・リッチーズが米国のテニス王者ジミー・コナーズを題材とした一人芝居『Jimmy』でパーク・シアターに戻ってくる。2027年1月14日から23日までの間に6公演が予定されている。トム・パリーが演出する55分の作品で、2026年1月の同劇場での公演が完売したことを受けての再演となる。",
+        "作品はコナーズを1991年の全米オープンへと連れ戻す。輝かしい実績を持つ選手が苦戦に直面し、並外れた巻き返しを見せた試合だ。スポーツの枠組みは演劇の枠組みでもある。息遣いが聞こえるほどすぐ近くに観客がいると、逆転劇はまた違ったものになる。コートは、競技への野心、個人の過去、終わりを受け入れまいとする意志を、せりふだけでなく動きでも探る場となる。",
+        "一連の場面を通じて人生を再構築する従来型の伝記劇とは対照的だ。一つの試合に人生の歴史を凝縮し、俳優はそれを表現しながら目の前の身体的な負荷を説得力をもって演じる必要がある。リッチーズが自作をパリーの演出で演じるという協働関係も、一人芝居の構成そのものを考察する興味深い機会だ。劇場では夜8時30分開演、チケットは20ポンドから、16歳以上の観客に推奨されている。"
+      ]
+    },
+    "it": {
+      "title": "Adam Riches torna sul campo da tennis al Park Theatre",
+      "description": "Lo spettacolo solista Jimmy rievoca la celebre rimonta di Jimmy Connors agli US Open del 1991 attraverso una performance fisicamente impegnativa.",
+      "category": "Spettacolo solista",
+      "image_alt": "Fotografia d’archivio di Jimmy Connors a Wimbledon nel 1991, non agli US Open né nella produzione teatrale",
+      "takeaway": null,
+      "paragraphs": [
+        "Adam Riches torna al Park Theatre con Jimmy, il suo monologo teatrale dedicato al campione di tennis statunitense Jimmy Connors. Sono previste sei rappresentazioni tra il 14 e il 23 gennaio 2027. Tom Parry dirige lo spettacolo di 55 minuti, che ritorna dopo aver registrato il tutto esaurito nella stessa sala nel gennaio 2026.",
+        "L’opera riporta Connors agli US Open del 1991, quando un giocatore dal passato formidabile affrontò una partita difficile e compì una rimonta straordinaria. Quella cornice sportiva è anche teatrale: una rimonta assume un significato diverso quando il pubblico è abbastanza vicino da percepire lo sforzo. Il campo diventa un luogo in cui esplorare l’ambizione atletica, la storia personale e il rifiuto di accettare una fine attraverso il movimento oltre che la parola.",
+        "È un contrasto utile con il dramma biografico più convenzionale, in cui una vita può essere ricostruita attraverso scene successive. Un’unica sfida può invece contenere un’intera storia, e l’interprete deve trasmetterla rendendo credibili le esigenze fisiche del momento presente. Riches interpreta il proprio testo sotto la regia di Parry, una collaborazione che rende la costruzione stessa dello spettacolo solista un interessante oggetto di studio. Il teatro indica rappresentazioni serali alle 20:30, biglietti a partire da 20 sterline e una raccomandazione per il pubblico dai 16 anni in su."
+      ],
+      "display_date": "24 dicembre 2026"
+    },
+    "uk": {
+      "title": "Адам Річес повертається на тенісний корт у Park Theatre",
+      "description": "Моновистава Jimmy переосмислює знамените повернення Джиммі Коннорса на Відкритому чемпіонаті США 1991 року через фізично вимогливе виконання.",
+      "category": "Моновистава",
+      "display_date": "24 грудня 2026 року",
+      "image_alt": "Архівна фотографія Джиммі Коннорса на Вімблдоні 1991 року, не на Відкритому чемпіонаті США і не у виставі",
+      "takeaway": null,
+      "paragraphs": [
+        "Адам Річес повертається до Park Theatre з Jimmy, своєю моновиставою про американського чемпіона з тенісу Джиммі Коннорса. Шість показів заплановано з 14 по 23 січня 2027 року. Режисер 55-хвилинної постановки — Том Перрі; вистава повертається після показів із повними залами на цьому ж майданчику в січні 2026 року.",
+        "Вистава повертає Коннорса до Відкритого чемпіонату США 1991 року, коли тенісист із видатними досягненнями в минулому зіткнувся зі складним матчем і здійснив надзвичайне повернення. Спортивні обставини стають і театральними: повернення сприймається інакше, коли глядачі сидять досить близько, щоб почути, яких зусиль це вимагає. Корт стає простором, де спортивні амбіції, особисту історію й небажання змиритися з кінцем можна дослідити не лише словом, а й рухом.",
+        "Цікавим є контраст із більш традиційними біографічними драмами, де життя відтворюють у послідовних сценах. Натомість одне змагання може вмістити цілу історію, яку виконавцю потрібно передати, водночас переконливо відображаючи фізичні зусилля в кожну мить. Річес виконує власний текст під керівництвом Перрі, і така співпраця робить сам процес побудови моновистави цікавим предметом для вивчення. Вечірні покази починаються о 20:30, квитки коштують від 20 фунтів стерлінгів, рекомендований вік глядачів — від 16 років."
+      ]
+    }
+  }
+}

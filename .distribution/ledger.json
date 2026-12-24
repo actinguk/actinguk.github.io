@@ -62,14 +62,14 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "1b2b7d0b25ca900206bd4d3954aea51a64e822de93e683a3c551fa68d664808c",
+      "hash": "4242cd755465fff75d45c26b682ceaa526ae81387f9228005d9acce5633bc13a",
       "status": 200,
-      "at": "2026-12-23T02:29:33.889Z"
+      "at": "2026-12-24T10:42:37.163Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "a6b4201f9a624979d2e5c048fa5f73200aa6f8dc26fa09d4e990a5f92415c3ee",
+      "hash": "2d50112ac5b3e3fcc01c5eebe8a3396128d5c745d91a07d7da135944ff8b3942",
       "status": 200,
-      "at": "2026-12-23T02:29:33.889Z"
+      "at": "2026-12-24T10:42:37.163Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
       "hash": "65a76dc7f1904920b49f9ab7d83651155d10c0771214263eac6c3e3f6a57eae4",
@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "a825dee19a055d559044cecebfcbebb75645584c77b2a00aaf119e6f7303b28e",
+      "hash": "e6c728b95d0a5f0af9bdd50c8449ef8978578c065288091ed7f417eb39bd47e4",
       "status": 200,
-      "at": "2026-12-23T02:29:33.889Z"
+      "at": "2026-12-24T10:42:37.163Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "c7cb39ff87457291a5e084a475840277dc5c0fb6d3d515a4a44dc59964fb0acb",
+      "hash": "48d693604125c3e169eac8f5d92f9f45dcde0a0717f307863d2cbd5936919785",
       "status": 200,
-      "at": "2026-12-23T02:29:33.889Z"
+      "at": "2026-12-24T10:42:37.163Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1505,18 +1505,23 @@
       "hash": "f85a43c966bd3209a700e99feedab44af7de5aa3dd00c34158de250dd3396c11",
       "status": 200,
       "at": "2026-12-23T02:29:33.889Z"
+    },
+    "https://actinguk.com/news/talent-talks-biscuit-butler-london-host-2027.html": {
+      "hash": "6fef82d83ddedc64648c8e466da75ac8930bf67cca1101d14784b3aff0076d89",
+      "status": 200,
+      "at": "2026-12-24T10:42:37.163Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "6472d5baf04422b06005f86b6ce742dca3edf64632c99ebbf2896d5ed1157120",
+      "hash": "d74ec0fd54f0bb0fe6283659ed2399905b8ecd21ff52c6cd294936316da89f16",
       "status": 204,
-      "at": "2026-12-23T02:29:34.761Z"
+      "at": "2026-12-24T10:42:38.165Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "e116dabcea2ad813734f62dc0839afcaef82bd0e2ff64d847806b66ec9439905",
+      "hash": "8f2f40cb8b7a260df92a1c1523cd241168b774254b4db08f8da9f212ba90ed5f",
       "status": 204,
-      "at": "2026-12-23T02:29:35.772Z"
+      "at": "2026-12-24T10:42:39.075Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
       "hash": "8b2746a773b5b80ae0cb75bb8bcf0ce0b12aca35a3a2771f0e46c424d45b8289",
@@ -1525,24 +1530,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:06:29.507Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/bonnie-langford-mary-cassatt-little-dancer-west-end-2027.html"
-    },
-    {
-      "at": "2026-12-10T02:06:29.520Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/david-suchet-murder-in-the-cathedral-apollo-transfer-2027.html"
-    },
-    {
-      "at": "2026-12-10T02:06:29.540Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/self-and-other-fictions-anthology-camden-2026.html"
-    },
     {
       "at": "2026-12-10T02:06:29.581Z",
       "service": "live",
@@ -3234,6 +3221,30 @@
       "detail": [
         "https://actinguk.com/news/clint-eastwood-before-hollywood-career.html"
       ]
+    },
+    {
+      "at": "2026-12-24T10:42:37.163Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/talent-talks-biscuit-butler-london-host-2027.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/casting-opportunities/"
+      ]
+    },
+    {
+      "at": "2026-12-24T10:42:38.164Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-24T10:42:39.075Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
     }
   ]
 }

@@ -1,0 +1,64 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "blank-tiles-tom-draper-hope-theatre-january-2027",
+    "title": "Tom Draper makes a Scrabble club the setting for a play about bereavement",
+    "description": "Blank Tiles explores unlikely friendships across generations in an Islington rehearsed reading.",
+    "category": "New writing",
+    "subjectKey": "theatre:blank-tiles-tom-draper",
+    "developmentKey": "hope-write-club-reading-2027",
+    "source": "https://www.thehopetheatre.com/blanktiles",
+    "venue": "The Hope Theatre, Islington",
+    "startDate": "2027-01-07",
+    "endDate": "2027-01-07",
+    "verifiedOn": "2026-12-24",
+    "publishFrom": "2026-12-26",
+    "expiresOn": "2026-12-27",
+    "paragraphs": [
+      "A group of Scrabble players has become the unlikely subject of Tom Draper's new drama Blank Tiles, which receives a rehearsed reading at the Hope Theatre on 7th January 2027. Draper, who received the Bill Cashmore award for promising young playwriting at the 2025 INK Festival, is directing his own script. The theatre has announced a 90-minute reading as part of its Write Club programme.",
+      "At 19, Kitty returns to her family home after her grandmother dies, eventually finding her way into the company of older women who meet to play the board game. Acceptance is not immediate. Kitty's aptitude for Scrabble threatens Rosie's standing at the table, while the lives of the other women gradually emerge beyond the contest. The game presents an appealing dramatic device: characters can compete, withhold, negotiate and inadvertently reveal their feelings without having to make a direct declaration of what is troubling them.",
+      "For performers interested in working on new scripts, a reading offers a rare chance to hear whether those shifts register without relying on a fully realised set. It will be interesting, too, to see how the generational differences are established through relationships rather than familiar shorthand. The Islington theatre lists the performance at 8.30pm for audiences aged 18 and over, with tickets priced at £8 to £10."
+    ],
+    "fringePickNote": "An early encounter with a new play in which the business of a board game can carry unspoken emotion.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hope_and_Anchor%2C_Islington%2C_N1.jpg",
+      "alt": "Archive photograph of the Hope and Anchor pub at 207 Upper Street, Islington",
+      "credit": "Archive photograph (2025), Ewan-M / Wikimedia Commons, CC BY-SA 4.0; unmodified",
+      "source": "https://commons.wikimedia.org/wiki/File:Hope_and_Anchor,_Islington,_N1.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 2671,
+      "height": 3559
+    }
+  },
+  {
+    "section": "london-fringe-theatre",
+    "slug": "hannah-maxwell-turn-your-phones-off-soho-january-2027",
+    "title": "Hannah Maxwell takes digital distraction back to the stage",
+    "description": "The solo performer brings her award-winning Edinburgh show Turn Your F*cking Phones Off to Soho Upstairs for its London premiere.",
+    "category": "Solo performance",
+    "subjectKey": "theatre:turn-your-phones-off-hannah-maxwell",
+    "developmentKey": "soho-london-premiere-2027",
+    "source": "https://sohotheatre.com/events/turn-your-fcking-phones-off/",
+    "venue": "Soho Theatre Upstairs, Dean Street",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-30",
+    "verifiedOn": "2026-12-24",
+    "publishFrom": "2026-12-26",
+    "expiresOn": "2026-12-27",
+    "paragraphs": [
+      "The premise of Hannah Maxwell's Turn Your F*cking Phones Off is a conversation at a payphone, a rapidly disappearing piece of public infrastructure that offers a telling contrast to the handheld devices through which so much of contemporary life passes. The solo theatre-maker brings her show to Soho Upstairs from 12th to 30th January 2027 following its Edinburgh festival run. Soho Theatre describes the engagement as its London premiere and lists a Scotsman Fringe First among its awards.",
+      "Maxwell's character is 34 and has plenty on her mind, from digital dependency and the cult of technology to popular music and a former job she cannot discuss. A subject as vast as technological change could easily turn into a lecture, but Maxwell's stated premise places it within the urgency of an individual attempting to reach somebody. That is an interesting problem for an actor: what does a person choose to share when the opportunity to speak might be brief?",
+      "Solo work that draws on autobiography need not simply reproduce the maker's life. The decisions about what to exaggerate, conceal or leave unfinished are part of the writing, and performers working with their own material can learn from how a structure like a telephone call establishes a need to speak. The theatre advertises a 70-minute running time, an age recommendation of 16 and over, and tickets starting at £15."
+    ],
+    "fringePickNote": "A chance to examine how direct address can become an urgent encounter rather than a monologue delivered to an anonymous room.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Soho_Theatre_at_night_in_2006.jpg",
+      "alt": "Archive photograph of Soho Theatre at night in Dean Street",
+      "credit": "Archive photograph (2006), Mark Kobayashi-Hillary / Wikimedia Commons, CC BY 2.0; unmodified",
+      "source": "https://commons.wikimedia.org/wiki/File:Soho_Theatre_at_night_in_2006.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 1600,
+      "height": 1200
+    }
+  }
+]

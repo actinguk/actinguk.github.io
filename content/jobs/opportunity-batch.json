@@ -3300,8 +3300,8 @@
       "title": "Animation Host / actor-puppeteer",
       "organization": "Haven",
       "location": "Reighton Sands, Filey, North Yorkshire",
-      "summary": "Seasonal PAYE performance contract ending November 2027, paying £12.71 an hour before deductions. Acting in an interactive adventure, costumed character work and puppetry. Applicants must be 18+, have UK right to work and pass an enhanced DBS check. No closing date stated.",
-      "url": "https://jobs.haven.com/en-gb/job/75866406",
+      "summary": "Seasonal PAYE performance contract ending November 2027, paying £12.71 an hour before deductions. Acting in an interactive adventure, costumed character work and puppetry. Applicants must be 18+, have UK right to work and pass an enhanced DBS check. No closing date stated. Direct advert currently unavailable; check Filey in the employer’s job list before applying.",
+      "url": "https://jobs.haven.com/entertainment-cast",
       "date": null,
       "time": null
     },
@@ -3592,6 +3592,54 @@
       "date": "2027-01-01",
       "time": "23:59",
       "added": "2026-12-24"
+    },
+    {
+      "id": "opera-holland-park-inspire-assistant-2027",
+      "kind": "job",
+      "title": "Freelance Inspire Assistant",
+      "organization": "Opera Holland Park",
+      "location": "Kensington, London",
+      "summary": "£150/day, freelance from late January to the end of June 2027. One 7.5-hour day a week, potentially up to three in May and June. Support youth and education workshops and assist with Youth Chorus company management. UK right to work, self-employment and enhanced DBS required or obtainable. Email CV and statement or short recording using the official instructions.",
+      "url": "https://operahollandpark.com/jobs/freelance-inspire-assistant/",
+      "date": "2027-01-04",
+      "time": "09:00",
+      "added": "2026-12-25"
+    },
+    {
+      "id": "hall-for-cornwall-digital-executive-2027",
+      "kind": "job",
+      "title": "Digital Executive",
+      "organization": "Hall for Cornwall",
+      "location": "Truro, Cornwall",
+      "summary": "£30,343/year, full-time permanent, office-based with some homeworking after probation. Support website, email, search and paid social campaigns, and use audience data. Apply with the employer's forms. The notice says midnight on Sunday 10 January; apply early.",
+      "url": "https://www.hallforcornwall.co.uk/about-us/work-with-us/digital-executive/",
+      "date": "2027-01-10",
+      "time": null,
+      "added": "2026-12-25"
+    },
+    {
+      "id": "hall-for-cornwall-campaigns-marketing-coordinator-2027",
+      "kind": "job",
+      "title": "Campaigns Marketing Coordinator",
+      "organization": "Hall for Cornwall",
+      "location": "Truro, Cornwall",
+      "summary": "£26,227/year, full-time permanent, office-based with some homeworking after probation. Coordinate show campaigns, write copy and track ticket sales, supporting audience development. Apply with the employer's forms. The notice says midnight on Sunday 17 January; apply early.",
+      "url": "https://www.hallforcornwall.co.uk/about-us/work-with-us/campaigns-marketing-coordinator/",
+      "date": "2027-01-17",
+      "time": null,
+      "added": "2026-12-25"
+    },
+    {
+      "id": "national-circus-programme-manager-2027",
+      "kind": "job",
+      "title": "Programme Manager (part-time/job share)",
+      "organization": "National Centre for Circus Arts",
+      "location": "Shoreditch, London N1",
+      "summary": "£30,000/year pro rata, 21 hours over three days including Friday, occasional evenings and weekends. Manage recreational circus classes for children and adults, schedules and budgets. At least two years as a coordinator or one year in management. Apply online via the employer.",
+      "url": "https://www.nationalcircus.org.uk/opportunity/programme-manager/",
+      "date": "2027-01-11",
+      "time": "10:00",
+      "added": "2026-12-25"
     }
   ]
 }

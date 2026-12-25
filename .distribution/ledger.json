@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "4d015b7e3fecc26e5c95b92a6890aff0bd73263b0819a7e901b4d9cfb6dd8fb2",
+      "hash": "b44080061d77f440f134faf8fb960239f237332b3d765d530504e31af860d516",
       "status": 200,
-      "at": "2026-12-24T17:47:34.050Z"
+      "at": "2026-12-25T17:49:17.529Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "6017df9498878ecf41b81410add92cd5e6a41a7cbfc7b88c288e78be38737c09",
+      "hash": "d8262f1627d93b95a60aae58b2df860895016de5bc522f420d270da7f6281763",
       "status": 200,
-      "at": "2026-12-24T17:47:34.050Z"
+      "at": "2026-12-25T17:49:17.529Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "37974d9a8f0798a42e73346dc27a71cddc90cf0e81d6979120e1028e4b6b0b0d",
+      "hash": "01d665619a73159fa58104ca77634776f330b11c093091fbfa35e035440e8fa4",
       "status": 200,
-      "at": "2026-12-24T17:47:34.050Z"
+      "at": "2026-12-25T17:49:17.529Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "a6fac2d8bac82f21b6ce5955c72465c6d181aeb541818ed566c6d7b5048e94e8",
+      "hash": "d3ad24bb3a5766f9106ce6d27662d07cb0bcd1a2d8db4b1387227cc7af607096",
       "status": 200,
-      "at": "2026-12-25T10:42:12.032Z"
+      "at": "2026-12-25T17:49:17.529Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "79024b22de3877f87cbb28d65276bd5b45b37d1aa180b20bf45936c0d4c2ad82",
@@ -1555,50 +1555,76 @@
       "hash": "e356687b1e54859603807f2f942bab8fc9f287e9106282193ef61749d2ea50c8",
       "status": 200,
       "at": "2026-12-24T17:47:34.050Z"
+    },
+    "https://actinguk.com/news/hugh-laurie-wanted-man-january-apple-tv.html": {
+      "hash": "488f7b487da03bab1578e76d391cceb1c7c474c058760748d2324d238a9812f5",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.528Z"
+    },
+    "https://actinguk.com/news/pride-and-prejudice-hopey-parish-hollie-avery-screen-debuts.html": {
+      "hash": "5a0becd1ce5ab445d5c955e5e49fb5d2aa4af81db808634bdf50b9cbd1fd55b6",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.528Z"
+    },
+    "https://actinguk.com/news/solt-ten-year-plan-culture-vocational-education-december-2026.html": {
+      "hash": "29c112b16c6725aede4abade85bdb532a140f4bc87b54c9358a4e767cc0708ff",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.529Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/gobby-girls-rage-appropriate-soho-january-2027.html": {
+      "hash": "85720100089b2f60fb386be3526b3a95aa726654c9bf73f4d555b2783754912b",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.529Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/rohan-candappa-ai-think-therefore-ai-am-etcetera-2027.html": {
+      "hash": "93e1a527ccaed2489d5c3d28ec8960f253ad018bad468feaf31629ecf8de1a38",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.529Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/olivier-van-den-hende-lose-yourself-space-february-2027.html": {
+      "hash": "86ec3f4bf820c841906cf4ded8cbeefc66ec080f5d30f7943784a9e5ea2824fd",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.529Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/comfortably-numb-brodie-husband-jack-studio-february-2027.html": {
+      "hash": "0f53cfba44f89df40e8d09e79b1d89211d555a23b5b89dc5be525e186d0235ba",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.529Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/contractions-bright-theatre-white-bear-2027.html": {
+      "hash": "4da12c185792269995be271565d0940a9bd318e29af410376ebe27c824b82397",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.529Z"
+    },
+    "https://actinguk.com/news/bristol-hippodrome-2027-building-closure.html": {
+      "hash": "68f84b96b7ce8255c5f99f8a9f1dd0b7b3a3ec1e660939d0026b2df628257ca9",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.529Z"
+    },
+    "https://actinguk.com/news/nickie-miles-wildin-z-arts-stages-change.html": {
+      "hash": "c2bf9de94faa08847b004fa4b4bb1e4819bbf0464010b2c5345f88e580aa9312",
+      "status": 200,
+      "at": "2026-12-25T17:49:17.529Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "875f9c52a316a9238ea77439529af9b345ca68ad845afb3d44dd306020efe77d",
+      "hash": "9141693a68e004ef1c648e2841fcf11225bc7807b7642f9a2d5aeb4dd3afab69",
       "status": 204,
-      "at": "2026-12-24T17:47:35.253Z"
+      "at": "2026-12-25T17:49:18.859Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "80d3465e789e5b081f76cee720fc77fb4e9a186fb490887725668ddb6c69c86b",
+      "hash": "64b5b724291a6630b6626b7d570f025341f5a8381a9b0996ef188a19a89fe5ca",
       "status": 204,
-      "at": "2026-12-24T17:47:36.464Z"
+      "at": "2026-12-25T17:49:19.490Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "aaed8b4e2000b793b6ffda86a193436a09f525858964c493840179cc7ab2b894",
+      "hash": "447382f696219e3ff0c054c03dfd4af0f80faf6751c6d7ae0cb96b320fab83ea",
       "status": 204,
-      "at": "2026-12-24T17:47:37.557Z"
+      "at": "2026-12-25T17:49:20.489Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:07:14.949Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027.html"
-    },
-    {
-      "at": "2026-12-10T02:07:14.975Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/northern-broadsides-crime-and-punishment-tour-2027.html"
-    },
-    {
-      "at": "2026-12-10T02:07:14.975Z",
-      "service": "IndexNow",
-      "status": "queued",
-      "detail": 134
-    },
-    {
-      "at": "2026-12-10T03:58:44.964Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/making-noise-evelyn-glennie-film-manchester.html"
-    },
     {
       "at": "2026-12-10T03:58:44.987Z",
       "service": "live",
@@ -3308,6 +3334,45 @@
         "https://actinguk.com/london-fringe-theatre/calendar/",
         "https://actinguk.com/casting-opportunities/"
       ]
+    },
+    {
+      "at": "2026-12-25T17:49:17.528Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/hugh-laurie-wanted-man-january-apple-tv.html",
+        "https://actinguk.com/news/pride-and-prejudice-hopey-parish-hollie-avery-screen-debuts.html",
+        "https://actinguk.com/news/solt-ten-year-plan-culture-vocational-education-december-2026.html",
+        "https://actinguk.com/london-fringe-theatre/gobby-girls-rage-appropriate-soho-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/rohan-candappa-ai-think-therefore-ai-am-etcetera-2027.html",
+        "https://actinguk.com/london-fringe-theatre/olivier-van-den-hende-lose-yourself-space-february-2027.html",
+        "https://actinguk.com/london-fringe-theatre/comfortably-numb-brodie-husband-jack-studio-february-2027.html",
+        "https://actinguk.com/london-fringe-theatre/contractions-bright-theatre-white-bear-2027.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/news/bristol-hippodrome-2027-building-closure.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/news/nickie-miles-wildin-z-arts-stages-change.html",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/london-fringe-theatre/"
+      ]
+    },
+    {
+      "at": "2026-12-25T17:49:18.859Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-25T17:49:19.490Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-25T17:49:20.489Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "1fffb655bf50b6690b8c4f47442a5ee0c5d516feb126a160173df76af920ba49",
+      "hash": "a6fac2d8bac82f21b6ce5955c72465c6d181aeb541818ed566c6d7b5048e94e8",
       "status": 200,
-      "at": "2026-12-24T17:47:34.050Z"
+      "at": "2026-12-25T10:42:12.032Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "48d693604125c3e169eac8f5d92f9f45dcde0a0717f307863d2cbd5936919785",
+      "hash": "79024b22de3877f87cbb28d65276bd5b45b37d1aa180b20bf45936c0d4c2ad82",
       "status": 200,
-      "at": "2026-12-24T10:42:37.163Z"
+      "at": "2026-12-25T10:42:12.032Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1575,12 +1575,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T02:07:14.934Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/side-by-side-sondheim-gatehouse-december-2026.html"
-    },
     {
       "at": "2026-12-10T02:07:14.949Z",
       "service": "live",
@@ -3305,6 +3299,15 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-25T10:42:12.031Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/casting-opportunities/"
+      ]
     }
   ]
 }

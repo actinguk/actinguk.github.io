@@ -3784,6 +3784,42 @@
       "subjectKey": "theatre:hulme-hippodrome",
       "developmentKey": "community-share-campaign-december-2026",
       "status": "published"
+    },
+    {
+      "url": "/news/hugh-laurie-wanted-man-january-apple-tv.html",
+      "date": "2026-12-25",
+      "title": "Hugh Laurie takes a prison drama into the new year",
+      "description": "George Kay’s The Wanted Man brings Laurie, Thandiwe Newton and Fionn Whitehead to Apple TV from 6th January.",
+      "category": "Screen news",
+      "source": "https://www.apple.com/uk/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/",
+      "storyKey": "production:the-wanted-man-george-kay/trailer-premiere-january-2027",
+      "subjectKey": "production:the-wanted-man-george-kay",
+      "developmentKey": "trailer-premiere-january-2027",
+      "status": "published"
+    },
+    {
+      "url": "/news/pride-and-prejudice-hopey-parish-hollie-avery-screen-debuts.html",
+      "date": "2026-12-25",
+      "title": "Two Bennet sisters make their screen debuts in Netflix’s Pride and Prejudice",
+      "description": "Hopey Parish and Hollie Avery join an established British ensemble in Dolly Alderton's six-part adaptation.",
+      "category": "Screen news",
+      "source": "https://www.netflix.com/tudum/articles/pride-and-prejudice-cast-photos-release-date-news",
+      "storyKey": "production:pride-prejudice-dolly-alderton/bennet-sisters-screen-debuts-december-2026",
+      "subjectKey": "production:pride-prejudice-dolly-alderton",
+      "developmentKey": "bennet-sisters-screen-debuts-december-2026",
+      "status": "published"
+    },
+    {
+      "url": "/news/solt-ten-year-plan-culture-vocational-education-december-2026.html",
+      "date": "2026-12-25",
+      "title": "Theatre leaders welcome the prospect of more creative routes into work",
+      "description": "The Prime Minister’s ten-year plan has prompted theatre employers to call for expanded access to cultural activity and professional training.",
+      "category": "Industry policy",
+      "source": "https://solt.co.uk/solt-uk-theatre-welcome-the-ten-year-plan/",
+      "storyKey": "industry:hope-for-britain-cultural-access/solt-ten-year-plan-response-december-2026",
+      "subjectKey": "industry:hope-for-britain-cultural-access",
+      "developmentKey": "solt-ten-year-plan-response-december-2026",
+      "status": "published"
     }
   ],
   "removed": [

@@ -7386,6 +7386,70 @@
         "height": 2958,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/hugh-laurie-wanted-man-january-apple-tv.html",
+      "date": "2026-12-25",
+      "title": "Hugh Laurie takes a prison drama into the new year",
+      "description": "George Kay’s The Wanted Man brings Laurie, Thandiwe Newton and Fionn Whitehead to Apple TV from 6th January.",
+      "category": "Screen news",
+      "source": "https://www.apple.com/uk/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/",
+      "subjectKey": "production:the-wanted-man-george-kay",
+      "developmentKey": "trailer-premiere-january-2027",
+      "storyKey": "production:the-wanted-man-george-kay/trailer-premiere-january-2027",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Hugh_Laurie_2012.jpg",
+        "alt": "Hugh Laurie performing in Los Angeles in 2012, archive portrait, not a series still",
+        "credit": "Fido / Wikimedia Commons, cropped archive photograph, CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hugh_Laurie_2012.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1421,
+        "height": 1946,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/pride-and-prejudice-hopey-parish-hollie-avery-screen-debuts.html",
+      "date": "2026-12-25",
+      "title": "Two Bennet sisters make their screen debuts in Netflix’s Pride and Prejudice",
+      "description": "Hopey Parish and Hollie Avery join an established British ensemble in Dolly Alderton's six-part adaptation.",
+      "category": "Screen news",
+      "source": "https://www.netflix.com/tudum/articles/pride-and-prejudice-cast-photos-release-date-news",
+      "subjectKey": "production:pride-prejudice-dolly-alderton",
+      "developmentKey": "bennet-sisters-screen-debuts-december-2026",
+      "storyKey": "production:pride-prejudice-dolly-alderton/bennet-sisters-screen-debuts-december-2026",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/d/df/Hatfield_House%2C_view_from_south_front-geograph-1838532-by-Andrew-Hackney.jpg",
+        "alt": "Hatfield House from the south, archive filming-location photograph, not a production still",
+        "credit": "Andrew Hackney / Geograph, archive photograph, CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hatfield_House,_view_from_south_front-geograph-1838532-by-Andrew-Hackney.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1024,
+        "height": 648,
+        "kind": "contextual photograph"
+      }
+    },
+    {
+      "url": "/news/solt-ten-year-plan-culture-vocational-education-december-2026.html",
+      "date": "2026-12-25",
+      "title": "Theatre leaders welcome the prospect of more creative routes into work",
+      "description": "The Prime Minister’s ten-year plan has prompted theatre employers to call for expanded access to cultural activity and professional training.",
+      "category": "Industry policy",
+      "source": "https://solt.co.uk/solt-uk-theatre-welcome-the-ten-year-plan/",
+      "subjectKey": "industry:hope-for-britain-cultural-access",
+      "developmentKey": "solt-ten-year-plan-response-december-2026",
+      "storyKey": "industry:hope-for-britain-cultural-access/solt-ten-year-plan-response-december-2026",
+      "actorTakeaway": "Watch for funded local training and participation programmes after the Spending Review rather than assuming applications are open now.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Theatre_Royal_Stratford.jpg",
+        "alt": "Contextual archive photograph of Theatre Royal Stratford East, London",
+        "credit": "Archive photograph (2008), Andy Roberts / Wikimedia Commons, CC BY 2.0; unmodified",
+        "source": "https://commons.wikimedia.org/wiki/File:Theatre_Royal_Stratford.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 3072,
+        "height": 2304,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

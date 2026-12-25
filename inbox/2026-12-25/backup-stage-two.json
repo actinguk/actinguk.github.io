@@ -1,0 +1,63 @@
+[
+  {
+    "section": "news",
+    "slug": "nickie-miles-wildin-z-arts-stages-change",
+    "date": "2026-12-25",
+    "title": "Six studios invest in disabled artists over three years",
+    "description": "A new national theatre programme puts long-term artistic development and access at the centre of its funding model.",
+    "category": "Artist development",
+    "subjectKey": "industry:stages-of-change-disabled-artists",
+    "developmentKey": "six-residencies-december-2026",
+    "source": "https://cptheatre.co.uk/news/Stages-of-Change-Announcement",
+    "sources": [
+      "https://www.z-arts.org/news/z-arts-stages-of-change/"
+    ],
+    "paragraphs": [
+      "What does an accessible rehearsal process look like when an artist has three years to develop it, rather than three weeks? That question underpins Stages of Change, the national programme launched by Camden People’s Theatre on 1st December. It will place six artists or companies in residence with studio theatres from April 2027, backed by a £440,000 Arts Council England grant and further support.",
+      "On 15th December, Manchester’s Z-arts confirmed that theatre director Nickie Miles-Wildin would be its resident artist. She plans to adapt Wendy Meddour and Carmen Saldaña’s Peggy the Always Sorry Pigeon for young audiences, using movement and puppetry alongside audio description and captions that form part of the performance itself.",
+      "The other residents are Em Prendergast in London, Bex Bowsher in Newcastle, RAWD in Liverpool, Amy Trigg in Reading and Corinne in the East Midlands. Each receives £5,000 a year to sustain their practice, with as much as £30,000 to make a production. There is separate support for access needs and mentoring.",
+      "For performers, the interesting shift is that money goes into the conditions of making work, not only the resulting performance. An industry showcase midway through the project will bring programmers into contact with the work. The six places have already been allocated; this is a development to follow, rather than a new call for applicants."
+    ],
+    "actorTakeaway": "Watch how the six studios bring access into the rehearsal room and production budget; the residency places are already allocated.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Camden_People%27s_Theatre%2C_Somers_Town%2C_NW1.jpg",
+      "alt": "Camden People’s Theatre on Hampstead Road, in an archive venue photograph",
+      "credit": "Ewan-M · CC BY-SA 4.0 · archive venue photograph",
+      "source": "https://commons.wikimedia.org/wiki/File:Camden_People%27s_Theatre,_Somers_Town,_NW1.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 2588,
+      "height": 3453,
+      "kind": "contextual photograph"
+    }
+  },
+  {
+    "section": "news",
+    "slug": "bristol-hippodrome-2027-building-closure",
+    "date": "2026-12-25",
+    "title": "Bristol Hippodrome prepares for seven months of building works",
+    "description": "The touring theatre will shut its doors in January, with performances expected to resume in August 2027.",
+    "category": "Theatre infrastructure",
+    "subjectKey": "venue:bristol-hippodrome",
+    "developmentKey": "building-improvements-2027",
+    "source": "https://help.atgtickets.com/hc/en-gb/articles/41114824844690-ATG-Bristol-Closure",
+    "sources": [
+      "https://www.atgtickets.com/membership/"
+    ],
+    "paragraphs": [
+      "After the festive season, one of the south-west’s major touring stages will go dark for an extended period. ATG has confirmed that Bristol Hippodrome is due to close to the public between 4th January and 2nd August 2027 while work is carried out on the building. The operator describes the project as improvements intended to preserve the venue and make it better; its notice does not provide a detailed construction timetable.",
+      "For actors planning a year on the road, a seven-month interruption at a large presenting theatre matters. Touring schedules are assembled well in advance, often around the practicalities of travel, accommodation, set transport and consecutive venue dates. A temporary closure does not by itself establish that any particular production has been cancelled, but performers should avoid assuming Bristol is on a tour until the producer confirms its itinerary.",
+      "ATG has also set out how it will extend membership for those whose main venue is the Hippodrome and who are still members on 1st January. They retain the ability to use membership at other participating venues and can book upcoming performances after the closure. Extensions will be applied upon reopening.",
+      "The headline dates are useful to keep in a diary, but we would check specific venue listings rather than draw conclusions about an individual contract from a general building notice."
+    ],
+    "actorTakeaway": "Check tour itineraries and accommodation arrangements against the confirmed Bristol closure dates before making commitments.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Bristol_Hippodrome_-_geograph.org.uk_-_2174644.jpg",
+      "alt": "Archive exterior photograph of Bristol Hippodrome on 25 November 2010",
+      "credit": "Philip Halling · Geograph · CC BY-SA 2.0 · archive venue photograph",
+      "source": "https://commons.wikimedia.org/wiki/File:Bristol_Hippodrome_-_geograph.org.uk_-_2174644.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 1024,
+      "height": 768
+    }
+  }
+]

@@ -310,7 +310,8 @@
     "idsa-freelance-acting-tutors-2027": "Freiberufliche Schauspiellehrkräfte: Film, Text, Stimme oder Bewegung",
     "dancearts-haggerston-singing-teacher-2027": "Gesangslehrkraft für Nachmittagsbetreuung",
     "rbo-box-office-assistants-2027": "Mitarbeit an der Theaterkasse (drei Stellen)",
-    "bicycles-omnibus-director-2027": "Regie für szenische Lesung von Bicycles"
+    "bicycles-omnibus-director-2027": "Regie für szenische Lesung von Bicycles",
+    "national-circus-head-production-technical-2027": "Leitung Produktion und Technik"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -623,7 +624,8 @@
     "idsa-freelance-acting-tutors-2027": "Professeurs indépendants de jeu : écran, texte, voix ou mouvement",
     "dancearts-haggerston-singing-teacher-2027": "Professeur de chant périscolaire",
     "rbo-box-office-assistants-2027": "Assistants de billetterie (trois postes)",
-    "bicycles-omnibus-director-2027": "Mise en scène de la lecture de Bicycles"
+    "bicycles-omnibus-director-2027": "Mise en scène de la lecture de Bicycles",
+    "national-circus-head-production-technical-2027": "Responsable de la production et de la technique"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -936,7 +938,8 @@
     "idsa-freelance-acting-tutors-2027": "Docentes autónomos de interpretación: pantalla, texto, voz o movimiento",
     "dancearts-haggerston-singing-teacher-2027": "Profesor de canto extraescolar",
     "rbo-box-office-assistants-2027": "Asistentes de taquilla (tres plazas)",
-    "bicycles-omnibus-director-2027": "Dirección para lectura ensayada de Bicycles"
+    "bicycles-omnibus-director-2027": "Dirección para lectura ensayada de Bicycles",
+    "national-circus-head-production-technical-2027": "Responsable de Producción y Técnica"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -1272,7 +1275,8 @@
     "idsa-freelance-acting-tutors-2027": "Docenti freelance di recitazione: schermo, testo, voce o movimento",
     "dancearts-haggerston-singing-teacher-2027": "Docente di canto doposcuola",
     "rbo-box-office-assistants-2027": "Addetti alla biglietteria (tre posti)",
-    "bicycles-omnibus-director-2027": "Regia per lettura scenica di Bicycles"
+    "bicycles-omnibus-director-2027": "Regia per lettura scenica di Bicycles",
+    "national-circus-head-production-technical-2027": "Responsabile della produzione e della tecnica"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -1608,7 +1612,8 @@
     "idsa-freelance-acting-tutors-2027": "Позаштатні викладачі акторської майстерності: екран, текст, голос або рух",
     "dancearts-haggerston-singing-teacher-2027": "Викладач співу після уроків",
     "rbo-box-office-assistants-2027": "Асистенти каси (три посади)",
-    "bicycles-omnibus-director-2027": "Режисер сценічної читки Bicycles"
+    "bicycles-omnibus-director-2027": "Режисер сценічної читки Bicycles",
+    "national-circus-head-production-technical-2027": "Керівник виробничого й технічного відділу"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -1944,7 +1949,8 @@
     "idsa-freelance-acting-tutors-2027": "フリーランス演技講師：映像、台詞、声、身体表現",
     "dancearts-haggerston-singing-teacher-2027": "放課後の歌唱講師",
     "rbo-box-office-assistants-2027": "チケット窓口スタッフ（3名）",
-    "bicycles-omnibus-director-2027": "Bicyclesのリーディング公演演出家"
+    "bicycles-omnibus-director-2027": "Bicyclesのリーディング公演演出家",
+    "national-circus-head-production-technical-2027": "制作・技術部門責任者"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -2280,7 +2286,8 @@
     "idsa-freelance-acting-tutors-2027": "프리랜서 연기 강사: 영상, 대본, 발성 또는 움직임",
     "dancearts-haggerston-singing-teacher-2027": "방과 후 노래 강사",
     "rbo-box-office-assistants-2027": "매표소 직원 (3명)",
-    "bicycles-omnibus-director-2027": "Bicycles 리딩 공연 연출"
+    "bicycles-omnibus-director-2027": "Bicycles 리딩 공연 연출",
+    "national-circus-head-production-technical-2027": "제작 및 기술 총괄"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -2616,6 +2623,7 @@
     "idsa-freelance-acting-tutors-2027": "自由职业表演教师：影视、台词、声音或形体",
     "dancearts-haggerston-singing-teacher-2027": "课后歌唱教师",
     "rbo-box-office-assistants-2027": "票务助理（三名）",
-    "bicycles-omnibus-director-2027": "《Bicycles》排练朗读导演"
+    "bicycles-omnibus-director-2027": "《Bicycles》排练朗读导演",
+    "national-circus-head-production-technical-2027": "制作与技术主管"
   }
 }

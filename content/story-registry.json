@@ -3909,6 +3909,18 @@
       "subjectKey": "venue:bristol-hippodrome",
       "developmentKey": "building-improvements-2027",
       "status": "published"
+    },
+    {
+      "url": "/news/equity-distribution-royalties-2026.html",
+      "date": "2026-12-26",
+      "title": "Equity’s £20 million year puts the value of secondary payments in focus",
+      "description": "The union’s distribution service reports more than £20 million in payments to performers during 2026.",
+      "category": "Industry rights",
+      "source": "https://www.equity.org.uk/news/2026/20-million-reasons-to-love-equity",
+      "storyKey": "event:20-million-reasons-to-love-equity/announcement",
+      "subjectKey": "event:20-million-reasons-to-love-equity",
+      "developmentKey": "announcement",
+      "status": "published"
     }
   ],
   "removed": [

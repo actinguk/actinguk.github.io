@@ -7619,6 +7619,26 @@
         "height": 768,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/equity-distribution-royalties-2026.html",
+      "date": "2026-12-26",
+      "title": "Equity’s £20 million year puts the value of secondary payments in focus",
+      "description": "The union’s distribution service reports more than £20 million in payments to performers during 2026.",
+      "category": "Industry rights",
+      "source": "https://www.equity.org.uk/news/2026/20-million-reasons-to-love-equity",
+      "subjectKey": "event:20-million-reasons-to-love-equity",
+      "developmentKey": "announcement",
+      "storyKey": "event:20-million-reasons-to-love-equity/announcement",
+      "image": {
+        "src": "https://actinguk.com/news/equity-distribution-royalties-2026-illustration.svg",
+        "alt": "Editorial illustration of a film clapperboard",
+        "credit": "Original editorial illustration: Acting UK",
+        "source": "https://actinguk.com/news/equity-distribution-royalties-2026.html",
+        "width": 1200,
+        "height": 675,
+        "kind": "editorial illustration"
+      }
     }
   ]
 }

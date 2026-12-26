@@ -15,6 +15,11 @@ class CompactJobsTests(unittest.TestCase):
         self.assertEqual(app.expire(self.r,"2026-12-13"),("2027-06-08T11:00:00Z","deadline"))
         self.r["time"]=None
         self.assertEqual(app.expire(self.r,"2026-12-13"),("2027-06-08T23:00:00Z","deadline"))
+    def test_death_note_salary_band_not_truncated(self):
+        for key in ("death-note-barbican-head-sound-2027","death-note-barbican-head-wham-2027","death-note-barbican-head-video-2027"):
+            self.r.update(id=key, summary="£50k+ salary band advertised.")
+            for locale in app.LOCAL:
+                self.assertEqual(app.pay_label(self.r,locale),"£50,000+")
     def test_no_link_in_compact_summary(self):
         out=app.render_card(self.r,"en",{},{},"2026-12-13")
         summary, detail=out.split("</summary>",1)

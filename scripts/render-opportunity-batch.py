@@ -125,6 +125,12 @@ def pay_label(x, locale):
     m=MONEY.search(txt)
     labs=LOCAL[locale]
     key=x["id"]
+    if key in {"death-note-barbican-head-sound-2027","death-note-barbican-head-wham-2027","death-note-barbican-head-video-2027"}:
+        return "£50,000+"
+    if key=="rainers-ghost-two-roles":return "£150–£300"
+    if key=="rainbow-productions-freelance-mould-casting-maker":return { "en":"Rate not confirmed","de":"Honorar offen","fr":"Tarif non confirmé","es":"Tarifa sin confirmar","it":"Compenso non confermato","uk":"Ставку не підтверджено","ja":"報酬未確定","ko":"보수 미확정","zh-cn":"报酬未确认"}[locale]
+    if key=="leeds-festival-chorus-accompanist-2027":
+        return f"{ {'en':'Expected from','de':'Voraussichtlich ab','fr':'Estimé dès','es':'Previsto desde','it':'Previsto da','uk':'Очікується від','ja':'想定下限','ko':'예상 하한','zh-cn':'预计起薪'}[locale]} £50 / {labs[13]}"
     if key=="milo-chip-spawnpoint-2026-12-28":
         return f"AU$70–130 / {labs[13]}"
     if key=="woodhouse-drama-comedy-2027-03-01":

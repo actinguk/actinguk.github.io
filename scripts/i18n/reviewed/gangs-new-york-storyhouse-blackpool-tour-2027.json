@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "route": "/news/gangs-new-york-storyhouse-blackpool-tour-2027.html",
-  "source_sha256": "368be479305b1a4869d01d0d2ba2c525feea46a46d0302237617e571cddeaae3",
+  "source_sha256": "43f6e872273fea5fa53515fe52fd0b1accaa534eeeac62f6b8cb1d4d0717c9b2",
   "translations": {
     "de": {
       "title": "Storyhouse erweitert die Tournee von Gangs of New York um Blackpool",
       "description": "Die in Chester entstandene Bühnenfassung wird für geschlossene Theater neu bearbeitet und gastiert im Oktober 2027 fünf Tage am Blackpool Grand Theatre.",
       "category": "Theaternachrichten",
       "display_date": "26. Dezember 2026",
-      "image_alt": "Archivfoto aus dem Innenraum des Grand Theatre in Blackpool",
+      "image_alt": "Zuschauerraum und Bühne des Marylebone Theatre",
       "takeaway": null,
       "paragraphs": [
         "Das im Dezember angekündigte Programm des Blackpool Grand Theatre sieht The Gangs of New York vom 26. bis 30. Oktober 2027 vor. Die Produktion entsteht in Zusammenarbeit zwischen Storyhouse in Chester und dem Mercury Theatre. Ihre erste Station ist Chester; anschließend geht sie auf Tournee, als Teil des Programms zum zehnjährigen Bestehen von Storyhouse im Jahr 2027.",
@@ -21,7 +21,7 @@
       "description": "L’adaptation scénique créée à Chester est repensée pour les salles de théâtre et se jouera cinq jours au Blackpool Grand Theatre en octobre 2027.",
       "category": "Actualité théâtrale",
       "display_date": "26 décembre 2026",
-      "image_alt": "Photographie d’archive prise à l’intérieur du Grand Theatre de Blackpool",
+      "image_alt": "Salle et scène du Marylebone Theatre",
       "takeaway": null,
       "paragraphs": [
         "L’annonce de saison de décembre du Blackpool Grand Theatre inscrit The Gangs of New York à l’affiche du 26 au 30 octobre 2027. Cette production est le fruit d’un partenariat entre le Storyhouse de Chester et le Mercury Theatre. Elle débutera à Chester avant de partir en tournée, dans le cadre du programme célébrant le dixième anniversaire du Storyhouse en 2027.",
@@ -34,7 +34,7 @@
       "description": "La adaptación teatral creada en Chester se está reformulando para salas cubiertas y recalará cinco días en el Blackpool Grand en octubre de 2027.",
       "category": "Noticias teatrales",
       "display_date": "26 de diciembre de 2026",
-      "image_alt": "Fotografía de archivo del interior del Grand Theatre de Blackpool",
+      "image_alt": "Sala y escenario del Marylebone Theatre",
       "takeaway": null,
       "paragraphs": [
         "El anuncio de temporada de diciembre del Blackpool Grand Theatre incluye The Gangs of New York del 26 al 30 de octubre de 2027. La producción nace de una colaboración entre Storyhouse, en Chester, y el Mercury Theatre. Se estrenará en Chester antes de iniciar la gira, dentro del programa que celebra el décimo aniversario de Storyhouse en 2027.",
@@ -47,7 +47,7 @@
       "description": "체스터에서 제작된 무대 각색작이 실내 공연장에 맞춰 재구성되며, 2027년 10월 블랙풀 그랜드 시어터에서 닷새간 공연된다.",
       "category": "연극 소식",
       "display_date": "2026년 12월 26일",
-      "image_alt": "블랙풀 그랜드 시어터 내부의 기록 사진",
+      "image_alt": "메릴본 극장의 객석과 무대",
       "takeaway": null,
       "paragraphs": [
         "블랙풀 그랜드 시어터가 12월 발표한 시즌 프로그램에 따르면 《갱스 오브 뉴욕》은 2027년 10월 26일부터 30일까지 이곳 무대에 오른다. 체스터의 스토리하우스와 머큐리 시어터의 공동 제작으로, 순회 공연에 앞서 체스터에서 개막한다. 2027년 스토리하우스 개관 10주년을 기념하는 프로그램의 일환이다.",
@@ -60,7 +60,7 @@
       "description": "这部在切斯特创作的舞台改编作品将针对室内剧场重新打造，2027年10月在布莱克浦大剧院连演五天。",
       "category": "剧场资讯",
       "display_date": "2026年12月26日",
-      "image_alt": "布莱克浦大剧院内部的档案照片",
+      "image_alt": "马里波恩剧院的观众席和舞台",
       "takeaway": null,
       "paragraphs": [
         "布莱克浦大剧院12月公布的新演出季安排显示，《纽约黑帮》（The Gangs of New York）将于2027年10月26日至30日在该剧院上演。该剧由切斯特的Storyhouse与Mercury Theatre联合制作，将先在切斯特首演，再展开巡演，也是Storyhouse于2027年庆祝成立十周年的节目之一。",
@@ -73,7 +73,7 @@
       "description": "チェスター生まれの舞台作品が屋内劇場向けに再構成され、2027年10月にブラックプール・グランドで5日間上演される。",
       "category": "演劇ニュース",
       "display_date": "2026年12月26日",
-      "image_alt": "ブラックプールのグランド・シアター内部を撮影した資料写真",
+      "image_alt": "メリルボーン劇場の客席と舞台",
       "takeaway": null,
       "paragraphs": [
         "ブラックプール・グランド・シアターが12月に発表したシーズンの演目に、『The Gangs of New York』が名を連ねた。上演期間は2027年10月26日から30日まで。チェスターのストーリーハウスとマーキュリー・シアターの共同制作で、ストーリーハウスが10周年を迎える2027年の記念プログラムの一環として、チェスターで幕を開けた後、各地を巡演する。",
@@ -86,7 +86,7 @@
       "description": "L’adattamento teatrale nato a Chester viene ripensato per le sale al chiuso, con cinque giorni al Blackpool Grand nell’ottobre 2027.",
       "category": "Notizie teatrali",
       "display_date": "26 dicembre 2026",
-      "image_alt": "Fotografia d’archivio dell’interno del Grand Theatre di Blackpool",
+      "image_alt": "Sala e palco del Marylebone Theatre",
       "takeaway": null,
       "paragraphs": [
         "Il cartellone annunciato a dicembre dal Blackpool Grand Theatre prevede The Gangs of New York dal 26 al 30 ottobre 2027. La produzione nasce dalla collaborazione tra Storyhouse, a Chester, e il Mercury Theatre. Debutterà a Chester prima della tournée, nel programma per il decimo anniversario di Storyhouse nel 2027.",
@@ -99,7 +99,7 @@
       "description": "Створену в Честері сценічну адаптацію переробляють для закритих театральних майданчиків; у жовтні 2027 року її покажуть протягом п’яти днів у Blackpool Grand.",
       "category": "Театральні новини",
       "display_date": "26 грудня 2026 року",
-      "image_alt": "Архівна фотографія інтер’єру Grand Theatre у Блекпулі",
+      "image_alt": "Глядацька зала та сцена театру Marylebone",
       "takeaway": null,
       "paragraphs": [
         "У грудневому анонсі сезону Blackpool Grand Theatre повідомив, що вистава The Gangs of New York йтиме на його сцені з 26 до 30 жовтня 2027 року. Це спільна постановка театру Storyhouse у Честері та Mercury Theatre. Перші покази відбудуться в Честері, після чого вистава вирушить на гастролі в межах програми до десятиріччя Storyhouse у 2027 році.",

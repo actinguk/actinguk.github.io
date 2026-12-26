@@ -7631,13 +7631,14 @@
       "developmentKey": "announcement",
       "storyKey": "event:20-million-reasons-to-love-equity/announcement",
       "image": {
-        "src": "https://actinguk.com/news/equity-distribution-royalties-2026-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/equity-distribution-royalties-2026.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/news/equity-distribution-royalties-2026-photo.jpg",
+        "alt": "Archive photograph of Martin Freeman filming Sherlock in Chinatown, London, in 2010",
+        "credit": "Fat Les (bellaphon) / Wikimedia Commons (2010 archive photograph, CC BY 2.0; unmodified)",
+        "source": "https://commons.wikimedia.org/wiki/File:Martin_Freeman_filming_Sherlock.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 821,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -7654,13 +7655,13 @@
       "startDate": "2027-01-16",
       "endDate": "2027-01-18",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hope_and_Anchor%2C_Islington%2C_N1.jpg",
+        "src": "https://actinguk.com/assets/news/2026-12-26/spice-goals-hope-and-anchor-2025.jpg",
         "alt": "Archive photograph of the Hope and Anchor pub at 207 Upper Street, Islington",
-        "credit": "Archive photograph (2025), Ewan-M / Wikimedia Commons, CC BY-SA 4.0; unmodified",
+        "credit": "Archive photograph (2025), Ewan-M / Wikimedia Commons, CC BY-SA 4.0; resized",
         "source": "https://commons.wikimedia.org/wiki/File:Hope_and_Anchor,_Islington,_N1.jpg",
         "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "width": 2671,
-        "height": 3559,
+        "width": 1280,
+        "height": 1706,
         "kind": "contextual photograph"
       }
     },
@@ -7678,13 +7679,13 @@
       "startDate": "2027-01-25",
       "endDate": "2027-01-30",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Soho_Theatre_at_night_in_2006.jpg",
-        "alt": "Soho Theatre on Dean Street at night, archive photograph from 2006",
-        "credit": "Archive venue photograph: Mark Kobayashi-Hillary · CC BY 2.0",
+        "src": "https://actinguk.com/assets/editorial/2026-12-09/max-olesker-making-the-cut-soho-december-2026.webp",
+        "alt": "Soho Theatre’s Dean Street entrance lit at night",
+        "credit": "Archive venue photograph: Mark Kobayashi-Hillary · CC BY 2.0 · resized",
         "source": "https://commons.wikimedia.org/wiki/File:Soho_Theatre_at_night_in_2006.jpg",
         "license": "https://creativecommons.org/licenses/by/2.0/",
-        "width": 1600,
-        "height": 1200,
+        "width": 960,
+        "height": 720,
         "kind": "contextual photograph"
       }
     },
@@ -7699,13 +7700,13 @@
       "developmentKey": "spring-company-announcement",
       "storyKey": "production:blood-brothers-uk-tour-2027/spring-company-announcement",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Norwich_Theatre_Royal_-_geograph.org.uk_-_7566091.jpg",
-        "alt": "Archive photograph of Norwich Theatre Royal, a March tour venue",
-        "credit": "Adrian S Pye / Geograph (2023 archive venue photograph, CC BY-SA 2.0)",
-        "source": "https://commons.wikimedia.org/wiki/File:Norwich_Theatre_Royal_-_geograph.org.uk_-_7566091.jpg",
-        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "width": 3264,
-        "height": 2448,
+        "src": "https://actinguk.com/assets/editorial/2026-12-09/ding-dong-merrily-diane-walthamstow-december-2026.webp",
+        "alt": "The restored auditorium at Soho Theatre Walthamstow",
+        "credit": "Contextual archive photograph: Soho Theatre Walthamstow (not this production) · Diomedes1962 · CC BY-SA 4.0 · resized",
+        "source": "https://commons.wikimedia.org/wiki/File:Soho_Theatre_Restored_Auditorium.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 720,
         "kind": "contextual photograph"
       }
     },
@@ -7720,7 +7721,7 @@
       "developmentKey": "inaugural-cohort-december-2026",
       "storyKey": "industry:screen-scotland-lights-camera-capital/inaugural-cohort-december-2026",
       "image": {
-        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Glasgow_Film_Theatre%2C_12_Rose_Street%2C_Glasgow.jpg/1280px-Glasgow_Film_Theatre%2C_12_Rose_Street%2C_Glasgow.jpg",
+        "src": "https://actinguk.com/assets/news/2026-12-26/glasgow-film-theatre.jpg",
         "alt": "The exterior of Glasgow Film Theatre, a contextual archive image of Scottish screen culture",
         "credit": "Stinglehammer / Wikimedia Commons (archive photograph, CC BY-SA 4.0, resized)",
         "source": "https://commons.wikimedia.org/wiki/File:Glasgow_Film_Theatre,_12_Rose_Street,_Glasgow.jpg",
@@ -7744,14 +7745,14 @@
       "startDate": "2027-01-06",
       "endDate": "2027-01-06",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Hope_and_Anchor%2C_Islington%2C_N1_-_2008-02-10.jpg",
-        "alt": "Archive exterior of the Hope and Anchor, home of the upstairs Hope Theatre",
-        "credit": "Ewan-M (Ewan Munro) / Wikimedia Commons (archive photograph, CC BY-SA 2.0)",
-        "source": "https://commons.wikimedia.org/wiki/File:Hope_and_Anchor,_Islington,_N1_-_2008-02-10.jpg",
-        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "width": 1501,
-        "height": 1740,
-        "kind": "contextual photograph"
+        "src": "https://actinguk.com/assets/news/2026-12-16/the-definition-nay-oliver-murphy-hope-theatre-reading.jpg",
+        "alt": "The Hope & Anchor, home of The Hope Theatre",
+        "credit": "Archive photo (2016): Philafrenzy · CC BY-SA 4.0 · resized",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor_pub%2C_Upper_Street%2C_Islington.jpg",
+        "width": 1120,
+        "height": 840,
+        "kind": "contextual photograph",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     {
@@ -7768,14 +7769,14 @@
       "startDate": "2027-01-10",
       "endDate": "2027-01-10",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
-        "alt": "Archive exterior of the Hope and Anchor pub, which houses the Hope Theatre",
-        "credit": "Philafrenzy / Wikimedia Commons (archive venue photograph, CC BY-SA 4.0)",
-        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor%2C_Upper_Street%2C_Islington.JPG",
-        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "width": 4000,
-        "height": 3000,
-        "kind": "contextual photograph"
+        "src": "https://actinguk.com/assets/news/2026-12-16/the-definition-nay-oliver-murphy-hope-theatre-reading.jpg",
+        "alt": "The Hope & Anchor, home of The Hope Theatre",
+        "credit": "Archive photo (2016): Philafrenzy · CC BY-SA 4.0 · resized",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor_pub%2C_Upper_Street%2C_Islington.jpg",
+        "width": 1120,
+        "height": 840,
+        "kind": "contextual photograph",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     {
@@ -7792,13 +7793,13 @@
       "startDate": "2027-01-18",
       "endDate": "2027-01-19",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Soho_Theatre_at_night_in_2006.jpg",
-        "alt": "Soho Theatre on Dean Street at night, archive photograph from 2006",
-        "credit": "Archive venue photograph: Mark Kobayashi-Hillary · CC BY 2.0",
+        "src": "https://actinguk.com/assets/editorial/2026-12-09/max-olesker-making-the-cut-soho-december-2026.webp",
+        "alt": "Soho Theatre’s Dean Street entrance lit at night",
+        "credit": "Archive venue photograph: Mark Kobayashi-Hillary · CC BY 2.0 · resized",
         "source": "https://commons.wikimedia.org/wiki/File:Soho_Theatre_at_night_in_2006.jpg",
         "license": "https://creativecommons.org/licenses/by/2.0/",
-        "width": 1600,
-        "height": 1200,
+        "width": 960,
+        "height": 720,
         "kind": "contextual photograph"
       }
     },
@@ -7813,14 +7814,14 @@
       "developmentKey": "uk-cinema-release",
       "storyKey": "film:education-of-jane-cumming-2026/uk-cinema-release",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Riverside_Studios_-_geograph.org.uk_-_7343035.jpg",
-        "alt": "Riverside Studios in Hammersmith, archive photograph from 2022",
-        "credit": "Archive venue photograph: Mark Percy, Geograph · CC BY-SA 2.0",
+        "src": "https://actinguk.com/assets/news/2026-12-16/an-intervention-adam-karim-riverside-studios-january-2027.jpg",
+        "alt": "Riverside Studios exterior",
+        "credit": "Archive photo (2022): Mark Percy · CC BY-SA 2.0 · resized",
         "source": "https://commons.wikimedia.org/wiki/File:Riverside_Studios_-_geograph.org.uk_-_7343035.jpg",
-        "license": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "width": 4624,
-        "height": 2604,
-        "kind": "contextual photograph"
+        "width": 1120,
+        "height": 631,
+        "kind": "contextual photograph",
+        "license": "https://creativecommons.org/licenses/by-sa/2.0/"
       }
     },
     {
@@ -7834,14 +7835,14 @@
       "developmentKey": "blackpool-tour-preview",
       "storyKey": "production:gangs-of-new-york-storyhouse-mercury-2027/blackpool-tour-preview",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/The_Grand_Theatre_Blackpool_%2856337592%29.jpeg",
-        "alt": "Archive photograph taken inside the Grand Theatre in Blackpool",
-        "credit": "Archive venue photograph: Michael D Beckwith · CC0 1.0",
-        "source": "https://commons.wikimedia.org/wiki/File:The_Grand_Theatre_Blackpool_(56337592).jpeg",
-        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "width": 2048,
-        "height": 1456,
-        "kind": "contextual photograph"
+        "src": "https://actinguk.com/assets/news/2026-12-16/equity-backs-new-actors-centre-marylebone-december-2026.jpg",
+        "alt": "Marylebone Theatre auditorium and stage",
+        "credit": "Contextual archive photograph: Marylebone Theatre, London (not this production) · Anthroposophical Association · CC BY-SA 4.0 · resized",
+        "source": "https://commons.wikimedia.org/wiki/File:Marylebone_Theatre.jpg",
+        "width": 939,
+        "height": 626,
+        "kind": "contextual photograph",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     }
   ]

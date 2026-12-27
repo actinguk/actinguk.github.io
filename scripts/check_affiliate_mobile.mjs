@@ -7,6 +7,9 @@ try{
   const page=await browser.newPage({viewport:{width,height:844},deviceScaleFactor:1,isMobile:width===390,hasTouch:width===390});
   await page.route("**/*",r=>r.request().url().startsWith(base+"/")?r.continue():r.abort());
   await page.goto(base+lang+"/guides/protect-your-online-identity-as-an-actor.html",{waitUntil:"domcontentloaded"});
+  const reject=page.getByText("Continue without accepting",{exact:true});
+  await reject.waitFor({state:"visible",timeout:10000});await reject.click();
+  await page.evaluate(()=>document.fonts.ready);
   const link=page.locator(".content p a.affiliate-inline-link");
   // Check the actual rendered paragraph and all prose links, not just the paid link.
   const anchors=await page.locator(".content p a").evaluateAll(as=>as.map(a=>{
@@ -25,7 +28,7 @@ try{
   assert.ok(await page.locator(".affiliate-disclosure").isVisible());
   assert.equal(await link.evaluate(e=>getComputedStyle(e).textDecorationLine),"underline");
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3));
-  if(process.env.AFFILIATE_SCREENSHOTS){await link.locator("..").scrollIntoViewIfNeeded();await page.screenshot({path:process.env.AFFILIATE_SCREENSHOTS+"/"+(lang.slice(1)||"en")+"-"+width+".png"});}
+  if(process.env.AFFILIATE_SCREENSHOTS){await link.evaluate(e=>e.scrollIntoView({block:"center",inline:"nearest"}));await page.screenshot({path:process.env.AFFILIATE_SCREENSHOTS+"/"+(lang.slice(1)||"en")+"-"+width+".png"});}
   await page.goto(base+lang+"/guides/headshots-cvs-and-showreels.html",{waitUntil:"domcontentloaded"});
   assert.equal(await page.locator('[data-jalbum-picker],[data-affiliate="jalbum"]').count(),0);
   await page.close();

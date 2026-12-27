@@ -63,7 +63,7 @@ def banner(locale,name,mode):
     o=OFFERS[name]
     context=PORTFOLIO[locale] if name=='jalbum' else VIDEO[locale] if name=='corel' else 'Submitting news to Acting UK is free. Independent press-release distribution is an optional paid service.'
     placement='article-banner' if mode=='article' else 'directory-banner'
-    return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><p class="cj-context">{esc(context)}</p><p class="cj-disclosure">{esc(DISCLOSURE[locale])}</p><a class="affiliate-banner-link" data-cj-href="{o["href"]}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(o["alt"])}" width="{o["width"]}" height="{o["height"]}" loading="lazy" decoding="async"></a></template></div>'
+    return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><p class="cj-context">{esc(context)}</p><p class="cj-disclosure">{esc(DISCLOSURE[locale])}</p><a class="affiliate-banner-link" data-cj-href="{o["href"]}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(o["alt"])}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
 def insert(raw,locale,route,Content):
     name,mode=ROUTES[route]
     block=banner(locale,name,mode)

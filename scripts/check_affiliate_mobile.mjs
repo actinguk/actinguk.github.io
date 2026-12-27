@@ -61,6 +61,7 @@ try{
      await block.waitFor({state:"visible",timeout:7000});
      const link=block.locator("a.affiliate-banner-link"),img=link.locator("img");
      await block.evaluate(e=>e.scrollIntoView({block:"center",behavior:"instant"}));
+     await page.waitForFunction(()=>{const i=document.querySelector("[data-cj-market-banner]:not([hidden]) img");return i?.complete&&i.naturalWidth>0;},{},{timeout:7000});
      await img.evaluate(e=>e.decode());
      assert.equal(await link.getAttribute("data-affiliate"),id);
      assert.equal(await link.getAttribute("data-market"),country);

@@ -62,6 +62,7 @@ BASIC_LOCATION = {
  "North East England": ("Nordostengland","Nord-Est de l’Angleterre","Nordeste de Inglaterra","Inghilterra nordorientale","Північний Схід Англії","イングランド北東部","잉글랜드 북동부","英格兰东北部"),
  "Community groups": ("Lokale Gruppen","Groupes locaux","Grupos comunitarios","Gruppi locali","Місцеві групи","地域の団体","지역 단체","社区团体"),
 }
+BASIC_LOCATION.update({'London and Suffolk': ('London und Suffolk', 'Londres et Suffolk', 'Londres y Suffolk', 'Londra e Suffolk', 'Лондон і Саффолк', 'ロンドンとサフォーク', '런던 및 서퍽', '伦敦和萨福克'), 'Suffolk': ('Suffolk', 'Suffolk', 'Suffolk', 'Suffolk', 'Саффолк', 'サフォーク', '서퍽', '萨福克'), 'Edinburgh; London try-outs': ('Edinburgh; Vorsprechen in London', 'Édimbourg ; essais à Londres', 'Edimburgo; pruebas en Londres', 'Edimburgo; provini a Londra', 'Единбург; проби в Лондоні', 'エディンバラ、ロンドンで選考', '에든버러, 런던 심사', '爱丁堡；伦敦选拔'), 'Sunderland': ('Sunderland', 'Sunderland', 'Sunderland', 'Sunderland', 'Сандерленд', 'サンダーランド', '선덜랜드', '桑德兰'), 'Christchurch, Dorset': ('Christchurch, Dorset', 'Christchurch, Dorset', 'Christchurch, Dorset', 'Christchurch, Dorset', 'Крайстчерч, Дорсет', 'ドーセット、クライストチャーチ', '도싯 크라이스트처치', '多塞特克赖斯特彻奇'), 'Worldwide remote': ('Weltweit remote', 'À distance dans le monde entier', 'Remoto desde cualquier país', 'Da remoto in tutto il mondo', 'Дистанційно з усього світу', '世界各地からリモート', '전 세계 원격', '全球远程'), 'Enfield, London': ('Enfield, London', 'Enfield, Londres', 'Enfield, Londres', 'Enfield, Londra', 'Енфілд, Лондон', 'ロンドン、エンフィールド', '런던 엔필드', '伦敦恩菲尔德'), 'London, exact venue TBC': ('London, genauer Ort noch offen', 'Londres, lieu précis à confirmer', 'Londres, lugar exacto por confirmar', 'Londra, sede esatta da confermare', 'Лондон, точне місце уточнюється', 'ロンドン、会場未定', '런던, 정확한 장소 미정', '伦敦，具体场地待定')})
 
 LOCAL_JOIN=(" und "," et "," y "," e "," і ","・"," 및 ","和")
 UK_TIME={"en":"UK","de":"brit. Zeit","fr":"heure du Royaume-Uni","es":"hora británica","it":"ora del Regno Unito","uk":"час Великої Британії","ja":"英国時間","ko":"영국 시간","zh-cn":"英国时间"}
@@ -140,6 +141,10 @@ def pay_label(x, locale):
     if key in {"death-note-barbican-head-sound-2027","death-note-barbican-head-wham-2027","death-note-barbican-head-video-2027"}:
         return "£50,000+"
     if key=="rainers-ghost-two-roles":return "£150–£300"
+    if key=="octane-blackhaven-sound-designer-2027": return "US$600"
+    if key=="pleasance-charlie-hartill-ensemble-2027": return {"en":"Up to","de":"Bis zu","fr":"Jusqu’à","es":"Hasta","it":"Fino a","uk":"До","ja":"上限","ko":"최대","zh-cn":"最高"}[locale]+" £10,000"
+    if key=="pleasance-charlie-hartill-global-majority-2027": return "£10,000"
+    if key=="west-end-in-schools-drama-facilitators-2027": return f"£165 / {labs[14]}"
     if key=="rainbow-productions-freelance-mould-casting-maker":return { "en":"Rate not confirmed","de":"Honorar offen","fr":"Tarif non confirmé","es":"Tarifa sin confirmar","it":"Compenso non confermato","uk":"Ставку не підтверджено","ja":"報酬未確定","ko":"보수 미확정","zh-cn":"报酬未确认"}[locale]
     if key=="leeds-festival-chorus-accompanist-2027":
         return f"{ {'en':'Expected from','de':'Voraussichtlich ab','fr':'Estimé dès','es':'Previsto desde','it':'Previsto da','uk':'Очікується від','ja':'想定下限','ko':'예상 하한','zh-cn':'预计起薪'}[locale]} £50 / {labs[13]}"

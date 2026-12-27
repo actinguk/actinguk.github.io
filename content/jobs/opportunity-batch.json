@@ -892,17 +892,6 @@
       "time": null
     },
     {
-      "id": "omnibus-freelance-technician-pool",
-      "kind": "participation",
-      "title": "Freelance technician pool",
-      "organization": "Omnibus Theatre",
-      "location": "Clapham, London",
-      "summary": "The theatre accepts expressions of interest for freelance technician shifts. Registration does not guarantee shifts; check the current terms with the venue.",
-      "url": "https://www.omnibus-clapham.org/vacancies",
-      "date": null,
-      "time": null
-    },
-    {
       "id": "southwark-freelance-technician-pool",
       "kind": "participation",
       "title": "Freelance theatre technicians",
@@ -1155,19 +1144,6 @@
       "added": "2026-12-15"
     },
     {
-      "id": "green-bullet-snack-brand-tv-idents",
-      "kind": "casting",
-      "title": "Mum in a snack-brand TV advert",
-      "organization": "Green Bullet Films",
-      "location": "London",
-      "summary": "£1,400 flat fee (£400 session fee plus £1,000 for one year of UK usage on Sky Sports News and online). Seeking an actress aged 40–55 with understated comic timing to play a British mum. Non-union, filming in London on 13 or 14 January 2027. Apply via Backstage, which may require membership. Backstage shows midnight at the start of 8 January, but the time zone is not confirmed. Apply early.",
-      "url": "https://www.backstage.com/casting/snack-brand-tv-idents-3350504/mum-5696271/",
-      "date": "2027-01-08",
-      "time": null,
-      "added": "2026-12-15",
-      "expiryOverride": "2027-01-08T00:00:00Z"
-    },
-    {
       "id": "tailwind-safety-culture-training-films",
       "kind": "casting",
       "title": "Three paid acting roles in retail training films",
@@ -1339,18 +1315,6 @@
       "added": "2026-12-16"
     },
     {
-      "id": "camilla-arthur-hydration-brand-campaign",
-      "kind": "casting",
-      "title": "Lead performers for Hydration Brand Campaign",
-      "organization": "Camilla Arthur Casting",
-      "location": "London",
-      "summary": "Expected flat fee £1,000–£1,500, not yet final. Seeking sporty men and women aged 25–35 for a non-union online advert shooting in London 13–15 January 2027. Apply by 5 January to allow for the platform’s midnight cutoff; time zone not stated. Backstage membership is required to see full application instructions.",
-      "url": "https://www.backstage.com/casting/hydration-brand-campaign-3353167/men-and-women-5699839/",
-      "date": "2027-01-05",
-      "time": null,
-      "added": "2026-12-16"
-    },
-    {
       "id": "theatre503-interim-executive-director-2027",
       "kind": "job",
       "title": "Interim Executive Director & Co-CEO",
@@ -1371,18 +1335,6 @@
       "summary": "UK tour from 4 February 2027 to February 2028. Competitive buyout in line with UK Theatre and BECTU agreements; exact pay not confirmed. Large-scale production and theatrical wig/hair styling experience essential. Send a CV and cover letter.",
       "url": "https://uktheatre.org/job_listing/wigs-hair-and-makeup-assistant-2/",
       "date": "2027-01-08",
-      "time": null,
-      "added": "2026-12-16"
-    },
-    {
-      "id": "sassy-create-regional-voiceover-2027",
-      "kind": "casting",
-      "title": "Regional-accent voiceover for a UK TV promo",
-      "organization": "Sassy Create",
-      "location": "UK-wide, remote or Elstree",
-      "summary": "£400 flat for a nonunion voice artist aged 20–35 with a regional accent. Record 12 January at home or in Elstree; fee includes travel if applicable and one month of UK TV and streaming usage. Backstage membership required; apply by 2 January because the expiry time zone is not stated.",
-      "url": "https://www.backstage.com/casting/advertising-channel-premier-break-regional-accent-voiceover-3348203/regional-vo-artist-5692964/",
-      "date": "2027-01-02",
       "time": null,
       "added": "2026-12-16"
     },
@@ -1408,18 +1360,6 @@
       "url": "https://uk-careers.atgentertainment.com/job-search/job-detail.html?jobid=334222",
       "date": "2027-01-04",
       "time": "23:59",
-      "added": "2026-12-17"
-    },
-    {
-      "id": "phantom-peak-townsperson-2027",
-      "organization": "Phantom Peak",
-      "location": "London",
-      "url": "https://www.backstage.com/casting/phantom-peak-immersive-theatre-all-roles-3350403/phantom-peak-townsperson-5696141/",
-      "date": "2027-01-03",
-      "time": null,
-      "kind": "casting",
-      "title": "Immersive performers for Phantom Peak",
-      "summary": "£15.62/hour, 22 hours a week guaranteed, plus paid holiday. Age 18+, substantial immersive theatre and audience improvisation experience; performance reel required. Rehearse 2–5 February; perform 12 February–23 May 2027. Paid Backstage membership required. Apply by 3 January; the platform gives no time zone.",
       "added": "2026-12-17"
     },
     {
@@ -1481,18 +1421,6 @@
       }
     },
     {
-      "id": "smile-theatre-italy-school-tour-2027",
-      "organization": "Smile Theatre Society",
-      "location": "UK applicants; tour across Italy",
-      "url": "https://www.backstage.com/casting/theatre-in-education-tie-tour-3348680/actorperformer-5693724/",
-      "date": "2027-01-03",
-      "time": null,
-      "kind": "casting",
-      "title": "Performers for an Italian schools theatre tour",
-      "summary": "€3,500 for the tour plus €300 for rehearsals. Two men and one woman aged 18–40. Rehearse 7–17 January; tour 18 January–24 March 2027. Accommodation included; travel reimbursed after two weeks. Backstage membership required. Apply by 3 January; time zone not listed.",
-      "added": "2026-12-17"
-    },
-    {
       "id": "cft-seasonal-lighting-2027",
       "organization": "Chichester Festival Theatre",
       "location": "Chichester",
@@ -1529,18 +1457,6 @@
       "added": "2026-12-18"
     },
     {
-      "id": "bicycles-omnibus-reading",
-      "kind": "casting",
-      "title": "Two leads for a rehearsed reading of Bicycles",
-      "organization": "Joseph Irwin",
-      "location": "Clapham, London",
-      "summary": "£300 per role. Male leads aged 18–25 and 25–40. Rehearse 9 January; read 10 January at 14:00 at Omnibus Theatre. Apply by 1 January via paid Backstage membership (time zone not stated).",
-      "url": "https://www.backstage.com/casting/bicycles-3332375/",
-      "date": "2027-01-01",
-      "time": null,
-      "added": "2026-12-18"
-    },
-    {
       "id": "live-history-shows-2027-uk",
       "kind": "casting",
       "title": "Performers for Live History Shows 2027",
@@ -1549,30 +1465,6 @@
       "summary": "Paid per confirmed show day; rate not published and no work guaranteed. Age 21+, professional CV and strong improvisation. Apply by 24 December via paid Backstage membership (time zone not given).",
       "url": "https://www.backstage.com/casting/live-history-shows-2027-uk-audition-call-3344211/actor-live-history-shows-2027-uk-5687235/",
       "date": "2026-12-24",
-      "time": null,
-      "added": "2026-12-18"
-    },
-    {
-      "id": "nusa-engineering-brand-film",
-      "kind": "casting",
-      "title": "Three leads for an engineering brand film",
-      "organization": "Nusa Films",
-      "location": "London and within the M25",
-      "summary": "Woman 35–45 £600; man 35–45 £800; girl 7–10 £800 on camera or £1,000 with voiceover. £15 travel per shoot day. Provisional London shoot 9–10 February. Apply by 10 January via paid Backstage membership (time zone not stated).",
-      "url": "https://www.backstage.com/casting/engineering-company-brand-film-3351885/",
-      "date": "2027-01-10",
-      "time": null,
-      "added": "2026-12-18"
-    },
-    {
-      "id": "medtech-immersive-voice-roles",
-      "kind": "casting",
-      "title": "Seven voice roles for a medtech audio project",
-      "organization": "Confidential employer via Backstage",
-      "location": "Altrincham",
-      "summary": "£250 flat per role; ages 30–70 depending on role. Provisional online read 12 January, 08:00–10:00 UK; record 14 January in Altrincham. Apply by 9 January via paid Backstage membership (time zone not stated).",
-      "url": "https://www.backstage.com/casting/med-tech-company-immersive-audio-experience-3351478/",
-      "date": "2027-01-09",
       "time": null,
       "added": "2026-12-18"
     },
@@ -2149,29 +2041,18 @@
       "added": "2026-12-21"
     },
     {
-      "id": "never-meet-your-heroes-london-short",
-      "kind": "casting",
-      "title": "Santa and Timmy for Never Meet Your Heroes",
-      "organization": "David Moench",
-      "location": "London",
-      "summary": "Male performers for Santa (60–80) and Timmy (5–11), £400 each. London rehearsals and shoot in early to mid-January. A paid Backstage plan may be required. The platform does not specify a deadline time zone.",
-      "url": "https://www.backstage.com/casting/never-meet-heroes-3346527/",
-      "date": "2026-12-30",
-      "time": null,
-      "added": "2026-12-21",
-      "expiryOverride": "2026-12-30T22:00:00Z"
-    },
-    {
       "id": "crown-jewel-parties-princess-character-performers",
       "kind": "casting",
       "title": "Princess and character performers",
       "organization": "Crown Jewel Parties",
       "location": "East and West Midlands",
-      "summary": "Paid per freelance booking. Women aged 18–35 with singing, acting and improvisation skills, a full UK licence, their own car and weekend availability. Apply with a free Casting Callback account.",
-      "url": "https://castingcallback.com/job/26072/princess-character-performers-excellent-pay-regular-weekend-work/33418/princess-character-performer",
-      "date": "2027-01-31",
-      "time": "17:00",
-      "added": "2026-12-21"
+      "summary": "Ongoing paid weekend entertainer recruitment in Warwickshire and the East and West Midlands; individual bookings are not guaranteed. Performing and childcare experience welcomed, access to a car and at least one year of weekend commitment required. Applicants must invest in their own costumes; confirm costs and rates before accepting work. No application deadline is published.",
+      "url": "https://www.crownjewelparties.co.uk/work-with-us/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-21",
+      "expiryOverride": "2027-01-03T00:00:00Z",
+      "verifiedOn": "2026-12-27"
     },
     {
       "id": "pace-live-taste-of-ireland-driver-stagehand",
@@ -2331,71 +2212,6 @@
       "date": "2027-01-08",
       "time": "17:00",
       "added": "2026-12-23"
-    },
-    {
-      "id": "uncovered-supermarket-valentines-actor-couple",
-      "kind": "casting",
-      "title": "Actor couple for a supermarket Valentine’s advert",
-      "organization": "Uncovered Group",
-      "location": "London",
-      "summary": "£250 per actor including usage, around five hours. Real couple, both actors aged 18+, comfortable working with a puppy. Filming on 12 January 2027. Apply through paid Backstage membership before 10 January; the advertised midnight expiry has no stated time zone.",
-      "url": "https://www.backstage.com/casting/supermarket-valentines-campaign-shoot-3351386/",
-      "date": "2027-01-10",
-      "time": null,
-      "added": "2026-12-23",
-      "expiryOverride": "2027-01-10T00:00:00Z"
-    },
-    {
-      "id": "lloyds-bank-of-scotland-branch-film",
-      "kind": "casting",
-      "title": "Four supporting roles for Bank of Scotland filming",
-      "organization": "Lloyds Banking Group",
-      "location": "Edinburgh",
-      "summary": "£350 per actor plus VAT where applicable, around five hours. Non-speaking portrayals of branch customers aged 18–22, 20–30, 25–40 or 50–60. Shoot in St James Quarter from 07:00 to noon on 13 January 2027. Paid Backstage membership required; apply before 10 January, as the midnight expiry time zone is not stated.",
-      "url": "https://www.backstage.com/casting/bank-of-scotland-project-3351325/",
-      "date": "2027-01-10",
-      "time": null,
-      "added": "2026-12-23",
-      "expiryOverride": "2027-01-10T00:00:00Z"
-    },
-    {
-      "id": "twelve-uk-crime-charity-regional-voiceover",
-      "kind": "casting",
-      "title": "Regional-accent voiceover for a UK charity film",
-      "organization": "Twelve Marketing",
-      "location": "UK-wide, remote",
-      "summary": "£150 flat fee, about one hour. Voice artist aged 18+ with a strong Birmingham, Midlands or other UK regional accent. Audio sample required; home studio preferred. Deliver recording by 5 January 2027. Apply through paid Backstage membership before 4 January; midnight expiry time zone not stated.",
-      "url": "https://www.backstage.com/casting/uk-crime-charity-short-film-3353766/regional-accent-vo-5700505/",
-      "date": "2027-01-04",
-      "time": null,
-      "added": "2026-12-23",
-      "expiryOverride": "2027-01-04T00:00:00Z"
-    },
-    {
-      "id": "id2-media-norwich-training-speaking",
-      "kind": "casting",
-      "title": "Speaking roles for a Norwich training film",
-      "organization": "ID2 Media",
-      "location": "Norwich",
-      "summary": "£400 flat fee for an estimated eight hours, including usage, plus reasonable travel. Actors aged 21–55; three filming days in late February 2027, dates TBC, not all days required. Two years of UK non-broadcast usage. Apply through paid Backstage membership before 24 January; midnight expiry time zone not stated.",
-      "url": "https://www.backstage.com/casting/training-video-3354156/speaking-role-5701140/",
-      "date": "2027-01-24",
-      "time": null,
-      "added": "2026-12-23",
-      "expiryOverride": "2027-01-24T00:00:00Z"
-    },
-    {
-      "id": "id2-media-norwich-training-nonspeaking",
-      "kind": "casting",
-      "title": "Non-speaking roles for a Norwich training film",
-      "organization": "ID2 Media",
-      "location": "Norwich",
-      "summary": "£300 flat for an estimated eight hours, including usage, plus reasonable travel. Actors aged 23–55, local availability helpful. Three shoot days late February 2027, dates TBC; not all days required. Two years of UK non-broadcast usage. Paid Backstage membership required; apply before 17 January, as the midnight expiry time zone is not stated.",
-      "url": "https://www.backstage.com/casting/training-video-3354167/non-speaking-role-5701152/",
-      "date": "2027-01-17",
-      "time": null,
-      "added": "2026-12-23",
-      "expiryOverride": "2027-01-17T00:00:00Z"
     },
     {
       "id": "uve-rickmansworth-driving-double",
@@ -2980,18 +2796,6 @@
       "added": "2026-12-23"
     },
     {
-      "id": "road-safety-tinker-taylor-2026-12-31",
-      "kind": "casting",
-      "title": "Lead actors for road safety campaign",
-      "organization": "TINKER TAYLOR",
-      "location": "West Midlands",
-      "summary": "£600 flat each for about 9 hours. Male actor 45–60, female actor 18–25; full valid UK driving licence and willingness to wear injury special-effects make-up required. Filming January 2027 in the West Midlands. Backstage membership may be required. Advertised deadline 31 Dec 2026 00:00, timezone unspecified; apply by the preceding day.",
-      "url": "https://www.backstage.com/casting/road-safety-campaign-3344370/?role_id=5687532&role_id=5687534",
-      "date": "2026-12-30",
-      "time": null,
-      "added": "2026-12-23"
-    },
-    {
       "id": "cleaning-wipes-sunday-treat-2026-12-27",
       "kind": "casting",
       "title": "Young dad in household cleaning wipes campaign",
@@ -3000,30 +2804,6 @@
       "summary": "£750 flat (£250 session + £500 usage). Male 28–45, any ethnicity; one shoot day 12–14 January 2027. One year of UK online, paid social, PPC and events usage. Video reel required. Backstage membership may be required. Advertised deadline 27 Dec 2026 00:00, timezone unspecified; apply by the preceding day.",
       "url": "https://www.backstage.com/casting/household-cleaning-wipes-social-campaign-3345315/young-dad-5688670/",
       "date": "2026-12-26",
-      "time": null,
-      "added": "2026-12-23"
-    },
-    {
-      "id": "milo-chip-spawnpoint-2026-12-28",
-      "kind": "casting",
-      "title": "Chip voice actor for Milo & Chip",
-      "organization": "Spawnpoint Media",
-      "location": "Remote, including UK",
-      "summary": "AU$70–130/hour, ongoing remote work, worldwide including UK. Male aged 18+ with youthful voice and American/Australian English accents. Professional home studio, live-directed recording and voice reel required. Backstage membership may be required. Advertised deadline 28 Dec 2026 00:00, timezone unspecified; apply by the preceding day.",
-      "url": "https://www.backstage.com/casting/milo-and-chip-3345584/",
-      "date": "2026-12-27",
-      "time": null,
-      "added": "2026-12-23"
-    },
-    {
-      "id": "woodhouse-drama-comedy-2027-03-01",
-      "kind": "casting",
-      "title": "Performers for drama/comedy feature film",
-      "organization": "Woodhouse",
-      "location": "UK nationwide",
-      "summary": "£2,500 flat for adult roles (about 3 days); £500 for child role (about 2 hours). Women 35–43 and 18 (playing 15–17), men 40–55 and 35–50 (latter requires general American accent), boy 5–8 (American accent). UK filming summer 2027. Backstage membership may be required. Advertised deadline 1 Mar 2027 00:00, timezone unspecified; apply by the preceding day.",
-      "url": "https://www.backstage.com/casting/dramacomedy-feature-film-3344463/?role_id=5687561&role_id=5687562&role_id=5687563",
-      "date": "2027-02-28",
       "time": null,
       "added": "2026-12-23"
     },
@@ -3070,7 +2850,7 @@
       "organization": "The Liminal Space",
       "location": "Fleet Street, London / hybrid",
       "summary": "£28,000–£32,000 FTE, 12 months, four or five days/week (32/40 hours); four days pro rata. Creative project experience, organisation and practical problem-solving. Apply with CV and three short answers.",
-      "url": "https://solt.co.uk/job_listing/creative-production-coordinator/",
+      "url": "https://www.the-liminal-space.com/jobs/homepage",
       "date": "2027-01-17",
       "time": null,
       "added": "2026-12-23"
@@ -3691,30 +3471,6 @@
       "expiryOverride": "2027-01-19T00:00:00Z"
     },
     {
-      "id": "talent-talks-casting-45987",
-      "kind": "casting",
-      "title": "Ventilation brand film: mum, 35–45",
-      "organization": "Talent Talks",
-      "location": "London",
-      "summary": "Woman, 35–45, naturalistic mum role; £700 all-in for one day on 9 or 10 February 2027, London area; perpetual global organic-only usage. Login via Talent Talks; 15% subscriber commission, subscription gate (£13/month). Apply ASAP; 9 February deadline, no time stated.",
-      "url": "https://www.talenttalks.co.uk/audition/45987/",
-      "date": "2027-02-09",
-      "time": null,
-      "added": "2026-12-25"
-    },
-    {
-      "id": "talent-talks-casting-45986",
-      "kind": "casting",
-      "title": "Ventilation brand film: dad, 35–45",
-      "organization": "Talent Talks",
-      "location": "London",
-      "summary": "Man, 35–45, naturalistic dad role; £800 all-in for two half-days on 9 and 10 February 2027, London area; perpetual global organic-only usage. Login via Talent Talks; 15% subscriber commission, subscription gate (£13/month). Apply ASAP; 9 February deadline, no time stated.",
-      "url": "https://www.talenttalks.co.uk/audition/45986/",
-      "date": "2027-02-09",
-      "time": null,
-      "added": "2026-12-25"
-    },
-    {
       "id": "talent-talks-casting-46010",
       "kind": "casting",
       "title": "London body double: shaved head, man 18–45",
@@ -4017,92 +3773,6 @@
       "time": null,
       "added": "2026-12-26",
       "expiryOverride": "2027-01-11T00:00:00Z"
-    },
-    {
-      "id": "talent-talks-elstree-supporting-artists-45989",
-      "kind": "casting",
-      "title": "Supporting artists for Elstree shoot",
-      "organization": "Talent Talks",
-      "location": "Sky Studios, Elstree",
-      "summary": "£140 per ten-hour day including one-hour lunch; 18+, must hold 7–9 January 2027, exact dates TBC. Parking available. Subscriber-only application, 15% commission, Talent Talks membership from £13/month. Apply by 7 January, deadline time not stated.",
-      "url": "https://www.talenttalks.co.uk/audition/45989/",
-      "date": "2027-01-07",
-      "time": null,
-      "added": "2026-12-26",
-      "expiryOverride": "2027-01-07T00:00:00Z"
-    },
-    {
-      "id": "tt-45959-enfield-sa",
-      "kind": "casting",
-      "title": "Supporting artists for two-day ad shoot",
-      "organization": "Talent Talks",
-      "location": "Enfield, London",
-      "summary": "£140 per day for ten hours including one-hour break; 18+, both 12–13 January 2027 required. Subscriber-only application, 15% commission, membership from £13/month. Advertised deadline 13 January, time not specified; apply before filming starts.",
-      "url": "https://www.talenttalks.co.uk/audition/45959/",
-      "date": "2027-01-13",
-      "time": null,
-      "added": "2026-12-26",
-      "expiryOverride": "2027-01-12T00:00:00Z"
-    },
-    {
-      "id": "revel-studios-regional-films",
-      "kind": "casting",
-      "title": "Three performers for regional brand films",
-      "organization": "Revel Studios",
-      "location": "Norwich and Cambridge applicants",
-      "summary": "£650 flat per role (£400 session and £250 for three years of UK non-broadcast usage); up to ten hours including breaks. Parent 30–45, child 6–14 (guardian and performance licence required), flatmate 21–35; filming near Norwich in January, flatmate 14 January. Backstage membership required; apply by 11 January (12 January midnight, timezone unspecified).",
-      "url": "https://www.backstage.com/casting/regional-brand-short-films-3355784/",
-      "date": "2027-01-11",
-      "time": null,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "rainers-ghost-two-roles",
-      "kind": "casting",
-      "title": "Rainer and Ivan in Rainer's Ghost",
-      "organization": "Confidential employer via Backstage",
-      "location": "Seaford; London applicants",
-      "summary": "Two male roles: Rainer 20–28 (£200–£300 flat), Ivan 24–32 (£150–£200 flat); white/European descent. Shoot 29 January–2 February 2027 in Seaford, travel, food and accommodation provided. Backstage membership required; apply by 19 January (20 January midnight, time zone not stated); Ivan application linked within project.",
-      "url": "https://www.backstage.com/casting/rainers-ghost-3355085/rainer-5702510/",
-      "date": "2027-01-19",
-      "time": null,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "uk-savings-app-two-leads",
-      "kind": "casting",
-      "title": "Performers for UK savings app social ads",
-      "organization": "Confidential employer via Backstage",
-      "location": "London",
-      "summary": "£150–£200 flat for about two hours; Maya (female 18+) and Jordan (18–99), natural scripted podcast-style dialogue. Shoot 4 January 2027. Backstage membership required; deadline 3 January 10am, timezone unspecified, apply by 2 January.",
-      "url": "https://www.backstage.com/casting/podcast-style-social-ads-uk-savings-app-3353159/",
-      "date": "2027-01-02",
-      "time": null,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "luxury-travel-presenter-louis-moss",
-      "kind": "casting",
-      "title": "Presenter for luxury travel films",
-      "organization": "Louis Moss Film",
-      "location": "London",
-      "summary": "£400 flat for four hours on 14 January (11am–3pm), including script preparation and website/organic social usage; travel excluded. Woman aged 30–39; teleprompter provided. Backstage membership required; apply by 2 January (advert expires at midnight on 3 January, timezone unspecified).",
-      "url": "https://www.backstage.com/casting/luxury-travel-destination-presenter-films-3355385/",
-      "date": "2027-01-02",
-      "time": null,
-      "added": "2026-12-26"
-    },
-    {
-      "id": "i-want-you-to-stay-lizzy",
-      "kind": "casting",
-      "title": "Lead actor for I Want You to Stay",
-      "organization": "Confidential employer via Backstage",
-      "location": "Central London",
-      "summary": "£300 a day, estimated £900 for three filming days in January or February 2027; roughly two weeks of rehearsals, pay for rehearsals not stated. Woman aged 20–28, trained; Asian-American actors and those with lived NYC experience encouraged. Meals provided; travel and lodging for non-London actors. Backstage membership required; apply by 16 January (17 January midnight, timezone unspecified).",
-      "url": "https://www.backstage.com/casting/i-want-you-to-stay-3354206/lizzy-5701243/",
-      "date": "2027-01-16",
-      "time": null,
-      "added": "2026-12-26"
     },
     {
       "id": "leeds-festival-chorus-accompanist-2027",
@@ -4696,6 +4366,238 @@
         "roleCount": 2
       },
       "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "ink-festival-2027-actors",
+      "kind": "casting",
+      "title": "Professional actors for INK Festival 2027",
+      "organization": "INK",
+      "location": "London and Suffolk",
+      "summary": "Paid (rate not published), with accommodation. Around 40 professional performers will share roles in 70 stage and radio plays. All ages and ethnicities welcome; East Anglia links welcome but not mandatory. January auditions in London and Suffolk; dates and application deadline not yet published. Available 15–19 April and about five days beforehand; send Spotlight and showreel links as instructed.",
+      "url": "https://inktheatre.org/get-involved",
+      "date": null,
+      "time": null,
+      "expiryOverride": "2027-01-03T00:00:00Z",
+      "verifiedOn": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "ink-festival-2027-crew",
+      "kind": "job",
+      "title": "Stage managers and technicians for INK Festival 2027",
+      "organization": "INK",
+      "location": "Suffolk",
+      "summary": "Paid (rate not published), with accommodation. Around 20 crew are needed across 10 venues running stage and radio productions. Applicants aged 18+, experienced or starting their careers; available for about a week before the festival and through 19 April. Email a CV and area of interest as instructed. No application deadline published.",
+      "url": "https://inktheatre.org/get-involved",
+      "date": null,
+      "time": null,
+      "expiryOverride": "2027-01-03T00:00:00Z",
+      "verifiedOn": "2026-12-27",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "pleasance-charlie-hartill-ensemble-2027",
+      "kind": "participation",
+      "title": "Charlie Hartill Fund: theatre ensemble",
+      "organization": "Pleasance Theatre Trust",
+      "location": "Edinburgh; London try-outs",
+      "summary": "Up to £10,000 for an early-career UK ensemble premiering work at Edinburgh Fringe, plus venue slot, mentoring and travel/accommodation assistance. At least four performers and no more than two previous Edinburgh Fringe shows; London try-outs 8 or 9 February 2027. Company funding, not an individual casting call.",
+      "url": "https://www.pleasance.co.uk/charlie-fund",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "pleasance-charlie-hartill-global-majority-2027",
+      "kind": "participation",
+      "title": "Charlie Hartill Fund: Global Majority theatre",
+      "organization": "Pleasance Theatre Trust",
+      "location": "Edinburgh; London try-outs",
+      "summary": "£10,000 towards an existing tour-ready UK production, plus Edinburgh Fringe slot and practical support. At least half of the lead creators and cast must identify as Black, Asian or Global Majority; minimum two public performances by end of March 2027 and Edinburgh Fringe premiere. Closed try-out 22 January. Company funding, not individual casting.",
+      "url": "https://www.pleasance.co.uk/charlie-fund",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "southpaw-amplify-taster-2027",
+      "kind": "job",
+      "title": "AMPLIFY guest workshop facilitator",
+      "organization": "Southpaw Company",
+      "location": "Sunderland",
+      "summary": "£75 for preparation and delivery of a workshop. North East artists with practice in movement, dance or related performance; formal training not required. One Wednesday 6–7.30pm on 13, 20 or 27 January or 3 February. Apply via form or email as instructed.",
+      "url": "https://southpaw.org.uk/amplifyartists",
+      "date": "2027-01-04",
+      "time": "12:00",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "southpaw-amplify-creation-2027",
+      "kind": "job",
+      "title": "AMPLIFY guest creation artist",
+      "organization": "Southpaw Company",
+      "location": "Sunderland",
+      "summary": "£475 for preparation, delivery, handover and travel for one five-session block creating performance with a community group. North East artists; formal training not required. Blocks run on Wednesdays 17 February–17 March, 24 March–21 April or 28 April–26 May. Apply by 6 January for creation only; by 4 January noon if also applying for workshop.",
+      "url": "https://southpaw.org.uk/amplifyartists",
+      "date": "2027-01-06",
+      "time": "12:00",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "talent-talks-casting-45988",
+      "kind": "casting",
+      "title": "Ventilation brand film: daughter, 7–10",
+      "organization": "Talent Talks",
+      "location": "London",
+      "url": "https://www.talenttalks.co.uk/audition/45988/",
+      "date": "2027-02-09",
+      "time": null,
+      "added": "2026-12-27",
+      "expiryOverride": "2027-02-09T00:00:00Z",
+      "summary": "£1,000 total for two filming days, 9–10 February, including voiceover. Girl aged 7–10; naturalistic performance. Global organic usage in perpetuity. Free-profile application, 15% commission subscribed / 20% free-profile members. Parent or guardian should manage application and confirm licensing; apply well before filming, advertised deadline 9 February without a stated hour."
+    },
+    {
+      "id": "regent-christchurch-box-office-manager-2027",
+      "kind": "job",
+      "title": "Box Office Manager",
+      "organization": "The Regent Christchurch",
+      "location": "Christchurch, Dorset",
+      "url": "https://www.theregent.co.uk/about-us/vacancies/",
+      "date": "2027-01-10",
+      "time": "23:59",
+      "added": "2026-12-27",
+      "summary": "£28,000–£30,000 a year depending on experience, full-time. Oversee box office, volunteer team, ticketing and audience development. Apply through the venue’s linked employer listing."
+    },
+    {
+      "id": "talent-talks-tech-leads-45921",
+      "kind": "casting",
+      "title": "Lead performers for student laptop campaign",
+      "organization": "Talent Talks",
+      "location": "London",
+      "summary": "Non-speaking leads aged 17–21 for two shoot days between 18 and 20 January 2027. £2,750 per role including 24 months of digital and in-store usage across specified international markets. Free-profile application; commission 15% for subscribed members or 20% otherwise. Apply before filming begins on 18 January; the advert gives no closing time.",
+      "url": "https://www.talenttalks.co.uk/audition/45921/",
+      "date": "2027-01-18",
+      "time": null,
+      "expiryOverride": "2027-01-18T00:00:00Z",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "talent-talks-student-extras-45951",
+      "kind": "casting",
+      "title": "Student supporting artists for online commercial",
+      "organization": "Talent Talks",
+      "location": "Enfield, London",
+      "summary": "Aged 16–20 to portray students on both 12 and 13 January 2027. £140 per ten-hour day including a one-hour break; commission 15% for subscribed members or 20% otherwise. Free-profile application. The published deadline falls after filming begins; apply before 12 January.",
+      "url": "https://www.talenttalks.co.uk/audition/45951/",
+      "date": "2027-01-13",
+      "time": null,
+      "expiryOverride": "2027-01-12T00:00:00Z",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "talent-talks-comedy-footballer-45956",
+      "kind": "casting",
+      "title": "Male performer for footballer comedy shoot",
+      "organization": "Talent Talks",
+      "location": "London, exact venue TBC",
+      "summary": "A single man aged 18–50 to pretend to be a footballer in a social comedy video. £200 for around three hours; filming date TBC in 2027. Free-profile application; commission 15% for subscribed members or 20% otherwise. Deadline 10 January, no time stated.",
+      "url": "https://www.talenttalks.co.uk/audition/45956/",
+      "date": "2027-01-10",
+      "time": null,
+      "added": "2026-12-27"
+    },
+    {
+      "id": "sleeperside-fantasy-narrator-2027",
+      "kind": "casting",
+      "title": "English narrator for two fantasy shorts",
+      "organization": "Sleeperside",
+      "location": "Remote; UK eligibility not stated",
+      "summary": "One narrator aged 18+ to record about 300 words for two short animations. €30 total, one round of minor pickups included; payment by PayPal within seven days of final files. Deliver unprocessed mono WAV within five days of casting. The producer prohibits AI training and voice cloning, but uses AI-generated imagery. Apply by free Casting Call Club account by 22:30 UK on 4 January (23:30 CET).",
+      "url": "https://www.castingcall.club/projects/paid-english-narrator-for-two-short-fantasy-legends",
+      "date": "2027-01-04",
+      "time": "22:30",
+      "added": "2026-12-27",
+      "voice": {
+        "type": "narration",
+        "mode": "remote",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "€30 flat for both clips",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 1
+      }
+    },
+    {
+      "id": "west-end-in-schools-drama-facilitators-2027",
+      "kind": "job",
+      "title": "Primary-school drama facilitators",
+      "organization": "West End in Schools",
+      "location": "UK-wide",
+      "summary": "Freelance workshops at £165 per day or £100 per half-day, with travel and accommodation reimbursed. Actors or directors with facilitation skills and an enhanced DBS check, or willingness to obtain one. Manchester auditions 19 January, London 20 January 2027 by invitation; applications accepted year-round, so apply promptly for this round. Paid training; individual bookings are not guaranteed. Training pay is released after the first workshop delivery.",
+      "url": "https://westendinschools.org.uk/recruitment/drama-facilitators/primary",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "expiryOverride": "2027-01-20T00:00:00Z"
+    },
+    {
+      "id": "octane-blackhaven-voice-2027",
+      "kind": "casting",
+      "title": "Transmissions from Blackhaven: 16 voice roles",
+      "organization": "Octane Movie Productions",
+      "location": "Remote; UK eligibility not stated",
+      "summary": "Noir audio drama with 16 open adult voice roles. First recording block due around 9 January. Clean home WAV recording (48 kHz/24-bit). Season 1 and promotion rights agreed in writing. Apply through the free casting account; AI training terms not stated.",
+      "url": "https://www.castingcall.club/projects/transmissions-from-blackhaven",
+      "date": "2026-12-31",
+      "time": "04:30",
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audio-drama",
+        "mode": "remote",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$20–390 flat per role",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 16
+      }
+    },
+    {
+      "id": "young-vic-deputy-head-of-stage-2027",
+      "kind": "job",
+      "title": "Deputy Head of Stage",
+      "organization": "Young Vic",
+      "location": "London",
+      "summary": "Permanent full-time post overseeing casual stage technicians and show crew. £38,192 a year plus overtime; applications may close early. Employer's detail-page header says 2026; the full brief and vacancies overview agree on 2027.",
+      "url": "https://www.youngvic.org/about-us/jobs-opportunities/deptuty-head-of-stage/",
+      "date": "2027-01-18",
+      "time": "10:00",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "young-vic-deputy-head-of-sound-2027",
+      "kind": "job",
+      "title": "Deputy Head of Sound",
+      "organization": "Young Vic",
+      "location": "London",
+      "summary": "Permanent full-time post overseeing freelance and casual sound operators and technicians. £38,192 a year plus overtime; applications may close early. Employer's detail-page header says 2026; the full brief and vacancies overview agree on 2027.",
+      "url": "https://www.youngvic.org/about-us/jobs-opportunities/deputy-head-of-sound/",
+      "date": "2027-01-18",
+      "time": "10:00",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "octane-blackhaven-sound-designer-2027",
+      "kind": "job",
+      "title": "Sound Designer for Transmissions from Blackhaven",
+      "organization": "Octane Movie Productions",
+      "location": "Worldwide remote",
+      "summary": "US$600 flat for season one (up to about 160 finished minutes), with additional minutes at US$3. Paid in four delivery blocks through PayPal; three finalists receive US$25 each for a design test. Applications close 30 December at 23:30 EST (31 December at 04:30 GMT).",
+      "url": "https://www.castingcall.club/projects/transmissions-from-blackhaven",
+      "date": "2026-12-31",
+      "time": "04:30",
+      "added": "2026-12-27"
     }
   ]
 }

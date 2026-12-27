@@ -62,9 +62,9 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "be597d36216c0a63609390aa85bffd8aa8adf4dcc1a537b91de268bad41a90ed",
+      "hash": "8eede06f05e77d8ad48ab62fa8739d0727bf8921552d660c909b073bae8d312b",
       "status": 200,
-      "at": "2026-12-26T16:28:02.185Z"
+      "at": "2026-12-27T00:53:36.318Z"
     },
     "https://actinguk.com/news/": {
       "hash": "3e3c08b7b551264017988091ebddd67845c8d22734300c363b64f33c4d6d9495",
@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "8a7c67e5961df55ec2e73f9513cce7fb24b4121cff7ddfe6031146117ae30a06",
+      "hash": "4961cd09b1382da98e6da8e1ea9e18edfcf3065733a1dbb140f4394287e4ce95",
       "status": 200,
-      "at": "2026-12-26T16:28:02.185Z"
+      "at": "2026-12-27T00:53:36.318Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "2187c0ec70815ee899eeb9fc1699165f9f640c05a7931a0dd7f5dd057144ef86",
+      "hash": "c1cf8d62823eadf0989187266381bf9045713a8e08bfdadd5a4e24c624910404",
       "status": 200,
-      "at": "2026-12-26T16:28:02.185Z"
+      "at": "2026-12-27T00:53:36.318Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -1675,12 +1675,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T03:58:45.218Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/august-osage-county-full-cast-west-end-2027.html"
-    },
     {
       "at": "2026-12-10T03:59:30.793Z",
       "service": "live",
@@ -3439,6 +3433,16 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-27T00:53:36.317Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/",
+        "https://actinguk.com/casting-opportunities/"
+      ]
     }
   ]
 }

@@ -98,7 +98,7 @@ jobs:
         run: |
           mkdir -p _site
           # Publish only reviewed public roots. Never copy the repository wholesale.
-          git archive HEAD -- .nojekyll CNAME ':(glob)*.html' ':(glob)*.xml' ':(glob)*.png' favicon.ico favicon.svg robots.txt site.webmanifest \
+          git archive HEAD -- .nojekyll CNAME ':(glob)*.html' ':(glob)*.xml' ':(glob)*.png' favicon.ico favicon.svg robots.txt ads.txt site.webmanifest \
             a94f64d2b7e148d9b22083a954e720cf.txt e69c198de4e1a2f1291e5e767f8cdd985.txt \
             about agents assets authors casting casting-opportunities coaches contact \
             directory-methodology editorial-policy follow guides headshots journal london-fringe-theatre news \

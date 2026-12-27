@@ -93,3 +93,6 @@ For any article with an affiliate placement, before merging or publishing:
 
 ## Prevent untranslated archive categories
 Before publishing new newsroom articles, verify every category in the updated editorial index exists in each reviewed archive dictionary and every current Fringe calendar category exists in each calendar dictionary. Run `python3 scripts/i18n/check_category_coverage.py`; add accurate locale terms before releasing any new category. A noindex language fallback is not an acceptable successful archive check. Verify all 16 translated archive routes and eight translated Fringe calendars with real cards after deployment.
+
+## Affiliate advertiser retirement
+NordPass is retired at the owner's direction (27 December 2026). Do not publish NordPass links, promotional copy or banners on Acting UK. Preserve editorial security guidance and prior accounting records. Any replacement must be approved and genuinely relevant, with desktop/mobile visual and geographic checks.

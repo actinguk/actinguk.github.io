@@ -1,4 +1,4 @@
-"""Place a compact one-click NordPass offer; suppress gated jAlbum advertising."""
+"""Retire NordPass and suppress gated jAlbum advertising until a new approved offer is ready."""
 import argparse,json,re
 from html import escape
 from html.parser import HTMLParser
@@ -97,37 +97,16 @@ def compact_citations(raw, locale):
     return raw
 
 def nordpass(raw,locale):
-    if 'class="affiliate-banner-link"' in raw:
-        raw,n=re.subn(r'<p class="affiliate-disclosure">.*?</p>',lambda _:f'<p class="affiliate-disclosure">{esc(DISCLOSURES[locale])}</p>',raw,count=1,flags=re.S)
-        assert n==1
-        return compact_citations(raw,locale)
-    if 'class="affiliate-inline-link"' in raw:
-        # Support repeatable local checks against the previous production overlay.
-        raw,n=re.subn(r'<a class="affiliate-inline-link"[^>]*>NordPass\*</a>','NordPass',raw,count=1)
-        assert n==1
-        already=True
-    else:
-        m=re.search(r'<section class="affiliate-card"[^>]*>.*?</section>',raw,re.S)
-        assert m and raw.count('data-affiliate="nordpass"')==1
-        raw=raw[:m.start()]+raw[m.end():]
-        already=False
-    raw,n=re.subn(r'<p class="affiliate-disclosure">.*?</p>',lambda _:f'<p class="affiliate-disclosure">{esc(DISCLOSURES[locale])}</p>',raw,count=1,flags=re.S)
-    assert n==1
-    content=Content(raw)
-    paras=[b for b in content.blocks if b[0]=="p"]
-    assert len(paras)==43, "The reviewed password-manager context changed"
-    _,start,end=paras[15]
-    assert raw[end-4:end]=="</p>"
-    # Retain the existing copy and move the sole commercial click target into the banner.
-    sentence=esc(INLINE[locale].format(link="NordPass"))
-    if not already:
-        raw=place(raw,end-4," "+sentence)
-        end+=len(sentence)+1
-    else:
-        assert sentence in raw[start:end],locale
-    raw=place(raw,end,"\n"+banner(locale)+"\n")
-    assert raw.count('data-affiliate="nordpass"')==1
-    return add_css(compact_citations(raw,locale))
+    # Withdraw the commercial copy, artwork and link without removing editorial guidance.
+    raw=re.sub(r'<section class="affiliate-card"[^>]*>.*?</section>','',raw,count=1,flags=re.S)
+    raw=re.sub(r'<div class="affiliate-banner">\s*<a[^>]*data-affiliate="nordpass"[^>]*>.*?</a>\s*</div>','',raw,count=1,flags=re.S)
+    raw=re.sub(r'<p[^>]*data-nordpass-end[^>]*>.*?</p>','',raw,flags=re.S)
+    raw=re.sub(r'<p class="affiliate-disclosure">.*?</p>','',raw,count=1,flags=re.S)
+    raw=re.sub(r'<a class="affiliate-inline-link"[^>]*>NordPass\*</a>','NordPass',raw,count=1)
+    for sentence in (INLINE[locale].format(link="NordPass"),esc(INLINE[locale].format(link="NordPass"))):
+        raw=raw.replace(" "+sentence,"")
+    assert 'data-affiliate="nordpass"' not in raw and NORD_HREF not in raw and 'NordPass' not in raw
+    return raw
 
 def portfolio(raw,locale):
     # Paused: an ineligible or unknown buyer must not see an affiliate link.
@@ -172,14 +151,12 @@ def analytics(raw):
         if path.endswith('/guides/'+JALBUM_SLUG+'.html'):
             table[path]=[row for row in table[path] if row['advertiser']!='jalbum']
             if not table[path]:del table[path]
-    for path in table:
-        if path.endswith('/guides/'+NORD_SLUG+'.html'):
-            for row in table[path]:
-                if row['advertiser']=='nordpass':row['placement']='article-banner'
+    for path in list(table):
+        table[path]=[row for row in table[path] if row['advertiser']!='nordpass']
+        if not table[path]:del table[path]
     raw=raw[:m.start(2)]+json.dumps(table,separators=(",",":"))+raw[m.end(2):]
-    # Keep consented click attribution separate from the old text placement.
-    raw=raw.replace('link.dataset.placement !== "article-inline"','link.dataset.placement !== "article-banner"')
-    raw=raw.replace('advertiser: "nordpass", placement: "article-inline"','advertiser: "nordpass", placement: "article-banner"')
+    # The source's old NordPass-only fallback must not record retired links.
+    raw=re.sub(r'    if \(!link \|\| link\.getAttribute\("href"\) !== "https://www\.anrdoezrs\.net/click-101970860-17262576"[\s\S]*?\n    \}\);', '    if (!link) return;',raw,count=1)
     return raw
 
 def run(site):
@@ -200,7 +177,7 @@ def run(site):
 .content a.affiliate-banner-link:focus-visible{outline:2px solid #a65338;outline-offset:3px}
 """
     (site/"assets/affiliate-placements.css").write_text(css,encoding="utf-8")
-    print("Affiliate placements: 9 official NordPass banners; jAlbum suppressed across 9 portfolio pages")
+    print("Affiliate placements: NordPass retired and jAlbum suppressed across all nine editions")
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--site",type=Path,required=True);a=p.parse_args();run(a.site)
 

@@ -197,7 +197,7 @@ for(const width of [1440,390]){
  await page.goto(base+'/guides/protect-your-online-identity-as-an-actor.html',{waitUntil:'domcontentloaded'});
  const affiliate=page.locator('.content a.affiliate-banner-link[data-affiliate="nordpass"]');
  if(await affiliate.count()!==1||!(await affiliate.isVisible())||await affiliate.locator("img").count()!==1||await affiliate.getAttribute('href')!=='https://www.anrdoezrs.net/click-101970860-17262576'||!(await affiliate.getAttribute('rel')).includes('sponsored')||await page.locator('.affiliate-card,.affiliate-end-link,[data-jalbum-picker]').count()!==0)errors.push('Affiliate editorial link invalid '+width);
- if(!(await page.locator('.affiliate-disclosure').isVisible())||!(await page.locator('.affiliate-disclosure').innerText()).includes('advertising'))errors.push('Affiliate disclosure missing '+width);
+ if(!(await page.locator('.affiliate-disclosure').isVisible())||!(await page.locator('.affiliate-disclosure').innerText()).includes('commission'))errors.push('Affiliate disclosure missing '+width);
  if(await page.locator('article img').count()!==1||await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))errors.push('Unexpected hero or affiliate overflow '+width);
  console.log('Affiliate guide rendered',width,'without activating commercial link');
  await page.goto(base+'/#directory',{waitUntil:'domcontentloaded'});

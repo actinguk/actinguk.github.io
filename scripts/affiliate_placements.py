@@ -11,15 +11,15 @@ NORD_HREF="https://www.anrdoezrs.net/click-101970860-17262576"
 EARLY="portfolio-inline"
 LATE="portfolio-end"
 DISCLOSURES={
-    "": "The NordPass banner is advertising. We earn a commission on eligible purchases.",
-    "de": "Das NordPass-Banner ist Werbung. Für berechtigte Käufe erhalten wir eine Provision.",
-    "fr": "La bannière NordPass est publicitaire. Nous percevons une commission sur les achats éligibles.",
-    "es": "El banner de NordPass es publicidad. Recibimos una comisión por las compras válidas.",
-    "it": "Il banner NordPass è pubblicitario. Riceviamo una commissione sugli acquisti idonei.",
-    "uk": "Банер NordPass є рекламою. За відповідні покупки отримуємо комісію.",
-    "ja": "NordPassのバナーは広告です。対象商品の購入に応じて紹介料を受け取ります。",
-    "ko": "NordPass 배너는 광고입니다. 적격 구매 시 수수료를 받습니다.",
-    "zh-cn": "NordPass 横幅为广告。符合条件的购买会为我们带来佣金。",
+    "": "We earn a commission on eligible purchases through the NordPass banner.",
+    "de": "Für berechtigte Käufe über das NordPass-Banner erhalten wir eine Provision.",
+    "fr": "Nous percevons une commission sur les achats éligibles via la bannière NordPass.",
+    "es": "Recibimos una comisión por las compras válidas a través del banner de NordPass.",
+    "it": "Riceviamo una commissione sugli acquisti idonei tramite il banner NordPass.",
+    "uk": "За відповідні покупки через банер NordPass отримуємо комісію.",
+    "ja": "NordPassのバナー経由で対象商品の購入があった場合、紹介料を受け取ります。",
+    "ko": "NordPass 배너를 통한 적격 구매 시 수수료를 받습니다.",
+    "zh-cn": "通过 NordPass 横幅完成符合条件的购买时，我们会获得佣金。",
 }
 BANNER_ALT={
     "": "NordPass makes it safe to be yourself. Get NordPass.",
@@ -97,7 +97,10 @@ def compact_citations(raw, locale):
     return raw
 
 def nordpass(raw,locale):
-    if 'class="affiliate-banner-link"' in raw:return compact_citations(raw,locale)
+    if 'class="affiliate-banner-link"' in raw:
+        raw,n=re.subn(r'<p class="affiliate-disclosure">.*?</p>',lambda _:f'<p class="affiliate-disclosure">{esc(DISCLOSURES[locale])}</p>',raw,count=1,flags=re.S)
+        assert n==1
+        return compact_citations(raw,locale)
     if 'class="affiliate-inline-link"' in raw:
         # Support repeatable local checks against the previous production overlay.
         raw,n=re.subn(r'<a class="affiliate-inline-link"[^>]*>NordPass\*</a>','NordPass',raw,count=1)

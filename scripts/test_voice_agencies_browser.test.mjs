@@ -1,0 +1,21 @@
+import {readFileSync} from "node:fs";
+import vm from "node:vm";
+import test from "node:test";
+import assert from "node:assert/strict";
+const script=readFileSync(new URL("../assets/voice-agencies.js",import.meta.url),"utf8");
+test("agency filters enhance preserved no-JS cards, combine, reset and announce counts",()=>{
+  const rows=[{region:"uk",country:"GB",status:"open",specialisms:"commercial audio-drama"},{region:"europe",country:"FR",status:"closed",specialisms:"games narration"}];
+  const cards=rows.map(row=>({hidden:false,getAttribute:k=>row[k.replace("data-agency-","")]}));
+  const filters=["region","country","status","specialisms"].map(f=>({value:"all",listener:null,getAttribute:()=>f,addEventListener(type,fn){this.listener=fn}}));
+  const bar={hidden:true,querySelectorAll:()=>filters}, counter={textContent:"2"}, empty={hidden:true};
+  const document={getElementById:id=>id==="voice-agency-grid"?{querySelectorAll:()=>cards}:id==="voice-agency-empty"?empty:null,querySelector:s=>s==="[data-agency-filters]"?bar:s==="[data-agency-count]"?counter:null};
+  vm.runInNewContext(script,{document});
+  assert.equal(bar.hidden,false);assert.equal(counter.textContent,"2");
+  filters[0].value="uk";filters[0].listener();assert.deepEqual(cards.map(x=>x.hidden),[false,true]);
+  filters[2].value="closed";filters[2].listener();assert.equal(counter.textContent,"0");assert.equal(empty.hidden,false);
+  filters[0].value="all";filters[2].listener();assert.deepEqual(cards.map(x=>x.hidden),[true,false]);
+  filters[1].value="GB";filters[1].listener();assert.equal(counter.textContent,"0");
+  for(const x of filters)x.value="all";filters[0].listener();assert.equal(counter.textContent,"2");assert.equal(empty.hidden,true);
+  filters[3].value="audio-drama";filters[3].listener();assert.deepEqual(cards.map(x=>x.hidden),[false,true]);assert.equal(counter.textContent,"1");
+  filters[3].value="narration";filters[3].listener();assert.deepEqual(cards.map(x=>x.hidden),[true,false]);
+});

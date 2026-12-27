@@ -51,3 +51,30 @@
 .voice-job-card a:focus-visible,[data-voice-filters] select:focus-visible{outline:3px solid #97602c;outline-offset:3px}
 #voice-job-count{font-weight:700;color:var(--ink)}
 @media(max-width:650px){[data-voice-filters]>label{flex-basis:100%}.voice-job-card{padding:13px}}
+
+
+/* Voice agency directory: all cards are visible before enhancement. */
+[data-agency-rendered]{margin-bottom:18px;min-width:0}
+[data-agency-rendered] p{flex:none}
+#voice-agency-count{font-weight:700;color:var(--ink)}
+[data-agency-filters]{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+[data-agency-filters]>label{display:flex;flex-direction:column;gap:4px;flex:1 1 140px;min-width:0;font-size:14px;font-weight:700;color:var(--ink)}
+[data-agency-filters] select{width:100%;min-width:0;min-height:44px;padding:6px;background:var(--white);color:#333;border:1px solid var(--line);font:inherit}
+#voice-agency-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.voice-agency-card{border:1px solid var(--line);padding:14px;min-width:0;overflow-wrap:anywhere;display:flex;flex-direction:column;align-items:flex-start}
+.voice-agency-card[hidden],[data-agency-filters][hidden],#voice-agency-empty[hidden]{display:none!important}
+.voice-agency-card h3{font-size:21px;line-height:1.18;margin:0 0 6px}
+.voice-agency-card p{margin:0 0 10px}
+.voice-agency-location,.voice-agency-meta{font-size:14px}
+.voice-agency-badge{display:inline-block;font-size:13px;font-weight:700;padding:4px 8px;background:#F0F6F5;color:var(--ink);border:1px solid var(--line)}
+.voice-agency-card[data-agency-status="open"] .voice-agency-badge{background:#e4f2e1;border-color:#638054;color:#30452a}
+.voice-agency-card[data-agency-status="conditional"] .voice-agency-badge{background:#fff3df;border-color:#a57a39;color:#6c4b17}
+.voice-agency-meta{list-style:none;padding:0;margin:0 0 10px;color:var(--ink)}
+.voice-agency-meta li{margin-bottom:5px}
+.voice-agency-links{display:flex;flex-direction:column;gap:2px;margin-top:auto}
+.voice-agency-links a{display:flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:3px}
+.voice-agency-links a:focus-visible,[data-agency-filters] select:focus-visible{outline:3px solid #97602c;outline-offset:3px}
+@media(max-width:1100px){#voice-agency-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#voice-agency-grid{grid-template-columns:minmax(0,1fr)}}
+
+#agencies{grid-column:1/-1}

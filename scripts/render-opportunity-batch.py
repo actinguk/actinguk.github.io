@@ -344,5 +344,8 @@ def main():
         built.append(locale)
     print(f"Rendered {len(rows)} opportunities on {len(built)} Jobs editions")
     render_voice_site(a.site,data,packs,summaries,now,expire,date_label,local_place,UK_TIME)
+    from voice_agencies import render_site as render_agencies
+    agency_data=json.loads((a.source/"content/voice/agency-directory.json").read_text(encoding="utf-8"))
+    render_agencies(a.site,agency_data,date_label)
 
 if __name__=="__main__":main()

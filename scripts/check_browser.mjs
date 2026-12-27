@@ -145,6 +145,20 @@ for(const width of [1440,390]){
   if(await page.locator('.voice-job-card:not([hidden]):not([data-voice-mode="remote"])').count())errors.push('Voice mode filter mismatch '+width);
   await mode.selectOption('all');
  }
+ await page.waitForFunction(()=>document.querySelector('[data-agency-rendered="true"]')!==null);
+ if(await page.locator('[data-agency-rendered="true"]').count()!==1)errors.push('Agency overlay duplicate '+width);
+ if(await page.locator('.voice-agency-card:not([hidden])').count()!==Number(await page.locator('[data-agency-count]').textContent()))errors.push('Agency count mismatch '+width);
+ const agencyRegion=page.locator('[data-agency-filter="region"]');
+ const agencySpecialism=page.locator('[data-agency-filter="specialisms"]');
+ await agencyRegion.selectOption('uk');
+ if(await page.locator('.voice-agency-card:not([hidden]):not([data-agency-region="uk"])').count())errors.push('Agency region filter mismatch '+width);
+ await agencyRegion.selectOption('all');
+ const agencyOption=await agencySpecialism.locator('option:not([value="all"])').first().getAttribute('value');
+ await agencySpecialism.selectOption(agencyOption);
+ if(await page.locator('.voice-agency-card:not([hidden])').evaluateAll((cards,option)=>cards.some(c=>!c.dataset.agencySpecialisms.split(/\s+/).includes(option)),agencyOption))errors.push('Agency specialism filter mismatch '+width);
+ await agencySpecialism.selectOption('all');
+ if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))errors.push('Voice agency page overflows '+width);
+
 
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  const disclosure=page.locator('#directory-search');
@@ -243,6 +257,9 @@ for(const width of [390,1440]){
    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Localized voice acting page overflows');
    if(await page.locator('[data-voice-rendered="true"]').count()!==1)throw Error('Localized voice overlay missing or duplicate');
    if(await page.locator('.voice-job-card:not([hidden])').count()!==Number(await page.locator('[data-voice-count]').textContent()))throw Error('Localized voice count mismatch');
+   if(await page.locator('[data-agency-rendered="true"]').count()!==1)throw Error('Localized agency overlay missing or duplicate');
+   if(await page.locator('.voice-agency-card:not([hidden])').count()!==Number(await page.locator('[data-agency-count]').textContent()))throw Error('Localized agency count mismatch');
+
    console.log('Locale navigation',width,locale,'passed');
   } catch(e){errors.push('Locale navigation '+width+' '+locale+': '+e.message);}
  }

@@ -1,0 +1,1129 @@
+{
+  "date": "2026-12-27",
+  "records": [
+    {
+      "kind": "selftape",
+      "slug": "self-tape-editing-and-compression",
+      "title": "The invisible edit: how to make a self-tape that actually arrives",
+      "description": "The acting is finished. Now comes the last, deceptively important job: trimming, compressing and sending an audition video without losing the performance.",
+      "sections": [
+        {
+          "heading": "The last ten minutes are not an audition for an editor",
+          "paragraphs": [
+            "There is a curious indignity in delivering a moving performance in your spare room, only to discover that the file is too large to upload. An audition can turn into a small technical crisis. The aim of the edit is to get the technology out of the casting director's way, not to produce a miniature feature film.",
+            "Frank Moiselle, the casting director of Penny Dreadful, has explained to Spotlight why an actor's individuality matters more than elaborate production. A clean, horizontal image is a sensible default, but the actual casting brief takes precedence. Check whether it asks for one file per scene, an ident, a slate or separate takes before touching the timeline."
+          ]
+        },
+        {
+          "heading": "Keep the performance; lose the housekeeping",
+          "paragraphs": [
+            "Duplicate the original file. Trim the seconds spent reaching for the phone, and leave a little breathing room around the performance. Do not splice together lines from different takes unless the brief explicitly permits it. Resist music, beauty filters, dramatic grading, inserted reaction shots and AI changes to face or voice. Listen on headphones: the dialogue should be clear, not clipped or drowned by the reader. If it cannot be heard comfortably, a new take is often better than aggressive noise removal."
+          ]
+        },
+        {
+          "heading": "The mathematics of a small file",
+          "paragraphs": [
+            "Unless specified otherwise, begin with MP4, H.264 video and AAC audio, 1920 × 1080 at the original frame rate (often 25 or 30 fps). Set average video bitrate to about 3–5 Mbps and audio to 128–160 kbps. Lower to 1280 × 720 if a tight upload limit demands it. More pixels are of little value when compression makes a face look like a mosaic.",
+            "Approximate size in MB = total bitrate in Mbps × duration in seconds ÷ 8. A two-minute tape at 4 Mbps video and 128 kbps audio is about 62 MB before overhead. For a 50 MB cap, try about 2.8 Mbps video plus 128 kbps audio: about 44 MB, leaving a margin. These are starting values, not a casting platform's universal rules. Check the actual exported file, and do not upscale a low-resolution source."
+          ]
+        },
+        {
+          "heading": "You may already own all the tools you need",
+          "paragraphs": [
+            "Trim in the phone's own gallery or Photos app. On Mac, iMovie can export MP4 with adjustable resolution and quality; a free editor such as DaVinci Resolve or Shotcut can be useful for a multi-clip sequence. HandBrake is a separate free compression utility, not a timeline editor. For regular editing, Filmora or CyberLink PowerDirector are optional alternatives; check current pricing and whether the version exports without watermarks. No subscription is a prerequisite for a convincing audition."
+          ]
+        },
+        {
+          "heading": "The casting director should not have to solve a puzzle",
+          "paragraphs": [
+            "Reopen the exported file and watch it from start to finish; check image, speech, sync, duration and file size. Follow the naming instructions; if there are none, use a clear name such as AlexSmith_Role_Scene1_Take1.mp4. Use the requested upload channel and, for authorised private links, check access without your own signed-in session. Don't post confidential audition material publicly. Once it has arrived, stop polishing. The work is the performance, not the export settings."
+          ]
+        }
+      ],
+      "locales": {
+        "de": {
+          "title": "Der unsichtbare Schnitt: So kommt das Selftape auch wirklich an",
+          "description": "Die Szene ist gespielt. Jetzt kommt die letzte, unterschätzte Aufgabe: schneiden, komprimieren und verschicken, ohne die Darstellung zu beschädigen.",
+          "sections": [
+            {
+              "heading": "Die letzten zehn Minuten sind kein Vorsprechen für Cutter",
+              "paragraphs": [
+                "Eine bewegende Szene im Wohnzimmer, und danach scheitert der Upload an der Dateigröße. Der Schnitt soll der Castingperson das Anschauen erleichtern, nicht aus dem Vorsprechen einen Kinofilm machen.",
+                "Frank Moiselle, Casting Director von Penny Dreadful, hat gegenüber Spotlight die Bedeutung der individuellen Darstellung betont. Querformat ist eine sinnvolle Vorgabe, sofern das Castingbriefing nichts anderes verlangt. Klären Sie zunächst, ob einzelne Szenen, Takes oder ein separates Vorstellungsvideo gewünscht sind."
+              ]
+            },
+            {
+              "heading": "Die Darstellung behalten, den Rest wegschneiden",
+              "paragraphs": [
+                "Erstellen Sie eine Kopie der Originaldatei. Entfernen Sie den Griff zum Handy und lassen Sie vor und nach der Szene etwas Raum. Keine Sätze aus verschiedenen Takes zusammenfügen, sofern nicht ausdrücklich erlaubt. Verzichten Sie auf Musik, Beautyfilter, dramatische Farbkorrekturen und KI-Veränderungen an Stimme oder Gesicht. Prüfen Sie den Ton mit Kopfhörern: Dialog und Gegenleser sollten verständlich sein, nichts darf übersteuern. Eine neue Aufnahme ist bei schlechtem Ton oft besser als aggressive Rauschunterdrückung."
+              ]
+            },
+            {
+              "heading": "Die Mathematik einer kleinen Datei",
+              "paragraphs": [
+                "Wenn nichts anderes vorgeschrieben ist: MP4, H.264-Video, AAC-Ton, 1920 × 1080 und die ursprüngliche Bildrate (oft 25 oder 30 fps). Beginnen Sie bei durchschnittlich 3–5 Mbit/s Video und 128–160 kbit/s Audio; bei engem Limit auf 1280 × 720 reduzieren.",
+                "Dateigröße in MB ≈ Gesamtbitrate in Mbit/s × Sekunden ÷ 8. Zwei Minuten mit 4 Mbit/s Video und 128 kbit/s Ton ergeben rund 62 MB vor Zusatzdaten. Für ein Limit von 50 MB etwa 2,8 Mbit/s plus 128 kbit/s versuchen: rund 44 MB mit etwas Reserve. Das sind Ausgangswerte, keine allgemeinen Castingvorgaben. Tatsächliche Dateigröße messen und niedrige Auflösung nicht künstlich erhöhen."
+              ]
+            },
+            {
+              "heading": "Meist reichen die vorhandenen Werkzeuge",
+              "paragraphs": [
+                "Ein Handy kann bereits in der Galerie oder Fotos-App trimmen. iMovie exportiert am Mac MP4 mit veränderbarer Auflösung und Qualität. DaVinci Resolve oder Shotcut bieten kostenlose Schnittmöglichkeiten; HandBrake komprimiert, ist aber kein Schnittprogramm. Filmora und CyberLink PowerDirector sind mögliche Alternativen für häufiges Schneiden. Aktuelle Preise und Export ohne Wasserzeichen prüfen. Ein Abo ist nicht erforderlich."
+              ]
+            },
+            {
+              "heading": "Keine Rätsel für das Castingteam",
+              "paragraphs": [
+                "Die exportierte Datei vollständig ansehen und Bild, Ton, Synchronität, Dauer und Größe prüfen. Vorgaben zur Benennung beachten, sonst beispielsweise AlexSmith_Rolle_Szene1_Take1.mp4. Den verlangten Uploadweg nutzen und bei erlaubten privaten Links den Zugriff ohne eigene Anmeldung testen. Vertrauliche Castingtexte nicht öffentlich teilen. Sobald alles angekommen ist, ist Schluss mit dem Feinschliff."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "Le montage invisible : comment faire parvenir votre self-tape",
+          "description": "La scène est jouée. Reste à couper, compresser et transmettre la vidéo sans abîmer l'interprétation.",
+          "sections": [
+            {
+              "heading": "Les dix dernières minutes ne sont pas un casting de monteur",
+              "paragraphs": [
+                "On peut livrer une scène bouleversante dans son salon et découvrir ensuite que le fichier refuse de partir. Le montage doit faciliter la lecture pour la personne chargée du casting, pas transformer l'essai en court métrage.",
+                "Frank Moiselle, directeur de casting de Penny Dreadful, a rappelé à Spotlight l'importance de la singularité de l'interprète. Filmer horizontalement est un bon point de départ, mais les consignes du casting priment. Vérifiez si les prises, les scènes et la présentation doivent être envoyées séparément."
+              ]
+            },
+            {
+              "heading": "Garder le jeu, supprimer les préparatifs",
+              "paragraphs": [
+                "Dupliquez l'original. Coupez les secondes où vous manipulez le téléphone et laissez respirer la scène. Ne mélangez pas des répliques de prises différentes sans autorisation explicite. Évitez musique, filtres beauté, étalonnage spectaculaire et modifications du visage ou de la voix par IA. Écoutez au casque : le dialogue doit être clair, sans saturation ni lecteur hors champ trop fort. Si le son est vraiment mauvais, mieux vaut souvent refaire la prise que débruiter agressivement."
+              ]
+            },
+            {
+              "heading": "La petite arithmétique du fichier",
+              "paragraphs": [
+                "Sauf consigne contraire, partez sur MP4, vidéo H.264, audio AAC, 1920 × 1080 et fréquence d'images d'origine (souvent 25 ou 30 i/s). Essayez 3 à 5 Mbit/s en vidéo et 128 à 160 kbit/s en audio. Passez en 1280 × 720 si la limite est serrée.",
+                "Taille approximative en Mo = débit total en Mbit/s × durée en secondes ÷ 8. Deux minutes à 4 Mbit/s vidéo et 128 kbit/s audio donnent environ 62 Mo avant surcoût du conteneur. Pour 50 Mo maximum, essayez 2,8 Mbit/s vidéo et 128 kbit/s audio : environ 44 Mo. Ces réglages sont indicatifs, pas une règle universelle des castings. Vérifiez la taille réelle et ne gonflez pas artificiellement la résolution."
+              ]
+            },
+            {
+              "heading": "Votre téléphone suffit peut-être déjà",
+              "paragraphs": [
+                "L'application Galerie ou Photos permet de raccourcir la vidéo. Sur Mac, iMovie exporte en MP4 avec résolution et qualité ajustables. DaVinci Resolve et Shotcut proposent des outils de montage gratuits ; HandBrake est un outil de compression, pas de montage. Filmora ou CyberLink PowerDirector sont des options si vous montez souvent : vérifiez tarifs et export sans filigrane. Aucun abonnement n'est indispensable."
+              ]
+            },
+            {
+              "heading": "Épargner une énigme au casting",
+              "paragraphs": [
+                "Relisez le fichier exporté en entier : image, son, synchronisation, durée, taille. Respectez le nom demandé, sinon AlexSmith_Role_Scene1_Take1.mp4 par exemple. Utilisez le canal prévu ; pour un lien privé autorisé, testez l'accès sans votre propre connexion. Ne publiez pas de matériel d'audition confidentiel. Une fois le fichier arrivé, cessez de le retoucher : c'est votre jeu qui compte."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "title": "El montaje invisible: cómo conseguir que tu self-tape llegue de verdad",
+          "description": "La interpretación ya está hecha. Ahora toca recortar, comprimir y enviar el vídeo sin perder lo esencial.",
+          "sections": [
+            {
+              "heading": "Los últimos diez minutos no son una prueba para montadores",
+              "paragraphs": [
+                "Puedes interpretar una escena conmovedora en tu salón y descubrir después que el archivo es demasiado grande. El montaje debe facilitar el trabajo del director de casting, no convertir la audición en una película.",
+                "Frank Moiselle, director de casting de Penny Dreadful, explicó a Spotlight la importancia de la personalidad del intérprete. Grabar en horizontal suele ser buena idea, pero manda la convocatoria. Comprueba si piden escenas, tomas o presentación por separado."
+              ]
+            },
+            {
+              "heading": "Conserva la interpretación, elimina los preparativos",
+              "paragraphs": [
+                "Duplica el archivo original. Recorta los segundos en los que buscas el móvil y deja algo de aire al inicio y al final. No combines frases de distintas tomas salvo permiso explícito. Evita música, filtros de belleza, color espectacular y alteraciones de cara o voz con IA. Escucha con auriculares: el diálogo debe ser claro, sin saturación ni una voz del lector que lo tape. Si el sonido falla, repetir suele ser mejor que aplicar una reducción de ruido agresiva."
+              ]
+            },
+            {
+              "heading": "Las cuentas del archivo pequeño",
+              "paragraphs": [
+                "Salvo otras instrucciones, empieza con MP4, vídeo H.264, audio AAC, 1920 × 1080 y frecuencia original (normalmente 25 o 30 fps). Prueba un bitrate de vídeo medio de 3 a 5 Mbps y audio de 128 a 160 kbps; baja a 1280 × 720 si el límite lo exige.",
+                "Tamaño aproximado en MB = bitrate total en Mbps × segundos ÷ 8. Dos minutos a 4 Mbps de vídeo y 128 kbps de audio rondan los 62 MB sin sobrecarga. Para un máximo de 50 MB, prueba 2,8 Mbps más 128 kbps: unos 44 MB, con margen. Son orientaciones, no normas universales. Comprueba el archivo real y no aumentes artificialmente la resolución."
+              ]
+            },
+            {
+              "heading": "Quizás ya tienes todo lo necesario",
+              "paragraphs": [
+                "Recorta desde la galería o Fotos del teléfono. En Mac, iMovie permite exportar MP4 con resolución y calidad ajustables. DaVinci Resolve y Shotcut son alternativas gratuitas de edición; HandBrake sirve para comprimir, no para montar. Filmora o CyberLink PowerDirector son opciones para editar regularmente: comprueba precio y exportación sin marca de agua. No necesitas una suscripción para hacer una buena audición."
+              ]
+            },
+            {
+              "heading": "Que el casting no tenga que resolver un acertijo",
+              "paragraphs": [
+                "Reproduce el archivo exportado de principio a fin y comprueba imagen, voz, sincronía, duración y tamaño. Respeta el nombre solicitado; en su defecto, AlexSmith_Role_Scene1_Take1.mp4. Utiliza el canal indicado y, si autorizan un enlace privado, comprueba el acceso sin iniciar sesión en tu cuenta. No publiques material confidencial. Al llegar el archivo, deja de retocarlo: importa la interpretación."
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Il montaggio invisibile: come far arrivare davvero il tuo self-tape",
+          "description": "La scena è finita. Resta l'ultimo lavoro: tagliare, comprimere e inviare il video senza perdere l'interpretazione.",
+          "sections": [
+            {
+              "heading": "Gli ultimi dieci minuti non sono un provino da montatore",
+              "paragraphs": [
+                "Puoi recitare una scena commovente in salotto e scoprire poi che il file è troppo grande da caricare. Il montaggio dovrebbe facilitare la visione a chi si occupa del casting, non trasformare il provino in un piccolo film.",
+                "Frank Moiselle, casting director di Penny Dreadful, ha sottolineato a Spotlight l'importanza della personalità dell'interprete. Il formato orizzontale è una buona scelta di partenza, ma prevalgono le istruzioni del casting. Controlla se occorrono file separati per scene, take o presentazione."
+              ]
+            },
+            {
+              "heading": "Salva la recitazione, elimina i preparativi",
+              "paragraphs": [
+                "Duplica l'originale. Taglia i secondi in cui tocchi il telefono e lascia respirare la scena. Non unire battute di take differenti senza esplicito permesso. Niente musica, filtri estetici, correzioni cromatiche spettacolari o modifiche IA al viso e alla voce. Ascolta in cuffia: il dialogo deve essere chiaro, senza distorsioni né una voce fuori campo troppo forte. Se il suono è davvero scadente, spesso conviene rifare la ripresa."
+              ]
+            },
+            {
+              "heading": "La matematica di un file leggero",
+              "paragraphs": [
+                "Salvo diverse indicazioni, usa MP4, video H.264, audio AAC, 1920 × 1080 e frequenza originale (spesso 25 o 30 fps). Parti da 3–5 Mbps di bitrate video medio e 128–160 kbps audio. Se il limite è stretto, prova 1280 × 720.",
+                "Dimensione approssimativa in MB = bitrate totale in Mbps × durata in secondi ÷ 8. Due minuti a 4 Mbps video e 128 kbps audio equivalgono a circa 62 MB prima dei dati aggiuntivi. Per un limite di 50 MB, prova 2,8 Mbps video e 128 kbps audio: circa 44 MB. Sono indicazioni iniziali, non regole universali. Verifica le dimensioni effettive e non aumentare artificialmente la risoluzione."
+              ]
+            },
+            {
+              "heading": "Forse gli strumenti sono già sul tuo dispositivo",
+              "paragraphs": [
+                "Taglia nell'app Galleria o Foto del telefono. Su Mac iMovie esporta MP4 con risoluzione e qualità regolabili; DaVinci Resolve e Shotcut offrono montaggio gratuito. HandBrake comprime, ma non è un editor di montaggio. Filmora e CyberLink PowerDirector sono alternative per chi monta spesso: controlla prezzi attuali ed esportazione senza filigrana. Un abbonamento non è indispensabile."
+              ]
+            },
+            {
+              "heading": "Niente enigmi per chi deve guardare",
+              "paragraphs": [
+                "Riguarda interamente il video esportato: immagine, voce, sincronismo, durata e dimensioni. Rispetta il nome richiesto, oppure usa AlexSmith_Role_Scene1_Take1.mp4. Scegli il canale indicato; se un link privato è autorizzato, verifica l'accesso senza essere collegato al tuo account. Non pubblicare materiale riservato del provino. Una volta arrivato, smetti di rifinirlo: conta la recitazione."
+              ]
+            }
+          ]
+        },
+        "ja": {
+          "title": "見えない編集：セルフテープをきちんと届ける方法",
+          "description": "演技が終わっても仕事は残る。芝居を損なわずにオーディション動画を切り詰め、圧縮し、提出するための実践ガイド。",
+          "sections": [
+            {
+              "heading": "最後の10分は編集者のオーディションではない",
+              "paragraphs": [
+                "自宅で心を動かす芝居ができたのに、ファイルが大きすぎて送れないことがある。編集の目的は選考する側が演技を見やすくすること。短編映画を作ることではない。",
+                "『ペニー・ドレッドフル』のキャスティングを担当したフランク・モイセルはSpotlightで、俳優本人の個性の重要性を語っている。通常は横向き撮影が無難だが、募集要項を優先する。シーン、テイク、自己紹介を別ファイルにするか確認しよう。"
+              ]
+            },
+            {
+              "heading": "芝居を残し、準備の時間を切る",
+              "paragraphs": [
+                "元の動画を複製し、スマートフォンに手を伸ばす部分だけを切る。演技の前後には少し余白を残す。明示的な許可なしに別テイクの台詞をつなげない。音楽、美顔フィルター、派手な色加工、AIによる顔や声の変更は避ける。ヘッドホンで、台詞が割れていないか、相手役の声に埋もれていないか確認。音が悪ければ強いノイズ除去より撮り直しが有効な場合も多い。"
+              ]
+            },
+            {
+              "heading": "小さなファイルの計算",
+              "paragraphs": [
+                "指定がなければMP4、映像H.264、音声AAC、1920 × 1080、撮影時のフレームレート（25または30fpsなど）から始める。映像の平均ビットレート3～5Mbps、音声128～160kbpsを試す。厳しい容量制限なら1280 × 720へ。",
+                "概算容量（MB）＝合計ビットレート（Mbps）×秒数÷8。120秒、映像4Mbps、音声128kbpsなら追加データを除き約62MB。50MB制限なら映像2.8Mbps、音声128kbpsで約44MBと余裕がある。あくまで目安で、共通の選考基準ではない。実際の容量を確認し、低解像度素材を無理に拡大しない。"
+              ]
+            },
+            {
+              "heading": "すでに使える道具があるかもしれない",
+              "paragraphs": [
+                "スマートフォンの写真・ギャラリーアプリでトリミングできる。MacのiMovieではMP4の解像度や品質を調整できる。複数クリップなら無料編集ソフトDaVinci ResolveやShotcutも選択肢。HandBrakeは圧縮用で編集用ではない。FilmoraやCyberLink PowerDirectorも頻繁に編集する人の候補だが、価格や透かしなしで書き出せるかを確認する。良い芝居に有料契約は必要ない。"
+              ]
+            },
+            {
+              "heading": "選考担当者を迷わせない",
+              "paragraphs": [
+                "書き出したファイルを最初から最後まで再生し、映像、音声、同期、時間、容量を確認する。ファイル名の指定がなければAlexSmith_Role_Scene1_Take1.mp4など分かりやすく。指定の提出方法を使い、許可された限定リンクは自分のアカウントにログインしていない状態でも開けるか確かめる。機密のオーディション素材は公開しない。届いたら編集は終わり。主役は設定ではなく演技だ。"
+              ]
+            }
+          ]
+        },
+        "ko": {
+          "title": "보이지 않는 편집: 셀프테이프를 제대로 전달하는 법",
+          "description": "연기는 끝났다. 이제 그 연기를 해치지 않고 영상을 자르고 압축해 보내는 마지막 작업이 남았다.",
+          "sections": [
+            {
+              "heading": "마지막 10분은 편집자 오디션이 아니다",
+              "paragraphs": [
+                "집에서 진심을 담아 연기하고 나서야 파일이 너무 커서 업로드할 수 없다는 사실을 발견할 수 있다. 편집의 목표는 캐스팅 담당자가 연기에 집중하도록 돕는 것이지 단편영화를 만드는 것이 아니다.",
+                "페니 드레드풀의 캐스팅 디렉터 프랭크 모이셀은 Spotlight 인터뷰에서 배우 개인의 개성이 중요하다고 설명했다. 가로 촬영이 일반적인 출발점이지만 실제 모집 지침이 우선이다. 장면별 파일, 테이크, 자기소개를 따로 제출해야 하는지 먼저 확인하자."
+              ]
+            },
+            {
+              "heading": "연기는 살리고 준비 과정만 덜어내기",
+              "paragraphs": [
+                "원본을 복제한 뒤 휴대전화를 만지는 부분을 자르고 연기 앞뒤에 살짝 여유를 남긴다. 명시적 허락 없이 다른 테이크의 대사를 이어 붙이지 않는다. 음악, 미용 필터, 과한 색 보정, 얼굴이나 목소리를 바꾸는 AI 기능은 피한다. 헤드폰으로 대사가 찢어지거나 상대방 목소리에 묻히지 않는지 확인한다. 소리가 나쁘다면 과도한 잡음 제거보다 다시 촬영하는 것이 나을 때가 많다."
+              ]
+            },
+            {
+              "heading": "작은 파일의 계산법",
+              "paragraphs": [
+                "다른 지시가 없다면 MP4, H.264 영상, AAC 오디오, 1920 × 1080, 원본 프레임률(보통 25 또는 30fps)로 시작한다. 평균 영상 비트레이트 3–5Mbps, 오디오 128–160kbps를 시도하고 용량 제한이 엄격하면 1280 × 720으로 낮춘다.",
+                "예상 용량(MB) = 전체 비트레이트(Mbps) × 초 ÷ 8. 2분 영상에 영상 4Mbps, 오디오 128kbps면 부가 데이터를 제외하고 약 62MB다. 50MB 제한이라면 영상 2.8Mbps, 오디오 128kbps로 약 44MB를 목표로 한다. 이는 시작값이지 모든 오디션의 규칙이 아니다. 실제 파일 크기를 확인하고 낮은 해상도 원본을 억지로 확대하지 않는다."
+              ]
+            },
+            {
+              "heading": "필요한 도구는 이미 있을 수도 있다",
+              "paragraphs": [
+                "휴대전화 갤러리나 사진 앱으로 자를 수 있다. Mac의 iMovie는 해상도와 품질을 조절해 MP4로 내보낸다. DaVinci Resolve 또는 Shotcut은 무료 편집 선택지이며, HandBrake는 타임라인 편집기가 아닌 압축 도구다. 자주 편집한다면 Filmora나 CyberLink PowerDirector도 후보지만 현재 가격과 워터마크 없는 출력 여부를 확인한다. 좋은 오디션에 구독은 필수가 아니다."
+              ]
+            },
+            {
+              "heading": "캐스팅 담당자에게 수수께끼를 남기지 말자",
+              "paragraphs": [
+                "내보낸 파일을 처음부터 끝까지 재생해 화면, 대사, 싱크, 길이와 용량을 확인한다. 지정된 파일명을 쓰고 없다면 AlexSmith_Role_Scene1_Take1.mp4처럼 명확하게 한다. 지정된 제출 방식을 따르고 허용된 비공개 링크는 본인 계정에 로그인하지 않은 상태에서 접근되는지 확인한다. 기밀 오디션 자료를 공개하지 않는다. 도착했다면 더 이상 손대지 않는다. 중요한 것은 연기다."
+              ]
+            }
+          ]
+        },
+        "zh-cn": {
+          "title": "隐形剪辑：怎样让试镜自拍真正送达",
+          "description": "表演已经结束，最后一项任务是裁剪、压缩和提交试镜视频，同时保留表演本身。",
+          "sections": [
+            {
+              "heading": "最后十分钟不是剪辑师的试镜",
+              "paragraphs": [
+                "你可能在客厅里完成了一段动人的表演，却发现文件太大，无法上传。剪辑的目的，是让选角导演更容易观看表演，而不是制作一部迷你电影。",
+                "《低俗怪谈》的选角导演弗兰克·莫伊塞尔在Spotlight访谈中谈到演员自身特点的重要性。通常横屏拍摄是个合理起点，但应以具体选角要求为准。先确认场景、不同拍摄版本和自我介绍是否需要分开提交。"
+              ]
+            },
+            {
+              "heading": "留下表演，剪掉准备过程",
+              "paragraphs": [
+                "先复制原始文件，剪掉伸手操作手机的部分，在表演前后留一点空间。除非明确允许，不要把不同版本的台词拼接起来。不要加音乐、美颜滤镜、夸张调色，或用AI改变脸部和声音。戴耳机检查台词是否清晰、有没有失真或被搭戏者的声音盖住。录音质量太差时，重拍往往比强力降噪更有效。"
+              ]
+            },
+            {
+              "heading": "小文件的数学",
+              "paragraphs": [
+                "如果没有特别要求，先用MP4容器、H.264视频、AAC音频、1920 × 1080以及原始帧率（常见25或30fps）。视频平均码率先试3–5Mbps，音频128–160kbps；上传上限较紧时可降到1280 × 720。",
+                "估算大小（MB）＝总码率（Mbps）×秒数÷8。两分钟的视频，4Mbps视频加128kbps音频，未计额外数据约62MB。若上限是50MB，可试2.8Mbps视频和128kbps音频，约44MB，留出余量。这些仅是起始参数，不是所有选角平台的统一规则。核对实际导出大小，不要把低分辨率素材硬放大。"
+              ]
+            },
+            {
+              "heading": "你可能已经有了所需工具",
+              "paragraphs": [
+                "手机自带相册就能裁剪。Mac的iMovie可调节分辨率和质量，导出MP4；DaVinci Resolve和Shotcut也有免费剪辑选项。HandBrake是独立压缩工具，不是时间线剪辑器。经常剪辑的人也可以考虑Filmora或CyberLink PowerDirector，但先查现行价格及能否无水印导出。拍好试镜不需要订阅。"
+              ]
+            },
+            {
+              "heading": "别让选角人员解谜",
+              "paragraphs": [
+                "完整播放导出文件，检查画面、对白、音画同步、时长和大小。遵循文件命名要求；无规定时可用AlexSmith_Role_Scene1_Take1.mp4等清晰名称。按指定渠道提交；获准使用私密链接时，在未登录自己的账号状态下测试可访问性。不要公开保密的试镜材料。文件送达就停止打磨，真正重要的是表演。"
+              ]
+            }
+          ]
+        },
+        "uk": {
+          "title": "Невидимий монтаж: як зробити так, щоб самопроба справді дійшла",
+          "description": "Гра вже записана. Залишається остання робота: обрізати, стиснути й надіслати відео, не зіпсувавши виконання.",
+          "sections": [
+            {
+              "heading": "Останні десять хвилин — не проби на монтажера",
+              "paragraphs": [
+                "Можна зіграти зворушливу сцену у вітальні, а потім з'ясувати, що файл завеликий для завантаження. Монтаж має полегшувати перегляд кастинг-директору, а не перетворювати пробу на короткометражку.",
+                "Френк Мойселл, кастинг-директор Penny Dreadful, розповів Spotlight про важливість індивідуальності актора. Горизонтальний кадр — розумний початок, але конкретні вимоги кастингу важливіші. Перевірте, чи потрібно окремо подати сцени, дублі або відеопредставлення."
+              ]
+            },
+            {
+              "heading": "Залиште гру, приберіть підготовку",
+              "paragraphs": [
+                "Створіть копію оригіналу. Обріжте секунди, коли тягнетеся до телефона, залишивши трохи простору до та після сцени. Не склеюйте репліки з різних дублів без прямого дозволу. Уникайте музики, б'юті-фільтрів, надмірної кольорокорекції та змін обличчя чи голосу за допомогою ШІ. Перевірте звук у навушниках: діалог має бути чітким, без перевантаження і надто гучного партнера за кадром. При поганому звуці повторний дубль часто кращий за агресивне шумозаглушення."
+              ]
+            },
+            {
+              "heading": "Математика невеликого файла",
+              "paragraphs": [
+                "Якщо інших вимог немає, почніть з MP4, відео H.264, звуку AAC, 1920 × 1080 та вихідної частоти кадрів (часто 25 або 30 fps). Спробуйте середній бітрейт відео 3–5 Мбіт/с і звуку 128–160 кбіт/с. За суворого обмеження перейдіть на 1280 × 720.",
+                "Приблизний розмір у МБ = сумарний бітрейт у Мбіт/с × секунди ÷ 8. Дві хвилини з відео 4 Мбіт/с і звуком 128 кбіт/с — близько 62 МБ без додаткових даних. Для ліміту 50 МБ спробуйте 2,8 Мбіт/с відео та 128 кбіт/с звуку: приблизно 44 МБ із запасом. Це початкові параметри, а не загальні правила кастингів. Перевірте фактичний розмір і не збільшуйте штучно роздільну здатність."
+              ]
+            },
+            {
+              "heading": "Можливо, необхідні інструменти вже є",
+              "paragraphs": [
+                "Обріжте відео у стандартній Галереї або Фото телефона. iMovie на Mac експортує MP4 з налаштуваннями якості й роздільної здатності. DaVinci Resolve або Shotcut пропонують безкоштовний монтаж; HandBrake — окрема програма для стискання, а не монтажу. Для регулярної роботи можна розглянути Filmora чи CyberLink PowerDirector, перевіривши ціну і можливість експорту без водяного знака. Підписка не є обов'язковою."
+              ]
+            },
+            {
+              "heading": "Не залишайте кастинг-директору загадок",
+              "paragraphs": [
+                "Перегляньте експортований файл повністю: зображення, голос, синхронізація, тривалість, розмір. Дотримуйтеся вимог до назви; якщо їх немає, підійде AlexSmith_Role_Scene1_Take1.mp4. Використовуйте вказаний канал подання; дозволене приватне посилання протестуйте без входу у власний акаунт. Не публікуйте конфіденційні матеріали проб. Коли файл дійшов, припиніть його шліфувати. Важлива гра, а не налаштування експорту."
+              ]
+            }
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.spotlight.com/news-and-advice/the-essentials/penny-dreadful-casting-director-frank-moiselle-on-self-tapes/",
+          "support": "Spotlight: self-tapes and auditions with casting director Frank Moiselle"
+        },
+        {
+          "url": "https://app.spotlight.com/news-and-advice/tips-and-advice/editing-and-sharing-self-tapes/",
+          "support": "Spotlight: editing and sharing self-tapes"
+        },
+        {
+          "url": "https://support.apple.com/en-au/102371",
+          "support": "Apple: exporting an iMovie video"
+        },
+        {
+          "url": "https://learning.cyberlink.com/powerdirector/how-to-export-video",
+          "support": "CyberLink: video export documentation"
+        }
+      ]
+    },
+    {
+      "kind": "audition",
+      "slug": "how-to-prepare-for-an-audition-in-english",
+      "title": "Preparing for an audition in English: let the character do the talking",
+      "description": "Practical audition vocabulary, email templates and free rehearsal exercises for performers working in English as an additional language.",
+      "sections": [
+        {
+          "heading": "Your accent is not a problem to solve",
+          "paragraphs": [
+            "Imagine a script landing on Tuesday evening, with two takes, an ident and a Thursday deadline. You understand every line but cannot quite picture what the casting team expects. The difficulty is often not English itself, but learning the profession in English.",
+            "Casting director James Pearson’s advice on Spotlight emphasises communication, understanding direction and pronunciation, while recognising that a particular accent can be the reason an actor is right for a role. Rather than erasing your accent, learn to make deliberate vocal choices and keep listening to your scene partner."
+          ]
+        },
+        {
+          "heading": "The words you will actually encounter",
+          "paragraphs": [
+            "A brief sets out the requirements; sides are the script extracts; a self-tape is a filmed audition. An ident or slate is a short factual introduction. A reader supplies the other character’s lines off camera. An eyeline is where you look, a take is a recorded attempt, a recall is another audition stage, and availability means the dates you can work.",
+            "Read the request in full: deadline and time zone, scenes, accent, framing, file format and naming. Equity’s guidance stresses simplicity, and Spotlight distinguishes the administrative ident from the performance. Follow the specific brief and ask if it leaves genuine uncertainty."
+          ]
+        },
+        {
+          "heading": "A working email, not a sales pitch",
+          "paragraphs": [
+            "Fictional example: use the stated application route and adapt this only where relevant. If the requested accent is clear, omit the question.",
+            "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+            "Example introduction, if the brief asks for those details:",
+            "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+            "State only truthful information. Language ability, representation and availability are separate from the legal right to work."
+          ]
+        },
+        {
+          "heading": "A fifteen-minute rehearsal without buying anything",
+          "paragraphs": [
+            "Spend five minutes marking changes of intention rather than tricky pronunciation. With a partner, improvise three ways of asking them to shut a door: urgently, politely and while trying to hide fear. Film one brief version. Listen without watching: can you hear what the character wants? Watch silently: are you really listening?",
+            "Use a steady phone, a quiet background and light that reveals your eyes. Ask a reader to speak naturally. Check the link, send only requested material and keep confidential scripts private, including when using online language tools."
+          ]
+        },
+        {
+          "heading": "Language learning is not dialect coaching",
+          "paragraphs": [
+            "General English resources can build vocabulary and confidence; role-specific dialect work is different. A voice or dialect coach can help with the sound of a particular accent and its relationship to the scene. Before travelling, check the official UK guidance on permission to work or attend auditions in your circumstances. A recall or invitation is neither a job offer nor permission to work.",
+            "The point is not to sound like somebody else. It is to leave enough room in your head for the character."
+          ]
+        }
+      ],
+      "locales": {
+        "es": {
+          "title": "Cómo preparar un casting en inglés: que el idioma no se interponga entre tú y el personaje",
+          "description": "Una guía práctica para actores hispanohablantes que quieren audicionar en el Reino Unido: vocabulario real, correos en inglés y ejercicios gratuitos.",
+          "sections": [
+            {
+              "heading": "El acento no es el enemigo",
+              "paragraphs": [
+                "Imagina que recibes un guion un martes por la noche. Te piden dos versiones de una escena, un ident y una entrega el jueves. Entiendes cada palabra del diálogo, pero no sabes bien qué espera de ti el equipo de casting. El problema, muchas veces, no es tu inglés: es la distancia entre conocer un idioma y conocer el oficio en ese idioma.",
+                "El director de casting James Pearson explica en Spotlight que el inglés facilita las conversaciones profesionales, la comprensión de las indicaciones y el trabajo en rodaje; también recuerda que un acento particular puede ser precisamente lo que un papel requiere. No hay que borrar tu procedencia. Hay que poder elegir cómo suena el personaje, sin que el esfuerzo por pronunciar cada palabra te impida escuchar a quien tienes delante."
+              ]
+            },
+            {
+              "heading": "Las palabras que no enseñan en una clase de inglés",
+              "paragraphs": [
+                "Brief: las instrucciones y características del papel. Sides: los fragmentos del guion que hay que preparar. Self-tape: una prueba grabada. Ident o slate: una breve presentación identificativa, no una escena interpretada. Reader: quien lee las intervenciones del otro personaje fuera de cámara. Eyeline: la dirección de tu mirada. Recall: una nueva fase de la audición, no una contratación. Take: una toma. Availability: las fechas en las que puedes trabajar.",
+                "Antes de grabar, lee la solicitud entera: plazo y zona horaria, escenas, acento, encuadre, formato y nombre del archivo. La guía de Equity sobre self-tapes insiste en la sencillez; las orientaciones de Spotlight también separan la presentación técnica de la interpretación. Respeta las instrucciones concretas, pero pregunta si no son claras."
+              ]
+            },
+            {
+              "heading": "Un correo que no pretende impresionar",
+              "paragraphs": [
+                "Ejemplo ficticio. No envíes indiscriminadamente correos a equipos de casting: utiliza el procedimiento indicado y adapta los datos. Si el casting ya especifica el acento, no hace falta volver a preguntarlo.",
+                "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+                "Traducción: Gracias por invitarme a la audición. Resido en [ciudad] y estoy disponible en [fechas]. Adjunto el enlace a mi self-tape. ¿Podrían confirmar si prefieren mi acento natural o el indicado en las instrucciones? Un saludo, [nombre].",
+                "Presentación de ejemplo, solo si solicitan esos datos:",
+                "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+                "Traducción: Hola, soy [nombre]. Resido en [ciudad], me representa [agente] / no tengo representante y hablo [idiomas] a [nivel]. Describe con honestidad tu disponibilidad, representación y nivel; un vídeo no demuestra tu derecho a trabajar."
+              ]
+            },
+            {
+              "heading": "Quince minutos, sin comprar nada",
+              "paragraphs": [
+                "Durante cinco minutos, lee tu texto y marca los cambios de intención, no las palabras que te cuesta pronunciar. Luego, con un compañero, improvisa tres maneras de pedirle algo tan sencillo como que cierre una puerta: con urgencia, con cortesía y tratando de ocultar tu miedo. Graba una versión corta. En los últimos cinco minutos, escúchala sin imagen: ¿se entiende lo que quieres del otro? Después mira el vídeo sin sonido: ¿se ve que estás escuchando?",
+                "Usa un teléfono estable, una pared tranquila y una luz que deje ver los ojos. Si tienes lector, pídele que hable con voz natural. Envía solo lo solicitado, revisa que el enlace funcione y no publiques material confidencial. Para trabajar una dificultad lingüística, toma tus propias frases de práctica, no los guiones reservados de una producción."
+              ]
+            },
+            {
+              "heading": "Aprender inglés y aprender un acento son cosas distintas",
+              "paragraphs": [
+                "Para reforzar el vocabulario y las conversaciones cotidianas puedes comparar recursos generales de inglés, incluidos los materiales gratuitos que ya tienes a tu alcance. Rocket Inglés es una opción de aprendizaje general presentada en español; no es una formación específica de actuación ni un curso acreditado de acento británico. Valora el contenido, el coste y tu nivel antes de comprar. Si una producción pide un dialecto concreto, un profesional de voz y acento puede ayudarte a trabajar su sonido y su uso dramático.",
+                "Si vas a viajar al Reino Unido, consulta el derecho a trabajar o a asistir a una audición según tu situación en la guía oficial del Gobierno. Un recall o una invitación no equivalen a una oferta de empleo ni a un permiso de trabajo. El objetivo no es sonar como otra persona: es poder interpretar sin que el idioma ocupe toda tu atención."
+              ]
+            }
+          ]
+        },
+        "de": {
+          "title": "Casting auf Englisch: Wie die Figur wieder im Mittelpunkt steht",
+          "description": "Ein Leitfaden für deutschsprachige Schauspielerinnen und Schauspieler im britischen Casting: Fachbegriffe, englische E-Mails und kostenlose Übungen.",
+          "sections": [
+            {
+              "heading": "Der Akzent ist nicht das Problem",
+              "paragraphs": [
+                "Am Dienstagabend kommt eine Szene mit der Bitte um zwei Takes, ein Ident und Abgabe am Donnerstag. Man versteht den Dialog, aber nicht sofort die Erwartungen des Castingteams. Das ist oft keine Sprachfrage, sondern eine Frage der Berufspraxis in einer anderen Sprache.",
+                "Castingdirektor James Pearson hebt in Spotlight die Verständigung am Set und das Verstehen von Regieanweisungen hervor. Ein bestimmter Akzent kann gerade zur Rolle passen. Gezielte stimmliche Entscheidungen sind hilfreicher als der Versuch, die eigene Herkunft unsichtbar zu machen."
+              ]
+            },
+            {
+              "heading": "Was die Castingbegriffe bedeuten",
+              "paragraphs": [
+                "Brief: Aufgabenstellung und Rollenanforderungen; sides: die vorbereiteten Drehbuchauszüge; self-tape: aufgezeichnetes Vorsprechen; ident oder slate: kurze sachliche Vorstellung; reader: liest die andere Rolle außerhalb des Bildes; eyeline: Blickrichtung; take: Aufnahme; recall: weitere Castingrunde; availability: verfügbare Termine.",
+                "Frist und Zeitzone, Szene, Akzent, Bildausschnitt, Datei und Benennung kontrollieren. Equity empfiehlt einfache Self-Tapes; Spotlight trennt Vorstellung und Spiel. Konkrete Vorgaben beachten und Unklares erfragen."
+              ]
+            },
+            {
+              "heading": "Eine kurze E-Mail und Vorstellung",
+              "paragraphs": [
+                "Fiktives Beispiel; nur über den vorgesehenen Bewerbungsweg senden. Ist der gewünschte Akzent bereits eindeutig, entfällt die Frage.",
+                "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+                "Sinngemäß: Danke für die Einladung. Ich wohne in [Ort], bin an [Terminen] verfügbar; hier ist mein Self-Tape. Bevorzugen Sie meinen natürlichen Akzent oder den in den Vorgaben genannten?",
+                "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+                "Vorstellung: Name, Wohnort, Vertretung oder Selbstvertretung, Sprachen und tatsächliches Niveau. Verfügbarkeit ersetzt keine Arbeitserlaubnis."
+              ]
+            },
+            {
+              "heading": "15 Minuten ohne zusätzliche Ausgaben",
+              "paragraphs": [
+                "Fünf Minuten lang die Wechsel der Absicht markieren. Mit einem Partner dreimal um das Schließen einer Tür bitten: dringend, höflich und aus Angst, die man verbergen will. Eine Version filmen. Erst nur zuhören: Was will die Figur? Dann stumm ansehen: Hört man dem Gegenüber tatsächlich zu?",
+                "Handy stabil aufstellen, ruhiger Hintergrund, Licht auf den Augen. Ein Reader spricht natürlich. Den Link testen, nur angefordertes Material übermitteln und vertrauliche Skripte auch bei Online-Sprachwerkzeugen schützen."
+              ]
+            },
+            {
+              "heading": "Sprache lernen ist nicht gleich Dialekttraining",
+              "paragraphs": [
+                "Allgemeine Englischkurse können Wortschatz und Gesprächssicherheit fördern; eine konkrete Dialektarbeit verlangt andere Übungen, gegebenenfalls mit Stimm- oder Dialektcoach. Vor der Reise die offiziellen britischen Regeln zum Vorsprechen und Arbeiten für die eigene Situation prüfen. Eine Einladung ist keine Zusage und keine Arbeitserlaubnis.",
+                "Es geht darum, beim Spielen wieder Platz für die Figur zu haben."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "Préparer un casting en anglais : laisser le personnage prendre la parole",
+          "description": "Un guide pour les comédiens francophones : vocabulaire britannique du casting, exemples de mails et exercices gratuits.",
+          "sections": [
+            {
+              "heading": "L’accent n’est pas l’ennemi",
+              "paragraphs": [
+                "Un scénario arrive mardi soir. Deux prises, un ident, un rendu jeudi. Vous comprenez le texte mais hésitez sur les attentes du casting. La difficulté est souvent de découvrir les usages du métier dans une autre langue, et non de maîtriser chaque mot.",
+                "Le directeur de casting James Pearson explique dans Spotlight l’importance de la communication et de la compréhension des consignes, tout en rappelant qu’un accent peut correspondre exactement à un rôle. Il ne s’agit pas d’effacer vos origines, mais de faire des choix de voix et de rester à l’écoute."
+              ]
+            },
+            {
+              "heading": "Les mots du métier",
+              "paragraphs": [
+                "Brief : consignes et profil du rôle ; sides : extraits du scénario ; self-tape : audition filmée ; ident ou slate : courte présentation factuelle ; reader : partenaire qui lit hors champ ; eyeline : direction du regard ; take : prise ; recall : nouvelle étape du casting ; availability : disponibilités.",
+                "Relisez les instructions : délai et fuseau horaire, scènes, accent, cadrage, format et nom du fichier. Equity préconise la simplicité ; Spotlight distingue présentation administrative et jeu. Suivez la demande précise et posez une question si nécessaire."
+              ]
+            },
+            {
+              "heading": "Un mail simple, sans discours de vente",
+              "paragraphs": [
+                "Exemple fictif à adapter et à envoyer uniquement par la voie prévue. Si l’accent est déjà précisé, supprimez la question.",
+                "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+                "En français : merci pour l’invitation ; je suis basé(e) à [ville], disponible aux [dates] ; voici mon self-tape. Préférez-vous mon accent naturel ou celui indiqué dans le brief ?",
+                "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+                "Présentation : nom, ville, agent ou absence d’agent, langues et niveau réel. La disponibilité ne prouve pas le droit de travailler."
+              ]
+            },
+            {
+              "heading": "Quinze minutes, sans dépenser un sou",
+              "paragraphs": [
+                "Marquez pendant cinq minutes les changements d’intention. Avec un partenaire, demandez-lui trois fois de fermer la porte : dans l’urgence, poliment, en dissimulant votre peur. Filmez une version. Écoutez sans regarder : que veut le personnage ? Regardez sans le son : écoute-t-il vraiment l’autre ?",
+                "Téléphone stable, arrière-plan neutre, lumière sur les yeux ; laissez votre partenaire parler naturellement. Vérifiez le lien, envoyez uniquement ce qui est demandé et gardez les scénarios confidentiels, même face aux outils linguistiques en ligne."
+              ]
+            },
+            {
+              "heading": "Apprendre l’anglais n’est pas travailler un dialecte",
+              "paragraphs": [
+                "Les ressources générales d’anglais peuvent améliorer le vocabulaire et l’aisance ; le travail d’un accent précis est différent. Un coach vocal ou spécialisé en dialectes peut aider à relier les sons à l’intention dramatique. Avant de voyager, vérifiez les règles britanniques officielles applicables à votre situation. Un recall ou une invitation ne vaut ni contrat ni autorisation de travail.",
+                "Le but est de garder suffisamment d’espace mental pour le personnage."
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Come preparare un provino in inglese: lasciare spazio al personaggio",
+          "description": "Una guida per attori italofoni: termini dei casting britannici, modelli di email ed esercizi gratuiti.",
+          "sections": [
+            {
+              "heading": "L’accento non è il nemico",
+              "paragraphs": [
+                "Martedì sera arriva una scena: due riprese, un ident e consegna giovedì. Capisci il dialogo, ma non le aspettative della produzione. Spesso la difficoltà non è l’inglese, bensì conoscere le consuetudini professionali in un’altra lingua.",
+                "Il direttore del casting James Pearson sottolinea su Spotlight l’importanza di comunicare e comprendere le indicazioni; un particolare accento può essere proprio ciò che serve alla parte. Non cancellare le tue origini: scegli consapevolmente come usare la voce e continua ad ascoltare il partner."
+              ]
+            },
+            {
+              "heading": "Le parole del casting",
+              "paragraphs": [
+                "Brief: istruzioni e requisiti; sides: estratti del copione; self-tape: provino registrato; ident o slate: breve presentazione fattuale; reader: chi legge l’altra parte fuori campo; eyeline: direzione dello sguardo; take: ripresa; recall: turno successivo; availability: disponibilità.",
+                "Controlla scadenza e fuso orario, scene, accento, inquadratura, formato e nome del file. Equity raccomanda semplicità; Spotlight distingue la presentazione amministrativa dall’interpretazione. Segui le indicazioni e chiedi chiarimenti se necessario."
+              ]
+            },
+            {
+              "heading": "Una semplice email",
+              "paragraphs": [
+                "Esempio fittizio, da adattare e inviare solo attraverso il canale previsto. Se l’accento è già chiaro, elimina la domanda.",
+                "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+                "In italiano: grazie per l’invito al provino. Vivo a [città], sono disponibile [date]; qui il link alla registrazione. Preferite il mio accento naturale o quello indicato?",
+                "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+                "Presentazione: nome, città, agente o rappresentanza autonoma, lingue e livello effettivo. La disponibilità non dimostra il diritto di lavorare."
+              ]
+            },
+            {
+              "heading": "Quindici minuti di pratica gratuita",
+              "paragraphs": [
+                "Segna per cinque minuti i cambi di intenzione. Con un partner, improvvisa tre richieste di chiudere una porta: urgente, gentile, mentre cerchi di nascondere la paura. Registra una versione. Ascolta senza immagini: cosa desidera il personaggio? Poi guarda senza audio: sta ascoltando davvero?",
+                "Telefono stabile, sfondo semplice e luce sugli occhi. Il reader parli naturalmente. Verifica il link, invia solo il materiale richiesto e non caricare copioni riservati negli strumenti linguistici online."
+              ]
+            },
+            {
+              "heading": "Imparare la lingua non significa imparare un dialetto",
+              "paragraphs": [
+                "Risorse generali di inglese possono migliorare il lessico e la conversazione; uno specifico accento richiede un lavoro diverso, eventualmente con un coach vocale. Prima di viaggiare consulta le regole ufficiali britanniche sul diritto di lavorare o partecipare a provini nella tua situazione. Una convocazione non è né un contratto né un permesso di lavoro.",
+                "L’obiettivo è liberare l’attenzione per il personaggio."
+              ]
+            }
+          ]
+        },
+        "ja": {
+          "title": "英語でオーディションを受ける準備：役に集中するために",
+          "description": "英国のキャスティング用語、英文メールの例、無料でできる練習を日本語で解説します。",
+          "sections": [
+            {
+              "heading": "アクセントは欠点ではない",
+              "paragraphs": [
+                "火曜日の夜に台本が届き、二つのテイク、自己紹介映像、木曜日の提出を求められたとします。台詞は分かっていても何を期待されているか曖昧なことがあります。英語力だけでなく、別の言語で仕事の慣習を理解するという問題です。",
+                "キャスティングディレクターのジェームズ・ピアソンはSpotlightで、現場での意思疎通や演出指示の理解の大切さを述べています。一方で特定のアクセントが役に合うこともあります。自分の背景を消すことより、声を意図的に使い、相手の台詞を聞くことを目指しましょう。"
+              ]
+            },
+            {
+              "heading": "現場の英語を知る",
+              "paragraphs": [
+                "Briefは役柄や提出条件、sidesは台本の抜粋、self-tapeは録画したオーディション。Identまたはslateは事務的な短い自己紹介、readerは画面外で相手役を読む人、eyelineは視線の方向、takeは撮影一回分、recallは次の審査、availabilityは出演可能日です。",
+                "締切と時差、場面、アクセント、画角、ファイル形式・名称を確認します。Equityのガイドは簡素さを重視し、Spotlightは自己紹介と演技を区別しています。個別の指示に従い、不明点は質問しましょう。"
+              ]
+            },
+            {
+              "heading": "英文メールと自己紹介の例",
+              "paragraphs": [
+                "架空の例です。指定の応募方法を使い、情報を置き換えてください。アクセント指定が明確なら質問は不要です。",
+                "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+                "日本語訳：オーディションにお招きいただきありがとうございます。[都市]在住で[日程]は空いています。セルフテープをこちらのリンクでお送りします。自然なアクセントと指定のアクセントのどちらがよいでしょうか。",
+                "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+                "自己紹介では名前、拠点、所属またはフリー、言語と実際のレベルを伝えます。出演可能日と就労資格は別です。"
+              ]
+            },
+            {
+              "heading": "15分、無料でできる練習",
+              "paragraphs": [
+                "最初の5分で発音の難所よりも意図が変化する箇所を探します。次に相手にドアを閉めてほしいと頼む即興を三通り：急いで、丁寧に、恐怖を隠しながら。一つを撮り、映像を見ずに聞いて何を求める人物か考えます。音を消して見て、相手の言葉を本当に聞いているか確認します。",
+                "スマホを固定し、静かな背景、目が見える照明を。相手役は自然な声で読んでもらいます。リンクを確認し、必要な素材だけ送付し、機密台本をオンライン語学ツールなどに入力しないでください。"
+              ]
+            },
+            {
+              "heading": "語学学習と方言・アクセント指導は別",
+              "paragraphs": [
+                "一般英語は語彙や会話に役立ちますが、役指定のアクセントを身につけるには別の練習が必要です。声や方言の専門コーチも選択肢になります。渡英前には就労とオーディション参加について自分に該当する英国政府の公式情報を確認してください。次の審査や招待は契約や就労許可ではありません。",
+                "目指すのは他人のような声ではなく、役に集中できる余裕です。"
+              ]
+            }
+          ]
+        },
+        "ko": {
+          "title": "영어 오디션 준비하기: 언어보다 인물에 집중하는 법",
+          "description": "영국 캐스팅 용어, 영어 이메일 예시, 비용 없이 할 수 있는 연습을 한국어로 소개합니다.",
+          "sections": [
+            {
+              "heading": "억양은 없애야 할 결함이 아니다",
+              "paragraphs": [
+                "화요일 저녁 대본이 도착하고 두 가지 테이크와 자기소개 영상, 목요일 제출을 요구받았다고 생각해 보자. 대사는 이해하지만 캐스팅팀의 기대가 분명하지 않을 수 있다. 영어 자체보다 다른 언어로 일하는 방식에 익숙해지는 문제가 크다.",
+                "캐스팅 디렉터 제임스 피어슨은 Spotlight에서 현장 소통과 연출 지시 이해, 발음을 강조하는 동시에 특정 억양이 배역에 적합할 수 있다고 설명한다. 자신의 출신을 지우기보다 인물의 목소리를 선택하고 상대 배우의 말에 귀 기울이는 것이 중요하다."
+              ]
+            },
+            {
+              "heading": "캐스팅 현장에서 쓰는 단어",
+              "paragraphs": [
+                "Brief는 배역과 제출 지침, sides는 대본 발췌, self-tape는 녹화 오디션이다. Ident 또는 slate는 짧은 신상 소개, reader는 화면 밖에서 상대역을 읽는 사람, eyeline은 시선 방향, take는 한 번의 촬영, recall은 다음 오디션 단계, availability는 가능한 일정이다.",
+                "마감과 시간대, 장면, 억양, 화면 구도, 파일 형식과 이름을 확인한다. Equity는 셀프테이프의 단순함을 강조하고 Spotlight는 소개 영상과 연기를 구분한다. 개별 지침을 따르고 필요한 부분은 질문하자."
+              ]
+            },
+            {
+              "heading": "영어 이메일과 자기소개 예시",
+              "paragraphs": [
+                "가상의 예시다. 지정된 지원 방식과 실제 정보를 사용하고 억양이 이미 명확하게 지정되어 있다면 질문을 생략한다.",
+                "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+                "뜻: 오디션 초대에 감사드립니다. [도시]에 거주하며 [날짜]에 가능합니다. 셀프테이프 링크를 보내드립니다. 자연스러운 억양과 지침에 명시된 억양 중 어느 쪽을 원하시는지 알려 주시겠습니까?",
+                "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+                "이름, 활동 지역, 소속 또는 무소속, 언어와 실제 수준을 말한다. 가능한 일정과 취업 자격은 별개다."
+              ]
+            },
+            {
+              "heading": "돈 들이지 않고 15분 연습",
+              "paragraphs": [
+                "5분간 발음이 어려운 단어보다 인물의 의도가 바뀌는 곳에 표시한다. 상대에게 문을 닫아 달라는 말을 급하게, 정중하게, 두려움을 숨기며 세 가지 방식으로 즉흥 연기한다. 한 가지를 찍고 화면 없이 들어 본다. 인물이 원하는 것이 전달되는가? 소리 없이 보고 상대의 말을 실제로 듣고 있는지도 확인한다.",
+                "휴대폰을 고정하고 배경을 정리하며 눈이 보이도록 빛을 맞춘다. 상대역은 자연스럽게 읽어 달라고 한다. 링크를 검토하고 요청한 자료만 전송한다. 기밀 대본을 온라인 언어 도구에 입력하지 않는다."
+              ]
+            },
+            {
+              "heading": "영어 공부와 특정 억양 훈련은 다르다",
+              "paragraphs": [
+                "일반 영어 학습은 어휘와 대화에 도움이 되지만 역할에 필요한 억양을 다루는 훈련은 다르다. 보이스나 방언 전문 코치의 도움을 고려할 수 있다. 영국에 가기 전 본인 상황에 적용되는 취업 및 오디션 참가 규정을 영국 정부 공식 안내에서 확인한다. 리콜이나 초대는 고용 계약 또는 취업 허가가 아니다.",
+                "목표는 다른 사람처럼 들리는 것이 아니라 인물에 집중할 여유를 되찾는 것이다."
+              ]
+            }
+          ]
+        },
+        "uk": {
+          "title": "Як підготуватися до кастингу англійською: залишити простір для персонажа",
+          "description": "Практичний посібник для україномовних акторів: британська термінологія, приклади англійських листів та безплатні вправи.",
+          "sections": [
+            {
+              "heading": "Акцент не ворог",
+              "paragraphs": [
+                "Уявіть: у вівторок увечері приходить сценарій, потрібні два дублі, коротке представлення й дедлайн у четвер. Репліки зрозумілі, але очікування кастинг-команди не зовсім. Часто проблема не в англійській самій по собі, а у звичаях професії іншою мовою.",
+                "Кастинг-директор Джеймс Пірсон у матеріалі Spotlight наголошує на спілкуванні та розумінні режисерських вказівок, водночас певний акцент може бути саме тим, чого потребує роль. Не обов’язково стирати власне походження: важливо свідомо обирати голос персонажа та чути партнера."
+              ]
+            },
+            {
+              "heading": "Слова, які справді знадобляться",
+              "paragraphs": [
+                "Brief — вимоги до ролі та подання матеріалів; sides — уривки сценарію; self-tape — запис проб; ident або slate — коротке фактичне представлення; reader — партнер, який читає репліки за кадром; eyeline — напрямок погляду; take — дубль; recall — наступний етап проб; availability — доступні дати.",
+                "Перевірте дедлайн і часовий пояс, сцени, акцент, кадрування, формат та назву файлу. Equity радить простоту, Spotlight розрізняє представлення та виконання сцени. Дотримуйтеся конкретних вимог і запитуйте, якщо щось справді незрозуміле."
+              ]
+            },
+            {
+              "heading": "Короткий лист і представлення англійською",
+              "paragraphs": [
+                "Вигаданий приклад. Використовуйте зазначений канал подання та замініть дані на справжні. Якщо акцент уже визначено, питання можна прибрати.",
+                "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+                "Переклад: дякую за запрошення на проби. Я мешкаю в [місто], доступний/доступна [дати]. Ось посилання на запис проб. Чи бажаний мій природний акцент, чи зазначений у вимогах?",
+                "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+                "Назвіть ім’я, місто, агента або самопредставництво, мови та реальний рівень. Доступність і право на роботу — різні речі."
+              ]
+            },
+            {
+              "heading": "П’ятнадцять хвилин без витрат",
+              "paragraphs": [
+                "П’ять хвилин позначайте зміни наміру, а не складні слова. Імпровізуйте з партнером три прохання зачинити двері: терміново, ввічливо, приховуючи страх. Запишіть коротку версію, прослухайте без зображення: чого хоче персонаж? Перегляньте без звуку: чи справді ви слухаєте партнера?",
+                "Закріпіть телефон, оберіть нейтральне тло й освітлення, за якого видно очі. Нехай партнер читає природно. Перевірте посилання, надішліть лише потрібні матеріали, не завантажуйте конфіденційні сценарії в мовні онлайн-інструменти."
+              ]
+            },
+            {
+              "heading": "Англійська мова та робота над акцентом — не одне й те саме",
+              "paragraphs": [
+                "Загальні безплатні ресурси допомагають із лексикою та спілкуванням. Конкретний діалект для ролі потребує окремої практики, іноді з фахівцем із голосу або діалектів. Перед поїздкою перевірте офіційні британські правила працевлаштування та участі у пробах для вашої ситуації. Запрошення чи recall не є контрактом або дозволом на роботу.",
+                "Мета не в тому, щоб звучати як хтось інший, а в тому, щоб залишити достатньо уваги для персонажа."
+              ]
+            }
+          ]
+        },
+        "zh-cn": {
+          "title": "如何准备英语试镜：让角色而不是语言成为焦点",
+          "description": "面向希望参加英国试镜的中文演员：行业术语、英文邮件模板与免费练习。",
+          "sections": [
+            {
+              "heading": "口音不是需要消除的缺点",
+              "paragraphs": [
+                "想象周二晚上收到剧本，要求两种表演版本、简短自我介绍，周四交付。你能读懂台词，却不完全明白选角团队希望看到什么。这往往不是语言能力的问题，而是用另一种语言理解行业工作方式的问题。",
+                "选角导演詹姆斯·皮尔逊在 Spotlight 的建议中强调沟通、理解导演指示和发音，同时指出特定口音也可能正符合角色。与其抹去自己的背景，不如有意识地选择角色的声音，保持对搭档的聆听。"
+              ]
+            },
+            {
+              "heading": "熟悉真实选角用语",
+              "paragraphs": [
+                "Brief 是角色及提交要求；sides 是需要准备的剧本片段；self-tape 是录像试镜；ident 或 slate 是简短事实性自我介绍；reader 是画外读对手台词的人；eyeline 是视线方向；take 是一条录制；recall 是下一轮试镜；availability 是可工作日期。",
+                "认真检查截止时间和时区、场次、口音、构图、文件格式及命名。Equity 的指南强调简洁，Spotlight 区分介绍与表演。遵循具体要求，不明确时再提问。"
+              ]
+            },
+            {
+              "heading": "英文邮件与自我介绍范例",
+              "paragraphs": [
+                "以下是虚构范例，仅通过指定申请渠道提交，并替换为真实信息。如果要求已明确指定口音，就删去询问。",
+                "Subject: [Project] – [Role] – [Name]\nDear [Casting team],\nThank you for the audition invitation. I’m based in [city] and available on [dates]. Please find my self-tape at [link]. Could you confirm whether you would prefer my natural accent or the accent specified in the brief?\nBest wishes,\n[Name]",
+                "中文：感谢邀请我参加试镜。我常驻[城市]，[日期]有空。请查收试镜视频链接。请问您希望我使用自然口音，还是试镜要求中指定的口音？",
+                "Hello, I’m [name]. I’m based in [city], represented by [agent] / self-represented, and I speak [languages] at [level].",
+                "自我介绍包括姓名、所在地、经纪人或自由代表身份、语言和真实水平。档期与合法工作资格是不同的问题。"
+              ]
+            },
+            {
+              "heading": "不花钱的十五分钟练习",
+              "paragraphs": [
+                "先用五分钟标注人物意图的变化，而非难发音的单词。和搭档即兴演出三种请求关门的方式：急切、礼貌、掩饰恐惧。录制一个短版本，先只听声音：角色究竟想得到什么？再静音观看：你是否真的在听对方讲话？",
+                "固定手机，背景整洁，光线让眼睛清晰可见。请搭档自然地读台词。检查链接，只发送所要求的材料，不把保密剧本上传到在线语言工具。"
+              ]
+            },
+            {
+              "heading": "语言学习不等于口音指导",
+              "paragraphs": [
+                "普通英语资源有助于词汇和会话；针对某个角色的特定口音需要不同训练，可考虑专业声音或方言教练。赴英之前，通过英国政府官方指南核对个人工作资格及参加试镜的相关条件。获得下一轮试镜或邀请并不代表聘用或工作许可。",
+                "最终目标不是听起来像另一个人，而是让注意力真正回到角色身上。"
+              ]
+            }
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.spotlight.com/news-and-advice/getting-work/how-to-work-in-the-uk-as-a-foreign-actor/",
+          "support": "Spotlight – Finding Acting Work in the UK as an International Actor"
+        },
+        {
+          "url": "https://www.equity.org.uk/advice-and-support/casting-and-auditions/self-tape-zoom-auditions-guidance",
+          "support": "Equity – Self-tape & Zoom auditions guidance"
+        },
+        {
+          "url": "https://www.spotlight.com/news-and-advice/the-essentials/the-spotlight-guide-to-idents/",
+          "support": "Spotlight – Guide to idents"
+        },
+        {
+          "url": "https://www.spotlight.com/news-and-advice/the-essentials/self-taping-tips-from-casting-directors/",
+          "support": "Spotlight – Casting Directors’ Self-Tape Top Tips"
+        },
+        {
+          "url": "https://www.gov.uk/creative-worker-visa",
+          "support": "GOV.UK – Creative Worker visa"
+        },
+        {
+          "url": "https://www.gov.uk/guidance/visiting-the-uk-as-a-creative-professional-from-a-non-visa-national-country",
+          "support": "GOV.UK – Visiting as a creative professional"
+        }
+      ]
+    },
+    {
+      "kind": "voice",
+      "slug": "home-voiceover-recording-checklist",
+      "title": "The audition starts before you speak: a home voiceover checklist",
+      "description": "A practical, no-cost recording routine for actors, from listening to the room to sending a clean, consent-limited audition.",
+      "sections": [
+        {
+          "heading": "The room is the first instrument",
+          "paragraphs": [
+            "Imagine sending a beautifully restrained intimate read, only for the casting director to hear the refrigerator hum beneath every pause. Before buying a microphone, choose two possible recording locations. Record ten seconds of room tone and one identical sentence in each. Listen back on wired headphones. Close windows, silence notifications, move away from fans and hard reflective surfaces; put a thick blanket behind you to absorb reflections. A blanket cannot soundproof a room. If traffic persists, change the recording time."
+          ]
+        },
+        {
+          "heading": "Make the loudest line your soundcheck",
+          "paragraphs": [
+            "Put the mic on a stable stand, start about 15 cm away with a pop shield and angle it slightly aside if breath hits the capsule. Check which side of your microphone receives sound. Keep the distance consistent, then perform the loudest line at full intensity: adjust input gain so its peaks land around −6 dBFS, comfortably below digital clipping at 0 dBFS. This is recording headroom, not a delivery loudness specification. Use Audacity or an existing recorder; no music, heavy denoising or aggressive processing unless requested."
+          ]
+        },
+        {
+          "heading": "A file a producer can actually use",
+          "paragraphs": [
+            "Suppose the brief asks for a dry mono 48 kHz/24-bit WAV. Set the sample rate and export format accordingly, record 10 seconds of room tone, and save the original before editing. Remove obvious mistakes without cutting natural breaths or syllables; listen to the exported file from start to finish. Name it according to the brief, for example AlexSmith_Narrator_Take1.wav, not ‘final-final2’. A different client might want an MP3 or different loudness; ask if uncertain rather than guessing. Keep a backup and send only the requested takes."
+          ]
+        },
+        {
+          "heading": "Your voice is not a free dataset",
+          "paragraphs": [
+            "Our voice acting jobs desk is a starting point, not an automatic endorsement. Check the casting notice, producer and agreed use before submitting. A request for extensive unrelated sentences, multiple emotional variants for dataset collection or an unlimited synthetic-voice licence deserves separate scrutiny. Ask in writing what will be recorded, how long it will be retained, who may access it, whether AI training, cloning or resale is permitted, and for what compensation. Do not assume ordinary audition consent covers any of those uses. Equity offers guidance and contract support. An actor’s strongest asset is not a microphone: it is a voice they can still control."
+          ]
+        }
+      ],
+      "locales": {
+        "de": {
+          "title": "Das Vorsprechen beginnt vor dem ersten Wort: Checkliste für Sprachaufnahmen zu Hause",
+          "description": "Eine kostenlose Aufnahmeroutine für Schauspielende: vom Hörtest im Raum bis zur sauberen, zweckgebundenen Audiodatei.",
+          "sections": [
+            {
+              "heading": "Der Raum ist das erste Instrument",
+              "paragraphs": [
+                "Man kann eine wunderbar zurückhaltende Szene einsprechen und trotzdem in jeder Pause den Kühlschrank hören. Testen Sie zwei mögliche Aufnahmeorte mit je zehn Sekunden Raumton und demselben Satz. Hören Sie mit kabelgebundenen Kopfhörern ab. Schließen Sie Fenster, deaktivieren Sie Benachrichtigungen, meiden Sie Lüfter und harte Reflexionsflächen. Eine dicke Decke hinter Ihnen dämpft Reflexionen, isoliert aber nicht gegen Straßenlärm. Bei anhaltendem Verkehr hilft ein anderer Aufnahmezeitpunkt."
+              ]
+            },
+            {
+              "heading": "Der lauteste Satz ist der Soundcheck",
+              "paragraphs": [
+                "Das Mikrofon steht fest, zunächst etwa 15 cm entfernt, mit Popschutz; bei Atemgeräuschen etwas seitlich ausrichten. Prüfen Sie die Einsprechseite und halten Sie den Abstand. Sprechen Sie die lauteste Zeile mit voller Energie und regeln Sie die Eingangsverstärkung so, dass Spitzen ungefähr −6 dBFS erreichen, deutlich unter der Übersteuerungsgrenze von 0 dBFS. Das ist Aufnahmereserve, kein verbindlicher Abgabepegel. Audacity oder ein vorhandener Recorder genügt. Keine Musik, starke Rauschunterdrückung oder aggressive Bearbeitung ohne Auftrag."
+              ]
+            },
+            {
+              "heading": "Eine Datei, mit der die Produktion arbeiten kann",
+              "paragraphs": [
+                "Verlangt das Briefing beispielsweise eine trockene Mono-WAV-Datei mit 48 kHz/24 Bit, stellen Sie die Abtastrate und das Exportformat passend ein. Nehmen Sie zehn Sekunden Raumton auf, sichern Sie das Original vor dem Schnitt und entfernen Sie Versprecher, ohne natürliche Atemzüge oder Silben abzuschneiden. Hören Sie die exportierte Datei vollständig ab. Benennen Sie sie nach Vorgabe, etwa AlexSmith_Narrator_Take1.wav. Andere Kunden möchten MP3 oder einen anderen Lautheitspegel; im Zweifel nachfragen. Sichern Sie die Datei und senden Sie nur die verlangten Takes."
+              ]
+            },
+            {
+              "heading": "Ihre Stimme ist kein kostenloser Datensatz",
+              "paragraphs": [
+                "Unser Bereich für Sprachjobs ist ein Ausgangspunkt, keine automatische Empfehlung. Prüfen Sie Ausschreibung, Auftraggeber und vereinbarte Nutzung. Ungewöhnlich viele sachfremde Sätze, emotionale Varianten für Datensammlungen oder unbegrenzte Rechte an synthetischer Stimme verdienen besondere Prüfung. Fragen Sie schriftlich nach Aufnahmezweck, Speicherdauer, Zugriff, KI-Training, Stimmklonen, Weiterverkauf und Vergütung. Die Zustimmung zum Casting umfasst das nicht automatisch. Equity bietet Orientierung und Vertragshilfe. Das wichtigste Arbeitsmittel bleibt die eigene Stimme und die Kontrolle darüber."
+              ]
+            }
+          ]
+        },
+        "fr": {
+          "title": "L’audition commence avant le premier mot : la checklist de l’enregistrement à domicile",
+          "description": "Une routine gratuite pour enregistrer sa voix, contrôler le son et livrer une audition dont l’usage est clairement défini.",
+          "sections": [
+            {
+              "heading": "La pièce est votre premier instrument",
+              "paragraphs": [
+                "Une interprétation tout en retenue peut être gâchée par un réfrigérateur qui ronronne à chaque silence. Testez deux endroits : dix secondes d’ambiance seule, puis la même phrase dans chacun. Réécoutez avec un casque filaire. Fermez les fenêtres, coupez les notifications et éloignez-vous des ventilateurs et des surfaces dures. Une couverture épaisse derrière vous atténue les réflexions, sans insonoriser la pièce. Si la rue reste bruyante, enregistrez à un autre moment."
+              ]
+            },
+            {
+              "heading": "La phrase la plus forte sert de test",
+              "paragraphs": [
+                "Installez le micro sur un pied stable, à environ 15 cm de la bouche avec un filtre anti-pop. Décalez légèrement l’axe si le souffle frappe la capsule. Vérifiez le côté sensible du micro et restez à distance constante. Jouez la réplique la plus forte : réglez le gain pour que les crêtes atteignent environ −6 dBFS, loin de l’écrêtage à 0 dBFS. C’est une marge à l’enregistrement, pas une norme de livraison. Audacity ou votre enregistreur suffit. Pas de musique, de débruitage excessif ni de traitement poussé sans demande."
+              ]
+            },
+            {
+              "heading": "Un fichier directement exploitable",
+              "paragraphs": [
+                "Si le cahier des charges demande un WAV mono sans traitement, à 48 kHz/24 bits, réglez l’échantillonnage et l’export en conséquence. Enregistrez dix secondes d’ambiance, conservez l’original avant montage et retirez les erreurs sans tronquer les respirations naturelles ni les syllabes. Écoutez intégralement le fichier exporté. Respectez le nom demandé, par exemple AlexSmith_Narrator_Take1.wav. Un autre client peut exiger du MP3 ou un autre niveau sonore : posez la question plutôt que de supposer. Gardez une copie et envoyez uniquement les prises demandées."
+              ]
+            },
+            {
+              "heading": "Votre voix n’est pas un jeu de données gratuit",
+              "paragraphs": [
+                "Notre rubrique d’offres d’emploi vocal est un point de départ, pas une caution automatique. Vérifiez l’annonce, le producteur et l’usage convenu. Des dizaines de phrases sans rapport avec le rôle, des variantes émotionnelles destinées à une collecte de données ou une licence illimitée de voix synthétique méritent un examen distinct. Demandez par écrit la finalité, la durée de conservation, les accès, l’autorisation éventuelle d’entraînement d’IA, de clonage, de revente et la rémunération. Le consentement à une audition ne couvre pas automatiquement ces usages. Equity propose des conseils et un accompagnement contractuel. La vraie ressource à protéger, c’est votre voix."
+              ]
+            }
+          ]
+        },
+        "es": {
+          "title": "La audición empieza antes de hablar: lista práctica para grabar voz en casa",
+          "description": "Una rutina gratuita para comprobar la acústica, grabar y entregar una audición limpia con un uso claramente delimitado.",
+          "sections": [
+            {
+              "heading": "La habitación es el primer instrumento",
+              "paragraphs": [
+                "Una interpretación llena de matices puede arruinarse si se oye el frigorífico en cada pausa. Prueba dos lugares: graba diez segundos de ambiente sin hablar y la misma frase en ambos. Escucha con auriculares de cable. Cierra ventanas, silencia notificaciones y aléjate de ventiladores y superficies duras. Una manta gruesa detrás de ti reduce las reflexiones, pero no insonoriza. Si el tráfico persiste, cambia la hora de grabación."
+              ]
+            },
+            {
+              "heading": "La frase más fuerte es la prueba de sonido",
+              "paragraphs": [
+                "Coloca el micro en un soporte estable, a unos 15 cm con filtro antipop; desvíalo ligeramente si el aire golpea la cápsula. Comprueba el lado correcto y mantén la distancia. Interpreta la frase más fuerte a plena intensidad y ajusta la ganancia para que los picos ronden −6 dBFS, lejos de la saturación digital a 0 dBFS. Es margen de grabación, no un nivel de entrega universal. Usa Audacity o tu grabador habitual; no añadas música, reducción de ruido intensa ni procesamiento agresivo salvo petición."
+              ]
+            },
+            {
+              "heading": "Un archivo que la producción pueda utilizar",
+              "paragraphs": [
+                "Si el encargo pide, por ejemplo, un WAV mono sin procesar de 48 kHz/24 bits, configura la frecuencia y el formato de exportación. Graba diez segundos de ambiente, conserva el original antes de editar y elimina los errores sin cortar respiraciones naturales ni sílabas. Revisa todo el archivo exportado. Nómbralo según las instrucciones, por ejemplo AlexSmith_Narrator_Take1.wav. Otro cliente puede pedir MP3 u otro nivel; pregunta si hay dudas. Conserva una copia y envía solo las tomas solicitadas."
+              ]
+            },
+            {
+              "heading": "Tu voz no es un conjunto de datos gratuito",
+              "paragraphs": [
+                "Nuestra sección de empleos de voz es un punto de partida, no un aval automático. Comprueba la convocatoria, quién produce y qué uso se ha acordado. Peticiones de frases extensas ajenas al papel, variantes emocionales para recopilar datos o licencias ilimitadas de voz sintética merecen atención especial. Pregunta por escrito para qué se graba, cuánto se conserva, quién accede, si se permite el entrenamiento de IA, la clonación o reventa y qué remuneración corresponde. El consentimiento para una audición no abarca automáticamente esos usos. Equity ofrece orientación y apoyo contractual. Tu voz y su control son tu principal herramienta."
+              ]
+            }
+          ]
+        },
+        "it": {
+          "title": "Il provino comincia prima della prima parola: come registrare la voce a casa",
+          "description": "Una procedura gratuita per verificare la stanza, registrare e consegnare un provino pulito con limiti d’uso chiari.",
+          "sections": [
+            {
+              "heading": "La stanza è il primo strumento",
+              "paragraphs": [
+                "Una lettura delicata può perdere tutta la sua forza se nelle pause si sente il frigorifero. Provate due postazioni: registrate dieci secondi di rumore ambiente e la stessa frase in entrambe. Riascoltate con cuffie a filo. Chiudete le finestre, disattivate le notifiche, evitate ventole e superfici riflettenti. Una coperta spessa alle vostre spalle attenua i riverberi, ma non insonorizza. Se il traffico continua, cambiate orario."
+              ]
+            },
+            {
+              "heading": "La battuta più forte è la prova del suono",
+              "paragraphs": [
+                "Fissate il microfono su un supporto stabile, a circa 15 cm dalla bocca con un filtro antipop, inclinandolo leggermente se il respiro investe la capsula. Verificate il lato di ripresa e mantenete la distanza. Recitate la battuta più forte e regolate il guadagno affinché i picchi arrivino a circa −6 dBFS, lontano dal clipping a 0 dBFS. È un margine di registrazione, non uno standard di consegna. Basta Audacity o un registratore già disponibile; niente musica, riduzione del rumore pesante o altri trattamenti aggressivi non richiesti."
+              ]
+            },
+            {
+              "heading": "Un file pronto per la produzione",
+              "paragraphs": [
+                "Se il brief chiede un WAV mono non trattato, 48 kHz/24 bit, impostate di conseguenza frequenza di campionamento ed esportazione. Registrate dieci secondi di rumore ambiente, salvate l’originale prima del montaggio ed eliminate gli errori senza tagliare respiri naturali o sillabe. Riascoltate interamente il file esportato. Usate il nome richiesto, per esempio AlexSmith_Narrator_Take1.wav. Altri clienti potrebbero chiedere MP3 o livelli diversi: nel dubbio chiedete. Tenete una copia e inviate solo le take richieste."
+              ]
+            },
+            {
+              "heading": "La vostra voce non è un dataset gratuito",
+              "paragraphs": [
+                "La nostra bacheca delle opportunità vocali è un punto di partenza, non una garanzia. Verificate l’annuncio, il produttore e l’uso pattuito. Lunghe frasi estranee al ruolo, varianti emotive per raccolte dati o licenze illimitate per voci sintetiche richiedono cautela. Chiedete per iscritto scopo, conservazione, accessi, eventuale addestramento dell’IA, clonazione o rivendita e compenso. Il consenso al provino non comprende automaticamente questi usi. Equity fornisce orientamento e assistenza contrattuale. Il valore fondamentale è la voce di cui conservate il controllo."
+              ]
+            }
+          ]
+        },
+        "ja": {
+          "title": "オーディションは声を出す前から始まる：自宅収録チェックリスト",
+          "description": "部屋の音の確認から、使途を明確にした音声ファイルの納品まで、費用をかけずに実践できる手順。",
+          "sections": [
+            {
+              "heading": "最初の楽器は部屋",
+              "paragraphs": [
+                "繊細な芝居ができても、間を取るたびに冷蔵庫の音が聞こえては台無しだ。候補の場所を二つ選び、それぞれで10秒間の環境音と同じ一文を収録し、有線ヘッドホンで聴き比べよう。窓を閉め、通知を切り、ファンや硬い反射面から離れる。背後の厚手の毛布は反響を抑えるが、防音にはならない。交通音が続くなら収録時間を変える。"
+              ]
+            },
+            {
+              "heading": "一番大きな台詞でレベルを決める",
+              "paragraphs": [
+                "マイクを安定したスタンドに固定し、ポップガードを使って口から約15cmを目安にする。息が直接当たるなら少し斜めに向け、音を拾う面を確認して距離を一定に保つ。最も大きな台詞を本番の強さで発し、入力ゲインを調節してピークを約−6 dBFSにする。0 dBFSのクリッピングを避けるための余裕であり、納品音量の規格ではない。Audacityや手持ちの録音機器で十分だ。指定がなければ音楽や過度なノイズ除去、強い加工は加えない。"
+              ]
+            },
+            {
+              "heading": "制作側がすぐ使えるファイルを作る",
+              "paragraphs": [
+                "例えば無加工のモノラルWAV、48 kHz/24ビットが指定されたら、サンプルレートと書き出し形式を合わせる。10秒の環境音を収録し、編集前の原音を保存。言い間違いを取り除く際も、自然な息継ぎや音節まで切らないようにする。書き出したファイルを最初から最後まで聴く。ファイル名は指定に従い、例えば AlexSmith_Narrator_Take1.wav とする。MP3や別のラウドネスを求める案件もあるので、迷ったら確認する。バックアップを残し、指定されたテイクだけ送る。"
+              ]
+            },
+            {
+              "heading": "自分の声は無料の学習データではない",
+              "paragraphs": [
+                "Acting UKの声の仕事情報は出発点であり、案件を保証するものではない。募集内容、制作主体、使用目的を確かめよう。役と無関係な大量の文、データ収集用の感情差分、合成音声の無期限ライセンスは慎重に検討したい。収録目的、保存期間、アクセス権、AI学習・音声クローン・再販売の可否、報酬を書面で確認する。通常のオーディションへの同意がこれらの許諾になるとは限らない。英国の俳優組合Equityにはガイドと契約支援がある。俳優の財産は、自分で管理できる声なのだ。"
+              ]
+            }
+          ]
+        },
+        "ko": {
+          "title": "오디션은 입을 열기 전에 시작된다: 홈 보이스오버 체크리스트",
+          "description": "방의 소리를 확인하고 깨끗한 파일을 녹음해, 사용 범위를 명확히 한 오디션을 제출하는 무료 작업 순서.",
+          "sections": [
+            {
+              "heading": "방이 첫 번째 악기다",
+              "paragraphs": [
+                "아주 섬세한 연기를 해도 대사 사이마다 냉장고 소리가 들리면 소용없다. 두 장소를 골라 각각 10초간의 무음 구간과 똑같은 문장을 녹음하고 유선 헤드폰으로 비교하자. 창문을 닫고 알림을 끄고 팬과 딱딱한 반사면에서 멀어진다. 등 뒤에 두꺼운 담요를 두면 반향은 줄지만 방음이 되지는 않는다. 차 소음이 계속되면 녹음 시간을 바꾼다."
+              ]
+            },
+            {
+              "heading": "가장 큰 대사로 레벨을 맞춘다",
+              "paragraphs": [
+                "마이크를 안정적인 스탠드에 고정하고 팝 필터를 사용해 입에서 약 15cm 떨어뜨린다. 숨이 캡슐에 직접 닿으면 약간 비스듬히 놓고 수음 방향과 거리를 일정하게 유지한다. 가장 큰 대사를 실제 연기 강도로 말하며 입력 게인을 조정해 피크가 약 −6 dBFS에 이르도록 한다. 이는 0 dBFS 클리핑을 피하기 위한 여유이지 납품 음량 규격이 아니다. Audacity나 기존 녹음기로 충분하다. 요청하지 않았다면 음악, 과도한 소음 제거, 강한 음성 처리를 하지 않는다."
+              ]
+            },
+            {
+              "heading": "제작진이 사용할 수 있는 파일",
+              "paragraphs": [
+                "예를 들어 무가공 모노 WAV 48 kHz/24비트를 요구한다면 샘플레이트와 내보내기 형식을 맞춘다. 10초의 룸 톤을 녹음하고 편집 전에 원본을 보관한다. 실수를 제거하되 자연스러운 숨이나 음절을 잘라내지 않는다. 내보낸 파일 전체를 듣고 AlexSmith_Narrator_Take1.wav처럼 지정된 파일명을 사용한다. MP3나 다른 음량을 원하는 의뢰도 있으니 모호하면 확인한다. 백업을 남기고 요청된 테이크만 보낸다."
+              ]
+            },
+            {
+              "heading": "내 목소리는 무료 학습 데이터가 아니다",
+              "paragraphs": [
+                "Acting UK의 보이스 일자리 목록은 시작점이지 보증이 아니다. 공고, 제작자, 합의한 사용 범위를 확인한다. 역할과 상관없는 긴 문장, 데이터 수집용 감정별 변형, 무제한 합성음성 라이선스는 특히 주의할 필요가 있다. 녹음 목적, 보관 기간, 접근 권한, AI 학습·복제·재판매 허용 여부와 보수를 서면으로 묻자. 일반 오디션 동의에 그런 사용이 자동으로 포함되지는 않는다. 영국 배우 노조 Equity는 지침과 계약 지원을 제공한다. 가장 중요한 자산은 스스로 통제할 수 있는 자신의 목소리다."
+              ]
+            }
+          ]
+        },
+        "zh-cn": {
+          "title": "试音在开口之前就开始了：居家配音录音清单",
+          "description": "一套不花钱的工作流程：检查房间声音、录制干净音频，并明确试音录音的使用范围。",
+          "sections": [
+            {
+              "heading": "房间是第一件乐器",
+              "paragraphs": [
+                "即使表演再细腻，每次停顿都能听到冰箱嗡嗡响，也会破坏效果。在两个备选位置分别录下十秒环境底噪，再读同一句话，用有线耳机回听比较。关窗、关闭通知，远离风扇和坚硬的反射面。身后挂一条厚毯子能减少反射，但不能隔音。如果路上的噪声持续存在，就换个时间录音。"
+              ]
+            },
+            {
+              "heading": "用最响的一句台词调电平",
+              "paragraphs": [
+                "将麦克风固定在稳固支架上，使用防喷罩，离嘴约15厘米。如果气流直冲振膜，就略微偏转角度，确认收音的一面并保持距离稳定。按正式表演的力度念出最响的一句，调整输入增益，使峰值约为−6 dBFS，与0 dBFS的数字削波留出距离。这是录音余量，不是通用交付响度标准。Audacity或手头的录音设备即可；除非客户要求，不要加入音乐、过强降噪或重度处理。"
+              ]
+            },
+            {
+              "heading": "交付制作方能直接使用的文件",
+              "paragraphs": [
+                "例如，要求未加工的48 kHz/24位单声道WAV时，就按要求设置采样率和导出格式。录十秒房间底噪，编辑前保留原始文件；剪掉口误但不要伤及自然呼吸和音节。完整回听最终导出的文件，按要求命名，如 AlexSmith_Narrator_Take1.wav。其他客户可能要求MP3或不同响度，不确定就问清楚。保留备份，只发送要求的录音版本。"
+              ]
+            },
+            {
+              "heading": "你的声音不是免费的训练数据",
+              "paragraphs": [
+                "Acting UK的配音工作栏目是求职的起点，而不是对每项工作的保证。提交前核实招募信息、制作方和约定的使用范围。与角色无关的大量长句、用于数据采集的多种情绪版本、无限制的合成声音许可，都值得单独审查。书面询问录音目的、保存期限、访问权限、是否允许AI训练、声音克隆或转售，以及报酬。普通试音同意并不自动包含这些用途。英国演员工会Equity提供相关指导及合同支持。演员最重要的资产，是仍然由自己掌控的声音。"
+              ]
+            }
+          ]
+        },
+        "uk": {
+          "title": "Прослуховування починається до першого слова: чекліст домашнього озвучення",
+          "description": "Безкоштовний порядок дій для запису голосу: від перевірки приміщення до чистої проби з чітко обмеженими правами використання.",
+          "sections": [
+            {
+              "heading": "Кімната — перший інструмент",
+              "paragraphs": [
+                "Навіть тонка, стримана гра може втратити силу, якщо під час пауз гуде холодильник. Випробуйте два місця: запишіть десять секунд фонового звуку й однакове речення в кожному, прослухайте в дротових навушниках. Зачиніть вікна, вимкніть сповіщення, відійдіть від вентиляторів і твердих поверхонь. Товста ковдра за спиною зменшить відбиття звуку, але не забезпечить звукоізоляцію. Якщо транспорт шумить далі, перенесіть запис на інший час."
+              ]
+            },
+            {
+              "heading": "Найгучніша репліка — перевірка рівня",
+              "paragraphs": [
+                "Закріпіть мікрофон на стійкій підставці, почніть із відстані близько 15 см та поп-фільтра. Якщо потік повітря потрапляє на капсуль, змістіть мікрофон трохи вбік. Перевірте його робочий бік і тримайте сталу відстань. Промовте найгучнішу репліку з повною інтенсивністю та налаштуйте підсилення так, щоб піки становили приблизно −6 dBFS, із запасом до кліпінгу на 0 dBFS. Це запас рівня запису, не універсальна вимога до гучності готового файлу. Достатньо Audacity чи наявного рекордера. Без запиту не додавайте музики, надмірного шумозаглушення чи агресивної обробки."
+              ]
+            },
+            {
+              "heading": "Файл, з яким можна працювати",
+              "paragraphs": [
+                "Якщо завдання вимагає, наприклад, необробленого моно WAV 48 кГц/24 біти, відповідно налаштуйте дискретизацію та експорт. Запишіть десять секунд звуку кімнати, збережіть оригінал перед монтажем і видаліть помилки, не обрізаючи природні вдихи та склади. Прослухайте весь експортований файл. Назвіть його згідно з умовами, наприклад AlexSmith_Narrator_Take1.wav. Інший клієнт може вимагати MP3 або іншого рівня гучності — перепитайте, якщо є сумніви. Збережіть резервну копію й надсилайте лише потрібні дублі."
+              ]
+            },
+            {
+              "heading": "Ваш голос — не безкоштовний набір даних",
+              "paragraphs": [
+                "Розділ вакансій озвучення Acting UK — відправна точка, а не автоматична гарантія. Перевіряйте оголошення, продюсера та погоджений спосіб використання запису. Численні фрази, не пов’язані з роллю, емоційні варіанти для збору даних чи необмежена ліцензія на синтетичний голос потребують додаткової уваги. Письмово уточніть мету запису, термін зберігання, доступ, дозвіл на навчання ШІ, клонування чи перепродаж і винагороду. Згода на звичайне прослуховування автоматично не охоплює ці види використання. Британська профспілка Equity надає рекомендації та договірну підтримку. Найважливіший актив актора — голос, контроль над яким залишається у нього."
+              ]
+            }
+          ]
+        }
+      },
+      "sources": [
+        {
+          "url": "https://manual.audacityteam.org/man/record.html",
+          "support": "Audacity: recording guidance"
+        },
+        {
+          "url": "https://www.shure.com/en-GB/insights/home-recording-guide-for-beginners",
+          "support": "Shure: home recording guide"
+        },
+        {
+          "url": "https://www.equity.org.uk/advice-and-support/area-work/audio-artists-hub/a-guide-to-audio-work",
+          "support": "Equity: guide to audio work and AI contracts"
+        }
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "slug": "self-tape-editing-and-compression",
+      "status": "pending",
+      "advertiser": "capcut"
+    },
+    {
+      "slug": "self-tape-editing-and-compression",
+      "status": "pending",
+      "advertiser": "cyberlink"
+    },
+    {
+      "slug": "self-tape-editing-and-compression",
+      "status": "pending",
+      "advertiser": "filmora"
+    },
+    {
+      "slug": "how-to-prepare-for-an-audition-in-english",
+      "status": "pending",
+      "advertiser": "rocket-languages"
+    },
+    {
+      "slug": "home-voiceover-recording-checklist",
+      "status": "pending",
+      "advertiser": "sandisk-europe"
+    }
+  ],
+  "jalbum": {
+    "status": "active",
+    "href": "https://www.tkqlhce.com/click-101970860-13320651",
+    "markets": [
+      "GB",
+      "DE",
+      "FR",
+      "ES",
+      "IT",
+      "JP",
+      "KR",
+      "CN",
+      "UA",
+      "US",
+      "CA"
+    ],
+    "approvalEvidence": "Verified live CJ 27 December 2026; 10% sale, 45-day referral; English creative; no deep links or SEM"
+  }
+}

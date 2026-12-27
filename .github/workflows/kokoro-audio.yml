@@ -181,6 +181,15 @@ jobs:
         run: |
           python3 scripts/voice_launch_seo.py --site _site
           python3 scripts/verify_voice_launch_seo.py --site _site
+      - name: Add reviewed multilingual editorial guides
+        if: steps.mode.outputs.deploy == 'true'
+        run: |
+          if [ -f _site/de/guides/index.html ] && [ -f _site/fr/guides/index.html ] && [ -f _site/es/guides/index.html ] && [ -f _site/it/guides/index.html ] && [ -f _site/ja/guides/index.html ] && [ -f _site/ko/guides/index.html ] && [ -f _site/zh-cn/guides/index.html ] && [ -f _site/uk/guides/index.html ]; then
+            python3 scripts/affiliate_editorial.py --source . --site _site
+            SITE_DIR="$PWD/_site" node --test scripts/test_cj_jalbum_market.mjs
+          else
+            echo "::warning::Affiliate guides held because language build unavailable"
+          fi
       - name: Remove editorial reference panels from public pages
         run: |
           python3 -m unittest discover -s scripts -p 'test_remove_public_sources.py'

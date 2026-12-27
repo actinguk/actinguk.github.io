@@ -78,3 +78,11 @@ Keep the complete nine-language voice cluster indexable. Run the post-localisati
 
 ## Expanded voice register
 Record voice.roleCount only for explicitly advertised individual parts whose count is known. The visible lower bound must remain separate from the number of casting notices and respect the active filters and expiry. Mark ongoing direct freelance recruitment with voice.recruitment=true, and do not count generic roster signups as open roles. For an undated newly verified call, use a conservative editorial expiryOverride no later than seven days from verification; refresh only after checking the original still accepts applicants and update verifiedOn plus the cutoff together. If it is closed or uncertain, allow it to expire. Preserve the exact stated currency and add reviewed pay/location translations at the same time as every new listing.
+
+## Mandatory monetised-article release gate
+
+For any article with an affiliate placement, before merging or publishing:
+1. Confirm the approved partner, page/language eligibility, exact destination, matching editorial context, affiliate disclosure, no self-generated clicks, and SEO/localisation.
+2. Within the article and its callouts, only the approved affiliate offer(s) may be clickable. Keep header, breadcrumb, language and footer navigation. Preserve named source attribution as readable plain text, retain verified source URLs in editorial records, and omit distracting secondary callouts. Do not wrap sentences or paragraphs in links. Give text offers short meaningful anchor text; use only approved accessible banners when appropriate.
+3. Run the technical tests on the final rendered build. Then open the actual rendered article on phone-width and desktop screens, including every localised edition. Inspect the content, disclosure, adjacent prose, visual hierarchy and competing links. Check for contradictory messaging, clipping, awkward line wrapping or misleading endorsement. No country dropdowns or improvised promotion panels.
+4. Save the preview screenshots and visually review them before allowing the publication. A technical pass is not a visual pass. If a preview cannot be inspected, hold the change on a review branch; do not deploy it. After deployment, independently recheck the live routes. The same gate applies to every future monetised article, regardless of scale.

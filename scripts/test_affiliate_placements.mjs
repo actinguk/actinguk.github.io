@@ -12,6 +12,12 @@ test("One highlighted in-prose link, upfront disclosure, no gated or oversized p
  for(const pre of locales){
   const n=fs.readFileSync(root+pre+nord,"utf8"), j=fs.readFileSync(root+pre+portfolio,"utf8");
   const link=n.match(/<a class="affiliate-inline-link"[^>]*>NordPass\*<\/a>/)?.[0];
+  assert.ok(!/href="https:\/\/www\.(?:ncsc\.gov\.uk|equity\.org\.uk)\//.test(n),pre);
+  assert.ok(n.includes("Equity"),pre);
+  const main=n.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+  assert.ok(main,pre);
+  const article=main.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/g,"");
+  assert.equal([...article.matchAll(/<a\b[^>]*href=/g)].length,1,pre);
   assert.ok(link,pre);assert.ok(link.includes(nurl),pre);assert.match(link,/rel="sponsored noopener noreferrer"/);
   const disclosure=n.match(/<p class="affiliate-disclosure">[^<]+<\/p>/)?.[0];assert.ok(disclosure&&n.indexOf(disclosure)<n.indexOf(link),pre);
   assert.ok(!/class="affiliate-card|class="affiliate-end-link|<select\b/.test(n),pre);
@@ -21,6 +27,23 @@ test("One highlighted in-prose link, upfront disclosure, no gated or oversized p
   assert.ok(!j.includes(jurl),pre);
  }
  assert.ok(!track.includes(jurl),"paused affiliate link must not be allowlisted");
+});
+// Guard all current/future monetised article bodies, not just this offer.
+function walk(dir){
+ return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(dir+"/"+e.name):e.name.endsWith(".html")?[dir+"/"+e.name]:[]);
+}
+test("Monetised pages have no competing non-navigation links",()=>{
+ for(const file of walk(root)){
+  const raw=fs.readFileSync(file,"utf8");
+  if(!/<a\b[^>]*data-affiliate=/.test(raw))continue;
+  const main=raw.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+  assert.ok(main,file);
+  const body=main.replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/g,"");
+  for(const a of body.matchAll(/<a\b[^>]*href=[^>]*>/g)){
+   assert.match(a[0],/data-affiliate=/,file+": "+a[0]);
+   assert.match(a[0],/rel="[^"]*\bsponsored\b/,file);
+  }
+ }
 });
 function mock({active=true,consent="allow",webdriver=false,pathname=nord}={}){
  const events=[],listeners={};

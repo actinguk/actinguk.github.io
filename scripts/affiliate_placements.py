@@ -57,8 +57,19 @@ def add_css(raw):
     assert "</head>" in raw
     return raw if link in raw else raw.replace("</head>",link+"</head>",1)
 
+# On monetised pages the only non-navigation click targets are approved offers.
+def compact_citations(raw, locale):
+    for host in ("www.ncsc.gov.uk", "www.equity.org.uk"):
+        pattern=r'<a href="https://'+re.escape(host)+r'/[^"]+"[^>]*>([^<]+)</a>'
+        raw,count=re.subn(pattern,r"\1",raw)
+        assert count in (0,1),(locale,host,count)
+    # Remove secondary callouts, not the site's header, breadcrumbs or footer.
+    raw=re.sub(r'<aside class="side">.*?</aside>','',raw,count=1,flags=re.S)
+    raw=re.sub(r'<section class="section">(?:(?!</section>).)*?<div class="links-grid">.*?</section>','',raw,count=1,flags=re.S)
+    return raw
+
 def nordpass(raw,locale):
-    if 'class="affiliate-inline-link"' in raw:return raw
+    if 'class="affiliate-inline-link"' in raw:return compact_citations(raw,locale)
     m=re.search(r'<section class="affiliate-card"[^>]*>.*?</section>',raw,re.S)
     assert m and raw.count('data-affiliate="nordpass"')==1
     raw=raw[:m.start()]+raw[m.end():]
@@ -75,7 +86,7 @@ def nordpass(raw,locale):
     before,after=template.split("{link}")
     raw=place(raw,end-4," "+esc(before)+link+esc(after))
     assert raw.count('data-affiliate="nordpass"')==1
-    return add_css(raw)
+    return add_css(compact_citations(raw,locale))
 
 def portfolio(raw,locale):
     # Paused: an ineligible or unknown buyer must not see an affiliate link.

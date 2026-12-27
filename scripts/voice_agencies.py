@@ -7,6 +7,12 @@ from urllib.parse import urlsplit
 
 REGIONS=('uk','north-america','europe','asia-pacific','other')
 STATUSES=('open','conditional','closed','unknown')
+AGENCY_LOCATIONS = {'Amsterdam': ('Amsterdam', 'Amsterdam', 'Ámsterdam', 'Amsterdam', 'Амстердам', 'アムステルダム', '암스테르담', '阿姆斯特丹'), 'Auckland': ('Auckland', 'Auckland', 'Auckland', 'Auckland', 'Окленд', 'オークランド', '오클랜드', '奥克兰'), 'Berlin': ('Berlin', 'Berlin', 'Berlín', 'Berlino', 'Берлін', 'ベルリン', '베를린', '柏林'), 'Birmingham, England': ('Birmingham, England', 'Birmingham, Angleterre', 'Birmingham, Inglaterra', 'Birmingham, Inghilterra', 'Бірмінгем, Англія', 'バーミンガム、イングランド', '버밍엄, 잉글랜드', '伯明翰，英格兰'), 'Bristol, England': ('Bristol, England', 'Bristol, Angleterre', 'Bristol, Inglaterra', 'Bristol, Inghilterra', 'Бристоль, Англія', 'ブリストル、イングランド', '브리스톨, 잉글랜드', '布里斯托尔，英格兰'), 'Dallas–Fort Worth, Texas': ('Dallas–Fort Worth, Texas', 'Dallas–Fort Worth, Texas', 'Dallas–Fort Worth, Texas', 'Dallas–Fort Worth, Texas', 'Даллас — Форт-Верт, Техас', 'ダラス・フォートワース、テキサス州', '댈러스·포트워스, 텍사스', '达拉斯—沃思堡，得克萨斯州'), 'Datteln': ('Datteln', 'Datteln', 'Datteln', 'Datteln', 'Даттельн', 'ダッテルン', '다텔른', '达特尔恩'), 'Denver, Colorado': ('Denver, Colorado', 'Denver, Colorado', 'Denver, Colorado', 'Denver, Colorado', 'Денвер, Колорадо', 'デンバー、コロラド州', '덴버, 콜로라도', '丹佛，科罗拉多州'), 'Dublin': ('Dublin', 'Dublin', 'Dublín', 'Dublino', 'Дублін', 'ダブリン', '더블린', '都柏林'), 'Glasgow, Scotland': ('Glasgow, Schottland', 'Glasgow, Écosse', 'Glasgow, Escocia', 'Glasgow, Scozia', 'Глазго, Шотландія', 'グラスゴー、スコットランド', '글래스고, 스코틀랜드', '格拉斯哥，苏格兰'), 'Houston, Texas': ('Houston, Texas', 'Houston, Texas', 'Houston, Texas', 'Houston, Texas', "Г'юстон, Техас", 'ヒューストン、テキサス州', '휴스턴, 텍사스', '休斯敦，得克萨斯州'), 'London': ('London', 'Londres', 'Londres', 'Londra', 'Лондон', 'ロンドン', '런던', '伦敦'), 'London, England': ('London, England', 'Londres, Angleterre', 'Londres, Inglaterra', 'Londra, Inghilterra', 'Лондон, Англія', 'ロンドン、イングランド', '런던, 잉글랜드', '伦敦，英格兰'), 'Los Angeles': ('Los Angeles', 'Los Angeles', 'Los Ángeles', 'Los Angeles', 'Лос-Анджелес', 'ロサンゼルス', '로스앤젤레스', '洛杉矶'), 'Los Angeles · New York': ('Los Angeles · New York', 'Los Angeles · New York', 'Los Ángeles · Nueva York', 'Los Angeles · New York', 'Лос-Анджелес · Нью-Йорк', 'ロサンゼルス・ニューヨーク', '로스앤젤레스 · 뉴욕', '洛杉矶 · 纽约'), 'Los Angeles, California': ('Los Angeles, Kalifornien', 'Los Angeles, Californie', 'Los Ángeles, California', 'Los Angeles, California', 'Лос-Анджелес, Каліфорнія', 'ロサンゼルス、カリフォルニア州', '로스앤젤레스, 캘리포니아', '洛杉矶，加利福尼亚州'), 'Santa Monica, California': ('Santa Monica, Kalifornien', 'Santa Monica, Californie', 'Santa Mónica, California', 'Santa Monica, California', 'Санта-Моніка, Каліфорнія', 'サンタモニカ、カリフォルニア州', '샌타모니카, 캘리포니아', '圣莫尼卡，加利福尼亚州'), 'Sydney and Melbourne': ('Sydney und Melbourne', 'Sydney et Melbourne', 'Sídney y Melbourne', 'Sydney e Melbourne', 'Сідней і Мельбурн', 'シドニー・メルボルン', '시드니 및 멜버른', '悉尼和墨尔本'), 'Sydney · Melbourne · Brisbane': ('Sydney · Melbourne · Brisbane', 'Sydney · Melbourne · Brisbane', 'Sídney · Melbourne · Brisbane', 'Sydney · Melbourne · Brisbane', 'Сідней · Мельбурн · Брисбен', 'シドニー・メルボルン・ブリスベン', '시드니 · 멜버른 · 브리즈번', '悉尼 · 墨尔本 · 布里斯班'), 'Tokyo and Osaka': ('Tokio und Osaka', 'Tokyo et Osaka', 'Tokio y Osaka', 'Tokyo e Osaka', 'Токіо й Осака', '東京・大阪', '도쿄 및 오사카', '东京和大阪'), 'Toronto · Montreal · New York': ('Toronto · Montréal · New York', 'Toronto · Montréal · New York', 'Toronto · Montreal · Nueva York', 'Toronto · Montréal · New York', 'Торонто · Монреаль · Нью-Йорк', 'トロント・モントリオール・ニューヨーク', '토론토 · 몬트리올 · 뉴욕', '多伦多 · 蒙特利尔 · 纽约'), 'UK · London': ('London', 'Londres', 'Londres', 'Londra', 'Лондон', 'ロンドン', '런던', '伦敦'), 'Vancouver': ('Vancouver', 'Vancouver', 'Vancouver', 'Vancouver', 'Ванкувер', 'バンクーバー', '밴쿠버', '温哥华'), 'Vancouver · Toronto': ('Vancouver · Toronto', 'Vancouver · Toronto', 'Vancouver · Toronto', 'Vancouver · Toronto', 'Ванкувер · Торонто', 'バンクーバー・トロント', '밴쿠버 · 토론토', '温哥华 · 多伦多'), 'Vancouver · Toronto · Calgary': ('Vancouver · Toronto · Calgary', 'Vancouver · Toronto · Calgary', 'Vancouver · Toronto · Calgary', 'Vancouver · Toronto · Calgary', 'Ванкувер · Торонто · Калгарі', 'バンクーバー・トロント・カルガリー', '밴쿠버 · 토론토 · 캘거리', '温哥华 · 多伦多 · 卡尔加里')}
+
+def localized_location(value,locale):
+    locales=("de","fr","es","it","uk","ja","ko","zh-cn")
+    return AGENCY_LOCATIONS[value][locales.index(locale)] if locale in locales and value in AGENCY_LOCATIONS else value
+
 SPECIALISMS=('commercial','animation','games','audiobooks','dubbing','narration','corporate','general','multilingual','audio-drama')
 # Fixed labels: controls, region names, submission states, then voice specialisms.
 LABELS={
@@ -97,7 +103,7 @@ def country_label(code,locale):return COUNTRIES[code][list(LABELS).index(locale)
 def select(field,label,options,alltext):
     if len(options)<2:return ''
     opts=f'<option value="all">{esc(alltext)}</option>'+''.join(f'<option value="{esc(k)}">{esc(v)}</option>' for k,v in options)
-    return f'<label>{esc(label)}<select aria-controls="voice-agency-grid" data-agency-filter="{field}">{opts}</select></label>'
+    return f'<label><span id="voice-agency-filter-label-{field}">{esc(label)}</span><select aria-labelledby="voice-agency-filter-label-{field}" aria-controls="voice-agency-grid" data-agency-filter="{field}">{opts}</select></label>'
 def render(data,locale,date_label):
     labels=LABELS[locale]
     records=sorted(data['records'],key=lambda x:(REGIONS.index(x['region']),STATUSES.index(x['status']),x['country'],x['name'].casefold()))
@@ -110,16 +116,16 @@ def render(data,locale,date_label):
     for x in records:
         attrs=' '.join(f'data-agency-{f}="{esc(x[f])}"' for f in ('region','country','status'))+f' data-agency-specialisms="{esc(" ".join(x["specialisms"]))}"'
         status=labels[17+STATUSES.index(x['status'])]
-        links=f'<a href="{esc(x["website"])}" target="_blank" rel="noopener noreferrer">{esc(labels[7])}</a>'
+        links=f'<a aria-label="{esc(labels[7])} — {esc(x["name"])}" href="{esc(x["website"])}" target="_blank" rel="noopener noreferrer">{esc(labels[7])}</a>'
         if x['applicationUrl']:
             linklabel=labels[8 if x['status'] in ('open','conditional') else 9]
-            links+=f'<a href="{esc(x["applicationUrl"])}" target="_blank" rel="noopener noreferrer">{esc(linklabel)}</a>'
+            links+=f'<a aria-label="{esc(linklabel)} — {esc(x["name"])}" href="{esc(x["applicationUrl"])}" target="_blank" rel="noopener noreferrer">{esc(linklabel)}</a>'
         specs=', '.join(labels[21+SPECIALISMS.index(y)] for y in x['specialisms'])
         specrow=f'<li>{esc(labels[11])}: {esc(specs)}</li>' if specs else ''
         place=country_label(x["country"],locale)
-        if x["location"] not in ("UK","United Kingdom",COUNTRIES[x["country"]][0]):place=x["location"]+" · "+place
-        cards.append(f'<article id="agency-{esc(x["id"])}" class="voice-agency-card" {attrs}><h3>{esc(x["name"])}</h3><p class="voice-agency-location">{esc(place)}</p><p class="voice-agency-badge">{esc(status)}</p><p>{esc(x["summary"][locale])}</p><ul class="voice-agency-meta">{specrow}<li>{esc(labels[10])}: <time datetime="{esc(x["verifiedOn"])}">{esc(date_label(x["verifiedOn"],locale))}</time></li></ul><div class="voice-agency-links">{links}</div></article>')
-    return f'<div data-agency-rendered="true"><p>{esc(labels[6])}</p><p id="voice-agency-count" role="status">{esc(labels[4])}: <span data-agency-count>{len(cards)}</span></p>{controls}<p id="voice-agency-empty" hidden>{esc(labels[5])}</p><div id="voice-agency-grid">{"".join(cards)}</div></div>'
+        if x["location"] not in ("UK","United Kingdom",COUNTRIES[x["country"]][0]):place=localized_location(x["location"],locale)+" · "+place
+        cards.append(f'<article id="agency-{esc(x["id"])}" class="voice-agency-card" {attrs}><h3 id="agency-title-{esc(x["id"])}">{esc(x["name"])}</h3><p class="voice-agency-location">{esc(place)}</p><p class="voice-agency-badge">{esc(status)}</p><p>{esc(x["summary"][locale])}</p><ul class="voice-agency-meta">{specrow}<li>{esc(labels[10])}: <time datetime="{esc(x["verifiedOn"])}">{esc(date_label(x["verifiedOn"],locale))}</time></li></ul><div class="voice-agency-links">{links}</div></article>')
+    return f'<div data-agency-rendered="true"><p>{esc(labels[6])}</p><p id="voice-agency-count" role="status" aria-live="polite" aria-atomic="true">{esc(labels[4])}: <span data-agency-count>{len(cards)}</span></p>{controls}<p id="voice-agency-empty" hidden>{esc(labels[5])}</p><div id="voice-agency-grid">{"".join(cards)}</div></div>'
 def transform(page,data,locale,date_label):
     if 'data-agency-rendered="true"' in page:raise ValueError('Agency overlay applied twice')
     output,n=SLOT.subn(lambda m:m[1]+render(data,locale,date_label),page,count=1)

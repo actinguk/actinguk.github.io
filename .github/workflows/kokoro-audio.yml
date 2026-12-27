@@ -167,6 +167,7 @@ jobs:
           node --test scripts/test_voice_agencies_browser.test.mjs
           python3 -m unittest discover -s scripts -p 'test_render_opportunity_batch.py'
           python3 -m unittest discover -s scripts -p 'test_voice_jobs.py'
+          python3 -m unittest discover -s scripts -p 'test_voice_localization.py'
           python3 -m unittest discover -s scripts -p 'test_voice_agencies.py'
           python3 -m unittest discover -s scripts -p 'test_voice_editorial.py'
           python3 scripts/render-opportunity-batch.py --source . --site _site
@@ -175,6 +176,11 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_voice_sitemap.py'
           python3 scripts/voice_sitemap.py --site _site
           python scripts/expire_jobs.py --source . --site _site
+      - name: Polish and validate the voice desk search graph
+        if: steps.mode.outputs.deploy == 'true'
+        run: |
+          python3 scripts/voice_launch_seo.py --site _site
+          python3 scripts/verify_voice_launch_seo.py --site _site
       - name: Remove editorial reference panels from public pages
         run: |
           python3 -m unittest discover -s scripts -p 'test_remove_public_sources.py'

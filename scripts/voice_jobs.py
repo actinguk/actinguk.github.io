@@ -28,6 +28,18 @@ LABELS = {
 'zh-cn': ['全部','录音地点','配音类型','经验','开放中的有薪机会','没有符合筛选条件的开放岗位。','Acting UK 核对了原始招聘公告，但未独立审查雇主。申请前请确认报酬、条款和资格。','公告所列报酬','查看原公告并申请','截止日期','未公布截止日期，请确认仍接受申请','来源核对日期','原文表述',
 '远程','录音棚 / 现场','混合方式','未说明','动画','广播剧','有声书','广告','译制配音','游戏','旁白','其他声音表演','不限经验水平','欢迎初学者','需要专业经验','未说明','AI / 声音使用','明确禁止 AI 使用','AI 使用须遵守所列授权条款','要求使用 AI，请仔细核对条款','未说明，请在合同中确认'],
 }
+PAY_TRANSLATIONS = {'US$350–1,800 flat per role': ('350–1.800 US$ pauschal pro Rolle', '350–1 800 $ US forfaitaires par rôle', '350–1.800 US$ fijos por papel', '350–1.800 US$ a forfait per ruolo', '350–1 800 дол. США фіксовано за роль', '1役につき350～1,800米ドルの固定報酬', '배역당 350~1,800달러(미국) 정액', '每个角色固定报酬350–1,800美元'), '$200/hour (currency not specified)': ('200 $ pro Stunde (Währung nicht angegeben)', '200 $/heure (devise non précisée)', '200 $/hora (moneda no especificada)', '200 $/ora (valuta non indicata)', '200 $/година (валюту не вказано)', '1時間200ドル（通貨の指定なし）', '시간당 200달러(통화 미표기)', '每小时 $200（未注明货币种类）'), 'US$600': ('600 US$', '600 $ US', '600 US$', '600 US$', '600 дол. США', '600米ドル', '600달러(미국)', '600美元'), 'Paid; rate not published': ('Bezahlt; Satz nicht veröffentlicht', 'Rémunéré ; tarif non publié', 'Remunerado; tarifa no publicada', 'Retribuito; compenso non pubblicato', 'Оплачувана робота; ставка не оприлюднена', '有給、報酬額は未公表', '유급, 보수 금액 미공개', '有报酬，金额未公布'), '$1 per line; $25 minimum (currency not specified)': ('1 $ pro Zeile; mindestens 25 $ (Währung nicht angegeben)', '1 $ par réplique ; minimum 25 $ (devise non précisée)', '1 $ por línea; mínimo 25 $ (moneda no especificada)', '1 $ a battuta; minimo 25 $ (valuta non indicata)', '1 $ за репліку; щонайменше 25 $ (валюту не вказано)', '1台詞1ドル、最低25ドル（通貨の指定なし）', '대사 1줄당 1달러, 최소 25달러(통화 미표기)', '每句 $1，最低 $25（未注明货币种类）'), '€250–300 flat': ('250–300 € pauschal', '250–300 € forfaitaires', '250–300 € fijos', '250–300 € a forfait', '250–300 євро фіксовано', '250～300ユーロの固定報酬', '250~300유로 정액', '固定报酬250–300欧元'), 'US$700 lead; US$50 supporting': ('700 US$ Hauptrolle; 50 US$ Nebenrolle', '700 $ US rôle principal ; 50 $ US rôle secondaire', '700 US$ papel principal; 50 US$ papel secundario', '700 US$ ruolo principale; 50 US$ ruolo secondario', '700 дол. США за головну роль; 50 дол. США за другорядну', '主役700米ドル、脇役50米ドル', '주연 700달러(미국), 조연 50달러(미국)', '主角700美元；配角50美元')}
+ANON_EMPLOYER = ('Unabhängiger Entwickler (Name nicht veröffentlicht)', 'Développeur indépendant (nom non publié)', 'Desarrollador independiente (nombre no publicado)', 'Sviluppatore indipendente (nome non pubblicato)', 'Незалежний розробник (ім’я не оприлюднене)', '個人開発者（名前非公開）', '독립 개발자(이름 미공개)', '独立开发者（姓名未公开）')
+LOCALE_ORDER=('de','fr','es','it','uk','ja','ko','zh-cn')
+def localized_pay(x,locale):
+    value=x["voice"]["pay"]
+    return PAY_TRANSLATIONS[value][LOCALE_ORDER.index(locale)] if locale in LOCALE_ORDER and value in PAY_TRANSLATIONS else value
+def localized_org(x,locale):
+    value=x["organization"]
+    if value=="Independent developer (name not published)" and locale in LOCALE_ORDER:
+        return ANON_EMPLOYER[LOCALE_ORDER.index(locale)]
+    return value
+
 MODES=('remote','studio','hybrid','unspecified')
 TYPES=('animation','audio-drama','audiobook','commercial','dubbing','game','narration','other')
 EXPERIENCE=('open','beginner','professional','unspecified')
@@ -73,17 +85,20 @@ def render_card(x,cut,kind,locale,labels,checked,titles,copies,date_label,local_
     attrs=' '.join(f'data-voice-{k}="{e(v[k])}"' for k in ('mode','type','experience'))
     date=x.get('date')
     deadline=(e(labels[9])+': <time datetime="'+e(date)+'">'+e(date_label(date,locale)+(' · '+x['time']+' '+uk_time[locale] if x.get('time') else ''))+'</time>') if date else e(labels[10])
-    rows=[f'{e(labels[1])}: {e(labels[13+MODES.index(v["mode"])])} · {e(local_place(x["location"],locale))}',
+    mode=labels[13+MODES.index(v["mode"])]
+    location=local_place(x["location"],locale)
+    place=mode if mode==location else (location if x["location"]=="Remote, including UK" else mode+" · "+location)
+    rows=[f'{e(labels[1])}: {e(place)}',
           f'{e(labels[2])}: {e(labels[17+TYPES.index(v["type"])])}',
           f'{e(labels[3])}: {e(labels[25+EXPERIENCE.index(v["experience"])])}',
-          f'{e(labels[7])}: {e(v["pay"])}'+(' ('+e(labels[12])+')' if locale!='en' else ''),
+          f'{e(labels[7])}: {e(localized_pay(x,locale))}'+(' ('+e(labels[12])+')' if locale!='en' and v["pay"] not in PAY_TRANSLATIONS else ''),
           deadline,
           f'{e(labels[29])}: {e(labels[30+AI.index(v["ai"])])}',
           f'{e(labels[11])}: <time datetime="{e(v.get("verifiedOn",checked))}">{e(date_label(v.get("verifiedOn",checked),locale))}</time>']
     return (f'<article id="voice-{e(key)}" class="voice-job-card" data-job-kind="casting" data-job-expires="{cut}" data-job-expiry-kind="{kind}" {attrs}>'
-            f'<h4>{e(title)}</h4><p class="voice-job-company">{e(x["organization"])}</p>'
+            f'<h4 id="voice-title-{e(key)}">{e(title)}</h4><p class="voice-job-company">{e(localized_org(x,locale))}</p>'
             '<ul class="voice-job-meta">'+''.join('<li>'+r+'</li>' for r in rows)+'</ul>'
-            f'<p>{e(summary)}</p><p><a class="voice-job-apply" href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(labels[8])}</a></p></article>')
+            f'<p>{e(summary)}</p><p><a class="voice-job-apply" aria-label="{e(labels[8])} — {e(title)}" href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(labels[8])}</a></p></article>')
 def transform(page,data,locale,titles,copies,now,expire,date_label,local_place,uk_time):
     if 'data-voice-rendered="true"' in page:raise ValueError('Voice board overlay applied twice')
     labels=LABELS[locale]; available=selection(data,expire,now)
@@ -92,10 +107,10 @@ def transform(page,data,locale,titles,copies,now,expire,date_label,local_place,u
         seen={x['voice'][group] for _,x,_ in available}
         if len(seen)<2:continue
         options=f'<option value="all">{e(labels[0])}</option>'+''.join(f'<option value="{k}">{e(labels[offset+j])}</option>' for j,k in enumerate(keys) if k in seen)
-        filters.append(f'<label>{e(labels[i])}<select aria-controls="voice-job-grid" data-voice-filter="{group}">{options}</select></label>')
+        filters.append(f'<label><span id="voice-job-filter-label-{group}">{e(labels[i])}</span><select aria-labelledby="voice-job-filter-label-{group}" aria-controls="voice-job-grid" data-voice-filter="{group}">{options}</select></label>')
     controls='<div class="voice-job-filters" data-voice-filters hidden>'+''.join(filters)+'</div>'
     cards=''.join(render_card(x,cut,kind,locale,labels,data['checked'],titles,copies,date_label,local_place,uk_time) for cut,x,kind in available)
-    rendered=(f'<div data-voice-rendered="true"><p>{e(labels[6])}</p><p id="voice-job-count" role="status">{e(labels[4])}: <span data-voice-count>{len(available)}</span></p>'
+    rendered=(f'<div data-voice-rendered="true"><p>{e(labels[6])}</p><p id="voice-job-count" role="status" aria-live="polite" aria-atomic="true">{e(labels[4])}: <span data-voice-count>{len(available)}</span></p>'
               +controls+f'<p id="voice-filter-empty"'+(' hidden' if available else '')+'>'+e(labels[5])+'</p><div id="voice-job-grid">'+cards+'</div></div>')
     output,n=MAIN.subn(lambda m:m[1]+rendered+m[2],page,count=1)
     if n!=1:

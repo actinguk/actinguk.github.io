@@ -98,7 +98,8 @@ def html_page(r,locale,date_value,langs):
         image_meta=f'<meta property="og:image" content="{esc(ORIGIN+im["path"])}">\n<meta property="og:image:alt" content="{esc(alt)}">\n'
         schema["@graph"][0]["image"]=ORIGIN+im["path"]
         dims=(f' width="{int(im["width"])}" height="{int(im["height"])}"' if im.get("width") and im.get("height") else "")
-        figure=f'<figure class="voice-story-image"><img src="{esc(im["path"])}" alt="{esc(alt)}"{dims} loading="lazy"><figcaption>{esc(caption)} · <a href="{esc(im["source"])}" target="_blank" rel="noopener noreferrer">{esc(credit)}</a> · <a href="{esc(im["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(im["license"])}</a></figcaption></figure>'
+        license_label=({"de":"Gemeinfrei","fr":"Domaine public","es":"Dominio público","it":"Pubblico dominio","uk":"Суспільне надбання","ja":"パブリックドメイン","ko":"퍼블릭 도메인","zh-cn":"公有领域"}.get(locale,im["license"]) if im["license"]=="Public domain" else im["license"])
+        figure=f'<figure class="voice-story-image"><img src="{esc(im["path"])}" alt="{esc(alt)}"{dims} loading="lazy"><figcaption>{esc(caption)} · <a href="{esc(im["source"])}" target="_blank" rel="noopener noreferrer">{esc(credit)}</a> · <a href="{esc(im["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(license_label)}</a></figcaption></figure>'
     body=""
     refs=r.get("references",{})
     for si,sec in enumerate(sects):
@@ -215,7 +216,12 @@ def overlay(site,data):
                     target.write_text(article_raw.replace("</head>",block+"</head>",1),encoding="utf-8")
                 thumbnail=""
                 if im:
-                    thumbnail=f'<img class="voice-editorial-thumb" src="{esc(im["path"])}" alt="" loading="lazy" decoding="async" width="160" height="100">'
+                    # Use a small, uncropped derivative when present; keep the original
+                    # photograph on the article and in its social/search metadata.
+                    original=Path(im["path"])
+                    thumb=original.with_name(original.stem+"-thumb"+original.suffix).as_posix()
+                    src=thumb if (site/thumb.lstrip("/")).is_file() else im["path"]
+                    thumbnail=f'<img class="voice-editorial-thumb" src="{esc(src)}" alt="" loading="lazy" decoding="async" width="160" height="100">'
                 cards+=f'<div class="voice-editorial-card"><a href="{esc(route)}">{thumbnail}<span>{esc(m.title.strip())}</span></a><p>{esc(m.description)}</p></div>'
             if cards:
                 pattern=r'(<section\b[^>]*\bid="'+category+r'"[^>]*>.*?)(</section>)'

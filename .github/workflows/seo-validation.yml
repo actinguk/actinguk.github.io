@@ -26,7 +26,7 @@ jobs:
         run: python3 scripts/validate_seo.py
   browser:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v5
       - name: Install browser test dependency
@@ -40,12 +40,15 @@ jobs:
           python3 scripts/i18n/publish-languages.py --source "$PWD" --site "$SITE_DIR"
           python3 -m unittest discover -s scripts -p 'test_render_opportunity_batch.py'
           python3 -m unittest discover -s scripts -p 'test_voice_jobs.py'
+          python3 -m unittest discover -s scripts -p 'test_voice_localization.py'
           python3 -m unittest discover -s scripts -p 'test_voice_agencies.py'
           python3 -m unittest discover -s scripts -p 'test_voice_editorial.py'
           python3 scripts/render-opportunity-batch.py --source "$PWD" --site "$SITE_DIR"
           python3 scripts/voice_editorial.py overlay --source . --site "$SITE_DIR"
           python3 -m unittest discover -s scripts -p 'test_voice_sitemap.py'
           python3 scripts/voice_sitemap.py --site "$SITE_DIR"
+          python3 scripts/voice_launch_seo.py --site "$SITE_DIR"
+          python3 scripts/verify_voice_launch_seo.py --site "$SITE_DIR"
           python3 scripts/expire_jobs.py --source "$PWD" --site "$SITE_DIR"
           python3 scripts/remove_public_sources.py --site "$SITE_DIR"
           python3 scripts/remove_public_sources.py --site "$SITE_DIR" --check
@@ -57,3 +60,4 @@ jobs:
           trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ > /dev/null && break; sleep 1; done
           SITE_BASE=http://127.0.0.1:8765 node scripts/check_browser.mjs
+          SITE_BASE=http://127.0.0.1:8765 node scripts/check_voice_launch_browser.mjs

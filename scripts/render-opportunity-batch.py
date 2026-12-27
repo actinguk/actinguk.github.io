@@ -126,7 +126,9 @@ def date_label(iso, locale):
     return d.strftime("%d/%m/%Y")
 
 def pay_label(x, locale):
-    if x.get("voice"): return x["voice"]["pay"]
+    if x.get("voice"):
+        from voice_jobs import localized_pay
+        return localized_pay(x,locale)
     txt=x["summary"]
     m=MONEY.search(txt)
     labs=LOCAL[locale]
@@ -197,6 +199,8 @@ def render_card(x, locale, translations, copy, checked, original=None):
         raise ValueError(f"Missing reviewed title: {locale} {x['id']}")
     
     loc=local_place(x["location"],locale)
+    from voice_jobs import localized_org
+    organization=localized_org(x,locale) if x.get("voice") else x["organization"]
     original_body=original
     if mh:
         # Keep existing photographs, translated text and all linked material. Preserve the
@@ -226,7 +230,7 @@ def render_card(x, locale, translations, copy, checked, original=None):
         if date:details+=f'<p class="opportunity-added">{esc(ADDED[locale])}: <time datetime="{added}">{esc(date_label(added,locale))}</time></p>'
     return (f'<article class="tile opportunity-card" id="{esc(x["id"])}" data-job-expires="{expiry}" data-job-expiry-kind="{expiry_kind}" data-job-kind="{esc(x["kind"])}">'
             '<details class="opportunity-details"><summary>'
-            f'<span class="opportunity-head"><strong>{esc(title)}</strong><span> · {esc(x["organization"])}</span></span>'
+            f'<span class="opportunity-head"><strong>{esc(title)}</strong><span> · {esc(organization)}</span></span>'
             f'<span class="opportunity-meta">{esc(pay_label(x,locale))} <span aria-hidden="true">·</span> {deadline}</span>'
             f'</summary><div class="opportunity-body">{details}</div></details></article>')
 

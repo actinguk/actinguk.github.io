@@ -55,6 +55,7 @@ jobs:
           python -m unittest discover -s scripts -p 'test_editorial_dates.py'
           python -m unittest discover -s scripts -p 'test_build_audio_probe.py'
           python -m unittest discover -s scripts -p 'test_voice_audio.py'
+          python -m unittest discover -s scripts -p 'test_accent_editorial.py'
       - name: Restore model cache
         uses: actions/cache@v5
         with:
@@ -126,6 +127,8 @@ jobs:
         run: |
           node --test scripts/render-home-edition.test.mjs
           node scripts/render-home-edition.mjs _site/index.html _site/news/editorial-index.json
+      - name: Prepare English accent feature for Kokoro narration
+        run: python3 scripts/accent_editorial.py prepare --source . --site _site
       - name: Generate and validate narration
         id: narration
         if: steps.dependencies.outcome == 'success'
@@ -187,8 +190,10 @@ jobs:
           if [ -f _site/de/guides/index.html ] && [ -f _site/fr/guides/index.html ] && [ -f _site/es/guides/index.html ] && [ -f _site/it/guides/index.html ] && [ -f _site/ja/guides/index.html ] && [ -f _site/ko/guides/index.html ] && [ -f _site/zh-cn/guides/index.html ] && [ -f _site/uk/guides/index.html ]; then
             python3 scripts/affiliate_editorial.py --source . --site _site
             SITE_DIR="$PWD/_site" node --test scripts/test_cj_jalbum_market.mjs
+            python3 scripts/accent_editorial.py overlay --source . --site _site
           else
             echo "::warning::Affiliate guides held because language build unavailable"
+            python3 scripts/accent_editorial.py fallback --source . --site _site
           fi
       - name: Remove editorial reference panels from public pages
         run: |
@@ -253,8 +258,10 @@ jobs:
                   assert m['articles'], 'No audio entries'
                   expected_voice = {'/voice-acting-jobs/'+s+'.html' for s in ('voice-acting-pay-uk','video-game-voice-acting','ai-voice-cloning-performer-rights-uk','hitchcock-blackmail-1929-history-of-voice-acting')}
                   assert {row['article'] for row in m['articles'] if row['article'].startswith('/voice-acting-jobs/')} == expected_voice, 'Voice narration set incomplete or unexpected'
+                  accent = "/guides/should-actors-keep-their-natural-accent.html"
+                  assert sum(row["article"] == accent for row in m["articles"]) == 1, "Missing accent MP3"
                   for row in m['articles']:
-                      if row['article'] not in expected_voice: continue
+                      if row['article'] not in (expected_voice | {accent}): continue
                       for locale in ('de','fr','es','it','uk','ja','ko','zh-cn'):
                           with fetch('/'+locale+row['article']) as r:
                               page=r.read().decode()

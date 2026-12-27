@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 from editorial_dates import normalise_text
-from voice_audio import VOICE_ROUTES, supported_route, eligible_route
+from voice_audio import EVERGREEN_ROUTES, supported_route, eligible_route
 
 VOICE = os.getenv("KOKORO_VOICE", "bf_isabella")
 VERSION = "kokoro-0.9.4-v1-0-64k-v2"
@@ -229,7 +229,7 @@ def main():
                 eligible.append((path,soup,hero,published,parts))
     # Explicit evergreen paths only: retry every future build, never narrate hub or locale text.
     if not args.limit:
-        for route in sorted(VOICE_ROUTES):
+        for route in sorted(EVERGREEN_ROUTES):
             path=args.site/route.lstrip("/")
             if not path.is_file():continue
             item=extract(path,voice_editorial=True)
@@ -260,7 +260,7 @@ def main():
                 fallback["href"]=row["audio"]
         else:
             attach(soup,hero,row["audio"],row["duration_seconds"])
-        if row["article"] in VOICE_ROUTES:
+        if row["article"] in EVERGREEN_ROUTES:
             block=hero.select_one(".article-audio")
             if block and not block.select_one(".voice-audio-language"):
                 caption=soup.new_tag("p",attrs={"class":"voice-audio-language"})

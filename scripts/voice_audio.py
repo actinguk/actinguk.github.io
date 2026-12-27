@@ -11,6 +11,8 @@ VOICE_ROUTES = frozenset("/voice-acting-jobs/"+s+".html" for s in (
     "ai-voice-cloning-performer-rights-uk",
     "hitchcock-blackmail-1929-history-of-voice-acting",
 ))
+GUIDE_ROUTES = frozenset({"/guides/should-actors-keep-their-natural-accent.html"})
+EVERGREEN_ROUTES = VOICE_ROUTES | GUIDE_ROUTES
 MP3 = re.compile(r"/assets/audio/[a-f0-9]{64}\.mp3\Z")
 LABELS = {
     "de": ("Englische Audiofassung", "Artikel auf Englisch anhören", "MP3 auf Englisch"),
@@ -24,10 +26,10 @@ LABELS = {
 }
 
 def supported_route(route):
-    return route in VOICE_ROUTES or re.fullmatch(r"/(?:news|london-fringe-theatre)/[a-z0-9-]+\.html",route) is not None
+    return route in EVERGREEN_ROUTES or re.fullmatch(r"/(?:news|london-fringe-theatre)/[a-z0-9-]+\.html",route) is not None
 
 def eligible_route(route,published,today,preserved):
-    return supported_route(route) and (route in preserved or published==today or (route in VOICE_ROUTES and published<=today))
+    return supported_route(route) and (route in preserved or published==today or (route in EVERGREEN_ROUTES and published<=today))
 
 def localized_players(site):
     """Enhance only published translations and only when their corresponding English MP3 exists."""

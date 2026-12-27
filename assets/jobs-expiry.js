@@ -11,6 +11,34 @@
   const empty = document.getElementById('paid-filter-empty');
   const buttons = filterBar ? [...filterBar.querySelectorAll('button[data-job-filter]')] : [];
   let filter = 'paid';
+  const voiceBoard = document.getElementById('voice-job-grid');
+  const voiceBar = document.querySelector('[data-voice-filters]');
+  const voiceEmpty = document.getElementById('voice-filter-empty');
+  const voiceCount = document.getElementById('voice-job-count');
+  const voiceFilters = voiceBar ? [...voiceBar.querySelectorAll('select[data-voice-filter]')] : [];
+  function updateVoice() {
+    if (!voiceBoard) return;
+    const cards = [...voiceBoard.querySelectorAll('article[data-job-expires]')];
+    for (const select of voiceFilters) {
+      const field = select.getAttribute('data-voice-filter');
+      const available = new Set(cards.map(card => card.getAttribute('data-voice-' + field)));
+      for (const option of select.options) option.disabled = option.value !== 'all' && !available.has(option.value);
+      if (select.selectedOptions[0]?.disabled) select.value = 'all';
+      const label = select.closest('label');
+      if (label) label.hidden = available.size < 2;
+    }
+    let matches = 0;
+    for (const card of cards) {
+      card.hidden = !voiceFilters.every(select => select.value === 'all' ||
+        card.getAttribute('data-voice-' + select.getAttribute('data-voice-filter')) === select.value);
+      if (!card.hidden) matches++;
+    }
+    const counter = voiceCount?.querySelector('[data-voice-count]');
+    if (counter) counter.textContent = String(matches);
+    if (voiceEmpty) voiceEmpty.hidden = matches !== 0;
+    if (voiceBar) voiceBar.hidden = !voiceFilters.some(select => !select.closest('label')?.hidden);
+  }
+  for (const select of voiceFilters) select.addEventListener('change', updateVoice);
   function updateBoard() {
     if (!board) return;
     const active = [...board.querySelectorAll('article[data-job-kind]')];
@@ -43,6 +71,7 @@
       else next = Math.min(next, cutoff);
     }
     updateBoard();
+    updateVoice();
     if (Number.isFinite(next)) {
       // Chunk large delays to avoid the signed 32-bit setTimeout ceiling.
       timer = setTimeout(refresh, Math.min(next - now, 2147483647));

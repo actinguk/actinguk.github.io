@@ -35,3 +35,19 @@
   .voice-section{padding-block:22px}
   .voice-panel{padding:20px}
 }
+
+/* Generated paid opportunities: same shared colours and mobile gutter. */
+[data-voice-filters]{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+[data-voice-filters]>label{display:flex;flex-direction:column;gap:4px;flex:1 1 136px;min-width:0;font-size:14px;font-weight:700;color:var(--ink)}
+[data-voice-filters] select{width:100%;min-width:0;min-height:44px;padding:6px;background:var(--white);color:#333;border:1px solid var(--line);font:inherit}
+.voice-job-card{margin:0 0 14px;padding:16px;border:1px solid var(--line);background:var(--white);overflow-wrap:anywhere}
+.voice-job-card[hidden],[data-voice-filters][hidden],[data-voice-filters]>label[hidden],#voice-filter-empty[hidden]{display:none!important}
+.voice-job-card h4{margin:0 0 6px;font-size:20px;line-height:1.2;color:var(--ink)}
+.voice-job-card p{margin:0 0 12px}
+.voice-job-company{font-weight:700}
+.voice-job-meta{margin:8px 0 14px;padding:0;list-style:none;font-size:14px;line-height:1.5;color:var(--ink)}
+.voice-job-meta li{margin:0 0 4px}
+.voice-job-apply{display:inline-flex;min-height:44px;align-items:center;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.voice-job-card a:focus-visible,[data-voice-filters] select:focus-visible{outline:3px solid #97602c;outline-offset:3px}
+#voice-job-count{font-weight:700;color:var(--ink)}
+@media(max-width:650px){[data-voice-filters]>label{flex-basis:100%}.voice-job-card{padding:13px}}

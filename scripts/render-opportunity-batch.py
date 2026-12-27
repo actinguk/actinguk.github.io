@@ -37,6 +37,11 @@ TERMS = {"uve-central-london-feature-event-extras":"FAA","uve-swansea-tv-court-s
 MISC_MONEY = {"capital-open-floor-scratch-2027","spill-think-tank-winter-residencies-2027","love-dance-scotland-commission","middle-child-mural-commission","live-theatre-live-writes","southwark-freelance-technician-pool","acting-film-collective-intake","neath-little-theatre-members","echo-youth-theatre-newsies","solomon-skin-deep"}
 ADDED = {"en":"Added to Acting UK", "de":"Auf Acting UK seit", "fr":"Ajouté sur Acting UK", "es":"Añadido a Acting UK", "it":"Su Acting UK dal", "uk":"Додано до Acting UK", "ja":"Acting UK 掲載日", "ko":"Acting UK 등록일", "zh-cn":"Acting UK 发布日期"}
 BASIC_LOCATION = {
+ "Online audition": ("Online-Vorsprechen","Audition en ligne","Audición en línea","Audizione online","Онлайн-проби","オンラインオーディション","온라인 오디션","线上试音"),
+ "Remote": ("Remote","À distance","A distancia","Da remoto","Дистанційно","リモート","원격","远程"),
+ "Remote, including UK": ("Remote, auch im Vereinigten Königreich","À distance, Royaume-Uni inclus","A distancia, incluido Reino Unido","Da remoto, Regno Unito incluso","Дистанційно, зокрема у Великій Британії","英国を含むリモート","영국 포함 원격","远程（包括英国）"),
+ "York studio; recording location not stated": ("Studio in York; Aufnahmeort offen","Studio à York ; lieu d’enregistrement non précisé","Estudio en York; lugar de grabación sin indicar","Studio a York; luogo di registrazione non indicato","Студія в Йорку; місце запису не вказано","ヨークのスタジオ。収録場所は記載なし","요크 스튜디오; 녹음 장소 미기재","约克工作室；录音地点未说明"),
+
  "London": ("London","Londres","Londres","Londra","Лондон","ロンドン","런던","伦敦"),
  "Wales": ("Wales","Pays de Galles","Gales","Galles","Уельс","ウェールズ","웨일스","威尔士"),
  "Scotland": ("Schottland","Écosse","Escocia","Scozia","Шотландія","スコットランド","스코틀랜드","苏格兰"),
@@ -99,7 +104,7 @@ def expire(x, checked):
             raise ValueError("Invalid conservative cutoff")
         return v, "deadline"
     if not x["date"]:
-        day=dt.date.fromisoformat(checked)+dt.timedelta(days=31)
+        day=dt.date.fromisoformat(x.get("voice",{}).get("verifiedOn",checked))+dt.timedelta(days=31)
         t=dt.time()
         kind="editorial-review"
     else:
@@ -121,6 +126,7 @@ def date_label(iso, locale):
     return d.strftime("%d/%m/%Y")
 
 def pay_label(x, locale):
+    if x.get("voice"): return x["voice"]["pay"]
     txt=x["summary"]
     m=MONEY.search(txt)
     labs=LOCAL[locale]
@@ -317,7 +323,10 @@ def main():
     summaries=json.loads((a.source/"content/jobs/opportunity-copy.json").read_text())
     if not valid_day(data["checked"]):raise ValueError("Invalid coverage date")
     rows=data["records"]
-    for x in rows:validate(x)
+    from voice_jobs import validate_voice, render_site as render_voice_site
+    for x in rows:
+        validate(x)
+        validate_voice(x,valid_day)
     if len({x["id"] for x in rows})!=len(rows):raise ValueError("Duplicate editorial identity")
     (a.site/"assets").mkdir(exist_ok=True)
     (a.site/"assets/opportunities.css").write_bytes((a.source/"assets/opportunities.css").read_bytes())
@@ -334,5 +343,6 @@ def main():
         p.write_text(page)
         built.append(locale)
     print(f"Rendered {len(rows)} opportunities on {len(built)} Jobs editions")
+    render_voice_site(a.site,data,packs,summaries,now,expire,date_label,local_place,UK_TIME)
 
 if __name__=="__main__":main()

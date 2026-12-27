@@ -1468,7 +1468,16 @@
       "kind": "casting",
       "title": "Voice roles for The Wild Duck",
       "summary": "Six remote roles with US$350–US$1,800 flat, depending on role. British accents; check each audition pack for accent and voice requirements. Email the WAV audition as directed in the role pack. No platform subscription needed; the producer lists no cutoff time.",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "voice": {
+        "type": "audio-drama",
+        "mode": "remote",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$350–1,800 flat per role",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original"
+      }
     },
     {
       "id": "smile-theatre-italy-school-tour-2027",
@@ -4238,6 +4247,132 @@
       "date": "2027-01-25",
       "time": null,
       "added": "2026-12-26"
+    },
+    {
+      "id": "emitime-york-voice-2027",
+      "kind": "casting",
+      "title": "Three lead voices for EMITIME",
+      "organization": "Otterweave Games Studio",
+      "location": "York studio; recording location not stated",
+      "summary": "York studio seeks three lead character voices for its rhythm deck-building game. Advertised $200/hour, currency and recording arrangements not stated. Apply via the linked form; confirm eligibility and AI terms.",
+      "url": "https://bsky.app/profile/otterweavegamesstudio.com/post/3n5bmpk4wek24",
+      "date": "2027-01-31",
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "$200/hour (currency not specified)",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original"
+      }
+    },
+    {
+      "id": "stingbot-victors-vault-erin-2026",
+      "kind": "casting",
+      "title": "Erin in Victor’s Video Vault",
+      "organization": "Stingbot Games",
+      "location": "Online audition",
+      "summary": "US$600 for around 80 lines and vocal efforts. Young adult female character, natural American accent. Online WAV audition; confirm recording arrangements and UK eligibility.",
+      "url": "https://www.stingbotgames.com/audition",
+      "date": "2026-12-31",
+      "time": "07:59",
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$600",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original"
+      }
+    },
+    {
+      "id": "kingmaker-histories-s4-2027",
+      "kind": "casting",
+      "title": "Four voices for The Kingmaker Histories",
+      "organization": "The Kingmaker Histories",
+      "location": "Online audition",
+      "summary": "Four paid roles for season four of the audio drama; rates not published. Online WAV audition, including one invented-language role. Confirm recording arrangements and UK eligibility.",
+      "url": "https://bsky.app/profile/kingmakerpod.bsky.social/post/3n52zk5c3vs2f",
+      "date": "2027-02-01",
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audio-drama",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "Paid; rate not published",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original"
+      }
+    },
+    {
+      "id": "teharrarose-silken-thread-2027",
+      "kind": "casting",
+      "title": "Voices for Once Upon a Silken Thread",
+      "organization": "Teharra Rose Productions",
+      "location": "Online audition",
+      "summary": "Indie visual novel, $1 per line with $25 minimum per completed contract; currency not specified. Beginners welcome. Apply via the linked form and confirm recording arrangements and UK eligibility.",
+      "url": "https://bsky.app/profile/teharrarose.bsky.social/post/3n537rnh4uc2o",
+      "date": "2027-01-17",
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "beginner",
+        "ai": "unspecified",
+        "pay": "$1 per line; $25 minimum (currency not specified)",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original"
+      }
+    },
+    {
+      "id": "circus-announcer-indie-game-2027",
+      "kind": "casting",
+      "title": "Circus announcer for an indie comedy game",
+      "organization": "Independent developer (name not published)",
+      "location": "Remote",
+      "summary": "€250–300 flat for about 110 lines, remote home recording March–May. British or American accent, beginners welcome. Creator states no AI training or cloning; verify contract. Public creator call; company not independently verified.",
+      "url": "https://www.reddit.com/r/VoiceActing/comments/1ykwdnx/paid_unhinged_circus_announcer_for_an_indie/",
+      "date": "2027-01-05",
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "remote",
+        "experience": "beginner",
+        "ai": "prohibited",
+        "pay": "€250–300 flat",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original"
+      }
+    },
+    {
+      "id": "dont-go-offline-voices-2027",
+      "kind": "casting",
+      "title": "Two voices for Don't Go Offline",
+      "organization": "M Samurai Games",
+      "location": "Online audition",
+      "summary": "US$700 for lead Nana and US$50 for supporting Kiko. English-language online auditions. The creator says final performances will not be used for cloning or AI training; the earlier demo used synthetic voices. Confirm recording arrangements and contract.",
+      "url": "https://www.reddit.com/r/VoiceActing/comments/1yquzdp/paid_casting_two_female_voice_actors_700_lead_50/",
+      "date": "2027-01-31",
+      "time": "08:00",
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$700 lead; US$50 supporting",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original"
+      }
     }
   ]
 }

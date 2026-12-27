@@ -173,7 +173,14 @@ def filter_page(html, now, stories=None, ids=None):
                 counts[kind]=counts.get(kind,0)+1
         html = re.sub(r'(<span\b[^>]*data-job-count-for="([a-z-]+)"[^>]*>)\d*(</span>)',
                       lambda m: m[1] + str(counts.get(m[2], 0)) + m[3], html)
-    if (active_clock or "data-job-filters" in html) and SCRIPT not in html:
+    if 'data-voice-rendered="true"' in html:
+        count = sum(1 for _, _, _, attrs, _, _ in ArticleRanges(html).articles
+                    if "voice-job-card" in attrs.get("class","").split())
+        html = re.sub(r'(<span data-voice-count>)\d+(</span>)',
+                      lambda m: m[1] + str(count) + m[2], html)
+        html = re.sub(r'<p id="voice-filter-empty"(?: hidden)?>',
+                      '<p id="voice-filter-empty"' + (' hidden' if count else '') + '>', html)
+    if (active_clock or "data-job-filters" in html or "data-voice-filters" in html) and SCRIPT not in html:
         if "</body>" not in html:
             raise ValueError("Jobs page missing body ending")
         html = html.replace("</body>", SCRIPT + "</body>", 1)
@@ -184,6 +191,9 @@ def run(site, now, source=None):
     routes = [site/"casting-opportunities"/"index.html", *sorted(site.glob("*/casting-opportunities/index.html"))]
     if not routes[0].is_file():
         raise FileNotFoundError(routes[0])
+    voice = site/"voice-acting-jobs"/"index.html"
+    if voice.is_file():
+        routes += [voice, *sorted(site.glob("*/voice-acting-jobs/index.html"))]
     for page in routes:
         page.write_text(filter_page(page.read_text(encoding="utf-8"), now, stories, ids), encoding="utf-8")
     return len(routes)

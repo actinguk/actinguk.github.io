@@ -162,6 +162,7 @@ jobs:
           python -m unittest discover -s scripts -p 'test_expire_jobs.py'
           node --test scripts/test_jobs_expiry_browser.test.mjs
           python3 -m unittest discover -s scripts -p 'test_render_opportunity_batch.py'
+          python3 -m unittest discover -s scripts -p 'test_voice_jobs.py'
           python3 scripts/render-opportunity-batch.py --source . --site _site
           python scripts/expire_jobs.py --source . --site _site
       - name: Remove editorial reference panels from public pages

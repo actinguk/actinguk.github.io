@@ -51,3 +51,41 @@ test('browser cold-return rescan and timer overflow protection', () => {
   h.advance('2027-02-20T00:00:00Z', 'pageshow');
   assert.equal(far.isConnected, false);
 });
+
+
+// Voice desk shares exact expiry timing and accessible mode/type selectors.
+test('voice filter and live expiry use shared cutoff without offering stale options', () => {
+  const createCard=(mode,cutoff)=>{
+    const fields={'data-job-expires':cutoff,'data-voice-mode':mode,'data-voice-type':'narration','data-voice-experience':'open'};
+    return {isConnected:true,hidden:false,getAttribute:k=>fields[k],remove(){this.isConnected=false;}};
+  };
+  const a=createCard('remote','2027-01-02T10:00:00Z');
+  const b=createCard('studio','2027-01-02T10:01:00Z');
+  const cards=[a,b], handlers={}, docEvents={};
+  const label={hidden:false};
+  const options=['all','remote','studio'].map(value=>({value,disabled:false}));
+  const select={value:'all',options, getAttribute:()=> 'mode',
+       closest:()=>label, get selectedOptions(){return options.filter(o=>o.value===this.value);},
+       addEventListener:(k,cb)=>handlers[k]=cb};
+  const counter={textContent:''},empty={hidden:false},status={querySelector:()=>counter};
+  const voiceBoard={querySelectorAll:()=>cards.filter(x=>x.isConnected)};
+  const voiceBar={hidden:true,querySelectorAll:()=>[select]};
+  let now=Date.parse('2027-01-02T09:59:59Z'),pending;
+  const document={
+    getElementById:id=>({'voice-job-grid':voiceBoard,'voice-filter-empty':empty,'voice-job-count':status}[id]??null),
+    querySelector:s=>s==='[data-voice-filters]'?voiceBar:null,
+    querySelectorAll:()=>cards,
+    addEventListener:(k,cb)=>docEvents[k]=cb
+  };
+  const window={addEventListener:(k,cb)=>docEvents[k]=cb};
+  vm.runInNewContext(src,{document,window,Date:{now:()=>now,parse:Date.parse},
+    setTimeout:cb=>{pending=cb;return 1;},clearTimeout:()=>{pending=null;}});
+  assert.equal(voiceBar.hidden,false);assert.equal(counter.textContent,'2');
+  select.value='remote';handlers.change();
+  assert.equal(a.hidden,false);assert.equal(b.hidden,true);assert.equal(counter.textContent,'1');
+  now=Date.parse('2027-01-02T10:00:00Z');pending();
+  assert.equal(a.isConnected,false);assert.equal(select.value,'all');assert.equal(voiceBar.hidden,true);
+  assert.equal(b.hidden,false);assert.equal(counter.textContent,'1');assert.equal(empty.hidden,true);
+  now=Date.parse('2027-01-02T10:01:00Z');pending();
+  assert.equal(counter.textContent,'0');assert.equal(empty.hidden,false);
+});

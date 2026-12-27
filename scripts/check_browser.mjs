@@ -136,6 +136,15 @@ for(const width of [1440,390]){
   if(!await link.isVisible()||!await page.locator('#'+id).isVisible())errors.push('Voice desk section or jump missing '+width+' '+id);
  }
  if(!(await page.locator('#voice-listings a[href="/casting-opportunities/"]').isVisible()))errors.push('Voice desk jobs link missing '+width);
+ await page.waitForFunction(()=>document.querySelector('[data-voice-rendered="true"]')!==null);
+ if(await page.locator('[data-voice-rendered="true"]').count()!==1)errors.push('Voice overlay duplicate '+width);
+ if(await page.locator('.voice-job-card:not([hidden])').count()!==Number(await page.locator('[data-voice-count]').textContent()))errors.push('Voice count mismatch '+width);
+ const mode=page.locator('[data-voice-filter="mode"]');
+ if(await mode.isVisible() && await mode.locator('option[value="remote"]').count()){
+  await mode.selectOption('remote');
+  if(await page.locator('.voice-job-card:not([hidden]):not([data-voice-mode="remote"])').count())errors.push('Voice mode filter mismatch '+width);
+  await mode.selectOption('all');
+ }
 
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  const disclosure=page.locator('#directory-search');
@@ -232,6 +241,8 @@ for(const width of [390,1440]){
    const voiceLinks=page.locator('.voice-quick a');
    if(await voiceLinks.count()!==5 || !(await page.locator('#voice-listings a[href="/'+locale+'/casting-opportunities/"]').isVisible()))throw Error('Voice acting sections or local jobs link missing');
    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Localized voice acting page overflows');
+   if(await page.locator('[data-voice-rendered="true"]').count()!==1)throw Error('Localized voice overlay missing or duplicate');
+   if(await page.locator('.voice-job-card:not([hidden])').count()!==Number(await page.locator('[data-voice-count]').textContent()))throw Error('Localized voice count mismatch');
    console.log('Locale navigation',width,locale,'passed');
   } catch(e){errors.push('Locale navigation '+width+' '+locale+': '+e.message);}
  }

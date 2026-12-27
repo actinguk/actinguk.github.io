@@ -24,9 +24,19 @@
         // Keep essential directory/form links; remove distracting extra click targets
         // only from an editorial article actually displaying an eligible banner.
         if(block.dataset.cjMode==="article"){
+          // Remove obsolete related callouts rather than displaying inert calls to action.
+          for(const aside of document.querySelectorAll("main article aside.side, main aside.side"))aside.remove();
+          for(const sec of document.querySelectorAll("main > section.section")){
+            if(sec.querySelector(".links-grid"))sec.remove();
+          }
           for(const a of document.querySelectorAll("main a[href]")){
             if(a.closest("nav,footer,header") || a.hasAttribute("hreflang"))continue;
-            a.replaceWith(...a.childNodes);
+            const para=a.parentElement;
+            if(para?.tagName==="P" && para.textContent.trim()===a.textContent.trim() && a.getAttribute("href")?.startsWith("/")){
+              para.remove();
+            }else{
+              a.replaceWith(...a.childNodes);
+            }
           }
         }
         block.dataset.cjMarket=country;

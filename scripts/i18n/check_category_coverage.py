@@ -15,3 +15,17 @@ for p in sorted((I18N/'fringe-calendar-reviewed').glob('fringe-calendar.*.json')
     a=json.loads(p.read_text())['categories']; missing={c for c in calendar if not a.get(c)}
     assert not missing,(p.name,sorted(missing))
 print('All eight translated archive and fringe-calendar category dictionaries cover current articles.')
+
+# Optional verification against actual post-localisation output.
+if len(__import__('sys').argv)>1:
+    import re,sys
+    site=Path(sys.argv[1])
+    for locale in ('de','es','fr','it','ja','ko','uk','zh-cn'):
+        for section in ('news','london-fringe-theatre'):
+            raw=(site/locale/section/'index.html').read_text()
+            assert not re.search(r'<meta[^>]+name="robots"[^>]+noindex',raw), (locale,section)
+            for row in (r for r in articles if r['url'].startswith('/'+section+'/')):
+                assert 'href="/'+locale+row['url']+'"' in raw, (locale,row['url'])
+        raw=(site/locale/'london-fringe-theatre/calendar/index.html').read_text()
+        assert not re.search(r'<meta[^>]+name="robots"[^>]+noindex',raw), (locale,'Fringe calendar')
+    print('Rendered archive and calendar routes are not held; every article card has a locale link.')

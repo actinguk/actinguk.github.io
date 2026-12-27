@@ -28,7 +28,14 @@ try{
   assert.ok(await page.locator(".affiliate-disclosure").isVisible());
   assert.equal(await link.evaluate(e=>getComputedStyle(e).textDecorationLine),"underline");
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3));
-  if(process.env.AFFILIATE_SCREENSHOTS){await link.evaluate(e=>e.scrollIntoView({block:"center",inline:"nearest"}));await page.screenshot({path:process.env.AFFILIATE_SCREENSHOTS+"/"+(lang.slice(1)||"en")+"-"+width+".png"});}
+  if(process.env.AFFILIATE_SCREENSHOTS){
+    const name=process.env.AFFILIATE_SCREENSHOTS+"/"+(lang.slice(1)||"en")+"-"+width;
+    await page.screenshot({path:name+"-header.png"});
+    await link.evaluate(e=>e.scrollIntoView({block:"center",inline:"nearest",behavior:"instant"}));
+    await page.waitForFunction(()=>{const a=document.querySelector(".affiliate-inline-link");const r=a.getBoundingClientRect();return r.top>120&&r.bottom<innerHeight-30;});
+    await page.screenshot({path:name+".png"});
+    await link.locator("..").screenshot({path:name+"-paragraph.png"});
+  }
   await page.goto(base+lang+"/guides/headshots-cvs-and-showreels.html",{waitUntil:"domcontentloaded"});
   assert.equal(await page.locator('[data-jalbum-picker],[data-affiliate="jalbum"]').count(),0);
   await page.close();

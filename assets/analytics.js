@@ -505,6 +505,21 @@
   }
   const controls = document.getElementById("google-analytics-controls");
   let inPageChoice;
+  // Count genuine affiliate CTA activations only after analytics opt-in.
+  const trackAffiliate = event => {
+    if (!event.isTrusted || navigator.webdriver === true || !active ||
+        (inPageChoice ?? choice()) !== "allow" ||
+        (event.type === "auxclick" && event.button !== 1)) return;
+    const link = event.target instanceof Element ? event.target.closest("a[data-affiliate]") : null;
+    if (!link || link.getAttribute("href") !== "https://www.anrdoezrs.net/click-101970860-17262576" ||
+        link.dataset.affiliate !== "nordpass" || link.dataset.placement !== "article-inline") return;
+    if (!/^\/(?:de\/|fr\/|es\/|it\/|ko\/|ja\/|zh-cn\/|uk\/)?guides\/protect-your-online-identity-as-an-actor\.html$/.test(location.pathname)) return;
+    window.gtag?.("event", "affiliate_click", {
+      advertiser: "nordpass", placement: "article-inline", language: document.documentElement.lang
+    });
+  };
+  document.addEventListener("click", trackAffiliate, true);
+  document.addEventListener("auxclick", trackAffiliate, true);
   function reconcile() {
     const current = inPageChoice ?? choice();
     if (current === "allow") start();

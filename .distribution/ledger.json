@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "cc31ac0eb9263cfe1af785a75e8aeae1574d5900044e004eb22149221ffec53d",
+      "hash": "cf20019a98f35cf56b5c75ba30f16bc216c4d84b8ecf542dde9ddfe1916112e7",
       "status": 200,
-      "at": "2026-12-27T07:19:34.374Z"
+      "at": "2026-12-27T14:39:37.174Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "3e3c08b7b551264017988091ebddd67845c8d22734300c363b64f33c4d6d9495",
+      "hash": "d33bbc8d6540e3ea6b7af43d7b1e7f9f2bced7d041f210a882d0d00382d3235d",
       "status": 200,
-      "at": "2026-12-26T16:28:02.185Z"
+      "at": "2026-12-27T14:39:37.174Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "3319a0e7116e322087a2112a69054ef73edd3e451916e8e381da130783a31100",
+      "hash": "d1b78802f5cf94a197d91710ed747479803287e1629f4cef141bbadca18001c6",
       "status": 200,
-      "at": "2026-12-26T16:28:02.185Z"
+      "at": "2026-12-27T14:39:37.174Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "4961cd09b1382da98e6da8e1ea9e18edfcf3065733a1dbb140f4394287e4ce95",
+      "hash": "ce8e67937e36861edb411df3044a75ab4918e4a9db910aba0e4790ab505c2483",
       "status": 200,
-      "at": "2026-12-27T00:53:36.318Z"
+      "at": "2026-12-27T14:39:37.174Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "c1cf8d62823eadf0989187266381bf9045713a8e08bfdadd5a4e24c624910404",
@@ -1655,50 +1655,76 @@
       "hash": "c49e766e3d78ee0af0f8cee4d92f8b0dce3be83599f72387f0a2cb62ea01c642",
       "status": 200,
       "at": "2026-12-26T16:28:02.185Z"
+    },
+    "https://actinguk.com/news/samuel-tracy-hodgkiss-director-award-royal-exchange-2027.html": {
+      "hash": "3cce029d5737cb3804b4bc9a816a5ddefabdbc3b1b895b90299f6c3e70a8e001",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/news/lost-boys-derby-first-christmas-carol-2027.html": {
+      "hash": "fc00561cb3185bc214d82a443a332754d09cb680d8614410418ec551081d4794",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/broken-hearted-youth-january-jumpstart-jack-studio-2027.html": {
+      "hash": "c517db9c801d767d7bbd8e6932985a231b803f95f4f7ff17407cf430b2617a4d",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/marjolein-robertson-trows-pleasance-january-2027.html": {
+      "hash": "4f19013c47b26931366ba7e8e9d471006a01ae37b6c55479fe7fd20e22777a17",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/dead-end-right-track-golden-goose-january-2027.html": {
+      "hash": "b41fcab95e5ef28ee0bdf5a21e18e6bdc4b9b4f5473d6bce13a80992e1874e26",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/lasse-mobus-herakles-hope-theatre-january-2027.html": {
+      "hash": "5a3ca1ba0c208db43321355bd7ec856deaa6839a033f4432dde6274a580c9013",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/news/solt-brussels-curtain-call-touring-reform-2026.html": {
+      "hash": "08ede5c0ac13df15c4a3dc51aaa25f5fffaf9ef108f81dac22e96263a81ca0e9",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/news/rob-lehmann-rsc-learning-engagement-appointment-2027.html": {
+      "hash": "db3ff5705a40c2ff812f5fa3b22089cf644de166a0cd15dc25e8974d8ba5a872",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/news/born-with-teeth-olly-alexander-stuart-thompson-rsc.html": {
+      "hash": "d98b54faab33ebed70b730fe4bf6ad4226af598204036e8555003b68999c2915",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/john-hegley-biscuit-destiny-cockpit-january-2027.html": {
+      "hash": "fdac8d51730fc48717b293a5a7106fa9b1d3197f23d5aea74587e399fe1099e9",
+      "status": 200,
+      "at": "2026-12-27T14:39:37.174Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "af7859d7d9d02fd9871041c0c58efb1e900ff78d93a2eb64ad7fb3b7edce55f0",
+      "hash": "0356c55045bb83c97be542a96c90a31d87e6a518b81c9813219d998531d73bba",
       "status": 204,
-      "at": "2026-12-26T16:28:03.239Z"
+      "at": "2026-12-27T14:39:38.660Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "8f7ec0454d45024fd627ca89821aeb7b1b1fdf1ab35eadebc3a489fa7e253f0d",
+      "hash": "7313ca06246ee2f0ad7b47f2980736e3acd1069cd5a82c4f2d021a7b6c9d6be7",
       "status": 204,
-      "at": "2026-12-26T16:28:04.298Z"
+      "at": "2026-12-27T14:39:39.762Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "8886ab7059188fadb706738a0c76b63bd073c776eb201cb965fe4dd555c113af",
+      "hash": "5a830b047b56031657731679d565da745016f6c1b4a16072097e0bf5db56d86e",
       "status": 204,
-      "at": "2026-12-26T16:28:05.196Z"
+      "at": "2026-12-27T14:39:40.605Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T03:59:30.864Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/ding-dong-merrily-diane-walthamstow-december-2026.html"
-    },
-    {
-      "at": "2026-12-10T03:59:30.913Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/cockpit-theatre-in-the-pound-december-scratch-night.html"
-    },
-    {
-      "at": "2026-12-10T03:59:30.915Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/disney-princess-concert-first-uk-ireland-tour-cast.html"
-    },
-    {
-      "at": "2026-12-10T03:59:31.069Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/bifa-2026-clio-barnard-casting-wins.html"
-    },
     {
       "at": "2026-12-10T03:59:31.083Z",
       "service": "live",
@@ -3445,6 +3471,45 @@
       "detail": [
         "https://actinguk.com/"
       ]
+    },
+    {
+      "at": "2026-12-27T14:39:37.173Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/samuel-tracy-hodgkiss-director-award-royal-exchange-2027.html",
+        "https://actinguk.com/news/lost-boys-derby-first-christmas-carol-2027.html",
+        "https://actinguk.com/london-fringe-theatre/broken-hearted-youth-january-jumpstart-jack-studio-2027.html",
+        "https://actinguk.com/london-fringe-theatre/marjolein-robertson-trows-pleasance-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/dead-end-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/lasse-mobus-herakles-hope-theatre-january-2027.html",
+        "https://actinguk.com/news/solt-brussels-curtain-call-touring-reform-2026.html",
+        "https://actinguk.com/news/rob-lehmann-rsc-learning-engagement-appointment-2027.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/news/born-with-teeth-olly-alexander-stuart-thompson-rsc.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/john-hegley-biscuit-destiny-cockpit-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-27T14:39:38.660Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-27T14:39:39.762Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-27T14:39:40.605Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

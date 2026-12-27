@@ -23,7 +23,9 @@ jobs:
           node --test scripts/editorial-guard.test.mjs
           node scripts/editorial-guard.mjs --check
       - name: Validate static SEO
-        run: python3 scripts/validate_seo.py
+        run: |
+          python3 scripts/validate_seo.py
+          python3 scripts/i18n/check_category_coverage.py
   browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 12

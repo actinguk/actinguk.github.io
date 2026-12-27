@@ -21,4 +21,81 @@ try{
   await page.close();
   console.log("Retired affiliate guide rendered:",lang||"en",width+"px width");
  }
+
+ // Test real rendered banners with simulated eligible/ineligible country codes.
+ // All non-local network traffic is blocked; no ad impressions or clicks are generated.
+ const routes=[
+   ["/share-your-news/","pressrelease","GB"],
+   ["/agents/","jalbum","GB"],
+   ["/guides/headshots-cvs-and-showreels.html","jalbum","GB"],
+   ["/guides/self-tape-editing-and-compression.html","corel","US"],
+   ["/casting-opportunities/","corel","US"]
+ ];
+ const langs=["","/de","/fr","/es","/it","/ja","/ko","/uk","/zh-cn"];
+ const frames=[];
+ async function reviewMarket(lang,route,id,country,width,eligible,screenshot=true,gpc=false){
+   const page=await browser.newPage({viewport:{width,height:844},deviceScaleFactor:1,isMobile:width===390,hasTouch:width===390});
+   let lookups=0;
+   try{
+     if(gpc)await page.addInitScript(()=>Object.defineProperty(navigator,"globalPrivacyControl",{value:true}));
+     await page.route("**/*",r=>{
+       const u=r.request().url();
+       if(u.startsWith(base+"/"))return r.continue();
+       if(u==="https://actinguk-analytics.actinguk.workers.dev/cdn-cgi/trace"){
+         lookups++;return r.fulfill({status:200,headers:{"access-control-allow-origin":"*","content-type":"text/plain"},body:"loc="+country+"\n"});
+       }
+       return r.abort();
+     });
+     await page.goto(base+lang+route,{waitUntil:"domcontentloaded"});
+     const reject=page.getByText("Continue without accepting",{exact:true});
+     if(await reject.count()&&await reject.isVisible())await reject.click();
+     const block=page.locator("[data-cj-market-banner]");
+     assert.equal(await block.count(),1,lang+route);
+     if(!eligible){
+       await page.waitForTimeout(400);
+       assert.equal(await block.isVisible(),false,lang+route+country);
+       assert.equal(await block.locator("a[href]").count(),0);
+       assert.equal(lookups,gpc?0:1);
+       return;
+     }
+     await block.waitFor({state:"visible",timeout:7000});
+     const link=block.locator("a.affiliate-banner-link"),img=link.locator("img");
+     await block.evaluate(e=>e.scrollIntoView({block:"center",behavior:"instant"}));
+     await img.evaluate(e=>e.decode());
+     assert.equal(await link.getAttribute("data-affiliate"),id);
+     assert.equal(await link.getAttribute("data-market"),country);
+     assert.match(await link.getAttribute("rel"),/\bsponsored\b/);
+     assert.equal(lookups,1);
+     assert.ok(await block.locator(".cj-disclosure").isVisible());
+     assert.ok(await img.evaluate(e=>e.complete&&e.naturalWidth>0&&e.naturalHeight>0));
+     const a=await link.boundingBox(),b=await block.boundingBox();
+     assert.ok(a&&b&&a.x>=0&&a.x+a.width<=width+1);
+     const delta=width===390?Math.abs(a.x+a.width/2-b.x-b.width/2):Math.abs(a.x-b.x);
+     assert.ok(delta<3,JSON.stringify({lang,route,width,delta,a,b}));
+     if(route.includes("/guides/")){
+       assert.equal(await page.locator("main a[href]").evaluateAll(as=>as.filter(a=>!a.closest("nav,footer,header")&&!a.hasAttribute("hreflang")&&!a.dataset.affiliate).length),0);
+     }
+     if(route==="/casting-opportunities/")assert.ok(await page.locator("main a[href]").count()>5);
+     if(route==="/share-your-news/")assert.equal(await page.locator("#pitch").count(),1);
+     if(process.env.AFFILIATE_SCREENSHOTS&&screenshot){
+       const fname=process.env.AFFILIATE_SCREENSHOTS+"/market-"+(lang.slice(1)||"en")+"-"+route.replace(/\//g,"_").replace(/\.html$/,"").replace(/^_|_$/g,"")+"-"+width;
+       await block.screenshot({path:fname+".png"});
+       if(!lang||lang==="/ja")await page.screenshot({path:fname+"-context.png"});
+     }
+     console.log("Country-eligible rendered banner OK:",lang||"en",route,width,country);
+   }finally{await page.close();}
+ }
+ const tasks=[];
+ for(const lang of langs)for(const [route,id,country] of routes){
+   if(lang&&route==="/share-your-news/")continue;
+   for(const width of [390,1280])tasks.push(()=>reviewMarket(lang,route,id,country,width,true));
+ }
+ for(const [route,id] of routes){
+   tasks.push(()=>reviewMarket("",route,id,"AU",390,false,false));
+   tasks.push(()=>reviewMarket("",route,id,"DE",1280,id==="jalbum",false));
+ }
+ tasks.push(()=>reviewMarket("","/agents/","jalbum","GB",390,false,false,true));
+ for(let i=0;i<tasks.length;i+=3)await Promise.all(tasks.slice(i,i+3).map(f=>f()));
 } finally {await browser.close();}
+
+

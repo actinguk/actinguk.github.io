@@ -96,3 +96,7 @@ Before publishing new newsroom articles, verify every category in the updated ed
 
 ## Affiliate advertiser retirement
 NordPass is retired at the owner's direction (27 December 2026). Do not publish NordPass links, promotional copy or banners on Acting UK. Preserve editorial security guidance and prior accounting records. Any replacement must be approved and genuinely relevant, with desktop/mobile visual and geographic checks.
+
+
+## Market-specific approved affiliates
+Approved offers may now use the existing Cloudflare country eligibility endpoint without a country selector. Never persist IP, country or visitor identifiers for this feature; fail closed on unavailable or ineligible country, respect GPC/DNT, do not contact CJ before a visitor chooses the link. Use only original advertiser artwork and exact Acting UK CJ links. Directory/form/job application links remain intact; the one-click rule applies only to eligible editorial article views. Test eligible and ineligible countries in every rendered locale on phone and desktop before release, and review the visual artifacts. Never reintroduce NordPass.

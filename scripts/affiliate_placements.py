@@ -177,7 +177,10 @@ def run(site):
 .content a.affiliate-banner-link:focus-visible{outline:2px solid #a65338;outline-offset:3px}
 """
     (site/"assets/affiliate-placements.css").write_text(css,encoding="utf-8")
-    print("Affiliate placements: NordPass retired and jAlbum suppressed across all nine editions")
+    print("Affiliate placements: NordPass retired; obsolete gated picker removed")
+    from cj_market_banners import run as place_market_banners
+    place_market_banners(site,Content)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--site",type=Path,required=True);a=p.parse_args();run(a.site)
+
 

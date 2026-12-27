@@ -140,6 +140,14 @@ for(const width of [1440,390]){
  if(!(await page.locator('#entries .entry').count()>initial)||count<1)errors.push('Directory pagination failed '+width);
  if(await page.locator('#plan,#clearData,#guideGrid .guide-art').count())errors.push('Removed homepage elements remain '+width);
  if(await page.locator('#guideGrid .guide').count()!==7)errors.push('Unexpected text-only guide count '+width);
+ const feature=page.locator('.affiliate-editorial-card');
+ if(await feature.count()!==1||!(await feature.isVisible())||await feature.locator('img').count()!==1)errors.push('Missing separate editorial feature '+width);
+ await page.goto(base+'/guides/protect-your-online-identity-as-an-actor.html',{waitUntil:'domcontentloaded'});
+ const offer=page.locator('.affiliate-card'), affiliate=offer.locator('a[data-affiliate="nordpass"]');
+ if(await offer.count()!==1||!(await offer.isVisible())||await affiliate.count()!==1||await affiliate.getAttribute('href')!=='https://www.anrdoezrs.net/click-101970860-17262576'||!(await affiliate.getAttribute('rel')).includes('sponsored'))errors.push('Affiliate link or panel invalid '+width);
+ if(!(await page.locator('.affiliate-disclosure').isVisible())||!(await page.locator('.affiliate-disclosure').innerText()).includes('advertising'))errors.push('Affiliate disclosure missing '+width);
+ if(await page.locator('article img').count()||await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))errors.push('Unexpected hero or affiliate overflow '+width);
+ console.log('Affiliate guide rendered',width,'without activating commercial link');
  await page.goto(base+'/#directory',{waitUntil:'domcontentloaded'});
  if(await page.locator('#directory-search').getAttribute('open')===null)errors.push('Legacy directory deep link did not open search '+width);
  await page.goto(base+'/journal.html',{waitUntil:'domcontentloaded'});

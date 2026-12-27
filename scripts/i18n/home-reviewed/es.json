@@ -3,7 +3,7 @@
   "locale": "es",
   "route": "/",
   "reviewed": true,
-  "shell_sha256": "f3469116797eff59136b474fba87ea9553b5f11f6d48ec08dcbe8a0dbf1015c8",
+  "shell_sha256": "d6eb68cb044a7b6db9c00ad684e351f576d1cde30750c23796ad717256a433b5",
   "js_sha256": "7527250d938134170c34726992e288be83dd5a684342d470e4468f19a27095b5",
   "translations": {
     "b6536a755b03b3076cf58ff38e38e3d580ec407ccf345266f7ba70bacbb67e32": ". Recopilación editorial: 13 de noviembre de 2026.",

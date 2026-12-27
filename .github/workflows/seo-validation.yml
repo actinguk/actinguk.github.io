@@ -53,6 +53,8 @@ jobs:
           python3 scripts/accent_editorial.py overlay --source . --site "$SITE_DIR"
           python3 -m unittest discover -s scripts -p 'test_accent_editorial.py'
           SITE_DIR="$SITE_DIR" node --test scripts/test_cj_jalbum_market.mjs
+          python3 scripts/affiliate_placements.py --site "$SITE_DIR"
+          SITE_DIR="$SITE_DIR" node --test scripts/test_affiliate_placements.mjs
           python3 scripts/expire_jobs.py --source "$PWD" --site "$SITE_DIR"
           python3 scripts/remove_public_sources.py --site "$SITE_DIR"
           python3 scripts/remove_public_sources.py --site "$SITE_DIR" --check

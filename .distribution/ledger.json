@@ -62,9 +62,9 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "8eede06f05e77d8ad48ab62fa8739d0727bf8921552d660c909b073bae8d312b",
+      "hash": "cc31ac0eb9263cfe1af785a75e8aeae1574d5900044e004eb22149221ffec53d",
       "status": 200,
-      "at": "2026-12-27T00:53:36.318Z"
+      "at": "2026-12-27T07:19:34.374Z"
     },
     "https://actinguk.com/news/": {
       "hash": "3e3c08b7b551264017988091ebddd67845c8d22734300c363b64f33c4d6d9495",
@@ -1675,12 +1675,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T03:59:30.793Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/max-olesker-making-the-cut-soho-december-2026.html"
-    },
     {
       "at": "2026-12-10T03:59:30.864Z",
       "service": "live",
@@ -3442,6 +3436,14 @@
         "https://actinguk.com/london-fringe-theatre/calendar/",
         "https://actinguk.com/",
         "https://actinguk.com/casting-opportunities/"
+      ]
+    },
+    {
+      "at": "2026-12-27T07:19:34.374Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/"
       ]
     }
   ]

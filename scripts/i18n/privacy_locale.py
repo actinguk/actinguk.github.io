@@ -10,7 +10,7 @@ ROUTE = "/privacy/"
 ASSET = "privacy-locale-full.js"
 LOCALES = frozenset(("de", "fr", "es", "ko", "zh-cn", "ja", "it", "uk"))
 CANONICAL = "306c6438a0dd9faa563f0b8477d52dcc0b7770dfd1683a7e80afe977f5fc95cf"
-ANALYTICS = "8459c119191a5082337d0863625e7c2a3740cf82dcdc75a903590044b56254ce"
+ANALYTICS = "2f58cbe3a37ee89eed8970b9064ef76aabc49fca0b5997cd589b93064d349d5f"
 KEYS = frozenset("on off title close closeAria settings explanation more preferences performance confirm decline accept intro".split())
 CONTROL = '<div id="google-analytics-controls" hidden>'
 SKIP = '<a class="skip" href="#main" data-au-privacy>'

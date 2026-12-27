@@ -8,7 +8,7 @@ for(const width of [1440,390]){
  await page.route('https://actinguk-analytics.actinguk.workers.dev/**',route=>route.abort());
  await page.addInitScript(()=>{Object.defineProperty(navigator,'globalPrivacyControl',{value:true,configurable:true});window.__seoPerf={lcp:0,cls:0};try{new PerformanceObserver(list=>{for(const e of list.getEntries())window.__seoPerf.lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true});new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput)window.__seoPerf.cls+=e.value}).observe({type:'layout-shift',buffered:true});}catch(e){}});
  page.on('pageerror',e=>errors.push('JS '+e.message));
- for(const path of ['/','/resources/training/rada.html','/resources/training/lamda.html','/training/','/agents/','/casting/','/casting-opportunities/','/guides/','/headshots/','/guides/actor-calendar/','/journal/acting-headshots-london.html','/coaches.html','/journal.html','/news/','/london-fringe-theatre/','/london-fringe-theatre/calendar/','/news/national-theatre-nationwide-funding.html','/london-fringe-theatre/cranford-orange-tree.html']){
+ for(const path of ['/','/resources/training/rada.html','/resources/training/lamda.html','/training/','/agents/','/casting/','/casting-opportunities/','/voice-acting-jobs/','/guides/','/headshots/','/guides/actor-calendar/','/journal/acting-headshots-london.html','/coaches.html','/journal.html','/news/','/london-fringe-theatre/','/london-fringe-theatre/calendar/','/news/national-theatre-nationwide-funding.html','/london-fringe-theatre/cranford-orange-tree.html']){
   const response=await page.goto(base+path,{waitUntil:'domcontentloaded',timeout:30000});
   if(!response?.ok())errors.push('HTTP '+response?.status()+' '+path+' '+width);
   await page.waitForSelector('h1');
@@ -80,7 +80,7 @@ for(const width of [1440,390]){
       underline:current?getComputedStyle(current).textDecorationLine:null,underlineColor:current?getComputedStyle(current).textDecorationColor:null,allNavy:[...nav.querySelectorAll('a')].every(a=>getComputedStyle(a).color==='rgb(25, 53, 72)')};
   });
   const expectedSection=path.startsWith('/resources/training/')||path==='/training/'?'Training':
-    path.startsWith('/agents/')?'Agents':path.startsWith('/casting-opportunities')?'Jobs':path.startsWith('/casting')?'Casting':
+    path.startsWith('/agents/')?'Agents':path.startsWith('/casting-opportunities')?'Jobs':path.startsWith('/voice-acting-jobs')?'Voice acting':path.startsWith('/casting')?'Casting':
     path.startsWith('/coaches')?'Coaches':path.startsWith('/guides/actor-calendar/')?'Calendar':path.startsWith('/guides/')||path.startsWith('/headshots/')?'Guides':
     path.startsWith('/journal')?'Journal':path.startsWith('/news/')?'News':
     path.startsWith('/london-fringe-theatre/')?'London Fringe':null;
@@ -126,6 +126,17 @@ for(const width of [1440,390]){
  await jobsHeader.getByRole('link',{name:'Jobs',exact:true}).click();
  await page.waitForURL('**/casting-opportunities/');
  await page.waitForFunction(()=>document.querySelector('#acting-uk-header .auk-links a[aria-current="page"]')?.textContent==='Jobs');
+ const voiceHeader=page.locator('#acting-uk-header');
+ if(width===390) await voiceHeader.getByRole('button',{name:/open navigation/i}).click();
+ await voiceHeader.getByRole('link',{name:'Voice acting',exact:true}).click();
+ await page.waitForURL('**/voice-acting-jobs/');
+ await page.waitForFunction(()=>document.querySelector('#acting-uk-header .auk-links a[aria-current="page"]')?.textContent==='Voice acting');
+ for(const id of ['jobs','craft','rights','history','agencies']){
+  const link=page.locator('.voice-quick a[href="#'+id+'"]');
+  if(!await link.isVisible()||!await page.locator('#'+id).isVisible())errors.push('Voice desk section or jump missing '+width+' '+id);
+ }
+ if(!(await page.locator('#voice-listings a[href="/casting-opportunities/"]').isVisible()))errors.push('Voice desk jobs link missing '+width);
+
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  const disclosure=page.locator('#directory-search');
  if(await disclosure.getAttribute('open')!==null)errors.push('Homepage directory expanded by default '+width);
@@ -214,6 +225,13 @@ for(const width of [390,1440]){
     if(await notice.getAttribute('href')!=='/guides/')throw Error('Explicit original link changed');
    }
    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Locale page overflows');
+   if(width===390) await page.locator('#acting-uk-header .auk-toggle').click();
+   await page.locator('#acting-uk-header a[href="/'+locale+'/voice-acting-jobs/"]').click({timeout:5000});
+   await page.waitForURL('**/'+locale+'/voice-acting-jobs/',{timeout:8000});
+   if((await page.locator('html').getAttribute('lang'))!==lang)throw Error('Voice acting hub changed language');
+   const voiceLinks=page.locator('.voice-quick a');
+   if(await voiceLinks.count()!==5 || !(await page.locator('#voice-listings a[href="/'+locale+'/casting-opportunities/"]').isVisible()))throw Error('Voice acting sections or local jobs link missing');
+   if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Localized voice acting page overflows');
    console.log('Locale navigation',width,locale,'passed');
   } catch(e){errors.push('Locale navigation '+width+' '+locale+': '+e.message);}
  }

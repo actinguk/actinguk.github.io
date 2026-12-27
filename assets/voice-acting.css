@@ -1,0 +1,37 @@
+/* Voice desk: inherits the existing Acting UK palette and gutters. */
+.voice-hub{padding-bottom:48px}
+.voice-hero{max-width:none;padding-bottom:30px}
+.voice-hero h1{max-width:1000px;overflow-wrap:anywhere}
+.voice-hero h1 span{color:#97602c}
+.voice-quick{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.voice-quick a,.voice-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border:1px solid var(--line);font-weight:700;text-decoration:none;background:var(--white);color:var(--ink);line-height:1.35}
+.voice-quick a:first-child,.voice-primary{background:var(--ink);border-color:var(--ink);color:#fff}
+.voice-quick a:hover,.voice-primary:hover{text-decoration:underline;text-underline-offset:4px}
+.voice-section{scroll-margin-top:40px;padding:32px 0}
+.voice-section h2{font-size:clamp(29px,3.4vw,43px);letter-spacing:-.05em;line-height:1.12;margin:8px 0 13px;overflow-wrap:anywhere}
+.voice-section p{margin:0 0 16px;color:var(--muted);max-width:880px}
+.voice-section h3{font-size:clamp(21px,2.1vw,28px);letter-spacing:-.035em;line-height:1.15;margin:0 0 14px}
+.voice-jobs{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);border:1px solid var(--line);background:var(--white)}
+.voice-jobs-main,.voice-jobs-sources{padding:clamp(20px,3vw,34px);min-width:0}
+.voice-jobs-main{border-left:3px solid #97602c}
+.voice-jobs-sources{border-left:1px solid var(--line);background:#F0F6F5}
+.voice-jobs-sources ul{padding-left:20px;margin:0 0 12px}
+.voice-jobs-sources li{margin:7px 0}
+.voice-jobs-sources p{font-size:14px;margin-bottom:0}
+.voice-editorial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.voice-panel{border:1px solid var(--line);background:var(--white);padding:clamp(18px,3vw,30px);display:flex;flex-direction:column;min-width:0}
+.voice-panel p{flex:1}
+.voice-panel a{font-weight:700;overflow-wrap:anywhere}
+.voice-history{border-top:3px solid #97602c}
+.voice-panel .eyebrow,.voice-quick a{overflow-wrap:anywhere}
+@media(max-width:650px){
+  .voice-hub{padding-bottom:26px}
+  .voice-hero{padding-bottom:22px}
+  .voice-quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:20px}
+  .voice-quick a:first-child{grid-column:1/-1}
+  .voice-quick a{padding:8px;text-align:center;font-size:14px}
+  .voice-jobs,.voice-editorial-grid{grid-template-columns:minmax(0,1fr)}
+  .voice-jobs-sources{border-left:0;border-top:1px solid var(--line)}
+  .voice-section{padding-block:22px}
+  .voice-panel{padding:20px}
+}

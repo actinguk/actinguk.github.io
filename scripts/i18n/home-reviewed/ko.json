@@ -3,7 +3,7 @@
   "locale": "ko",
   "route": "/",
   "reviewed": true,
-  "shell_sha256": "d6eb68cb044a7b6db9c00ad684e351f576d1cde30750c23796ad717256a433b5",
+  "shell_sha256": "edaff8c106aae0e77e18ef2f9fdeec7aa7034c63df9eb48ca51ad0f7f7583f6c",
   "js_sha256": "7527250d938134170c34726992e288be83dd5a684342d470e4468f19a27095b5",
   "translations": {
     "b6536a755b03b3076cf58ff38e38e3d580ec407ccf345266f7ba70bacbb67e32": ". 자료 편집일: 2026년 11월 13일.",
@@ -322,7 +322,8 @@
     "f18dccf66b7c5e5bf4fd59fd9101ad780817ff372cab74ed63ab1cfaa185eefd": "개인정보 처리 안내",
     "89714663ee294dbcea5ddae99f6fc1fe11853e889072a2a92b0f130716ebf299": "제대로 답하지 않는 질문들.",
     "6da1a8dbfa88aaf9dcac5d1c93a9daf29333f1d6c345ae9dae98f55a14a4adf0": "전체 {total}개 · {showing}개 표시",
-    "bd7b0b0db1fe5d901046de52863fa788cac471882e4f89593d1576ba2f8f938a": "© 2026 Acting UK. 자체 제작 편집 그래픽."
+    "bd7b0b0db1fe5d901046de52863fa788cac471882e4f89593d1576ba2f8f938a": "© 2026 Acting UK. 자체 제작 편집 그래픽.",
+    "0601e16defb550f9e3eedc3ac156a52b3c6f818583e91f0de957b83b5c8cdeea": "성우 일자리"
   },
   "edition": {
     "reviewed": true,

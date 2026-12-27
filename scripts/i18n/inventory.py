@@ -11,7 +11,7 @@ ORIGIN = "https://actinguk.com"
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 PUBLIC_ROOTS = frozenset("""about agents authors casting casting-opportunities coaches contact
 directory-methodology editorial-policy follow guides headshots journal london-fringe-theatre
-news privacy resources training""".split())
+news privacy resources training voice-acting-jobs""".split())
 ROUTE = re.compile(r"/(?:[a-zA-Z0-9_-][a-zA-Z0-9._-]*/)*(?:[a-zA-Z0-9_-][a-zA-Z0-9._-]*\.html)?\Z")
 
 class SEO(HTMLParser):

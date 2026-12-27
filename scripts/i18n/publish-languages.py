@@ -116,12 +116,12 @@ def add_control(source, route, locale, routes, canonical=None, is_notice=False, 
         choices=sorted(canonical or routes)
         # Only the shared navbar needs this map; ordinary edition links are rewritten server-side.
         # Every hardcoded masthead path is verified before use.
-        top=("/","/guides/actor-calendar/","/training/","/agents/","/casting/","/casting-opportunities/","/coaches.html","/guides/","/journal.html","/news/","/london-fringe-theatre/","/privacy/")
+        top=("/","/guides/actor-calendar/","/training/","/agents/","/casting/","/casting-opportunities/","/voice-acting-jobs/","/coaches.html","/guides/","/journal.html","/news/","/london-fringe-theatre/","/privacy/")
         data={path:localized_destination(path,route,locale,choices) for path in top}
         names=LOCALES[locale]
         names_about=ABOUT[locale]
         labels={"Calendar":names["calendar"],"Training":names_about["training"],"Agents":names_about["agents"],
-          "Casting":names["casting"],"Jobs":names["jobs"],"Coaches":names_about["coaches"],
+          "Casting":names["casting"],"Jobs":names["jobs"],"Voice acting":names["voice"],"Coaches":names_about["coaches"],
           "Guides":names["guide"],"Journal":names_about["journal"],"News":names["news"],"London Fringe":names["theatre"]}
         payload=escape(json.dumps({"routes":data,"labels":labels},ensure_ascii=False),quote=True)
         source=re.sub(r'<html\b[^>]*>',lambda m:m[0][:-1]+' data-au-edition="'+payload+'">',source,1,flags=re.I)

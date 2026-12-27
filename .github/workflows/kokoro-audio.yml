@@ -51,7 +51,10 @@ jobs:
           python -m pip install kokoro==0.9.4 transformers==5.26.0 huggingface-hub==2.4.0 numpy==2.2.6 soundfile==0.13.1 beautifulsoup4==4.13.4
           python -m spacy download en_core_web_sm
       - name: Verify editorial date and narration rules
-        run: python -m unittest discover -s scripts -p 'test_editorial_dates.py'
+        run: |
+          python -m unittest discover -s scripts -p 'test_editorial_dates.py'
+          python -m unittest discover -s scripts -p 'test_build_audio_probe.py'
+          python -m unittest discover -s scripts -p 'test_voice_audio.py'
       - name: Restore model cache
         uses: actions/cache@v5
         with:
@@ -168,6 +171,9 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_voice_editorial.py'
           python3 scripts/render-opportunity-batch.py --source . --site _site
           python3 scripts/voice_editorial.py overlay --source . --site _site
+          python3 scripts/voice_audio.py --site _site
+          python3 -m unittest discover -s scripts -p 'test_voice_sitemap.py'
+          python3 scripts/voice_sitemap.py --site _site
           python scripts/expire_jobs.py --source . --site _site
       - name: Remove editorial reference panels from public pages
         run: |
@@ -230,6 +236,14 @@ jobs:
                       m = json.load(r)
                   assert not m['errors'], m['errors']
                   assert m['articles'], 'No audio entries'
+                  expected_voice = {'/voice-acting-jobs/'+s+'.html' for s in ('voice-acting-pay-uk','video-game-voice-acting','ai-voice-cloning-performer-rights-uk','hitchcock-blackmail-1929-history-of-voice-acting')}
+                  assert {row['article'] for row in m['articles'] if row['article'].startswith('/voice-acting-jobs/')} == expected_voice, 'Voice narration set incomplete or unexpected'
+                  for row in m['articles']:
+                      if row['article'] not in expected_voice: continue
+                      for locale in ('de','fr','es','it','uk','ja','ko','zh-cn'):
+                          with fetch('/'+locale+row['article']) as r:
+                              page=r.read().decode()
+                          assert row['audio'] in page and 'voice-english-audio' in page, locale+row['article']
                   for row in m['articles']:
                       with fetch(row['article']) as r:
                           page = r.read().decode()

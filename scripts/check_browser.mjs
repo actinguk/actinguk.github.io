@@ -136,6 +136,7 @@ for(const width of [1440,390]){
   if(!await link.isVisible()||!await page.locator('#'+id).isVisible())errors.push('Voice desk section or jump missing '+width+' '+id);
  }
  if(!(await page.locator('#voice-listings a[href="/casting-opportunities/"]').isVisible()))errors.push('Voice desk jobs link missing '+width);
+ if(await page.locator('.voice-jobs-sources').count())errors.push('Removed competitor panel returned '+width);
  await page.waitForFunction(()=>document.querySelector('[data-voice-rendered="true"]')!==null);
  if(await page.locator('[data-voice-rendered="true"]').count()!==1)errors.push('Voice overlay duplicate '+width);
  if(await page.locator('.voice-job-card:not([hidden])').count()!==Number(await page.locator('[data-voice-count]').textContent()))errors.push('Voice count mismatch '+width);
@@ -264,6 +265,7 @@ for(const width of [390,1440]){
    await page.waitForURL('**/'+locale+'/voice-acting-jobs/',{timeout:8000});
    if((await page.locator('html').getAttribute('lang'))!==lang)throw Error('Voice acting hub changed language');
    const voiceLinks=page.locator('.voice-quick a');
+   if(await page.locator('.voice-jobs-sources').count())throw Error('Localized competitor panel returned');
    if(await voiceLinks.count()!==5 || !(await page.locator('#voice-listings a[href="/'+locale+'/casting-opportunities/"]').isVisible()))throw Error('Voice acting sections or local jobs link missing');
    if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Localized voice acting page overflows');
    if(await page.locator('[data-voice-rendered="true"]').count()!==1)throw Error('Localized voice overlay missing or duplicate');

@@ -13,3 +13,5 @@
   height: 46px;
   margin: 0;
 }
+
+.voice-audio-language { font-size: 13px; color: var(--muted); margin: 0 0 5px; }

@@ -15,6 +15,7 @@ from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 from editorial_dates import normalise_text
+from voice_audio import VOICE_ROUTES, supported_route, eligible_route
 
 VOICE = os.getenv("KOKORO_VOICE", "bf_isabella")
 VERSION = "kokoro-0.9.4-v1-0-64k-v2"
@@ -30,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def clean(text):
     return " ".join(text.split())
 
-def extract(path):
+def extract(path,voice_editorial=False):
     soup = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
     article = soup.select_one("main article")
     if not article:
@@ -49,7 +50,11 @@ def extract(path):
     lead = hero.select_one(".lead")
     if lead:
         parts.append(clean(lead.get_text(" ", strip=True)))
-    for el in body.select("p,h2,h3,li,blockquote"):
+    # Work on a copy so removing spoken reference numbers cannot remove visible citations.
+    spoken_body=BeautifulSoup(str(body),"html.parser") if voice_editorial else body
+    if voice_editorial:
+        for citation in spoken_body.select(".voice-reference"):citation.decompose()
+    for el in spoken_body.select("p,h2,h3,li,blockquote"):
         if el.find_parent(class_=["sources", "side"]):
             continue
         if el.find_parent(["li", "blockquote"]):
@@ -191,7 +196,7 @@ def main():
         if row["article"] == TECHNICAL_PROBE:
             # Do not carry temporary test narration into the next live manifest.
             continue
-        if not re.fullmatch(r"/(?:news|london-fringe-theatre)/[a-z0-9-]+\.html", row["article"]):
+        if not supported_route(row["article"]):
             raise RuntimeError("Unexpected article URL")
         for entry in audio_records(row):
             name=entry["audio"].removeprefix("/assets/audio/")
@@ -220,8 +225,17 @@ def main():
             item=extract(path)
             if not item: continue
             soup,hero,published,parts=item
-            age=(args.today-published).days
-            if article_url in preserved or age==0:
+            if eligible_route(article_url,published,args.today,preserved):
+                eligible.append((path,soup,hero,published,parts))
+    # Explicit evergreen paths only: retry every future build, never narrate hub or locale text.
+    if not args.limit:
+        for route in sorted(VOICE_ROUTES):
+            path=args.site/route.lstrip("/")
+            if not path.is_file():continue
+            item=extract(path,voice_editorial=True)
+            if not item:continue
+            soup,hero,published,parts=item
+            if eligible_route(route,published,args.today,preserved):
                 eligible.append((path,soup,hero,published,parts))
     if args.limit:
         selected=[]
@@ -246,6 +260,12 @@ def main():
                 fallback["href"]=row["audio"]
         else:
             attach(soup,hero,row["audio"],row["duration_seconds"])
+        if row["article"] in VOICE_ROUTES:
+            block=hero.select_one(".article-audio")
+            if block and not block.select_one(".voice-audio-language"):
+                caption=soup.new_tag("p",attrs={"class":"voice-audio-language"})
+                caption.string="English narration (AI)"
+                block.insert(0,caption)
         formatted=subprocess.run(["node",str(ROOT/"scripts/format_articles.mjs"),"--stdin"],
             input=str(soup),text=True,capture_output=True,check=True).stdout
         path.write_text(formatted,encoding="utf-8")

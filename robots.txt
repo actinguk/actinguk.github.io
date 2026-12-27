@@ -6,3 +6,4 @@ Allow: /
 
 Sitemap: https://actinguk.com/sitemap.xml
 Sitemap: https://actinguk.com/news-sitemap.xml
+Sitemap: https://actinguk.com/voice-sitemap.xml

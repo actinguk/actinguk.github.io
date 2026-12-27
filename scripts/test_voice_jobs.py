@@ -44,9 +44,9 @@ class VoiceJobsTests(unittest.TestCase):
                 self.assertEqual(out.count('data-voice-rendered="true"'),1)
                 for sec in ("craft","rights","history","agencies"):
                     self.assertIn('id="'+sec+'"',out)
-                self.assertIn("https://castingcallback.com/uk/voice-over-auditions",out)
-                self.assertIn("https://www.backstage.com/casting/open-casting-calls/voiceover/",out)
-                self.assertIn("https://www.castingcall.club/",out)
+                self.assertNotIn('voice-jobs-sources',out)
+                for competitor in ('backstage.com/casting/open-casting-calls/voiceover','castingcallback.com/uk/voice-over-auditions','castingcall.club/'):
+                    self.assertNotIn(competitor,out)
                 self.assertNotIn('<select ',out)
                 with self.assertRaisesRegex(ValueError,"applied twice"):
                     transform(out,self.data,locale,{}, {},self.now,batch.expire,batch.date_label,batch.local_place,batch.UK_TIME)

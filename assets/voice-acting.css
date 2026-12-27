@@ -11,7 +11,7 @@
 .voice-section h2{font-size:clamp(29px,3.4vw,43px);letter-spacing:-.05em;line-height:1.12;margin:8px 0 13px;overflow-wrap:anywhere}
 .voice-section p{margin:0 0 16px;color:var(--muted);max-width:880px}
 .voice-section h3{font-size:clamp(21px,2.1vw,28px);letter-spacing:-.035em;line-height:1.15;margin:0 0 14px}
-.voice-jobs{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);border:1px solid var(--line);background:var(--white)}
+.voice-jobs{display:grid;grid-template-columns:minmax(0,1fr);border:1px solid var(--line);background:var(--white)}
 .voice-jobs-main,.voice-jobs-sources{padding:clamp(20px,3vw,34px);min-width:0}
 .voice-jobs-main{border-left:3px solid #97602c}
 .voice-jobs-sources{border-left:1px solid var(--line);background:#F0F6F5}
@@ -98,3 +98,8 @@
 @media(max-width:400px){.voice-editorial-card>a{grid-template-columns:92px minmax(0,1fr);gap:8px}.voice-editorial-thumb{width:92px;height:72px}}
 
 .voice-story-date{font-size:14px;color:var(--muted);margin:12px 0 0}
+
+/* The public voice desk promotes our own casting register, not competing platforms. */
+#voice-job-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#voice-job-grid .voice-job-card{margin:0}
+@media(max-width:800px){#voice-job-grid{grid-template-columns:minmax(0,1fr)}}

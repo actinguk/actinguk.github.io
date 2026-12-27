@@ -65,3 +65,9 @@ Maintain `content/voice/agency-directory.json` as the single reviewed directory 
 ## Voice editorial features
 
 Maintain `content/voice/editorial.json` as the reviewed voice specialist feature source. Its four launch articles are evergreen guides, not extra daily newsroom stories or a way to evade the no-repeat registry. Preserve credited photographs, their source and licence, precise dated claims, inline primary references, paragraph structure and all eight translated editions. To revise an article, update its reviewed content and locale text then run `python3 scripts/voice_editorial.py prepare --source .` to regenerate exact source-locked pages and packs; the post-localisation overlay must never promote an unavailable translation as a reviewed article. Do not add a separate editorial Sources and further information panel.
+
+## Voice desk SEO and narration
+
+The post-localisation `scripts/voice_sitemap.py` creates `voice-sitemap.xml` from real indexable reciprocal editions only. Preserve the English-only root sitemap and robots directive, add contextual internal links after localisation, and do not mark multi-role lists as individual JobPosting schema. Existing Kokoro audio is extended only to the four allowlisted evergreen voice article routes. Preserve older direct MP3 URLs and manifest history, exclude inline reference numerals from spoken narration, retry any missing allowed audio on later builds and retain explicit English-AI labels for translated pages. Never narrate the directory or hub.
+
+Keep the voice hub free of competing casting-platform browse panels or general competitor promotional links. Third-party boards may inform research; publish source-checked casting calls in our own register and prefer the original producer application.

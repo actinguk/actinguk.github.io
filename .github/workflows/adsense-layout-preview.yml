@@ -1,0 +1,43 @@
+name: AdSense inactive layout preview
+on:
+  push:
+    branches: [adsense-layout-review]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install visual test tools
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.56.1
+          npx playwright install chromium
+      - name: Render ten actual pages with inactive, offline layout mock
+        run: |
+          SITE_DIR="$(mktemp -d)"
+          git archive HEAD | tar -x -C "$SITE_DIR"
+          python3 scripts/i18n/publish-languages.py --source "$PWD" --site "$SITE_DIR"
+          python3 scripts/render-opportunity-batch.py --source "$PWD" --site "$SITE_DIR"
+          python3 scripts/voice_editorial.py overlay --source . --site "$SITE_DIR"
+          python3 scripts/voice_sitemap.py --site "$SITE_DIR"
+          python3 scripts/voice_launch_seo.py --site "$SITE_DIR"
+          python3 scripts/affiliate_editorial.py --source . --site "$SITE_DIR"
+          python3 scripts/accent_editorial.py overlay --source . --site "$SITE_DIR"
+          python3 scripts/affiliate_placements.py --site "$SITE_DIR"
+          python3 scripts/remove_public_sources.py --site "$SITE_DIR"
+          python3 scripts/install_analytics.py --site "$SITE_DIR" --fingerprint
+          mkdir -p "$RUNNER_TEMP/adsense-preview"
+          python3 scripts/adsense_layout_preview.py "$SITE_DIR" > "$RUNNER_TEMP/adsense-preview/manifest.json"
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory "$SITE_DIR" >/tmp/adsense-preview-server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          SITE_BASE=http://127.0.0.1:8765 PREVIEW_OUT="$RUNNER_TEMP/adsense-preview" PREVIEW_JSON="$RUNNER_TEMP/adsense-preview/manifest.json" node scripts/adsense_layout_preview.mjs
+      - name: Save private preview artifacts (not deployed)
+        uses: actions/upload-artifact@v4
+        with:
+          name: adsense-layout-review
+          path: ${{ runner.temp }}/adsense-preview
+          retention-days: 7

@@ -12,7 +12,7 @@ try{
   await page.goto(site+item.path,{waitUntil:'domcontentloaded'});
   const reject=page.getByText('Continue without accepting',{exact:true});await reject.waitFor({state:'visible',timeout:6000}).catch(()=>{});if(await reject.isVisible().catch(()=>false))await reject.click();
   await page.evaluate(()=>document.fonts.ready);
-  const slot=page.locator('.adsense-layout-preview');assert.equal(await slot.count(),1);assert.equal(await slot.locator('a,button,iframe,script').count(),0);
+  const slot=page.locator('.adsense-layout-preview');assert.equal(await slot.count(),1);assert.equal(await slot.locator('a,button,iframe,script').count(),0);assert.equal(await slot.locator('.preview-ad-badge').innerText(),'Ad');assert.doesNotMatch(await slot.innerText(),/AdSense|advertisement|layout preview|no advertising requests/i);
   await slot.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));
   await page.waitForFunction(()=>{const r=document.querySelector('.adsense-layout-preview').getBoundingClientRect();return r.y>100&&r.bottom<innerHeight-10;});
   const rect=await slot.boundingBox();assert.ok(rect.x>=0&&rect.width>=280&&rect.x+rect.width<=width+1&&rect.height<420);

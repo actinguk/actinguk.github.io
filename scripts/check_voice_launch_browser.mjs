@@ -25,7 +25,10 @@ try {
    const images=page.locator('.voice-editorial-thumb');assert.equal(await images.count(),4);
    for(const im of await images.all()) {
     assert.match(await im.getAttribute('src'),/-thumb\.webp$/);
-    await im.scrollIntoViewIfNeeded();await im.evaluate(e=>e.decode());
+    await im.scrollIntoViewIfNeeded();
+    const element=await im.elementHandle();
+    await page.waitForFunction(e=>e.complete&&e.naturalWidth>0,element,{timeout:10000});
+    await im.evaluate(e=>e.decode());
     assert.ok(await im.evaluate(e=>e.naturalWidth>0));
    }
    const interfaceData=await page.evaluate(()=>{
@@ -43,7 +46,10 @@ try {
     assert.equal(await page.locator('html').getAttribute('lang'),lang);await noOverflow();
     assert.equal(await page.locator('[data-voice-related] a').count(),3);
     assert.ok(await page.locator('[data-voice-related] a').evaluateAll((els,p)=>els.every(a=>a.getAttribute('href').startsWith(p)),hub));
-    const im=page.locator('.voice-story-image img');await im.scrollIntoViewIfNeeded();await im.evaluate(e=>e.decode());
+    const im=page.locator('.voice-story-image img');await im.scrollIntoViewIfNeeded();
+    const element=await im.elementHandle();
+    await page.waitForFunction(e=>e.complete&&e.naturalWidth>0,element,{timeout:10000});
+    await im.evaluate(e=>e.decode());
     assert.ok(await im.evaluate(e=>e.naturalWidth>0));
     checks++;
    }

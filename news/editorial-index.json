@@ -8023,13 +8023,14 @@
       "storyKey": "production:born-with-teeth-rsc-2027/stratford-leads-announcement",
       "actorTakeaway": "For actors studying two-handers, look at how status, intention and physical distance can change within a dialogue scene.",
       "image": {
-        "src": "https://actinguk.com/news/born-with-teeth-olly-alexander-stuart-thompson-rsc-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/born-with-teeth-olly-alexander-stuart-thompson-rsc.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Olly_Alexander.jpg",
+        "alt": "Archive photograph of Olly Alexander performing at Hyde Park in 2019; not the RSC production",
+        "credit": "Archive photograph: Raph_PH, 2019, Commons crop (no further modification), CC BY 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Olly_Alexander.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 983,
+        "height": 1311,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -8044,13 +8045,14 @@
       "storyKey": "organisation:rsc-creative-learning-leadership/rob-lehmann-appointment-december-2026",
       "actorTakeaway": "Actors interested in education and participation can follow theatre learning departments for programme and facilitator announcements.",
       "image": {
-        "src": "https://actinguk.com/news/rob-lehmann-rsc-learning-engagement-appointment-2027-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/rob-lehmann-rsc-learning-engagement-appointment-2027.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Royal_Shakespeare_Theatre%2C_Stratford-Upon-Avon%2C_February_2022.jpg",
+        "alt": "Archive photograph of the Royal Shakespeare Theatre beside the River Avon in Stratford-upon-Avon, February 2022",
+        "credit": "Archive venue photograph: No Swan So Fine, February 2022, CC BY-SA 4.0, unmodified",
+        "source": "https://commons.wikimedia.org/wiki/File:Royal_Shakespeare_Theatre,_Stratford-Upon-Avon,_February_2022.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4032,
+        "height": 3024,
+        "kind": "contextual photograph"
       }
     },
     {

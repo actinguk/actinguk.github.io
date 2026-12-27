@@ -16,6 +16,9 @@ try{
   await slot.evaluate(e=>e.scrollIntoView({block:'center',behavior:'instant'}));
   await page.waitForFunction(()=>{const r=document.querySelector('.adsense-layout-preview').getBoundingClientRect();return r.y>100&&r.bottom<innerHeight-10;});
   const rect=await slot.boundingBox();assert.ok(rect.x>=0&&rect.width>=280&&rect.x+rect.width<=width+1&&rect.height<420);
+  const alignment=await slot.evaluate(e=>{const r=e.getBoundingClientRect(),text=e.previousElementSibling.getBoundingClientRect();return {adLeft:r.left,textLeft:text.left,adCenter:(r.left+r.right)/2,textCenter:(text.left+text.right)/2};});
+  if(width===1280) assert.ok(Math.abs(alignment.adLeft-alignment.textLeft)<=2,JSON.stringify(alignment));
+  else assert.ok(Math.abs(alignment.adCenter-alignment.textCenter)<=2,JSON.stringify(alignment));
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3));
   assert.equal(forbidden.length,0);
   await page.screenshot({path:out+'/'+String(i+1).padStart(2,'0')+'-'+width+'.png'});

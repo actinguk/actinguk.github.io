@@ -174,8 +174,12 @@ def filter_page(html, now, stories=None, ids=None):
         html = re.sub(r'(<span\b[^>]*data-job-count-for="([a-z-]+)"[^>]*>)\d*(</span>)',
                       lambda m: m[1] + str(counts.get(m[2], 0)) + m[3], html)
     if 'data-voice-rendered="true"' in html:
-        count = sum(1 for _, _, _, attrs, _, _ in ArticleRanges(html).articles
-                    if "voice-job-card" in attrs.get("class","").split())
+        active_voice = [attrs for _, _, _, attrs, _, _ in ArticleRanges(html).articles
+                        if "voice-job-card" in attrs.get("class","").split()]
+        count = len(active_voice)
+        roles=sum(int(attrs.get("data-voice-role-count","0")) for attrs in active_voice)
+        html = re.sub(r'(<span data-voice-roles>)\d+(</span>)',
+                      lambda m: m[1] + str(roles) + m[2], html)
         html = re.sub(r'(<span data-voice-count>)\d+(</span>)',
                       lambda m: m[1] + str(count) + m[2], html)
         html = re.sub(r'<p id="voice-filter-empty"(?: hidden)?>',

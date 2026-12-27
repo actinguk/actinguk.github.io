@@ -60,6 +60,16 @@ class VoiceJobsTests(unittest.TestCase):
         self.assertIn('data-voice-count>0',expired)
         self.assertIn('<p id="voice-filter-empty">',expired)
         self.assertIn('/assets/jobs-expiry.js',expired)
+    def test_role_counts_are_exact_and_expire(self):
+        self.row["voice"]["roleCount"]=4
+        for locale in LABELS:
+            out=self.render(locale)
+            self.assertIn('data-voice-role-count="4"',out)
+            self.assertIn('data-voice-roles>4',out)
+            expired=filter_page(out,datetime(2027,6,8,11,tzinfo=timezone.utc))
+            self.assertIn('data-voice-roles>0',expired)
+        self.row["voice"]["roleCount"]=0
+        with self.assertRaises(ValueError):validate_voice(self.row,batch.valid_day)
     def test_explicit_classification_only_and_filter_options_no_phantoms(self):
         a=dict(self.row,id="second-voice",url="https://example.org/other",voice=dict(self.row["voice"],type="game",mode="studio"))
         b={k:v for k,v in self.row.items() if k!="voice"}|{"id":"sound-not-voice","title":"Sound engineer voice work"}

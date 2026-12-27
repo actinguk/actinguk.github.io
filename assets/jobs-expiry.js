@@ -27,14 +27,16 @@
       const label = select.closest('label');
       if (label) label.hidden = available.size < 2;
     }
-    let matches = 0;
+    let matches = 0, roles = 0;
     for (const card of cards) {
       card.hidden = !voiceFilters.every(select => select.value === 'all' ||
         card.getAttribute('data-voice-' + select.getAttribute('data-voice-filter')) === select.value);
-      if (!card.hidden) matches++;
+      if (!card.hidden) { matches++; roles += Number(card.getAttribute("data-voice-role-count") || 0); }
     }
     const counter = voiceCount?.querySelector('[data-voice-count]');
     if (counter) counter.textContent = String(matches);
+    const roleCounter = voiceCount?.querySelector("[data-voice-roles]");
+    if (roleCounter) roleCounter.textContent = String(roles);
     if (voiceEmpty) voiceEmpty.hidden = matches !== 0;
     if (voiceBar) voiceBar.hidden = !voiceFilters.some(select => !select.closest('label')?.hidden);
   }

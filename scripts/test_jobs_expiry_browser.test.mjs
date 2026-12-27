@@ -56,7 +56,7 @@ test('browser cold-return rescan and timer overflow protection', () => {
 // Voice desk shares exact expiry timing and accessible mode/type selectors.
 test('voice filter and live expiry use shared cutoff without offering stale options', () => {
   const createCard=(mode,cutoff)=>{
-    const fields={'data-job-expires':cutoff,'data-voice-mode':mode,'data-voice-type':'narration','data-voice-experience':'open'};
+    const fields={'data-job-expires':cutoff,'data-voice-mode':mode,'data-voice-type':'narration','data-voice-experience':'open','data-voice-role-count':mode==='remote'?'3':'2'};
     return {isConnected:true,hidden:false,getAttribute:k=>fields[k],remove(){this.isConnected=false;}};
   };
   const a=createCard('remote','2027-01-02T10:00:00Z');
@@ -67,7 +67,7 @@ test('voice filter and live expiry use shared cutoff without offering stale opti
   const select={value:'all',options, getAttribute:()=> 'mode',
        closest:()=>label, get selectedOptions(){return options.filter(o=>o.value===this.value);},
        addEventListener:(k,cb)=>handlers[k]=cb};
-  const counter={textContent:''},empty={hidden:false},status={querySelector:()=>counter};
+  const counter={textContent:''},roleCounter={textContent:''},empty={hidden:false},status={querySelector:q=>q==='[data-voice-count]'?counter:roleCounter};
   const voiceBoard={querySelectorAll:()=>cards.filter(x=>x.isConnected)};
   const voiceBar={hidden:true,querySelectorAll:()=>[select]};
   let now=Date.parse('2027-01-02T09:59:59Z'),pending;
@@ -80,12 +80,12 @@ test('voice filter and live expiry use shared cutoff without offering stale opti
   const window={addEventListener:(k,cb)=>docEvents[k]=cb};
   vm.runInNewContext(src,{document,window,Date:{now:()=>now,parse:Date.parse},
     setTimeout:cb=>{pending=cb;return 1;},clearTimeout:()=>{pending=null;}});
-  assert.equal(voiceBar.hidden,false);assert.equal(counter.textContent,'2');
+  assert.equal(voiceBar.hidden,false);assert.equal(counter.textContent,'2');assert.equal(roleCounter.textContent,'5');
   select.value='remote';handlers.change();
-  assert.equal(a.hidden,false);assert.equal(b.hidden,true);assert.equal(counter.textContent,'1');
+  assert.equal(a.hidden,false);assert.equal(b.hidden,true);assert.equal(counter.textContent,'1');assert.equal(roleCounter.textContent,'3');
   now=Date.parse('2027-01-02T10:00:00Z');pending();
   assert.equal(a.isConnected,false);assert.equal(select.value,'all');assert.equal(voiceBar.hidden,true);
-  assert.equal(b.hidden,false);assert.equal(counter.textContent,'1');assert.equal(empty.hidden,true);
+  assert.equal(b.hidden,false);assert.equal(counter.textContent,'1');assert.equal(roleCounter.textContent,'2');assert.equal(empty.hidden,true);
   now=Date.parse('2027-01-02T10:01:00Z');pending();
-  assert.equal(counter.textContent,'0');assert.equal(empty.hidden,false);
+  assert.equal(counter.textContent,'0');assert.equal(roleCounter.textContent,'0');assert.equal(empty.hidden,false);
 });

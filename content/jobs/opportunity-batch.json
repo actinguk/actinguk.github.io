@@ -1476,7 +1476,8 @@
         "ai": "unspecified",
         "pay": "US$350–1,800 flat per role",
         "verifiedOn": "2026-12-27",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "roleCount": 6
       }
     },
     {
@@ -4266,7 +4267,8 @@
         "ai": "unspecified",
         "pay": "$200/hour (currency not specified)",
         "verifiedOn": "2026-12-27",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "roleCount": 3
       }
     },
     {
@@ -4287,7 +4289,8 @@
         "ai": "unspecified",
         "pay": "US$600",
         "verifiedOn": "2026-12-27",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "roleCount": 1
       }
     },
     {
@@ -4308,7 +4311,8 @@
         "ai": "unspecified",
         "pay": "Paid; rate not published",
         "verifiedOn": "2026-12-27",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "roleCount": 4
       }
     },
     {
@@ -4350,7 +4354,8 @@
         "ai": "prohibited",
         "pay": "€250–300 flat",
         "verifiedOn": "2026-12-27",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "roleCount": 1
       }
     },
     {
@@ -4371,8 +4376,326 @@
         "ai": "prohibited",
         "pay": "US$700 lead; US$50 supporting",
         "verifiedOn": "2026-12-27",
-        "sourceKind": "original"
+        "sourceKind": "original",
+        "roleCount": 2
       }
+    },
+    {
+      "id": "co-ed-casualty-dr-selene",
+      "kind": "casting",
+      "title": "Co-Ed Casualty: adult female voice",
+      "organization": "FreekyGirlGames",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "An indie mystery game seeks a natural mature female voice for a history professor, preferably general American English. The first session is about 700 words, with at least four more paid sessions anticipated. Creator confirms no AI.",
+      "url": "https://www.reddit.com/r/VoiceActing/comments/1ysnqgi/female_young_adult_va_needed_700_words_150_more/",
+      "date": "2027-01-08",
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "$150 initially; at least four additional sessions at $150 minimum each (currency not specified)",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 1
+      }
+    },
+    {
+      "id": "reynas-resilience-pilot",
+      "kind": "casting",
+      "title": "ReynasResilience: animated pilot voice cast",
+      "organization": "Cappybarbar22",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "An independent animated pilot about neurodivergence seeks teenage and young adult voices. Eight roles remain open in the creator's linked application form, from leads to extras. AI terms are not stated.",
+      "url": "https://www.reddit.com/r/VoiceWork/comments/1yrafdq/hiring_projectreynasresilience_an_indie_animated/",
+      "date": "2027-01-04",
+      "time": "04:30",
+      "added": "2026-12-27",
+      "voice": {
+        "type": "animation",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$10–25 per hour, according to role",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 8
+      }
+    },
+    {
+      "id": "indie-game-deep-british-male",
+      "kind": "casting",
+      "title": "Indie game: deep British male voice",
+      "organization": "Independent developer (name not published)",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "The developer seeks a deep male British voice for approximately 150 words. Submit a voice sample via the original post. No fixed closing date or AI terms are published; check availability before applying.",
+      "url": "https://www.reddit.com/r/VoiceActing/comments/1ysvq0u/hiring_deeper_voice_british_male/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "€40 flat",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 1
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "paige-vox-bo-wolf-audiobook-2026",
+      "kind": "casting",
+      "title": "Full-cast voice roles for B.O. Wolf",
+      "organization": "Paige Vox Studio",
+      "location": "Remote; UK eligibility not stated",
+      "summary": "Six adult and five teenage principal parts, plus roughly seven to eight possible smaller roles in a Beowulf-inspired audiobook. Remote directed recording in the first half of January; professional studio quality required. UK eligibility and AI terms not stated. Apply using the audition PDF instructions; the deadline is 11:59pm on 31 December, time zone not specified.",
+      "url": "https://www.dropbox.com/scl/fi/072o4a46tmgmnjksha6dt/Paige-Vox-Casting-Call-BO-Wolf.pdf?rlkey=vg41pjd70uhcefgsbgsfg1hgy&st=tog7m0wv&dl=0",
+      "date": "2026-12-31",
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audiobook",
+        "mode": "remote",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "$200/hour (two-hour minimum); $100 standalone small roles (currency not specified)",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 11
+      }
+    },
+    {
+      "id": "animated-satire-male-character-voices",
+      "kind": "casting",
+      "title": "Male character voices for animated satire",
+      "organization": "Independent producer (name not published)",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "An unnamed producer seeks English-speaking male performers for recurring comedy characters in animated YouTube shorts. Character range and comic timing are sought. Apply via the original form; no fixed deadline is stated. UK eligibility, recording arrangements and AI/usage terms are unconfirmed. Employer not independently verified.",
+      "url": "https://www.reddit.com/r/VoiceWork/comments/1y9nr3c/paid_male_voice_actors_wanted_for_a_new_animated/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "animation",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$50 per finished audio minute",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original"
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "cepheus-protocol-assault-voice",
+      "kind": "casting",
+      "title": "Cepheus Protocol: Assault character voice",
+      "organization": "Halcyon Winds",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "A contracted casting director is seeking an American-accented male character voice for an established indie strategy game. About 85 short lines, around 600 words. Seven other roles have been marked cast; only Assault is not marked filled. The caster says cast performers' voices will not be used for AI. No deadline published; confirm availability before applying.",
+      "url": "https://www.reddit.com/r/VoiceActing/comments/1ya0kl3/paid_casting_call_to_play_units_in_an_indie_rts/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$30 flat, via PayPal on completion",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 1
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "envar-story-narrator",
+      "kind": "casting",
+      "title": "Voice actress / story narrator",
+      "organization": "Envar Studio",
+      "location": "Remote worldwide; UK eligible",
+      "summary": "Remote freelance storytelling work starting January 2027. Native UK English preferred. Submit a short sample; beginners welcome. AI terms not stated.",
+      "url": "https://careers.envarstudio.com/jobs/8906174-voice-actress-story-narrator",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "narration",
+        "mode": "remote",
+        "experience": "beginner",
+        "ai": "unspecified",
+        "pay": "Paid freelance contract; rate agreed individually",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 1
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "goaudio-freelance-narrator",
+      "kind": "casting",
+      "title": "Freelance audiobook and audio drama narrator",
+      "organization": "goaudio",
+      "location": "Remote worldwide; UK eligible",
+      "summary": "Project-based narration for native UK/US English or German speakers. Audio experience and clean recording space required. No AI voice training or cloning without express consent; AI-assisted screening with human oversight.",
+      "url": "https://goaudio.eu/en/collaborators/narrator/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audiobook",
+        "mode": "remote",
+        "experience": "professional",
+        "ai": "licensed",
+        "pay": "Paid per project; rate not stated",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "recruitment": true
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "relay-fantasy-audiobooks",
+      "kind": "casting",
+      "title": "Fantasy audiobook voice actors and narrators",
+      "organization": "Relay Publishing",
+      "location": "Remote; UK eligibility not stated",
+      "summary": "Freelance narration and production for post-apocalyptic and young adult fantasy books. Audiobook production experience and own studio/equipment essential; UK eligibility and AI terms not stated.",
+      "url": "https://recruitment.relaypub.com/blog/other-job/voice-actors-narrators/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audiobook",
+        "mode": "remote",
+        "experience": "professional",
+        "ai": "unspecified",
+        "pay": "Competitive project rates; amount not stated",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "recruitment": true
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "e-audio-pa1885",
+      "kind": "casting",
+      "title": "Southern Gothic audiobook narrators",
+      "organization": "e-Audio Productions",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "Male and female character voices for a 99,000-word thriller. Submit raw WAV auditions and availability; consult the script for accents. UK eligibility not stated. Studio policy requires narrator consent for AI narration; confirm the contract.",
+      "url": "https://www.e-audioproductions.com/post/male-female-narrators-pa18854",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audiobook",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "licensed",
+        "pay": "US$165 per finished hour; payable on completion",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 2
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "e-audio-pa11126",
+      "kind": "casting",
+      "title": "Male American-accent dark fantasy audiobook narrator",
+      "organization": "e-Audio Productions",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "Male Standard American voice for a 125,000-word dark fantasy novel; strong comic and dramatic range, with possible trilogy continuation. Submit raw WAV audition and availability. UK eligibility not stated. Studio policy requires narrator consent for AI narration; confirm the contract.",
+      "url": "https://www.e-audioproductions.com/post/male-narrator-the-jester-of-bergheim-the-brood",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audiobook",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "licensed",
+        "pay": "US$150 per finished hour; payable on completion",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 1
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "purgatorians-demetrius-recast",
+      "kind": "casting",
+      "title": "The Purgatorians – British male antagonist",
+      "organization": "Serenity Solo Studios",
+      "location": "Remote; British accent, UK residency not stated",
+      "summary": "Remote recast for a male British-accented voice in the late 40s/early 50s playing range; adults only. Four prequel episodes and a recurring role. Mature horror themes; AI rider prohibits voice AI use. Submit before 11 January starts (midnight GMT).",
+      "url": "https://docs.google.com/document/d/1GouovXt-m0t_QDcFt82NOcjMC8xUU2EIr6fsw9Ww0fQ/edit?usp=sharing",
+      "date": "2027-01-10",
+      "time": "23:59",
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audio-drama",
+        "mode": "remote",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "£140 for four prequel episodes including rush bonus; £2 per line for main series",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 1
+      }
+    },
+    {
+      "id": "e-audio-pa12122",
+      "kind": "casting",
+      "title": "Female American-accent sports history audiobook narrator",
+      "organization": "e-Audio Productions",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "Female Standard American narrator with a deep, clear voice for a 72,000-word nonfiction book about the pioneering Flying Queens basketball team. Submit raw WAV audition. UK eligibility not stated. Studio policy requires narrator consent for AI narration; confirm the contract.",
+      "url": "https://www.e-audioproductions.com/post/american-female-narrator-pa-12122",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "audiobook",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "licensed",
+        "pay": "US$165 per finished hour; 30% paid upfront",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 1
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
+    },
+    {
+      "id": "born-of-three-diviner-voices",
+      "kind": "casting",
+      "title": "Diviner: two fantasy-game voices",
+      "organization": "Born of Three",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "Two remaining character voices for an independent fantasy game: A, a mature-sounding young prince (voice age 14–16; any performer gender), and I, a weathered older village elder. About 30–120 words per character in an invented language with pronunciation guidance. Submit clean voice samples to the developer; game-only use and no AI training expressly promised.",
+      "url": "https://www.reddit.com/r/VoiceActing/comments/1yji7u2/paid_hiring_for_multiple_voice_roles_for_a_game/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-27",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "$25–200 for most roles; currency unspecified",
+        "verifiedOn": "2026-12-27",
+        "sourceKind": "original",
+        "roleCount": 2
+      },
+      "expiryOverride": "2027-01-03T00:00:00Z"
     }
   ]
 }

@@ -10,11 +10,9 @@ NORD_SLUG="protect-your-online-identity-as-an-actor"
 NORD_HREF="https://www.anrdoezrs.net/click-101970860-17262576"
 EARLY="portfolio-inline"
 LATE="portfolio-end"
-DISCLOSURES={'': 'Links marked * are ads. We earn a commission on eligible purchases.', 'de': 'Mit * markierte Links sind Werbung. Für berechtigte Käufe erhalten wir eine Provision.', 'fr': 'Les liens marqués * sont publicitaires. Nous percevons une commission sur les achats éligibles.', 'es': 'Los enlaces marcados con * son publicidad. Recibimos una comisión por las compras válidas.', 'it': 'I link contrassegnati con * sono pubblicitari. Riceviamo una commissione sugli acquisti idonei.', 'uk': 'Посилання із зірочкою * є рекламою. За відповідні покупки отримуємо комісію.', 'ja': '* 印のリンクは広告です。対象商品の購入に応じて紹介料を受け取ります。', 'ko': '* 표시 링크는 광고입니다. 적격 구매 시 수수료를 받습니다.', 'zh-cn': '标有 * 的链接为广告。符合条件的购买会为我们带来佣金。'}
+DISCLOSURES={'': 'Links marked * are advertising. We earn a commission on eligible purchases.', 'de': 'Mit * markierte Links sind Werbung. Für berechtigte Käufe erhalten wir eine Provision.', 'fr': 'Les liens marqués * sont publicitaires. Nous percevons une commission sur les achats éligibles.', 'es': 'Los enlaces marcados con * son publicidad. Recibimos una comisión por las compras válidas.', 'it': 'I link contrassegnati con * sono pubblicitari. Riceviamo una commissione sugli acquisti idonei.', 'uk': 'Посилання із зірочкою * є рекламою. За відповідні покупки отримуємо комісію.', 'ja': '* 印のリンクは広告です。対象商品の購入に応じて紹介料を受け取ります。', 'ko': '* 표시 링크는 광고입니다. 적격 구매 시 수수료를 받습니다.', 'zh-cn': '标有 * 的链接为广告。符合条件的购买会为我们带来佣金。'}
 
-COMPACT={'': ('Give every account a different password', 'NordPass creates and stores unique passwords. A free plan is available.'), 'de': ('Ein eigenes Passwort für jedes Konto', 'NordPass erstellt und speichert individuelle Passwörter. Eine kostenlose Version ist verfügbar.'), 'fr': ('Un mot de passe différent pour chaque compte', 'NordPass crée et conserve des mots de passe uniques. Une version gratuite est disponible.'), 'es': ('Una contraseña distinta para cada cuenta', 'NordPass crea y guarda contraseñas únicas. Hay una versión gratuita.'), 'it': ('Una password diversa per ogni account', 'NordPass crea e conserva password uniche. È disponibile una versione gratuita.'), 'uk': ('Окремий пароль для кожного акаунта', 'NordPass створює й зберігає унікальні паролі. Є безкоштовна версія.'), 'ja': ('アカウントごとに異なるパスワードを', 'NordPassは固有のパスワードを作成・保存します。無料プランもあります。'), 'ko': ('계정마다 다른 비밀번호를 사용하세요', 'NordPass는 고유한 비밀번호를 생성하고 저장합니다. 무료 플랜도 있습니다.'), 'zh-cn': ('每个账户使用不同的密码', 'NordPass 可生成并保存独立密码，提供免费版本。')}
-
-AD_LABEL={'': 'Ad', 'de': 'Werbung', 'fr': 'Publicité', 'es': 'Publicidad', 'it': 'Pubblicità', 'uk': 'Реклама', 'ja': '広告', 'ko': '광고', 'zh-cn': '广告'}
+INLINE={'': 'One commercial option is {link}, which offers a free plan.', 'de': 'Eine kommerzielle Möglichkeit ist {link} mit einer kostenlosen Version.', 'fr': 'Parmi les solutions commerciales, {link} propose une formule gratuite.', 'es': 'Una opción comercial es {link}, que ofrece un plan gratuito.', 'it': 'Una soluzione commerciale è {link}, che offre un piano gratuito.', 'uk': 'Один із комерційних варіантів — {link}, у якого є безкоштовний план.', 'ja': '商用製品の一例は{link}で、無料プランもあります。', 'ko': '상용 서비스 중 하나로 {link}가 있으며, 무료 플랜도 제공합니다.', 'zh-cn': '商业工具之一是 {link}，提供免费版本。'}
 
 def esc(x):return escape(x,quote=True)
 
@@ -60,27 +58,23 @@ def add_css(raw):
     return raw if link in raw else raw.replace("</head>",link+"</head>",1)
 
 def nordpass(raw,locale):
-    if 'data-nordpass-end="true"' in raw:return raw
+    if 'class="affiliate-inline-link"' in raw:return raw
     m=re.search(r'<section class="affiliate-card"[^>]*>.*?</section>',raw,re.S)
     assert m and raw.count('data-affiliate="nordpass"')==1
-    card=m[0]
-    _,body=COMPACT[locale]
-    cta=re.search(r'<a\b[^>]*data-affiliate="nordpass"[^>]*>.*?</a>',card,re.S)
-    assert cta and NORD_HREF in cta[0] and 'data-placement="article-inline"' in cta[0]
-    link=cta[0].replace('class="affiliate-cta" ','')
-    card=f'<section class="affiliate-card affiliate-compact" aria-label="{esc(AD_LABEL[locale])}"><p><strong class="affiliate-label">{esc(AD_LABEL[locale])} · NordPass</strong><br>{esc(body)} <span class="affiliate-direct">{link}</span></p></section>'
     raw=raw[:m.start()]+raw[m.end():]
     raw,n=re.subn(r'<p class="affiliate-disclosure">.*?</p>',lambda _:f'<p class="affiliate-disclosure">{esc(DISCLOSURES[locale])}</p>',raw,count=1,flags=re.S)
     assert n==1
     content=Content(raw)
     paras=[b for b in content.blocks if b[0]=="p"]
-    assert len(paras)>=8
-    raw=place(raw,paras[2][2],card)
-    content=Content(raw)
-    # The late placement is just a clearly labelled link, not another large card.
-    late_link=cta[0].replace('class="affiliate-cta" ','').replace('data-placement="article-inline"','data-placement="article-end"')
-    late=f'<p class="affiliate-end-link" data-nordpass-end="true"><strong>{esc(AD_LABEL[locale])}</strong> · {late_link}</p>'
-    raw=place(raw,content.end,late)
+    assert len(paras)==43, "The reviewed password-manager context changed"
+    _,start,end=paras[15]
+    assert raw[end-4:end]=="</p>"
+    # This sentence follows neutral NCSC guidance, not a claimed NCSC endorsement.
+    link=f'<a class="affiliate-inline-link" href="{NORD_HREF}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer" data-affiliate="nordpass" data-placement="article-inline">NordPass*</a>'
+    template=INLINE[locale];assert template.count("{link}")==1
+    before,after=template.split("{link}")
+    raw=place(raw,end-4," "+esc(before)+link+esc(after))
+    assert raw.count('data-affiliate="nordpass"')==1
     return add_css(raw)
 
 def portfolio(raw,locale):
@@ -127,15 +121,7 @@ def analytics(raw):
             table[path]=[row for row in table[path] if row['advertiser']!='jalbum']
             if not table[path]:del table[path]
     raw=raw[:m.start(2)]+json.dumps(table,separators=(",",":"))+raw[m.end(2):]
-    # Preserve existing Nordic inline event metadata and allow the new late placement.
-    old='link.dataset.placement !== "article-inline") return;'
-    new='!["article-inline","article-end"].includes(link.dataset.placement)) return;'
-    if old in raw:raw=raw.replace(old,new,1)
-    else:assert new in raw
-    old='advertiser: "nordpass", placement: "article-inline", language:'
-    new='advertiser: "nordpass", placement: link.dataset.placement, language:'
-    if old in raw:raw=raw.replace(old,new,1)
-    else:assert new in raw
+    # Preserve the original consented Nordic inline event attribution.
     return raw
 
 def run(site):
@@ -150,15 +136,11 @@ def run(site):
             p.write_text(updated,encoding="utf-8")
     # The reviewed chooser remains available for potential future approved uses, but no public portfolio page loads it.
     p=site/"assets/analytics.js";p.write_text(analytics(p.read_text()),encoding="utf-8")
-    css=""".content .affiliate-card.affiliate-compact{background:transparent;color:inherit;padding:.45rem 0 .45rem .85rem;border-radius:0;border-left:2px solid var(--line);margin:1.25rem 0}
-.content .affiliate-card.affiliate-compact p{color:inherit;margin:0;font-size:inherit;line-height:1.55}
-.content .affiliate-card.affiliate-compact .affiliate-label{color:inherit;opacity:1;font-size:.78rem;font-weight:700;letter-spacing:.01em}
-.content .affiliate-card.affiliate-compact a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.12em}
-.content .affiliate-end-link{border-top:1px solid var(--line);padding-top:.65rem;margin-top:1rem;font-size:.9rem}
-.content .affiliate-end-link a:focus-visible,.content .affiliate-compact a:focus-visible{outline:3px solid #a65338;outline-offset:3px}
+    css=""".content a.affiliate-inline-link{font-weight:650;text-decoration:underline;text-underline-offset:.14em}
+.content a.affiliate-inline-link:focus-visible{outline:2px solid #a65338;outline-offset:3px}
 """
     (site/"assets/affiliate-placements.css").write_text(css,encoding="utf-8")
-    print("Affiliate placements: 9 compact NordPass pages; jAlbum suppressed across 9 portfolio pages")
+    print("Affiliate placements: 9 editorial NordPass links; jAlbum suppressed across 9 portfolio pages")
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--site",type=Path,required=True);a=p.parse_args();run(a.site)
 

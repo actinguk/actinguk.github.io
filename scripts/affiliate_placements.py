@@ -1,4 +1,4 @@
-"""Reposition approved NordPass and jAlbum offers after the reviewed locale build."""
+"""Place a compact one-click NordPass offer; suppress gated jAlbum advertising."""
 import argparse,json,re
 from html import escape
 from html.parser import HTMLParser
@@ -10,17 +10,11 @@ NORD_SLUG="protect-your-online-identity-as-an-actor"
 NORD_HREF="https://www.anrdoezrs.net/click-101970860-17262576"
 EARLY="portfolio-inline"
 LATE="portfolio-end"
-DISCLOSURES={
-"": "The links marked with an asterisk (*) are advertising. Acting UK earns a commission on eligible purchases through these links. Buying is optional.",
-"de":"Die mit einem Sternchen (*) gekennzeichneten Links sind Werbung. Acting UK erhält Provision für berechtigte Käufe über diese Links. Ein Kauf ist freiwillig.",
-"fr":"Les liens marqués d’un astérisque (*) sont publicitaires. Acting UK perçoit une commission sur les achats éligibles via ces liens. L’achat est facultatif.",
-"es":"Los enlaces marcados con un asterisco (*) son publicidad. Acting UK recibe una comisión por las compras válidas a través de estos enlaces. Comprar es opcional.",
-"it":"I link contrassegnati con un asterisco (*) sono pubblicitari. Acting UK riceve una commissione sugli acquisti idonei tramite questi link. L’acquisto è facoltativo.",
-"uk":"Посилання, позначені зірочкою (*), є рекламою. Acting UK отримує комісію за покупки, що відповідають умовам, через ці посилання. Купувати необов’язково.",
-"ja":"アスタリスク（*）の付いたリンクは広告です。これらのリンクから対象商品が購入された場合、Acting UKは紹介料を受け取ります。購入は任意です。",
-"ko":"별표(*)가 표시된 링크는 광고입니다. 해당 링크를 통해 적격 구매가 발생하면 Acting UK는 수수료를 받습니다. 구매는 선택 사항입니다.",
-"zh-cn":"带星号（*）的链接是广告。通过这些链接完成符合条件的购买时，Acting UK 将获得佣金。购买完全自愿。",
-}
+DISCLOSURES={'': 'Links marked * are ads. We earn a commission on eligible purchases.', 'de': 'Mit * markierte Links sind Werbung. Für berechtigte Käufe erhalten wir eine Provision.', 'fr': 'Les liens marqués * sont publicitaires. Nous percevons une commission sur les achats éligibles.', 'es': 'Los enlaces marcados con * son publicidad. Recibimos una comisión por las compras válidas.', 'it': 'I link contrassegnati con * sono pubblicitari. Riceviamo una commissione sugli acquisti idonei.', 'uk': 'Посилання із зірочкою * є рекламою. За відповідні покупки отримуємо комісію.', 'ja': '* 印のリンクは広告です。対象商品の購入に応じて紹介料を受け取ります。', 'ko': '* 표시 링크는 광고입니다. 적격 구매 시 수수료를 받습니다.', 'zh-cn': '标有 * 的链接为广告。符合条件的购买会为我们带来佣金。'}
+
+COMPACT={'': ('Give every account a different password', 'NordPass creates and stores unique passwords. A free plan is available.'), 'de': ('Ein eigenes Passwort für jedes Konto', 'NordPass erstellt und speichert individuelle Passwörter. Eine kostenlose Version ist verfügbar.'), 'fr': ('Un mot de passe différent pour chaque compte', 'NordPass crée et conserve des mots de passe uniques. Une version gratuite est disponible.'), 'es': ('Una contraseña distinta para cada cuenta', 'NordPass crea y guarda contraseñas únicas. Hay una versión gratuita.'), 'it': ('Una password diversa per ogni account', 'NordPass crea e conserva password uniche. È disponibile una versione gratuita.'), 'uk': ('Окремий пароль для кожного акаунта', 'NordPass створює й зберігає унікальні паролі. Є безкоштовна версія.'), 'ja': ('アカウントごとに異なるパスワードを', 'NordPassは固有のパスワードを作成・保存します。無料プランもあります。'), 'ko': ('계정마다 다른 비밀번호를 사용하세요', 'NordPass는 고유한 비밀번호를 생성하고 저장합니다. 무료 플랜도 있습니다.'), 'zh-cn': ('每个账户使用不同的密码', 'NordPass 可生成并保存独立密码，提供免费版本。')}
+
+AD_LABEL={'': 'Ad', 'de': 'Werbung', 'fr': 'Publicité', 'es': 'Publicidad', 'it': 'Pubblicità', 'uk': 'Реклама', 'ja': '広告', 'ko': '광고', 'zh-cn': '广告'}
 
 def esc(x):return escape(x,quote=True)
 
@@ -70,8 +64,11 @@ def nordpass(raw,locale):
     m=re.search(r'<section class="affiliate-card"[^>]*>.*?</section>',raw,re.S)
     assert m and raw.count('data-affiliate="nordpass"')==1
     card=m[0]
+    _,body=COMPACT[locale]
     cta=re.search(r'<a\b[^>]*data-affiliate="nordpass"[^>]*>.*?</a>',card,re.S)
     assert cta and NORD_HREF in cta[0] and 'data-placement="article-inline"' in cta[0]
+    link=cta[0].replace('class="affiliate-cta" ','')
+    card=f'<section class="affiliate-card affiliate-compact" aria-label="{esc(AD_LABEL[locale])}"><p><strong class="affiliate-label">{esc(AD_LABEL[locale])} · NordPass</strong><br>{esc(body)} <span class="affiliate-direct">{link}</span></p></section>'
     raw=raw[:m.start()]+raw[m.end():]
     raw,n=re.subn(r'<p class="affiliate-disclosure">.*?</p>',lambda _:f'<p class="affiliate-disclosure">{esc(DISCLOSURES[locale])}</p>',raw,count=1,flags=re.S)
     assert n==1
@@ -82,27 +79,19 @@ def nordpass(raw,locale):
     content=Content(raw)
     # The late placement is just a clearly labelled link, not another large card.
     late_link=cta[0].replace('class="affiliate-cta" ','').replace('data-placement="article-inline"','data-placement="article-end"')
-    late=f'<p class="affiliate-end-link" data-nordpass-end="true"><strong>{esc(LABELS[locale][6])}</strong> · {late_link}</p>'
+    late=f'<p class="affiliate-end-link" data-nordpass-end="true"><strong>{esc(AD_LABEL[locale])}</strong> · {late_link}</p>'
     raw=place(raw,content.end,late)
     return add_css(raw)
 
 def portfolio(raw,locale):
-    if 'data-jalbum-slot="portfolio-end"' in raw:return raw
-    m=re.search(r'<aside class="side" data-jalbum-picker="true"[^>]*>.*?</aside>',raw,re.S)
-    assert m and raw.count("data-jalbum-picker")==1 and raw.count("data-jalbum-country")==1
-    primary=m[0].replace('<p data-jalbum-eligible hidden>','<p data-jalbum-eligible data-jalbum-slot="portfolio-inline" hidden>')
-    assert primary!=m[0] and 'href="' + JALBUM_HREF + '"' not in primary
-    raw=raw[:m.start()]+raw[m.end():]
-    content=Content(raw)
-    lists=[b for b in content.blocks if b[0]=="ol"]
-    # The five-step list is one coherent introduction; never break its numbering.
-    assert len(lists)==1
-    raw=place(raw,lists[0][2],primary)
-    content=Content(raw)
-    label=LABELS[locale];cta=GALLERY[locale][2]
-    late=f'<p class="affiliate-end-link" data-jalbum-eligible data-jalbum-slot="portfolio-end" hidden><strong>{esc(label[6])} · jAlbum</strong> · <a target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer" data-affiliate="jalbum" data-placement="portfolio-end" data-market="">{esc(cta)}</a></p>'
-    raw=place(raw,content.end,late)
-    return add_css(raw)
+    # Paused: an ineligible or unknown buyer must not see an affiliate link.
+    # A country selector is not an acceptable mobile experience.
+    raw,n=re.subn(r'<aside class="side" data-jalbum-picker="true"[^>]*>.*?</aside>','',raw,count=1,flags=re.S)
+    assert n==1 or 'data-jalbum-picker' not in raw
+    raw=re.sub(r'<p class="affiliate-end-link" data-jalbum-eligible data-jalbum-slot="portfolio-end" hidden>.*?</p>','',raw,flags=re.S)
+    raw=raw.replace('<script src="/assets/cj-jalbum-market.js" defer></script>','')
+    assert 'data-jalbum-' not in raw and 'data-affiliate="jalbum"' not in raw and JALBUM_HREF not in raw
+    return raw
 
 def chooser():
     markets=json.dumps(list(JALBUM_COUNTRIES),separators=(",",":"))
@@ -129,26 +118,15 @@ def chooser():
 })();\n"""
 
 def analytics(raw):
-    # Duplicate only the existing verified jAlbum allowlist rows, never invent an offer.
+    # No public jAlbum routes or click tracking while offer is paused.
     pattern=r'(const approved = )(\{.*?\})(;\n    const entry = )'
     m=re.search(pattern,raw,re.S);assert m
-    table=json.loads(m[2]);count=0
-    for path,rows in table.items():
-        if not path.endswith('/guides/'+JALBUM_SLUG+'.html'):continue
-        verified=[x for x in rows if x["advertiser"]=="jalbum" and x["placement"]==EARLY]
-        assert len(verified)==len(JALBUM_COUNTRIES)
-        assert all(x["href"]==JALBUM_HREF for x in verified)
-        assert {x["market"] for x in verified}==set(JALBUM_COUNTRIES)
-        for x in verified:
-            dup={**x,"placement":LATE}
-            if dup not in rows:rows.append(dup)
-        count+=1
-    assert count==len(LANGS)
+    table=json.loads(m[2])
+    for path in list(table):
+        if path.endswith('/guides/'+JALBUM_SLUG+'.html'):
+            table[path]=[row for row in table[path] if row['advertiser']!='jalbum']
+            if not table[path]:del table[path]
     raw=raw[:m.start(2)]+json.dumps(table,separators=(",",":"))+raw[m.end(2):]
-    old='document.querySelector("[data-jalbum-eligible]")?.hidden !== false'
-    new='document.querySelector(\'[data-jalbum-slot="\'+entry.placement+\'"]\')?.hidden !== false'
-    if old in raw:raw=raw.replace(old,new,1)
-    else:assert new in raw
     # Preserve existing Nordic inline event metadata and allow the new late placement.
     old='link.dataset.placement !== "article-inline") return;'
     new='!["article-inline","article-end"].includes(link.dataset.placement)) return;'
@@ -170,17 +148,17 @@ def run(site):
             updated=transform(raw,locale); after=Page(updated)
             assert after.canon==seo.canon and after.alts==seo.alts
             p.write_text(updated,encoding="utf-8")
-    (site/"assets/cj-jalbum-market.js").write_text(chooser(),encoding="utf-8")
+    # The reviewed chooser remains available for potential future approved uses, but no public portfolio page loads it.
     p=site/"assets/analytics.js";p.write_text(analytics(p.read_text()),encoding="utf-8")
-    css=""".content [data-jalbum-picker]{margin:1.5rem 0;max-width:100%}
-.content [data-jalbum-picker] select{max-width:100%;min-height:44px}
-.content [data-jalbum-picker] a[data-affiliate]{display:inline-block;background:#193548;color:white;padding:11px 16px;border-radius:3px;font-weight:700;text-decoration:none;line-height:1.5}
-.content .affiliate-end-link{border-top:1px solid var(--line);padding-top:1rem;margin-top:1.5rem;font-size:.95rem}
-.content [data-jalbum-slot][hidden]{display:none!important}
-.content [data-jalbum-picker] a:focus-visible,.content .affiliate-end-link a:focus-visible{outline:3px solid #a65338;outline-offset:3px}
+    css=""".content .affiliate-card.affiliate-compact{background:transparent;color:inherit;padding:.45rem 0 .45rem .85rem;border-radius:0;border-left:2px solid var(--line);margin:1.25rem 0}
+.content .affiliate-card.affiliate-compact p{color:inherit;margin:0;font-size:inherit;line-height:1.55}
+.content .affiliate-card.affiliate-compact .affiliate-label{color:inherit;opacity:1;font-size:.78rem;font-weight:700;letter-spacing:.01em}
+.content .affiliate-card.affiliate-compact a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:.12em}
+.content .affiliate-end-link{border-top:1px solid var(--line);padding-top:.65rem;margin-top:1rem;font-size:.9rem}
+.content .affiliate-end-link a:focus-visible,.content .affiliate-compact a:focus-visible{outline:3px solid #a65338;outline-offset:3px}
 """
     (site/"assets/affiliate-placements.css").write_text(css,encoding="utf-8")
-    print("Affiliate placements: 18 localized pages, 2 optional placements per existing advertiser")
+    print("Affiliate placements: 9 compact NordPass pages; jAlbum suppressed across 9 portfolio pages")
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--site",type=Path,required=True);a=p.parse_args();run(a.site)
 

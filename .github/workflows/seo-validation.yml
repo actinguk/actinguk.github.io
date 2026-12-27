@@ -67,3 +67,4 @@ jobs:
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ > /dev/null && break; sleep 1; done
           SITE_BASE=http://127.0.0.1:8765 node scripts/check_browser.mjs
           SITE_BASE=http://127.0.0.1:8765 node scripts/check_voice_launch_browser.mjs
+          SITE_BASE=http://127.0.0.1:8765 node scripts/check_affiliate_mobile.mjs

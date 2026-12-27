@@ -166,7 +166,13 @@ for(const width of [1440,390]){
  for(const href of storyHrefs){
   await page.goto(base+href,{waitUntil:'domcontentloaded'});
   if(await page.locator('link[rel="canonical"]').getAttribute('href')!=='https://actinguk.com'+href)errors.push('Voice article canonical mismatch '+href);
-  if(!await page.locator('.voice-story .content').isVisible()||!await page.locator('.voice-story-image img').isVisible())errors.push('Voice article body or image missing '+href);
+  try {
+   await page.locator('.voice-story .content').waitFor({state:'visible',timeout:10000});
+   const photo=page.locator('.voice-story-image img');
+   await photo.scrollIntoViewIfNeeded({timeout:10000});
+   await photo.waitFor({state:'visible',timeout:10000});
+   await page.waitForFunction(()=>{const image=document.querySelector('.voice-story-image img');return image && image.complete && image.naturalWidth>0},{},{timeout:10000});
+  } catch(e) { errors.push('Voice article body or successfully decoded photo missing '+href+' '+e.message); }
   if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))errors.push('Voice editorial page overflows '+href);
  }
 

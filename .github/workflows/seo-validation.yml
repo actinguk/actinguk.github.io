@@ -41,7 +41,9 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_render_opportunity_batch.py'
           python3 -m unittest discover -s scripts -p 'test_voice_jobs.py'
           python3 -m unittest discover -s scripts -p 'test_voice_agencies.py'
+          python3 -m unittest discover -s scripts -p 'test_voice_editorial.py'
           python3 scripts/render-opportunity-batch.py --source "$PWD" --site "$SITE_DIR"
+          python3 scripts/voice_editorial.py overlay --source . --site "$SITE_DIR"
           python3 scripts/expire_jobs.py --source "$PWD" --site "$SITE_DIR"
           python3 scripts/remove_public_sources.py --site "$SITE_DIR"
           python3 scripts/remove_public_sources.py --site "$SITE_DIR" --check

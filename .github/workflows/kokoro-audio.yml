@@ -165,7 +165,9 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_render_opportunity_batch.py'
           python3 -m unittest discover -s scripts -p 'test_voice_jobs.py'
           python3 -m unittest discover -s scripts -p 'test_voice_agencies.py'
+          python3 -m unittest discover -s scripts -p 'test_voice_editorial.py'
           python3 scripts/render-opportunity-batch.py --source . --site _site
+          python3 scripts/voice_editorial.py overlay --source . --site _site
           python scripts/expire_jobs.py --source . --site _site
       - name: Remove editorial reference panels from public pages
         run: |

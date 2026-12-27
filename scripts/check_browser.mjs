@@ -158,6 +158,17 @@ for(const width of [1440,390]){
  if(await page.locator('.voice-agency-card:not([hidden])').evaluateAll((cards,option)=>cards.some(c=>!c.dataset.agencySpecialisms.split(/\s+/).includes(option)),agencyOption))errors.push('Agency specialism filter mismatch '+width);
  await agencySpecialism.selectOption('all');
  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))errors.push('Voice agency page overflows '+width);
+ const storyLinks=page.locator('.voice-editorial-card>a');
+ if(await storyLinks.count()!==4)errors.push('Voice editorial cards missing '+width);
+ const storyHrefs=await storyLinks.evaluateAll(links=>links.map(a=>a.getAttribute('href')));
+ if(await page.locator('.voice-editorial-card img').count()!==4)errors.push('Voice editorial thumbnails missing '+width);
+ for(const href of storyHrefs){
+  await page.goto(base+href,{waitUntil:'domcontentloaded'});
+  if(await page.locator('link[rel="canonical"]').getAttribute('href')!=='https://actinguk.com'+href)errors.push('Voice article canonical mismatch '+href);
+  if(!await page.locator('.voice-story .content').isVisible()||!await page.locator('.voice-story-image img').isVisible())errors.push('Voice article body or image missing '+href);
+  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))errors.push('Voice editorial page overflows '+href);
+ }
+
 
 
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
@@ -259,6 +270,9 @@ for(const width of [390,1440]){
    if(await page.locator('.voice-job-card:not([hidden])').count()!==Number(await page.locator('[data-voice-count]').textContent()))throw Error('Localized voice count mismatch');
    if(await page.locator('[data-agency-rendered="true"]').count()!==1)throw Error('Localized agency overlay missing or duplicate');
    if(await page.locator('.voice-agency-card:not([hidden])').count()!==Number(await page.locator('[data-agency-count]').textContent()))throw Error('Localized agency count mismatch');
+   if(await page.locator('.voice-editorial-card>a').count()!==4||await page.locator('.voice-editorial-card img').count()!==4)throw Error('Localized voice editorial cards missing');
+   if(await page.locator('.voice-editorial-card>a').evaluateAll((links,prefix)=>links.some(a=>!a.getAttribute('href').startsWith(prefix)), '/'+locale+'/voice-acting-jobs/'))throw Error('Wrong localized voice editorial links');
+
 
    console.log('Locale navigation',width,locale,'passed');
   } catch(e){errors.push('Locale navigation '+width+' '+locale+': '+e.message);}

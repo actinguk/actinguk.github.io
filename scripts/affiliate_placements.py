@@ -10,7 +10,35 @@ NORD_SLUG="protect-your-online-identity-as-an-actor"
 NORD_HREF="https://www.anrdoezrs.net/click-101970860-17262576"
 EARLY="portfolio-inline"
 LATE="portfolio-end"
-DISCLOSURES={'': 'Links marked * are advertising. We earn a commission on eligible purchases.', 'de': 'Mit * markierte Links sind Werbung. Für berechtigte Käufe erhalten wir eine Provision.', 'fr': 'Les liens marqués * sont publicitaires. Nous percevons une commission sur les achats éligibles.', 'es': 'Los enlaces marcados con * son publicidad. Recibimos una comisión por las compras válidas.', 'it': 'I link contrassegnati con * sono pubblicitari. Riceviamo una commissione sugli acquisti idonei.', 'uk': 'Посилання із зірочкою * є рекламою. За відповідні покупки отримуємо комісію.', 'ja': '* 印のリンクは広告です。対象商品の購入に応じて紹介料を受け取ります。', 'ko': '* 표시 링크는 광고입니다. 적격 구매 시 수수료를 받습니다.', 'zh-cn': '标有 * 的链接为广告。符合条件的购买会为我们带来佣金。'}
+DISCLOSURES={
+    "": "The NordPass banner is advertising. We earn a commission on eligible purchases.",
+    "de": "Das NordPass-Banner ist Werbung. Für berechtigte Käufe erhalten wir eine Provision.",
+    "fr": "La bannière NordPass est publicitaire. Nous percevons une commission sur les achats éligibles.",
+    "es": "El banner de NordPass es publicidad. Recibimos una comisión por las compras válidas.",
+    "it": "Il banner NordPass è pubblicitario. Riceviamo una commissione sugli acquisti idonei.",
+    "uk": "Банер NordPass є рекламою. За відповідні покупки отримуємо комісію.",
+    "ja": "NordPassのバナーは広告です。対象商品の購入に応じて紹介料を受け取ります。",
+    "ko": "NordPass 배너는 광고입니다. 적격 구매 시 수수료를 받습니다.",
+    "zh-cn": "NordPass 横幅为广告。符合条件的购买会为我们带来佣金。",
+}
+BANNER_ALT={
+    "": "NordPass makes it safe to be yourself. Get NordPass.",
+    "de": "Mit NordPass geschützt sich selbst treu bleiben. NordPass sichern.",
+    "es": "NordPass hace que ser tú mismo sea seguro. Consigue NordPass.",
+    "fr": "Restez vous-même en toute sécurité avec NordPass. Optez pour NordPass.",
+    "it": "Con NordPass puoi esprimerti in tutta sicurezza. Ottieni NordPass.",
+    "uk": "З NordPass можна безпечно залишатися собою. Отримати NordPass.",
+    "ja": "NordPassなら安心して自分らしくいられます。NordPassを入手。",
+    "ko": "NordPass와 함께 안전하게 나 자신이 되세요. NordPass 이용하기.",
+    "zh-cn": "NordPass 让你安全地做自己。获取 NordPass。",
+}
+# Use advertiser-issued locale art; the official English creative is the fallback
+# where no matching original is available. Never edit or recreate the artwork.
+def banner_locale(locale): return locale if locale in ("de","es","fr","it") else "en"
+def banner(locale):
+    img=f'/assets/affiliate/nordpass-generic-{banner_locale(locale)}-1200x628.png'
+    return f'<div class="affiliate-banner"><a class="affiliate-banner-link" href="{NORD_HREF}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer" data-affiliate="nordpass" data-placement="article-banner"><img src="{img}" alt="{esc(BANNER_ALT[locale])}" width="1200" height="628" loading="lazy" decoding="async"></a></div>'
+
 
 INLINE={'': 'One commercial option is {link}, which offers a free plan.', 'de': 'Eine kommerzielle Möglichkeit ist {link} mit einer kostenlosen Version.', 'fr': 'Parmi les solutions commerciales, {link} propose une formule gratuite.', 'es': 'Una opción comercial es {link}, que ofrece un plan gratuito.', 'it': 'Una soluzione commerciale è {link}, che offre un piano gratuito.', 'uk': 'Один із комерційних варіантів — {link}, у якого є безкоштовний план.', 'ja': '商用製品の一例は{link}で、無料プランもあります。', 'ko': '상용 서비스 중 하나로 {link}가 있으며, 무료 플랜도 제공합니다.', 'zh-cn': '商业工具之一是 {link}，提供免费版本。'}
 
@@ -69,10 +97,17 @@ def compact_citations(raw, locale):
     return raw
 
 def nordpass(raw,locale):
-    if 'class="affiliate-inline-link"' in raw:return compact_citations(raw,locale)
-    m=re.search(r'<section class="affiliate-card"[^>]*>.*?</section>',raw,re.S)
-    assert m and raw.count('data-affiliate="nordpass"')==1
-    raw=raw[:m.start()]+raw[m.end():]
+    if 'class="affiliate-banner-link"' in raw:return compact_citations(raw,locale)
+    if 'class="affiliate-inline-link"' in raw:
+        # Support repeatable local checks against the previous production overlay.
+        raw,n=re.subn(r'<a class="affiliate-inline-link"[^>]*>NordPass\*</a>','NordPass',raw,count=1)
+        assert n==1
+        already=True
+    else:
+        m=re.search(r'<section class="affiliate-card"[^>]*>.*?</section>',raw,re.S)
+        assert m and raw.count('data-affiliate="nordpass"')==1
+        raw=raw[:m.start()]+raw[m.end():]
+        already=False
     raw,n=re.subn(r'<p class="affiliate-disclosure">.*?</p>',lambda _:f'<p class="affiliate-disclosure">{esc(DISCLOSURES[locale])}</p>',raw,count=1,flags=re.S)
     assert n==1
     content=Content(raw)
@@ -80,11 +115,14 @@ def nordpass(raw,locale):
     assert len(paras)==43, "The reviewed password-manager context changed"
     _,start,end=paras[15]
     assert raw[end-4:end]=="</p>"
-    # This sentence follows neutral NCSC guidance, not a claimed NCSC endorsement.
-    link=f'<a class="affiliate-inline-link" href="{NORD_HREF}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer" data-affiliate="nordpass" data-placement="article-inline">NordPass*</a>'
-    template=INLINE[locale];assert template.count("{link}")==1
-    before,after=template.split("{link}")
-    raw=place(raw,end-4," "+esc(before)+link+esc(after))
+    # Retain the existing copy and move the sole commercial click target into the banner.
+    sentence=esc(INLINE[locale].format(link="NordPass"))
+    if not already:
+        raw=place(raw,end-4," "+sentence)
+        end+=len(sentence)+1
+    else:
+        assert sentence in raw[start:end],locale
+    raw=place(raw,end,"\n"+banner(locale)+"\n")
     assert raw.count('data-affiliate="nordpass"')==1
     return add_css(compact_citations(raw,locale))
 
@@ -131,8 +169,14 @@ def analytics(raw):
         if path.endswith('/guides/'+JALBUM_SLUG+'.html'):
             table[path]=[row for row in table[path] if row['advertiser']!='jalbum']
             if not table[path]:del table[path]
+    for path in table:
+        if path.endswith('/guides/'+NORD_SLUG+'.html'):
+            for row in table[path]:
+                if row['advertiser']=='nordpass':row['placement']='article-banner'
     raw=raw[:m.start(2)]+json.dumps(table,separators=(",",":"))+raw[m.end(2):]
-    # Preserve the original consented Nordic inline event attribution.
+    # Keep consented click attribution separate from the old text placement.
+    raw=raw.replace('link.dataset.placement !== "article-inline"','link.dataset.placement !== "article-banner"')
+    raw=raw.replace('advertiser: "nordpass", placement: "article-inline"','advertiser: "nordpass", placement: "article-banner"')
     return raw
 
 def run(site):
@@ -147,11 +191,13 @@ def run(site):
             p.write_text(updated,encoding="utf-8")
     # The reviewed chooser remains available for potential future approved uses, but no public portfolio page loads it.
     p=site/"assets/analytics.js";p.write_text(analytics(p.read_text()),encoding="utf-8")
-    css=""".content a.affiliate-inline-link{font-weight:650;text-decoration:underline;text-underline-offset:.14em}
-.content a.affiliate-inline-link:focus-visible{outline:2px solid #a65338;outline-offset:3px}
+    css=""".content .affiliate-banner{margin:1.25rem 0 1.65rem;max-width:600px}
+.content a.affiliate-banner-link{display:block;line-height:0;text-decoration:none}
+.content a.affiliate-banner-link img{display:block;width:100%;height:auto;aspect-ratio:1200/628;border:0;margin:0}
+.content a.affiliate-banner-link:focus-visible{outline:2px solid #a65338;outline-offset:3px}
 """
     (site/"assets/affiliate-placements.css").write_text(css,encoding="utf-8")
-    print("Affiliate placements: 9 editorial NordPass links; jAlbum suppressed across 9 portfolio pages")
+    print("Affiliate placements: 9 official NordPass banners; jAlbum suppressed across 9 portfolio pages")
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--site",type=Path,required=True);a=p.parse_args();run(a.site)
 

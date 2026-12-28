@@ -4,27 +4,29 @@
     "verifiedOn": "2026-12-28",
     "publishFrom": "2026-12-30",
     "expiresOn": "2027-01-02",
-    "slug": "bfi-film4-future-takes-second-cohort-2026",
-    "title": "Five short films become a testing ground for the next feature generation",
-    "description": "BFI and Film4 have named five projects in the second Future Takes round, with productions set for late 2026 and spring 2027.",
-    "category": "Independent film",
-    "subjectKey": "funding:bfi-film4-future-takes",
-    "developmentKey": "second-cohort-announced-december-2026",
-    "source": "https://www.bfi.org.uk/news/bfi-film4-announce-five-projects-selected-second-round-future-takes",
+    "slug": "burlesque-manchester-homecoming-gracie-obrien-2027",
+    "title": "Burlesque returns to Manchester with a newcomer in its central role",
+    "description": "Gracie O’Brien makes her professional stage debut as Ali Rose on the UK tour, which reaches Manchester Opera House on 6th January.",
+    "category": "Musical theatre",
+    "subjectKey": "production:burlesque-musical-uk-tour-2027",
+    "developmentKey": "manchester-homecoming-january-2027",
+    "source": "https://www.atgtickets.com/shows/burlesque-the-musical/opera-house-manchester/",
     "paragraphs": [
-      "A short film can be a calling card for a director, but it can also be the place where a team learns whether it can make something larger together. On 1st December the BFI and Film4 named five new projects for Future Takes, their programme for ambitious filmmaker collaborations. Each can receive production funding of up to £90,000, with filming scheduled from late 2026 into spring 2027.",
-      "The projects are Act One from Renée Maria Osubu and Saba Kia, Chicken from Sam Arbor and Leah Draws, Freefall from Liam White and Anna Keeley, Last Night of Curfew from Michael Mante, Elizabeth Rufai and Abiola Rufai-Awojide, and Rubbertramp from Miranda Stern and Carys Evans. The BFI says it received more than 200 submissions. Selected teams will also receive specialist guidance and development sessions, with plans for festival exposure and availability on BFI Player and Channel 4 streaming.",
-      "For performers working with early-career filmmakers, the interesting part of such a scheme is not merely the size of the production budget. It is the chance for a creative partnership to develop a shared language under real production pressure. A compelling short performance can establish trust long before a feature is financed. None of the named projects is being presented here as an open opportunity; these are confirmed selections."
+      "There is a certain symmetry in Burlesque returning next month to the Manchester Opera House, where it first played in 2024. The touring production reaches the Quay Street theatre on 6th January 2027 for a three-week run until 23rd January. The venue has confirmed the schedule and company, including recent graduate Gracie O’Brien making her professional stage debut in the leading role of Ali Rose.",
+      "Steven Antin has adapted the film he wrote and directed into a stage musical, with Christina Aguilera among its executive producers. Ali travels to New York in search of her mother and finds an unexpected life among club performers. The touring company includes Faye Brookes as Tess Richarde, Ryan Carter in the dual roles of Sean and Ms Loretta, Davide Fienauri as Vince, Tyler Davis as Jackson and Vanessa Ela Young as Nikki.",
+      "The plot is, in part, a story about a performer discovering what she can do; for its young leading actor, there is a real professional parallel. A touring musical asks a performer to repeat an emotionally and physically demanding journey in venues with different architecture and audiences. O’Brien’s debut is an interesting example of the responsibility that can come immediately after training, but it is also a reminder of how much support an ensemble and crew provide to each leading performance. The Manchester engagement follows the production’s 2025 West End run."
     ],
-    "actorTakeaway": "Follow emerging filmmaker partnerships and their completed work, rather than treating a funding announcement as a vacancy.",
+    "actorTakeaway": "A leading debut on tour is a useful example of training, stamina and ensemble support converging in practice.",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-23",
     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/BFI_Southbank_2025-08-21.jpg",
-      "alt": "Archive photograph of BFI Southbank on London’s South Bank in 2025",
-      "credit": "Archive photograph (2025): Ewan Munro · CC BY-SA 4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:BFI_Southbank_2025-08-21.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Manchester_Opera_House_1.jpg",
+      "alt": "Archive exterior photograph of Manchester Opera House on Quay Street",
+      "credit": "Photograph by Mike Peel (www.mikepeel.net), archive venue photograph (2008), CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Manchester_Opera_House_1.jpg",
       "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "width": 3753,
-      "height": 2118
+      "width": 3888,
+      "height": 2592
     }
   },
   {

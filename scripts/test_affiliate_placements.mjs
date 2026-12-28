@@ -15,7 +15,7 @@ test("NordPass and jAlbum are retired, independent guides remain intact",()=>{
   assert.ok(!/NordPass|data-affiliate="nordpass"|affiliate-banner-link|class="affiliate-disclosure"/.test(n),pre);
   assert.ok(!n.includes(nurl),pre);
   assert.ok(n.includes("Equity"),pre);
-  assert.ok(!/jalbum|13320651|11039199|data-cj-market-banner/i.test(j),pre);
+  assert.ok(!/jalbum|13320651|11039199/i.test(j),pre);
   const a=fs.readFileSync(root+pre+"/agents/index.html","utf8");
   assert.ok(!/jalbum|13320651|11039199|data-cj-market-banner/i.test(a),pre);
   assert.ok((a.match(/<a\b[^>]*href=/g)||[]).length>10,pre+" agency directory links");
@@ -60,6 +60,7 @@ test("Retired NordPass clicks never generate affiliate events",()=>{
 
 test("All reviewed market placements use inert templates, original creatives, and eligible routes",()=>{
  const expected={
+  "/guides/headshots-cvs-and-showreels.html":["wondershare","GB","89747aef2d7268ea304283bcc17b9f4e8802da35bd4f1fb7e50b079f9c1c3c47","wondershare-pdf-privacy-17234742.png"],
   "/guides/self-tapes-that-work.html":["ugreen","GB","3cab0e4548aecb5f0668897cf19a4dacad8d94eee7bb247cb8c8de875b4b67b8","ugreen-nexode-pro-10000mah.png"],
   "/share-your-news/":["pressrelease","GB,US,CA","05bc071b8d33c43f6a6ae7a9fd9b5dd9791d39727c195073f6649eb4b1ed686e","pressrelease-10754734.jpg"],
   "/guides/self-tape-editing-and-compression.html":["corel","US,CA","989c5411348d8a1e4ea024c428e4112a9d949f13e21bb8dcc15b78641683ae9d","corel-10726054.jpg"],
@@ -78,6 +79,14 @@ test("All reviewed market placements use inert templates, original creatives, an
   assert.ok(tags[0].includes('cj-disclosure')&&tags[0].includes('/assets/affiliate/'+file),pre+route);
   assert.equal(createHash("sha256").update(fs.readFileSync(root+"/assets/affiliate/"+file)).digest("hex"),sha);
   assert.ok(raw.includes('/assets/cj-market-banners.js'),pre+route);
+  if(name==="wondershare"){
+   const exact="https://www.anrdoezrs.net/click-101970860-17234742";
+   assert.ok(tags[0].includes('data-cj-href="'+exact+'"'),pre+route);
+   assert.ok(tags[0].includes('width="300" height="250"'),pre+route);
+   assert.ok(/<\/ol>\s*<div class="cj-market-banner"[^>]*data-cj-market-banner="wondershare"/.test(raw),pre+route+" placement follows five ordered steps");
+   assert.ok(track.includes(exact),pre+route+" exact link in analytics");
+   assert.ok(raw.includes(pre+"/headshots/"),pre+route+" independent headshot guide link retained in static state");
+  }
   if(name==="ugreen"){
    const exact="https://www.tkqlhce.com/click-101970860-17304223?url=https%3A%2F%2Fuk.ugreen.com%2Fproducts%2Fnexode-pro-power-bank-10000mah-45w-built-in-cable%3Fvariant%3D50935670604082%26country%3DGB&cjsku=shopify_GB_10118544425266_50935670604082";
    assert.ok(tags[0].includes('data-cj-href="'+exact.replace("&","&amp;")+'"'),pre+route);
@@ -88,6 +97,6 @@ test("All reviewed market placements use inert templates, original creatives, an
   }
   count++;
  }
- assert.equal(count,28);
+ assert.equal(count,37);
  for(const pre of locales)assert.ok(fs.readFileSync(root+pre+"/privacy/index.html","utf8").includes('data-cj-privacy="true"'));
 });

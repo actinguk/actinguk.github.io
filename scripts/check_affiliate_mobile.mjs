@@ -17,7 +17,7 @@ try{
     await page.screenshot({path:name+"-header.png"});
   }
   await page.goto(base+lang+"/guides/headshots-cvs-and-showreels.html",{waitUntil:"domcontentloaded"});
-  assert.equal(await page.locator('[data-cj-market-banner],[data-jalbum-picker],[data-affiliate="jalbum"]').count(),0);
+  assert.equal(await page.locator('[data-jalbum-picker],[data-affiliate="jalbum"]').count(),0);
   await page.goto(base+lang+"/agents/",{waitUntil:"domcontentloaded"});
   assert.equal(await page.locator('[data-cj-market-banner],[data-affiliate="jalbum"]').count(),0);
   assert.ok(await page.locator("main a[href]").count()>5);
@@ -28,6 +28,7 @@ try{
  // Test real rendered banners with simulated eligible/ineligible country codes.
  // All non-local network traffic is blocked; no ad impressions or clicks are generated.
  const routes=[
+   ["/guides/headshots-cvs-and-showreels.html","wondershare","GB"],
    ["/guides/self-tapes-that-work.html","ugreen","GB"],
    ["/share-your-news/","pressrelease","GB"],
    ["/guides/self-tape-editing-and-compression.html","corel","US"],
@@ -58,6 +59,7 @@ try{
        assert.equal(await block.isVisible(),false,lang+route+country);
        assert.equal(await block.locator("a[href]").count(),0);
        assert.equal(lookups,gpc?0:1);
+       if(id==="wondershare")assert.ok(await page.locator('main a[href$="/headshots/"]').count()>=1,lang+route+" independent headshot link retained");
        if(id==="ugreen")assert.equal(await page.locator('main a[href*="spotlight.com"]').count(),1,lang+route+" independent source retained");
        return;
      }
@@ -74,6 +76,10 @@ try{
      assert.ok(await img.evaluate(e=>e.complete&&e.naturalWidth>0&&e.naturalHeight>0));
      const a=await link.boundingBox(),b=await block.boundingBox();
      assert.ok(a&&b&&a.x>=0&&a.x+a.width<=width+1);
+     if(id==="wondershare"){
+       assert.ok(a.width<=301&&a.width>0);
+       assert.ok(Math.abs(a.width/a.height-300/250)<.015);
+     }
      if(id==="ugreen"){
        assert.ok(a.width<=301&&a.width>0);
        assert.ok(Math.abs(a.width/a.height-433/577)<.015);
@@ -105,6 +111,8 @@ try{
  tasks.push(()=>reviewMarket("","/share-your-news/","pressrelease","GB",390,false,false,true));
  for(const lang of langs)for(const width of [390,1280])tasks.push(()=>reviewMarket(lang,"/guides/self-tapes-that-work.html","ugreen","US",width,false,false));
  tasks.push(()=>reviewMarket("","/guides/self-tapes-that-work.html","ugreen","GB",390,false,false,true));
+ for(const lang of langs)for(const width of [390,1280])tasks.push(()=>reviewMarket(lang,"/guides/headshots-cvs-and-showreels.html","wondershare","US",width,false,false));
+ tasks.push(()=>reviewMarket("","/guides/headshots-cvs-and-showreels.html","wondershare","GB",390,false,false,true));
  for(let i=0;i<tasks.length;i+=3)await Promise.all(tasks.slice(i,i+3).map(f=>f()));
 } finally {await browser.close();}
 

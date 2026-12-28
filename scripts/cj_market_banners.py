@@ -3,11 +3,13 @@ import json,re
 from html import escape
 from voice_sitemap import LANGS,filename,Page,BASE,prefix
 OFFERS={
+ 'wondershare':dict(href='https://www.anrdoezrs.net/click-101970860-17234742',image='wondershare-pdf-privacy-17234742.png',width=300,height=250,countries=['GB'],alt='Wondershare PDFelement – protect your PDFs, protect your privacy'),
  'ugreen':dict(href='https://www.tkqlhce.com/click-101970860-17304223?url=https%3A%2F%2Fuk.ugreen.com%2Fproducts%2Fnexode-pro-power-bank-10000mah-45w-built-in-cable%3Fvariant%3D50935670604082%26country%3DGB&cjsku=shopify_GB_10118544425266_50935670604082',image='ugreen-nexode-pro-10000mah.png',width=433,height=577,countries=['GB'],alt='Ugreen Nexode Pro 10,000mAh power bank with built-in cable'),
  'pressrelease':dict(href='https://www.tkqlhce.com/click-101970860-10754734',image='pressrelease-10754734.jpg',width=200,height=200,countries=['GB','US','CA'],alt='24-7PressRelease.com — press release distribution'),
  'corel':dict(href='https://www.dpbolvw.net/click-101970860-10726054',image='corel-10726054.jpg',width=300,height=250,countries=['US','CA'],alt='Corel — creative software'),
 }
 ROUTES={
+ '/guides/headshots-cvs-and-showreels.html':('wondershare','article'),
  '/guides/self-tapes-that-work.html':('ugreen','article'),
  '/share-your-news/':('pressrelease','form'),
  '/guides/self-tape-editing-and-compression.html':('corel','article'),
@@ -24,16 +26,38 @@ DISCLOSURE={
  'ko':'이 링크를 통한 적격 구매에 대해 수수료를 받을 수 있습니다.',
  'zh-cn':'通过此链接购买符合条件的商品时，我们可能获得佣金。',
 }
+PDF_PRIVACY={
+ '':'Keep private documents separate from your casting materials. Wondershare PDFelement offers optional PDF password protection for private documents. Do not password-protect an audition CV that casting needs to open, or upload personal documents to AI tools. No purchase is required.',
+ 'de':'Bewahre private Dokumente getrennt von deinen Casting-Unterlagen auf. Wondershare PDFelement bietet optionalen PDF-Passwortschutz für private Dokumente. Schütze einen Casting-Lebenslauf, den das Casting-Team öffnen muss, nicht mit einem Passwort und lade keine persönlichen Dokumente in KI-Tools hoch. Ein Kauf ist nicht erforderlich.',
+ 'fr':'Séparez vos documents personnels de vos supports de casting. Wondershare PDFelement propose une protection facultative des PDF privés par mot de passe. Ne protégez pas par mot de passe un CV que l’équipe de casting doit pouvoir ouvrir et ne téléversez pas de documents personnels dans des outils d’IA. Aucun achat n’est nécessaire.',
+ 'es':'Mantén los documentos privados separados de tus materiales de casting. Wondershare PDFelement ofrece protección opcional de PDF privados con contraseña. No pongas contraseña a un currículo que el equipo de casting necesita abrir ni subas documentos personales a herramientas de IA. No es necesario comprar nada.',
+ 'it':'Tieni i documenti privati separati dai materiali per i casting. Wondershare PDFelement offre una protezione facoltativa dei PDF privati tramite password. Non proteggere con password un CV che il casting deve poter aprire e non caricare documenti personali negli strumenti di IA. Non occorre acquistare nulla.',
+ 'uk':'Зберігайте приватні документи окремо від матеріалів для кастингу. Wondershare PDFelement пропонує необов’язковий захист приватних PDF паролем. Не захищайте паролем резюме, яке кастинг-команді потрібно відкрити, і не завантажуйте особисті документи в інструменти ШІ. Купувати нічого не потрібно.',
+ 'ja':'個人的な書類はキャスティング用の資料と分けて管理しましょう。Wondershare PDFelementでは、必要に応じて個人的なPDFをパスワードで保護できます。審査担当者が開く必要のある応募用経歴書にはパスワードを設定せず、個人的な書類をAIツールにアップロードしないでください。購入は不要です。',
+ 'ko':'개인 문서는 캐스팅 자료와 별도로 보관하세요. Wondershare PDFelement는 개인 PDF 문서를 선택적으로 비밀번호로 보호할 수 있는 기능을 제공합니다. 캐스팅 담당자가 열어야 하는 오디션 이력서에는 비밀번호를 설정하지 말고, 개인 문서를 AI 도구에 업로드하지 마세요. 구매는 필수가 아닙니다.',
+ 'zh-cn':'把私人文件与选角材料分开保管。Wondershare PDFelement 提供可选的私人 PDF 密码保护功能。不要给选角团队需要打开的试镜简历设置密码，也不要将个人文件上传到 AI 工具。无需购买。',
+}
+PDF_ALT={
+ '':'Wondershare PDFelement – protect your PDFs, protect your privacy',
+ 'de':'Wondershare PDFelement – schütze deine PDF-Dateien und Privatsphäre',
+ 'fr':'Wondershare PDFelement – protégez vos PDF et votre vie privée',
+ 'es':'Wondershare PDFelement – protege tus PDF y tu privacidad',
+ 'it':'Wondershare PDFelement – proteggi i PDF e la tua privacy',
+ 'uk':'Wondershare PDFelement — захист PDF та приватності',
+ 'ja':'Wondershare PDFelement – PDFとプライバシーを保護',
+ 'ko':'Wondershare PDFelement – PDF 문서와 개인정보 보호',
+ 'zh-cn':'Wondershare PDFelement – 保护 PDF，保护隐私',
+}
 POWER={
- '':'Charge your phone before filming. If you are away from a socket, a compatible power bank is an optional backup; there is no need to buy one.',
- 'de':'Lade dein Smartphone vor der Aufnahme auf. Wenn keine Steckdose in der Nähe ist, kann eine kompatible Powerbank als Reserve dienen; du musst keine kaufen.',
- 'fr':'Rechargez votre téléphone avant de filmer. Si vous êtes loin d’une prise, une batterie externe compatible peut servir de secours ; rien ne vous oblige à en acheter une.',
- 'es':'Carga el móvil antes de grabar. Si estás lejos de un enchufe, una batería externa compatible puede servir de respaldo; no es necesario comprar una.',
- 'it':'Carica il telefono prima di registrare. Se non hai una presa a disposizione, un power bank compatibile può essere una riserva facoltativa; non occorre acquistarne uno.',
- 'uk':'Зарядіть телефон перед зйомкою. Якщо поруч немає розетки, сумісний павербанк може стати запасним джерелом живлення; купувати його необов’язково.',
- 'ja':'撮影前にスマートフォンを充電しておきましょう。近くにコンセントがない場合は、対応するモバイルバッテリーが予備電源になりますが、購入する必要はありません。',
- 'ko':'촬영 전에 휴대전화를 충전하세요. 콘센트를 사용할 수 없는 곳에서는 호환되는 보조 배터리가 예비 전원이 될 수 있지만, 구입할 필요는 없습니다.',
- 'zh-cn':'拍摄前给手机充足电。如果附近没有插座，可选用兼容的移动电源作为备用，但没有必要特意购买。',
+ '':'Charge your phone before filming. If you are recording away from a socket, Ugreen’s 10,000mAh power bank with a built-in cable is one compact backup. Buying one is optional.',
+ 'de':'Lade dein Smartphone vor der Aufnahme auf. Wenn keine Steckdose in der Nähe ist, kann die Ugreen-Powerbank mit 10.000 mAh und integriertem Kabel als kompakte Reserve dienen. Der Kauf ist freiwillig.',
+ 'fr':'Rechargez votre téléphone avant de filmer. Si vous filmez loin d’une prise, la batterie externe Ugreen de 10 000 mAh avec câble intégré constitue une solution de secours compacte. Son achat est facultatif.',
+ 'es':'Carga el móvil antes de grabar. Si grabas lejos de un enchufe, la batería externa Ugreen de 10.000 mAh con cable integrado es una opción compacta de respaldo. Su compra es opcional.',
+ 'it':'Carica il telefono prima di registrare. Se riprendi lontano da una presa, il power bank Ugreen da 10.000 mAh con cavo integrato è una riserva compatta. Acquistarlo è facoltativo.',
+ 'uk':'Зарядіть телефон перед зйомкою. Якщо знімаєте там, де немає розетки, компактним запасним джерелом живлення може бути павербанк Ugreen на 10 000 мА·год із вбудованим кабелем. Купувати його необов’язково.',
+ 'ja':'撮影前にスマートフォンを充電しておきましょう。コンセントのない場所で撮影する場合、ケーブル内蔵のUgreen 10,000mAhモバイルバッテリーはコンパクトな予備電源の一つです。購入は任意です。',
+ 'ko':'촬영 전에 휴대전화를 충전하세요. 콘센트가 없는 곳에서 촬영할 때 케이블이 내장된 Ugreen 10,000mAh 보조 배터리는 휴대하기 좋은 예비 전원입니다. 구매는 선택 사항입니다.',
+ 'zh-cn':'拍摄前给手机充足电。如果在远离插座的地方拍摄，内置线缆的 Ugreen 10,000mAh 移动电源是便携的备用选择之一。是否购买由您决定。',
 }
 POWER_ALT={
  '':'Ugreen Nexode Pro 10,000mAh power bank with built-in cable',
@@ -71,8 +95,8 @@ PRIVACY={
 def esc(t):return escape(t,quote=True)
 def banner(locale,name,mode):
     o=OFFERS[name]
-    context=POWER[locale] if name=='ugreen' else VIDEO[locale] if name=='corel' else 'Submitting news to Acting UK is free. Independent press-release distribution is an optional paid service.'
-    alt=POWER_ALT[locale] if name=='ugreen' else o['alt']
+    context=PDF_PRIVACY[locale] if name=='wondershare' else POWER[locale] if name=='ugreen' else VIDEO[locale] if name=='corel' else 'Submitting news to Acting UK is free. Independent press-release distribution is an optional paid service.'
+    alt=PDF_ALT[locale] if name=='wondershare' else POWER_ALT[locale] if name=='ugreen' else o['alt']
     placement='article-banner' if mode=='article' else 'directory-banner'
     return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><p class="cj-context">{esc(context)}</p><p class="cj-disclosure">{esc(DISCLOSURE[locale])}</p><a class="affiliate-banner-link" data-cj-href="{esc(o["href"])}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(alt)}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
 def insert(raw,locale,route,Content):
@@ -84,7 +108,7 @@ def insert(raw,locale,route,Content):
     elif mode=='jobs':
         ends=list(re.finditer(r'</section>',raw));assert len(ends)>=2,route
         offset=ends[1].end()
-    elif name=='ugreen':
+    elif name in ('ugreen','wondershare'):
         c=Content(raw)
         steps=[b for b in c.blocks if b[0]=='ol']
         assert len(steps)==1 and len(re.findall(r'<li(?:\s[^>]*)?>',raw[steps[0][1]:steps[0][2]]))==5,(locale,route)

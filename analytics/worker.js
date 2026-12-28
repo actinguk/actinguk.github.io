@@ -346,6 +346,7 @@ async function stats(env,range) {
 }
 
 const REFERRALS = "FROM selected WHERE kind='headshot_click'";
+/** @returns {[string,string]} */
 const referralGroup = (metric,field) => [metric,"SELECT day,'"+metric+"' AS metric,"+field+" AS label,COUNT(*) AS total "+REFERRALS+" GROUP BY day,label"];
 const REFERRAL_DIMENSIONS = {
   countries:referralGroup("headshot_countries","country"),

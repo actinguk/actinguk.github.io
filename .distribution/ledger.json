@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "ce8e67937e36861edb411df3044a75ab4918e4a9db910aba0e4790ab505c2483",
+      "hash": "da77ddb88fc5ca3308a824a32489df8d7d72c03c8f415859238322234cecfe7b",
       "status": 200,
-      "at": "2026-12-27T14:39:37.174Z"
+      "at": "2026-12-28T17:53:57.804Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "c1cf8d62823eadf0989187266381bf9045713a8e08bfdadd5a4e24c624910404",
+      "hash": "e0bcd8e3f22521e3ec4ee5780f352e5ea01dd5bb364424dc8cade6b93e65ea67",
       "status": 200,
-      "at": "2026-12-27T00:53:36.318Z"
+      "at": "2026-12-28T17:53:57.804Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -2279,46 +2279,22 @@
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "0356c55045bb83c97be542a96c90a31d87e6a518b81c9813219d998531d73bba",
+      "hash": "6a74fb31732f5c6965cb983b5ceda0ca9e01a06a0691f59f61396dc6713efa98",
       "status": 204,
-      "at": "2026-12-27T14:39:38.660Z"
+      "at": "2026-12-28T17:53:58.697Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "7313ca06246ee2f0ad7b47f2980736e3acd1069cd5a82c4f2d021a7b6c9d6be7",
+      "hash": "b90f490b7a1410a2c4841d2d8e00b12a9489233063bf891baf1f16ebff8f25be",
       "status": 204,
-      "at": "2026-12-27T14:39:39.762Z"
+      "at": "2026-12-28T17:53:59.739Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "5a830b047b56031657731679d565da745016f6c1b4a16072097e0bf5db56d86e",
+      "hash": "90cf6bea182f1cbdfc9d2d457d6b656ddf848a25810529f71715da1a5f4de999",
       "status": 204,
-      "at": "2026-12-27T14:39:40.605Z"
+      "at": "2026-12-28T17:54:00.965Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T04:00:16.652Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/equity-personality-rights-briefing-december-2026.html"
-    },
-    {
-      "at": "2026-12-10T04:00:16.760Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/future-takes-bfi-film4-five-shorts-2026.html"
-    },
-    {
-      "at": "2026-12-10T04:00:16.807Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/sapphires-caromoon-hope-theatre-2026.html"
-    },
-    {
-      "at": "2026-12-10T04:00:16.826Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/adey-bethlehem-wolday-myers-pleasance-2026.html"
-    },
     {
       "at": "2026-12-10T04:00:16.926Z",
       "service": "live",
@@ -4198,6 +4174,33 @@
         "https://actinguk.com/zh-cn/news/",
         "https://actinguk.com/zh-cn/london-fringe-theatre/"
       ]
+    },
+    {
+      "at": "2026-12-28T17:53:57.803Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-28T17:53:58.696Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-28T17:53:59.739Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-28T17:54:00.965Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

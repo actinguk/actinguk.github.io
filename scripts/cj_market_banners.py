@@ -4,13 +4,11 @@ from html import escape
 from voice_sitemap import LANGS,filename,Page,BASE,prefix
 OFFERS={
  'wondershare':dict(href='https://www.anrdoezrs.net/click-101970860-17234742',image='wondershare-pdf-privacy-17234742.png',width=300,height=250,countries=['GB'],alt='Wondershare PDFelement – protect your PDFs, protect your privacy'),
- 'ugreen':dict(href='https://www.tkqlhce.com/click-101970860-17304223?url=https%3A%2F%2Fuk.ugreen.com%2Fproducts%2Fnexode-pro-power-bank-10000mah-45w-built-in-cable%3Fvariant%3D50935670604082%26country%3DGB&cjsku=shopify_GB_10118544425266_50935670604082',image='ugreen-nexode-pro-10000mah.png',width=433,height=577,countries=['GB'],alt='Ugreen Nexode Pro 10,000mAh power bank with built-in cable'),
  'pressrelease':dict(href='https://www.tkqlhce.com/click-101970860-10754734',image='pressrelease-10754734.jpg',width=200,height=200,countries=['GB','US','CA'],alt='24-7PressRelease.com — press release distribution'),
  'corel':dict(href='https://www.dpbolvw.net/click-101970860-10726054',image='corel-10726054.jpg',width=300,height=250,countries=['US','CA'],alt='Corel — creative software'),
 }
 ROUTES={
  '/guides/headshots-cvs-and-showreels.html':('wondershare','article'),
- '/guides/self-tapes-that-work.html':('ugreen','article'),
  '/share-your-news/':('pressrelease','form'),
  '/guides/self-tape-editing-and-compression.html':('corel','article'),
  '/casting-opportunities/':('corel','jobs'),
@@ -48,28 +46,6 @@ PDF_ALT={
  'ko':'Wondershare PDFelement – PDF 문서와 개인정보 보호',
  'zh-cn':'Wondershare PDFelement – 保护 PDF，保护隐私',
 }
-POWER={
- '':'Charge your phone before filming. If you are recording away from a socket, Ugreen’s 10,000mAh power bank with a built-in cable is one compact backup. Buying one is optional.',
- 'de':'Lade dein Smartphone vor der Aufnahme auf. Wenn keine Steckdose in der Nähe ist, kann die Ugreen-Powerbank mit 10.000 mAh und integriertem Kabel als kompakte Reserve dienen. Der Kauf ist freiwillig.',
- 'fr':'Rechargez votre téléphone avant de filmer. Si vous filmez loin d’une prise, la batterie externe Ugreen de 10 000 mAh avec câble intégré constitue une solution de secours compacte. Son achat est facultatif.',
- 'es':'Carga el móvil antes de grabar. Si grabas lejos de un enchufe, la batería externa Ugreen de 10.000 mAh con cable integrado es una opción compacta de respaldo. Su compra es opcional.',
- 'it':'Carica il telefono prima di registrare. Se riprendi lontano da una presa, il power bank Ugreen da 10.000 mAh con cavo integrato è una riserva compatta. Acquistarlo è facoltativo.',
- 'uk':'Зарядіть телефон перед зйомкою. Якщо знімаєте там, де немає розетки, компактним запасним джерелом живлення може бути павербанк Ugreen на 10 000 мА·год із вбудованим кабелем. Купувати його необов’язково.',
- 'ja':'撮影前にスマートフォンを充電しておきましょう。コンセントのない場所で撮影する場合、ケーブル内蔵のUgreen 10,000mAhモバイルバッテリーはコンパクトな予備電源の一つです。購入は任意です。',
- 'ko':'촬영 전에 휴대전화를 충전하세요. 콘센트가 없는 곳에서 촬영할 때 케이블이 내장된 Ugreen 10,000mAh 보조 배터리는 휴대하기 좋은 예비 전원입니다. 구매는 선택 사항입니다.',
- 'zh-cn':'拍摄前给手机充足电。如果在远离插座的地方拍摄，内置线缆的 Ugreen 10,000mAh 移动电源是便携的备用选择之一。是否购买由您决定。',
-}
-POWER_ALT={
- '':'Ugreen Nexode Pro 10,000mAh power bank with built-in cable',
- 'de':'Ugreen Nexode Pro Powerbank mit 10.000 mAh und integriertem Kabel',
- 'fr':'Batterie externe Ugreen Nexode Pro de 10 000 mAh avec câble intégré',
- 'es':'Batería externa Ugreen Nexode Pro de 10.000 mAh con cable integrado',
- 'it':'Power bank Ugreen Nexode Pro da 10.000 mAh con cavo integrato',
- 'uk':'Павербанк Ugreen Nexode Pro на 10 000 мА·год із вбудованим кабелем',
- 'ja':'ケーブル内蔵のUgreen Nexode Pro 10,000mAhモバイルバッテリー',
- 'ko':'케이블이 내장된 Ugreen Nexode Pro 10,000mAh 보조 배터리',
- 'zh-cn':'内置线缆的 Ugreen Nexode Pro 10,000mAh 移动电源',
-}
 VIDEO={
  '':'For a self-tape that needs trimming, Corel offers creative and video-editing software. No paid editor is necessary to apply for a role.',
  'de':'Für den Schnitt eines Self-Tapes bietet Corel Kreativ- und Videobearbeitungssoftware an. Für eine Bewerbung ist kein kostenpflichtiges Schnittprogramm erforderlich.',
@@ -95,8 +71,8 @@ PRIVACY={
 def esc(t):return escape(t,quote=True)
 def banner(locale,name,mode):
     o=OFFERS[name]
-    context=PDF_PRIVACY[locale] if name=='wondershare' else POWER[locale] if name=='ugreen' else VIDEO[locale] if name=='corel' else 'Submitting news to Acting UK is free. Independent press-release distribution is an optional paid service.'
-    alt=PDF_ALT[locale] if name=='wondershare' else POWER_ALT[locale] if name=='ugreen' else o['alt']
+    context=PDF_PRIVACY[locale] if name=='wondershare' else VIDEO[locale] if name=='corel' else 'Submitting news to Acting UK is free. Independent press-release distribution is an optional paid service.'
+    alt=PDF_ALT[locale] if name=='wondershare' else o['alt']
     placement='article-banner' if mode=='article' else 'directory-banner'
     return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><p class="cj-context">{esc(context)}</p><p class="cj-disclosure">{esc(DISCLOSURE[locale])}</p><a class="affiliate-banner-link" data-cj-href="{esc(o["href"])}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(alt)}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
 def insert(raw,locale,route,Content):
@@ -108,7 +84,7 @@ def insert(raw,locale,route,Content):
     elif mode=='jobs':
         ends=list(re.finditer(r'</section>',raw));assert len(ends)>=2,route
         offset=ends[1].end()
-    elif name in ('ugreen','wondershare'):
+    elif name=='wondershare':
         c=Content(raw)
         steps=[b for b in c.blocks if b[0]=='ol']
         assert len(steps)==1 and len(re.findall(r'<li(?:\s[^>]*)?>',raw[steps[0][1]:steps[0][2]]))==5,(locale,route)

@@ -21,6 +21,15 @@ try{
   await page.goto(base+lang+"/agents/",{waitUntil:"domcontentloaded"});
   assert.equal(await page.locator('[data-cj-market-banner],[data-affiliate="jalbum"]').count(),0);
   assert.ok(await page.locator("main a[href]").count()>5);
+  await page.goto(base+lang+"/guides/self-tapes-that-work.html",{waitUntil:"domcontentloaded"});
+  assert.equal(await page.locator('[data-cj-market-banner],.cj-context,.cj-disclosure,.affiliate-banner-link').count(),0,lang+" self-tape guide has no ad block");
+  assert.ok(await page.locator('main a[href*="spotlight.com"]').count()>=1);
+  const next=page.locator("main .content ol + h2"); assert.equal(await next.count(),1,lang+" original workflow restored");
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+3));
+  if(process.env.AFFILIATE_SCREENSHOTS){
+    await next.evaluate(e=>e.scrollIntoView({block:"center",behavior:"instant"}));
+    await page.screenshot({path:process.env.AFFILIATE_SCREENSHOTS+"/removed-ugreen-"+(lang.slice(1)||"en")+"-"+width+".png"});
+  }
   await page.close();
   console.log("Retired affiliate guide rendered:",lang||"en",width+"px width");
  }
@@ -29,7 +38,6 @@ try{
  // All non-local network traffic is blocked; no ad impressions or clicks are generated.
  const routes=[
    ["/guides/headshots-cvs-and-showreels.html","wondershare","GB"],
-   ["/guides/self-tapes-that-work.html","ugreen","GB"],
    ["/share-your-news/","pressrelease","GB"],
    ["/guides/self-tape-editing-and-compression.html","corel","US"],
    ["/casting-opportunities/","corel","US"]
@@ -60,7 +68,6 @@ try{
        assert.equal(await block.locator("a[href]").count(),0);
        assert.equal(lookups,gpc?0:1);
        if(id==="wondershare")assert.ok(await page.locator('main a[href$="/headshots/"]').count()>=1,lang+route+" independent headshot link retained");
-       if(id==="ugreen")assert.equal(await page.locator('main a[href*="spotlight.com"]').count(),1,lang+route+" independent source retained");
        return;
      }
      await block.waitFor({state:"visible",timeout:7000});
@@ -79,10 +86,6 @@ try{
      if(id==="wondershare"){
        assert.ok(a.width<=301&&a.width>0);
        assert.ok(Math.abs(a.width/a.height-300/250)<.015);
-     }
-     if(id==="ugreen"){
-       assert.ok(a.width<=301&&a.width>0);
-       assert.ok(Math.abs(a.width/a.height-433/577)<.015);
      }
      const delta=width===390?Math.abs(a.x+a.width/2-b.x-b.width/2):Math.abs(a.x-b.x);
      assert.ok(delta<3,JSON.stringify({lang,route,width,delta,a,b}));
@@ -109,8 +112,6 @@ try{
    tasks.push(()=>reviewMarket("",route,id,"DE",1280,false,false));
  }
  tasks.push(()=>reviewMarket("","/share-your-news/","pressrelease","GB",390,false,false,true));
- for(const lang of langs)for(const width of [390,1280])tasks.push(()=>reviewMarket(lang,"/guides/self-tapes-that-work.html","ugreen","US",width,false,false));
- tasks.push(()=>reviewMarket("","/guides/self-tapes-that-work.html","ugreen","GB",390,false,false,true));
  for(const lang of langs)for(const width of [390,1280])tasks.push(()=>reviewMarket(lang,"/guides/headshots-cvs-and-showreels.html","wondershare","US",width,false,false));
  tasks.push(()=>reviewMarket("","/guides/headshots-cvs-and-showreels.html","wondershare","GB",390,false,false,true));
  for(let i=0;i<tasks.length;i+=3)await Promise.all(tasks.slice(i,i+3).map(f=>f()));

@@ -7,4 +7,3 @@
 .cj-market-banner a:focus-visible{outline:2px solid #a65338;outline-offset:3px}
 @media(max-width:650px){.cj-market-banner a.affiliate-banner-link{margin-left:auto;margin-right:auto}}
 
-.cj-market-banner[data-cj-market-banner="ugreen"] a.affiliate-banner-link{max-width:min(300px,100%)}

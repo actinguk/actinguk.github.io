@@ -3,14 +3,13 @@ import json,re
 from html import escape
 from voice_sitemap import LANGS,filename,Page,BASE,prefix
 OFFERS={
+ 'ugreen':dict(href='https://www.tkqlhce.com/click-101970860-17304223?url=https%3A%2F%2Fuk.ugreen.com%2Fproducts%2Fnexode-pro-power-bank-10000mah-45w-built-in-cable%3Fvariant%3D50935670604082%26country%3DGB&cjsku=shopify_GB_10118544425266_50935670604082',image='ugreen-nexode-pro-10000mah.png',width=433,height=577,countries=['GB'],alt='Ugreen Nexode Pro 10,000mAh power bank with built-in cable'),
  'pressrelease':dict(href='https://www.tkqlhce.com/click-101970860-10754734',image='pressrelease-10754734.jpg',width=200,height=200,countries=['GB','US','CA'],alt='24-7PressRelease.com — press release distribution'),
- 'jalbum':dict(href='https://www.kqzyfj.com/click-101970860-11039199',image='jalbum-11039199.jpg',width=300,height=250,countries=['GB','DE','FR','ES','IT','JP','KR','CN','UA','US','CA'],alt='jAlbum — professional web photo albums'),
  'corel':dict(href='https://www.dpbolvw.net/click-101970860-10726054',image='corel-10726054.jpg',width=300,height=250,countries=['US','CA'],alt='Corel — creative software'),
 }
 ROUTES={
+ '/guides/self-tapes-that-work.html':('ugreen','article'),
  '/share-your-news/':('pressrelease','form'),
- '/agents/':('jalbum','directory'),
- '/guides/headshots-cvs-and-showreels.html':('jalbum','article'),
  '/guides/self-tape-editing-and-compression.html':('corel','article'),
  '/casting-opportunities/':('corel','jobs'),
 }
@@ -25,16 +24,27 @@ DISCLOSURE={
  'ko':'이 링크를 통한 적격 구매에 대해 수수료를 받을 수 있습니다.',
  'zh-cn':'通过此链接购买符合条件的商品时，我们可能获得佣金。',
 }
-PORTFOLIO={
- '':'If you need to share a collection of photographs, jAlbum is one option for making web photo galleries.',
- 'de':'Wenn Sie eine Fotosammlung teilen möchten, ist jAlbum eine Möglichkeit, Online-Fotogalerien zu erstellen.',
- 'fr':'Si vous devez partager une sélection de photos, jAlbum est une option pour créer des galeries en ligne.',
- 'es':'Si necesitas compartir una selección de fotografías, jAlbum es una opción para crear galerías web.',
- 'it':'Se devi condividere una raccolta di fotografie, jAlbum è una delle opzioni per creare gallerie online.',
- 'uk':'Якщо потрібно поділитися добіркою фотографій, jAlbum — один із варіантів створення онлайн-галерей.',
- 'ja':'写真をまとめて共有する必要がある場合、jAlbumはウェブ写真ギャラリーを作る選択肢の一つです。',
- 'ko':'사진 모음을 공유해야 한다면 jAlbum은 웹 사진 갤러리를 만드는 방법 중 하나입니다.',
- 'zh-cn':'如果需要分享一组照片，jAlbum 是创建网络相册的选择之一。',
+POWER={
+ '':'Charge your phone before filming. If you are away from a socket, a compatible power bank is an optional backup; there is no need to buy one.',
+ 'de':'Lade dein Smartphone vor der Aufnahme auf. Wenn keine Steckdose in der Nähe ist, kann eine kompatible Powerbank als Reserve dienen; du musst keine kaufen.',
+ 'fr':'Rechargez votre téléphone avant de filmer. Si vous êtes loin d’une prise, une batterie externe compatible peut servir de secours ; rien ne vous oblige à en acheter une.',
+ 'es':'Carga el móvil antes de grabar. Si estás lejos de un enchufe, una batería externa compatible puede servir de respaldo; no es necesario comprar una.',
+ 'it':'Carica il telefono prima di registrare. Se non hai una presa a disposizione, un power bank compatibile può essere una riserva facoltativa; non occorre acquistarne uno.',
+ 'uk':'Зарядіть телефон перед зйомкою. Якщо поруч немає розетки, сумісний павербанк може стати запасним джерелом живлення; купувати його необов’язково.',
+ 'ja':'撮影前にスマートフォンを充電しておきましょう。近くにコンセントがない場合は、対応するモバイルバッテリーが予備電源になりますが、購入する必要はありません。',
+ 'ko':'촬영 전에 휴대전화를 충전하세요. 콘센트를 사용할 수 없는 곳에서는 호환되는 보조 배터리가 예비 전원이 될 수 있지만, 구입할 필요는 없습니다.',
+ 'zh-cn':'拍摄前给手机充足电。如果附近没有插座，可选用兼容的移动电源作为备用，但没有必要特意购买。',
+}
+POWER_ALT={
+ '':'Ugreen Nexode Pro 10,000mAh power bank with built-in cable',
+ 'de':'Ugreen Nexode Pro Powerbank mit 10.000 mAh und integriertem Kabel',
+ 'fr':'Batterie externe Ugreen Nexode Pro de 10 000 mAh avec câble intégré',
+ 'es':'Batería externa Ugreen Nexode Pro de 10.000 mAh con cable integrado',
+ 'it':'Power bank Ugreen Nexode Pro da 10.000 mAh con cavo integrato',
+ 'uk':'Павербанк Ugreen Nexode Pro на 10 000 мА·год із вбудованим кабелем',
+ 'ja':'ケーブル内蔵のUgreen Nexode Pro 10,000mAhモバイルバッテリー',
+ 'ko':'케이블이 내장된 Ugreen Nexode Pro 10,000mAh 보조 배터리',
+ 'zh-cn':'内置线缆的 Ugreen Nexode Pro 10,000mAh 移动电源',
 }
 VIDEO={
  '':'For a self-tape that needs trimming, Corel offers creative and video-editing software. No paid editor is necessary to apply for a role.',
@@ -61,9 +71,10 @@ PRIVACY={
 def esc(t):return escape(t,quote=True)
 def banner(locale,name,mode):
     o=OFFERS[name]
-    context=PORTFOLIO[locale] if name=='jalbum' else VIDEO[locale] if name=='corel' else 'Submitting news to Acting UK is free. Independent press-release distribution is an optional paid service.'
+    context=POWER[locale] if name=='ugreen' else VIDEO[locale] if name=='corel' else 'Submitting news to Acting UK is free. Independent press-release distribution is an optional paid service.'
+    alt=POWER_ALT[locale] if name=='ugreen' else o['alt']
     placement='article-banner' if mode=='article' else 'directory-banner'
-    return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><p class="cj-context">{esc(context)}</p><p class="cj-disclosure">{esc(DISCLOSURE[locale])}</p><a class="affiliate-banner-link" data-cj-href="{o["href"]}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(o["alt"])}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
+    return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><p class="cj-context">{esc(context)}</p><p class="cj-disclosure">{esc(DISCLOSURE[locale])}</p><a class="affiliate-banner-link" data-cj-href="{esc(o["href"])}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(alt)}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
 def insert(raw,locale,route,Content):
     name,mode=ROUTES[route]
     block=banner(locale,name,mode)
@@ -73,6 +84,13 @@ def insert(raw,locale,route,Content):
     elif mode=='jobs':
         ends=list(re.finditer(r'</section>',raw));assert len(ends)>=2,route
         offset=ends[1].end()
+    elif name=='ugreen':
+        c=Content(raw)
+        steps=[b for b in c.blocks if b[0]=='ol']
+        assert len(steps)==1 and len(re.findall(r'<li(?:\s[^>]*)?>',raw[steps[0][1]:steps[0][2]]))==5,(locale,route)
+        index=c.blocks.index(steps[0])
+        assert index>0 and c.blocks[index-1][0]=='h2' and index+1<len(c.blocks) and c.blocks[index+1][0]=='h2',(locale,route)
+        offset=steps[0][2]
     else:
         c=Content(raw);paras=[b for b in c.blocks if b[0]=='p']
         assert paras,(locale,route)
@@ -102,6 +120,5 @@ def run(site,Content):
         p.write_text(raw[:c.end]+'<p data-cj-privacy="true">'+esc(PRIVACY[locale])+'</p>'+raw[c.end:],encoding='utf-8')
     p=site/'assets/analytics.js';raw=p.read_text(encoding='utf-8')
     raw,n=re.subn(r'(const approved = )\{.*?\}(;\n    const entry = )',lambda m:m[1]+json.dumps(table,separators=(',',':'))+m[2],raw,count=1,flags=re.S);assert n==1
-    raw,n=re.subn(r'    if \(entry && entry\.advertiser === "jalbum"[^\n]+\n','    if (entry && (!link.closest("[data-cj-market-banner]") || link.closest("[data-cj-market-banner]").hidden || link.closest("[data-cj-market-banner]").dataset.cjMarket !== entry.market)) return;\n',raw,count=1);assert n==1
     p.write_text(raw,encoding='utf-8')
-    print('Market-eligible banner placements:',len(table),'routes, 3 approved partners; no homepage or country picker')
+    print('Market-eligible banner placements:',len(table),'routes, approved partners; no homepage or country picker')

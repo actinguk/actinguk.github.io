@@ -1,9 +1,8 @@
-"""Retire NordPass and suppress gated jAlbum advertising until a new approved offer is ready."""
+"""Retire past advertisers and install currently approved market-specific offers."""
 import argparse,json,re
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
-from affiliate_editorial import LABELS,GALLERY,JALBUM_HREF,JALBUM_SLUG,JALBUM_COUNTRIES
 from voice_sitemap import LANGS,filename,Page,BASE,prefix
 
 NORD_SLUG="protect-your-online-identity-as-an-actor"
@@ -108,51 +107,14 @@ def nordpass(raw,locale):
     assert 'data-affiliate="nordpass"' not in raw and NORD_HREF not in raw and 'NordPass' not in raw
     return raw
 
-def portfolio(raw,locale):
-    # Paused: an ineligible or unknown buyer must not see an affiliate link.
-    # A country selector is not an acceptable mobile experience.
-    raw,n=re.subn(r'<aside class="side" data-jalbum-picker="true"[^>]*>.*?</aside>','',raw,count=1,flags=re.S)
-    assert n==1 or 'data-jalbum-picker' not in raw
-    raw=re.sub(r'<p class="affiliate-end-link" data-jalbum-eligible data-jalbum-slot="portfolio-end" hidden>.*?</p>','',raw,flags=re.S)
-    raw=raw.replace('<script src="/assets/cj-jalbum-market.js" defer></script>','')
-    assert 'data-jalbum-' not in raw and 'data-affiliate="jalbum"' not in raw and JALBUM_HREF not in raw
-    return raw
-
-def chooser():
-    markets=json.dumps(list(JALBUM_COUNTRIES),separators=(",",":"))
-    return """(() => {
-  'use strict';
-  const root = document.querySelector('[data-jalbum-picker]');
-  if (!root) return;
-  const picker = root.querySelector('[data-jalbum-country]'), unavailable = root.querySelector('[data-jalbum-unavailable]');
-  const slots = Array.from(document.querySelectorAll('[data-jalbum-slot]')).map(node => ({node,link:node.querySelector('a[data-affiliate]')}));
-  if (!picker || !unavailable || slots.length !== 2 || slots.some(s=>!s.link)) return;
-  const eligibleMarkets = new Set("""+markets+""");
-  const update = () => {
-    const market = picker.value, eligible = eligibleMarkets.has(market);
-    for (const {node,link} of slots) {
-      node.hidden = !eligible;
-      link.dataset.market = eligible ? market : '';
-      if (eligible) link.setAttribute('href', '"""+JALBUM_HREF+"""');
-      else link.removeAttribute('href');
-    }
-    unavailable.hidden = eligible;
-  };
-  picker.value = ''; update();
-  picker.addEventListener('change', update);
-})();\n"""
 
 def analytics(raw):
-    # No public jAlbum routes or click tracking while offer is paused.
+    # Retired advertiser URLs must never be tracked.
     pattern=r'(const approved = )(\{.*?\})(;\n    const entry = )'
     m=re.search(pattern,raw,re.S);assert m
     table=json.loads(m[2])
     for path in list(table):
-        if path.endswith('/guides/'+JALBUM_SLUG+'.html'):
-            table[path]=[row for row in table[path] if row['advertiser']!='jalbum']
-            if not table[path]:del table[path]
-    for path in list(table):
-        table[path]=[row for row in table[path] if row['advertiser']!='nordpass']
+        table[path]=[row for row in table[path] if row['advertiser'] not in ('nordpass','jalbum')]
         if not table[path]:del table[path]
     raw=raw[:m.start(2)]+json.dumps(table,separators=(",",":"))+raw[m.end(2):]
     # The source's old NordPass-only fallback must not record retired links.
@@ -161,7 +123,7 @@ def analytics(raw):
 
 def run(site):
     for locale in LANGS:
-        for slug,transform in [(NORD_SLUG,nordpass),(JALBUM_SLUG,portfolio)]:
+        for slug,transform in [(NORD_SLUG,nordpass)]:
             route="/guides/"+slug+".html"
             p=filename(site,locale,route)
             raw=p.read_text(encoding="utf-8");seo=Page(raw)
@@ -169,7 +131,6 @@ def run(site):
             updated=transform(raw,locale); after=Page(updated)
             assert after.canon==seo.canon and after.alts==seo.alts
             p.write_text(updated,encoding="utf-8")
-    # The reviewed chooser remains available for potential future approved uses, but no public portfolio page loads it.
     p=site/"assets/analytics.js";p.write_text(analytics(p.read_text()),encoding="utf-8")
     css=""".content .affiliate-banner{margin:1.25rem 0 1.65rem;max-width:600px}
 .content a.affiliate-banner-link{display:block;line-height:0;text-decoration:none}
@@ -177,7 +138,7 @@ def run(site):
 .content a.affiliate-banner-link:focus-visible{outline:2px solid #a65338;outline-offset:3px}
 """
     (site/"assets/affiliate-placements.css").write_text(css,encoding="utf-8")
-    print("Affiliate placements: NordPass retired; obsolete gated picker removed")
+    print("Affiliate placements: retired offers excluded")
     from cj_market_banners import run as place_market_banners
     place_market_banners(site,Content)
 if __name__=="__main__":

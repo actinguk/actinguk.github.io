@@ -9,16 +9,20 @@ const track=source.split("  // Count genuine affiliate CTA activations only afte
 const jurl="https://www.tkqlhce.com/click-101970860-13320651",nurl="https://www.anrdoezrs.net/click-101970860-17262576";
 const portfolio="/guides/headshots-cvs-and-showreels.html",nord="/guides/protect-your-online-identity-as-an-actor.html";
 const locales=["","/de","/fr","/es","/it","/uk","/ja","/ko","/zh-cn"];
-test("NordPass is retired, legacy jAlbum picker removed, security guide is not an ad",()=>{
+test("NordPass and jAlbum are retired, independent guides remain intact",()=>{
  for(const pre of locales){
   const n=fs.readFileSync(root+pre+nord,"utf8"), j=fs.readFileSync(root+pre+portfolio,"utf8");
   assert.ok(!/NordPass|data-affiliate="nordpass"|affiliate-banner-link|class="affiliate-disclosure"/.test(n),pre);
   assert.ok(!n.includes(nurl),pre);
   assert.ok(n.includes("Equity"),pre);
-  assert.ok(!/data-jalbum-|data-affiliate="jalbum"|cj-jalbum-market\.js/.test(j),pre);
+  assert.ok(!/jalbum|13320651|11039199|data-cj-market-banner/i.test(j),pre);
+  const a=fs.readFileSync(root+pre+"/agents/index.html","utf8");
+  assert.ok(!/jalbum|13320651|11039199|data-cj-market-banner/i.test(a),pre);
+  assert.ok((a.match(/<a\b[^>]*href=/g)||[]).length>10,pre+" agency directory links");
+  assert.ok((j.match(/<a\b[^>]*href=/g)||[]).length>5,pre+" guide links");
   assert.ok(!j.includes(jurl),pre);
  }
- assert.ok(!track.includes(jurl)&&!track.includes(nurl),"retired or old paused links must not be allowlisted");
+ assert.ok(!/jalbum|13320651|11039199|nordpass/i.test(track)&&!track.includes(jurl)&&!track.includes(nurl),"retired or old paused links must not be allowlisted");
 });
 // Guard all current/future monetised article bodies, not just this offer.
 function walk(dir){
@@ -56,9 +60,8 @@ test("Retired NordPass clicks never generate affiliate events",()=>{
 
 test("All reviewed market placements use inert templates, original creatives, and eligible routes",()=>{
  const expected={
+  "/guides/self-tapes-that-work.html":["ugreen","GB","3cab0e4548aecb5f0668897cf19a4dacad8d94eee7bb247cb8c8de875b4b67b8","ugreen-nexode-pro-10000mah.png"],
   "/share-your-news/":["pressrelease","GB,US,CA","05bc071b8d33c43f6a6ae7a9fd9b5dd9791d39727c195073f6649eb4b1ed686e","pressrelease-10754734.jpg"],
-  "/agents/":["jalbum","GB,DE,FR,ES,IT,JP,KR,CN,UA,US,CA","2810bca8aae6162ccd732e92a217be873f5debd495cb80df03efc7dbd9ccf3ff","jalbum-11039199.jpg"],
-  "/guides/headshots-cvs-and-showreels.html":["jalbum","GB,DE,FR,ES,IT,JP,KR,CN,UA,US,CA","2810bca8aae6162ccd732e92a217be873f5debd495cb80df03efc7dbd9ccf3ff","jalbum-11039199.jpg"],
   "/guides/self-tape-editing-and-compression.html":["corel","US,CA","989c5411348d8a1e4ea024c428e4112a9d949f13e21bb8dcc15b78641683ae9d","corel-10726054.jpg"],
   "/casting-opportunities/":["corel","US,CA","989c5411348d8a1e4ea024c428e4112a9d949f13e21bb8dcc15b78641683ae9d","corel-10726054.jpg"],
  };
@@ -75,8 +78,16 @@ test("All reviewed market placements use inert templates, original creatives, an
   assert.ok(tags[0].includes('cj-disclosure')&&tags[0].includes('/assets/affiliate/'+file),pre+route);
   assert.equal(createHash("sha256").update(fs.readFileSync(root+"/assets/affiliate/"+file)).digest("hex"),sha);
   assert.ok(raw.includes('/assets/cj-market-banners.js'),pre+route);
+  if(name==="ugreen"){
+   const exact="https://www.tkqlhce.com/click-101970860-17304223?url=https%3A%2F%2Fuk.ugreen.com%2Fproducts%2Fnexode-pro-power-bank-10000mah-45w-built-in-cable%3Fvariant%3D50935670604082%26country%3DGB&cjsku=shopify_GB_10118544425266_50935670604082";
+   assert.ok(tags[0].includes('data-cj-href="'+exact.replace("&","&amp;")+'"'),pre+route);
+   assert.ok(tags[0].includes('width="433" height="577"'),pre+route);
+   assert.ok(/<\/ol>\s*<div class="cj-market-banner"[^>]*data-cj-market-banner="ugreen"/.test(raw),pre+route+" placement follows five ordered steps");
+   assert.ok(!raw.includes("data-cj-market-banner=\"jalbum\""));
+   assert.ok(track.includes(exact),pre+route+" exact query retained in analytics");
+  }
   count++;
  }
- assert.equal(count,37);
+ assert.equal(count,28);
  for(const pre of locales)assert.ok(fs.readFileSync(root+pre+"/privacy/index.html","utf8").includes('data-cj-privacy="true"'));
 });

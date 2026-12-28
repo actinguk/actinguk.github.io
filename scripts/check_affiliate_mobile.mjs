@@ -79,7 +79,8 @@ try{
      assert.equal(await link.getAttribute("data-market"),country);
      assert.match(await link.getAttribute("rel"),/\bsponsored\b/);
      assert.equal(lookups,1);
-     assert.ok(await block.locator(".cj-disclosure").isVisible());
+     assert.equal(await block.locator(".cj-context,.cj-disclosure,p").count(),0,lang+route+" no publisher-authored copy");
+     assert.equal((await block.innerText()).trim(),"",lang+route+" creative only");
      assert.ok(await img.evaluate(e=>e.complete&&e.naturalWidth>0&&e.naturalHeight>0));
      const a=await link.boundingBox(),b=await block.boundingBox();
      assert.ok(a&&b&&a.x>=0&&a.x+a.width<=width+1);
@@ -97,7 +98,7 @@ try{
      if(process.env.AFFILIATE_SCREENSHOTS&&screenshot){
        const fname=process.env.AFFILIATE_SCREENSHOTS+"/market-"+(lang.slice(1)||"en")+"-"+route.replace(/\//g,"_").replace(/\.html$/,"").replace(/^_|_$/g,"")+"-"+width;
        await block.screenshot({path:fname+".png"});
-       if(!lang||lang==="/ja")await page.screenshot({path:fname+"-context.png"});
+       await page.screenshot({path:fname+"-context.png"});
      }
      console.log("Country-eligible rendered banner OK:",lang||"en",route,width,country);
    }finally{await page.close();}

@@ -75,7 +75,8 @@ test("All reviewed market placements use inert templates, original creatives, an
   assert.ok(tags[0].includes('data-cj-countries="'+countries+'"'),pre+route);
   assert.ok(tags[0].includes(' hidden>'),pre+route);
   assert.ok(tags[0].includes('data-cj-href=')&&!/<a\b[^>]*\shref=/.test(tags[0]),pre+route);
-  assert.ok(tags[0].includes('cj-disclosure')&&tags[0].includes('/assets/affiliate/'+file),pre+route);
+  assert.ok(!/cj-context|cj-disclosure|<p\b/.test(tags[0])&&tags[0].includes('/assets/affiliate/'+file),pre+route);
+  assert.match(tags[0],/<template><a[^>]*><img[^>]*><\/a><\/template>/,pre+route+' only original creative inside ad template');
   assert.equal(createHash("sha256").update(fs.readFileSync(root+"/assets/affiliate/"+file)).digest("hex"),sha);
   assert.ok(raw.includes('/assets/cj-market-banners.js'),pre+route);
   if(name==="wondershare"){

@@ -1,7 +1,5 @@
 .cj-market-banner[hidden]{display:none!important}
 .cj-market-banner{margin:1.55rem 0 1.9rem;max-width:100%;box-sizing:border-box}
-.cj-market-banner .cj-context{max-width:72ch;margin:0 0 .45rem}
-.cj-market-banner .cj-disclosure{font-size:.82rem;line-height:1.4;color:#465766;margin:0 0 .6rem}
 .cj-market-banner a.affiliate-banner-link{display:block;width:fit-content;max-width:100%;line-height:0;text-decoration:none;margin:0}
 .cj-market-banner a img{display:block;max-width:100%;height:auto;border:0;margin:0}
 .cj-market-banner a:focus-visible{outline:2px solid #a65338;outline-offset:3px}

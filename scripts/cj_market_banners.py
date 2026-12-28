@@ -13,28 +13,6 @@ ROUTES={
  '/guides/self-tape-editing-and-compression.html':('corel','article'),
  '/casting-opportunities/':('corel','jobs'),
 }
-DISCLOSURE={
- '':'We may earn a commission on eligible purchases through this link.',
- 'de':'Für berechtigte Käufe über diesen Link können wir eine Provision erhalten.',
- 'fr':'Nous pouvons percevoir une commission sur les achats éligibles via ce lien.',
- 'es':'Podemos recibir una comisión por las compras que cumplan los requisitos a través de este enlace.',
- 'it':'Potremmo ricevere una commissione sugli acquisti idonei effettuati tramite questo link.',
- 'uk':'Ми можемо отримати комісію за покупки, що відповідають умовам, за цим посиланням.',
- 'ja':'このリンク経由で対象商品が購入された場合、当サイトは紹介料を受け取ることがあります。',
- 'ko':'이 링크를 통한 적격 구매에 대해 수수료를 받을 수 있습니다.',
- 'zh-cn':'通过此链接购买符合条件的商品时，我们可能获得佣金。',
-}
-PDF_PRIVACY={
- '':'Keep private documents separate from your casting materials. Wondershare PDFelement offers optional PDF password protection for private documents. Do not password-protect an audition CV that casting needs to open, or upload personal documents to AI tools. No purchase is required.',
- 'de':'Bewahre private Dokumente getrennt von deinen Casting-Unterlagen auf. Wondershare PDFelement bietet optionalen PDF-Passwortschutz für private Dokumente. Schütze einen Casting-Lebenslauf, den das Casting-Team öffnen muss, nicht mit einem Passwort und lade keine persönlichen Dokumente in KI-Tools hoch. Ein Kauf ist nicht erforderlich.',
- 'fr':'Séparez vos documents personnels de vos supports de casting. Wondershare PDFelement propose une protection facultative des PDF privés par mot de passe. Ne protégez pas par mot de passe un CV que l’équipe de casting doit pouvoir ouvrir et ne téléversez pas de documents personnels dans des outils d’IA. Aucun achat n’est nécessaire.',
- 'es':'Mantén los documentos privados separados de tus materiales de casting. Wondershare PDFelement ofrece protección opcional de PDF privados con contraseña. No pongas contraseña a un currículo que el equipo de casting necesita abrir ni subas documentos personales a herramientas de IA. No es necesario comprar nada.',
- 'it':'Tieni i documenti privati separati dai materiali per i casting. Wondershare PDFelement offre una protezione facoltativa dei PDF privati tramite password. Non proteggere con password un CV che il casting deve poter aprire e non caricare documenti personali negli strumenti di IA. Non occorre acquistare nulla.',
- 'uk':'Зберігайте приватні документи окремо від матеріалів для кастингу. Wondershare PDFelement пропонує необов’язковий захист приватних PDF паролем. Не захищайте паролем резюме, яке кастинг-команді потрібно відкрити, і не завантажуйте особисті документи в інструменти ШІ. Купувати нічого не потрібно.',
- 'ja':'個人的な書類はキャスティング用の資料と分けて管理しましょう。Wondershare PDFelementでは、必要に応じて個人的なPDFをパスワードで保護できます。審査担当者が開く必要のある応募用経歴書にはパスワードを設定せず、個人的な書類をAIツールにアップロードしないでください。購入は不要です。',
- 'ko':'개인 문서는 캐스팅 자료와 별도로 보관하세요. Wondershare PDFelement는 개인 PDF 문서를 선택적으로 비밀번호로 보호할 수 있는 기능을 제공합니다. 캐스팅 담당자가 열어야 하는 오디션 이력서에는 비밀번호를 설정하지 말고, 개인 문서를 AI 도구에 업로드하지 마세요. 구매는 필수가 아닙니다.',
- 'zh-cn':'把私人文件与选角材料分开保管。Wondershare PDFelement 提供可选的私人 PDF 密码保护功能。不要给选角团队需要打开的试镜简历设置密码，也不要将个人文件上传到 AI 工具。无需购买。',
-}
 PDF_ALT={
  '':'Wondershare PDFelement – protect your PDFs, protect your privacy',
  'de':'Wondershare PDFelement – schütze deine PDF-Dateien und Privatsphäre',
@@ -45,17 +23,6 @@ PDF_ALT={
  'ja':'Wondershare PDFelement – PDFとプライバシーを保護',
  'ko':'Wondershare PDFelement – PDF 문서와 개인정보 보호',
  'zh-cn':'Wondershare PDFelement – 保护 PDF，保护隐私',
-}
-VIDEO={
- '':'For a self-tape that needs trimming, Corel offers creative and video-editing software. No paid editor is necessary to apply for a role.',
- 'de':'Für den Schnitt eines Self-Tapes bietet Corel Kreativ- und Videobearbeitungssoftware an. Für eine Bewerbung ist kein kostenpflichtiges Schnittprogramm erforderlich.',
- 'fr':'Pour couper un self-tape, Corel propose des logiciels de création et de montage vidéo. Aucun logiciel payant n’est nécessaire pour postuler.',
- 'es':'Para recortar una audición grabada, Corel ofrece herramientas creativas y de edición de vídeo. No necesitas un editor de pago para optar a un papel.',
- 'it':'Per tagliare un self-tape, Corel offre software creativo e di montaggio video. Non serve un programma a pagamento per candidarsi a un ruolo.',
- 'uk':'Якщо потрібно обрізати самопробу, Corel пропонує програми для творчості й монтажу відео. Платний редактор не потрібен для подання заявки на роль.',
- 'ja':'セルフテープを短く編集する場合、Corelはクリエイティブ・動画編集ソフトを提供しています。応募に有料編集ソフトは必要ありません。',
- 'ko':'셀프테이프를 편집해야 한다면 Corel은 영상 편집 및 창작 소프트웨어를 제공합니다. 배역에 지원하는 데 유료 편집기는 필요하지 않습니다.',
- 'zh-cn':'如果需要裁剪自录试镜视频，Corel 提供创意和视频编辑软件。申请角色不需要付费编辑器。',
 }
 PRIVACY={
  '':'On selected pages we use an approximate country code from our existing Cloudflare service solely to show offers available in that market. This feature does not store the country, IP address or a visitor identifier. If you follow an affiliate link, the advertiser or affiliate network may receive referral information and pay us a commission.',
@@ -71,10 +38,9 @@ PRIVACY={
 def esc(t):return escape(t,quote=True)
 def banner(locale,name,mode):
     o=OFFERS[name]
-    context=PDF_PRIVACY[locale] if name=='wondershare' else VIDEO[locale] if name=='corel' else 'Submitting news to Acting UK is free. Independent press-release distribution is an optional paid service.'
     alt=PDF_ALT[locale] if name=='wondershare' else o['alt']
     placement='article-banner' if mode=='article' else 'directory-banner'
-    return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><p class="cj-context">{esc(context)}</p><p class="cj-disclosure">{esc(DISCLOSURE[locale])}</p><a class="affiliate-banner-link" data-cj-href="{esc(o["href"])}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(alt)}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
+    return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><a class="affiliate-banner-link" data-cj-href="{esc(o["href"])}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(alt)}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
 def insert(raw,locale,route,Content):
     name,mode=ROUTES[route]
     block=banner(locale,name,mode)

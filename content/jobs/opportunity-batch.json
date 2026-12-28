@@ -339,7 +339,7 @@
       "organization": "Sadler’s Wells",
       "location": "London",
       "summary": "Permanent role paying £45,000 a year.",
-      "url": "https://vacancies.sadlerswells.com/",
+      "url": "https://vacancies.sadlerswells.com/job/technical-manager-lilian-baylis-studio-and-events-6115390",
       "date": "2027-01-03",
       "time": "23:59"
     },
@@ -517,7 +517,7 @@
       "summary": "The role pays £45,000–£50,000 a year.",
       "url": "https://www.royalexchange.co.uk/job/head-of-fundraising/",
       "date": "2027-01-06",
-      "time": "12:00"
+      "time": "12:30"
     },
     {
       "id": "jamie-wilson-mrs-doubtfire-asm-book-cover",
@@ -859,17 +859,6 @@
       "time": null
     },
     {
-      "id": "volcano-youth-company",
-      "kind": "participation",
-      "title": "Volcano Youth Company",
-      "organization": "Volcano Theatre",
-      "location": "Swansea",
-      "summary": "Free sign-up for the theatre’s youth company. See the organiser’s age and session details. No paid position is being offered.",
-      "url": "https://volcanotheatre.wales/volcano-youth-company/",
-      "date": null,
-      "time": null
-    },
-    {
       "id": "wonder-fools-positive-stories",
       "kind": "participation",
       "title": "Positive Stories for Negative Times",
@@ -952,10 +941,10 @@
       "title": "The Birthday Party amateur auditions",
       "organization": "Lace Market Theatre",
       "location": "Nottingham",
-      "summary": "The amateur company lists an audition on 5 January. Check the calendar entry for the arrangements.",
-      "url": "https://lacemarkettheatre.co.uk/LaceMarketTheatre.dll/WhatsOn",
+      "summary": "Amateur audition on 5 January at 19:15. Check the specific event for arrangements; paid theatre membership is required if cast.",
+      "url": "https://lacemarkettheatre.co.uk/LaceMarketTheatre.dll/WhatsOn?f=7643111",
       "date": "2027-01-05",
-      "time": null,
+      "time": "19:15",
       "event": true
     },
     {
@@ -1013,9 +1002,9 @@
       "organization": "Garden Suburb Theatre",
       "location": "London",
       "summary": "The community theatre lists an audition on 17 January for its amateur production. Check the group’s notice before attending.",
-      "url": "https://www.gardensuburbtheatre.org.uk/",
+      "url": "https://www.gardensuburbtheatre.org.uk/home2026/constellations-audition",
       "date": "2027-01-17",
-      "time": null,
+      "time": "19:15",
       "event": true
     },
     {
@@ -2318,9 +2307,9 @@
       "organization": "CottonShed Theatre",
       "location": "Waterfoot, Lancashire / remote",
       "summary": "Freelance role for eight hours a week from January to July 2027 at £22.50 an hour. Experience producing arts or community programmes required. Send a CV and short written or audio/video introduction.",
-      "url": "https://www.artsjobs.org.uk/jobs/search/88876",
+      "url": "https://www.cottonshedtheatre.co.uk/jobs-opportunities",
       "date": "2027-01-04",
-      "time": "17:00",
+      "time": "12:00",
       "added": "2026-12-23"
     },
     {
@@ -2666,10 +2655,12 @@
       "title": "Animation Host / actor-puppeteer",
       "organization": "Haven",
       "location": "Exmouth, Devon",
-      "summary": "Seasonal PAYE performance contract ending November 2027, paying £12.71 an hour before deductions. Acting in an interactive adventure, costumed character work and puppetry. Applicants must be 18+, have UK right to work and pass an enhanced DBS check. No closing date stated. Direct advert currently unavailable; check Exmouth in the employer’s job list before applying.",
-      "url": "https://jobs.haven.com/entertainment-cast",
+      "summary": "Seasonal PAYE performance contract ending November 2027, paying £12.71 an hour before deductions. Acting in an interactive adventure, costumed character work and puppetry. Applicants must be 18+, have UK right to work and pass an enhanced DBS check. No closing date stated. Apply directly through the employer’s vacancy.",
+      "url": "https://jobs.haven.com/en-gb/job/75868356",
       "date": null,
-      "time": null
+      "time": null,
+      "verifiedOn": "2026-12-28",
+      "expiryOverride": "2027-01-04T00:00:00Z"
     },
     {
       "kind": "casting",
@@ -3712,18 +3703,6 @@
       "added": "2026-12-25"
     },
     {
-      "id": "bicycles-omnibus-director-2027",
-      "kind": "job",
-      "title": "Director for rehearsed reading of Bicycles",
-      "organization": "Joseph Irwin",
-      "location": "Clapham, London",
-      "summary": "£300 fixed fee for approximately 14 hours; rehearsal 9 January, reading 10 January at 14:00 at Omnibus Theatre. All experience levels considered; previous readings preferred. Travel and lunch excluded. Apply by 1 January through paid Backstage membership; deadline timezone unspecified.",
-      "url": "https://www.backstage.com/casting/bicycles-3332375/director-5671188/",
-      "date": "2027-01-01",
-      "time": null,
-      "added": "2026-12-25"
-    },
-    {
       "id": "national-circus-head-production-technical-2027",
       "kind": "job",
       "title": "Head of Production & Technical",
@@ -3990,20 +3969,21 @@
       "kind": "casting",
       "title": "Voices for Once Upon a Silken Thread",
       "organization": "Teharra Rose Productions",
-      "location": "Online audition",
-      "summary": "Indie visual novel, $1 per line with $25 minimum per completed contract; currency not specified. Beginners welcome. Apply via the linked form and confirm recording arrangements and UK eligibility.",
-      "url": "https://bsky.app/profile/teharrarose.bsky.social/post/3n537rnh4uc2o",
-      "date": "2027-01-17",
-      "time": null,
+      "location": "Remote worldwide; UK eligible",
+      "summary": "Commercial indie visual novel; 11 named characters plus minor roles. US$1 per line, US$25 minimum per completed contract (not per character); payment within seven business days of acceptance. International applicants 18+ with suitable recording equipment; beginners welcome. Complete the form and submit audition via Discord. The producer prohibits AI training and voice cloning. Deadline 17 January 23:59 EST (18 January 04:59 UK).",
+      "url": "https://forms.gle/fbAe2CYTmsqfzvCq7",
+      "date": "2027-01-18",
+      "time": "04:59",
       "added": "2026-12-27",
       "voice": {
         "type": "game",
-        "mode": "unspecified",
+        "mode": "remote",
         "experience": "beginner",
-        "ai": "unspecified",
-        "pay": "$1 per line; $25 minimum (currency not specified)",
-        "verifiedOn": "2026-12-27",
-        "sourceKind": "original"
+        "ai": "prohibited",
+        "pay": "US$1 per line; US$25 minimum per completed contract",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 11
       }
     },
     {
@@ -4156,10 +4136,10 @@
         "experience": "unspecified",
         "ai": "unspecified",
         "pay": "US$50 per finished audio minute",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-28",
         "sourceKind": "original"
       },
-      "expiryOverride": "2027-01-03T00:00:00Z"
+      "expiryOverride": "2027-01-04T00:00:00Z"
     },
     {
       "id": "cepheus-protocol-assault-voice",
@@ -4270,11 +4250,11 @@
         "experience": "unspecified",
         "ai": "licensed",
         "pay": "US$165 per finished hour; payable on completion",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-28",
         "sourceKind": "original",
         "roleCount": 2
       },
-      "expiryOverride": "2027-01-03T00:00:00Z"
+      "expiryOverride": "2027-01-04T00:00:00Z"
     },
     {
       "id": "e-audio-pa11126",
@@ -4293,11 +4273,11 @@
         "experience": "unspecified",
         "ai": "licensed",
         "pay": "US$150 per finished hour; payable on completion",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-28",
         "sourceKind": "original",
         "roleCount": 1
       },
-      "expiryOverride": "2027-01-03T00:00:00Z"
+      "expiryOverride": "2027-01-04T00:00:00Z"
     },
     {
       "id": "purgatorians-demetrius-recast",
@@ -4338,11 +4318,11 @@
         "experience": "unspecified",
         "ai": "licensed",
         "pay": "US$165 per finished hour; 30% paid upfront",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-28",
         "sourceKind": "original",
         "roleCount": 1
       },
-      "expiryOverride": "2027-01-03T00:00:00Z"
+      "expiryOverride": "2027-01-04T00:00:00Z"
     },
     {
       "id": "born-of-three-diviner-voices",
@@ -4377,8 +4357,8 @@
       "url": "https://inktheatre.org/get-involved",
       "date": null,
       "time": null,
-      "expiryOverride": "2027-01-03T00:00:00Z",
-      "verifiedOn": "2026-12-27",
+      "expiryOverride": "2027-01-04T00:00:00Z",
+      "verifiedOn": "2026-12-28",
       "added": "2026-12-27"
     },
     {
@@ -4391,8 +4371,8 @@
       "url": "https://inktheatre.org/get-involved",
       "date": null,
       "time": null,
-      "expiryOverride": "2027-01-03T00:00:00Z",
-      "verifiedOn": "2026-12-27",
+      "expiryOverride": "2027-01-04T00:00:00Z",
+      "verifiedOn": "2026-12-28",
       "added": "2026-12-27"
     },
     {
@@ -5048,6 +5028,323 @@
       "date": "2027-01-01",
       "time": null,
       "added": "2026-12-27"
+    },
+    {
+      "id": "hope-mill-community-choir-leader-2027",
+      "kind": "job",
+      "title": "Community Choir Leader",
+      "organization": "Hope Mill Theatre",
+      "location": "Ancoats, Manchester",
+      "summary": "£25 an hour. Lead the community choir on Mondays, 7–9pm in term time, and prepare performances. Musical theatre experience and safeguarding knowledge; DBS check or willingness to obtain one. Apply with CV and expression of interest using the employer’s instructions.",
+      "url": "https://hopemilltheatre.co.uk/recruitment/",
+      "date": "2027-01-04",
+      "time": "10:00",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "boomtown-junior-producer-outdoor-2027",
+      "kind": "job",
+      "title": "Junior Producer (Outdoor), Immersive World",
+      "organization": "Boomtown",
+      "location": "Bristol / Winchester",
+      "summary": "Freelance, 75 days from February to September 2027, fee negotiable from £11,000. Book and coordinate outdoor performance artists and companies. Office and festival site days; remote days negotiable. See the official application and contract pack; closing hour not stated.",
+      "url": "https://www.boomtownfair.co.uk/connect",
+      "date": "2027-01-03",
+      "time": null,
+      "added": "2026-12-28"
+    },
+    {
+      "id": "boomtown-art-department-lead-2027",
+      "kind": "job",
+      "title": "Art Department Lead",
+      "organization": "Boomtown",
+      "location": "Bristol / Winchester",
+      "summary": "Nine-month fixed-term contract; paid day rate depending on experience, amount not stated. Lead creative delivery, budgets, set dressing, materials and staff for the immersive festival. See the official application and contract pack; closing hour not stated.",
+      "url": "https://www.boomtownfair.co.uk/connect",
+      "date": "2027-01-04",
+      "time": null,
+      "added": "2026-12-28"
+    },
+    {
+      "id": "boomtown-event-coordinator-commercial-2027",
+      "kind": "job",
+      "title": "Event Coordinator, Commercial Team",
+      "organization": "Boomtown",
+      "location": "Bristol / Winchester",
+      "summary": "£28,000 a year pro rata for six months. Full-time fixed-term contract, 1 March–31 August 2027, Bristol plus up to 21 festival site days with accommodation and catering. Coordinate suppliers, commercial projects and creative production. Apply with CV and covering letter using the employer’s instructions. The employer’s listing confirms 15 January 2027; the linked pack gives 5pm but contains a year typo.",
+      "url": "https://www.boomtownfair.co.uk/connect",
+      "date": "2027-01-15",
+      "time": "17:00",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "ephemeral-ensemble-early-career-artist-2027",
+      "kind": "participation",
+      "title": "Paid development placement for a Latin American early-career performing artist",
+      "organization": "Ephemeral Ensemble",
+      "location": "London",
+      "summary": "£600 fee for three individual mentoring sessions, two days of rehearsal space and a one-week placement on the Ricky Martin Latin American Xmas R&D. Open to early-career Latin American performing artists with UK right to work; travel and accommodation not covered. Apply using the email instructions on the original notice.",
+      "url": "https://www.ephemeralensemble.com/rickymartinxmas",
+      "date": "2027-01-04",
+      "time": "17:00",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "pandashock-overquill-voice-2027",
+      "kind": "casting",
+      "title": "Overquill: The Unwriting – character voices",
+      "organization": "PandaShock Games",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "The developer advertises 17 named open parts plus a townsfolk ensemble slot for short English character lines (about 15–20 per part). One pickup round; PayPal on delivery. Most characters use American English, with British and Scottish accents among the options. The creator prohibits voice AI and training but discloses some AI artwork/music. Free account to audition; agreed terms and UK eligibility should be confirmed.",
+      "url": "https://www.castingcall.club/projects/overquill-the-unwriting",
+      "date": "2027-01-31",
+      "time": "16:30",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$50–100 flat per role",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 17
+      }
+    },
+    {
+      "id": "wunderfax-stumble-justice-voice-2027",
+      "kind": "casting",
+      "title": "Stumble in the Dark – Justice Crew voices",
+      "organization": "Wunderfax",
+      "location": "Remote; near Central European time",
+      "summary": "German indie studio seeks expressive fluent English voices of any gender for its guards. Approx. 450 short lines per actor, 3–4 hours estimated, professional recording setup and live video direction near CET; emerging actors considered. Studio prohibits AI training. Apply via a free account. No fixed number of performers or UK eligibility stated; deadline midnight CET on 31 January, 23:00 UK on 30 January.",
+      "url": "https://www.castingcall.club/projects/stumble-in-the-dark-indie-game-casting",
+      "date": "2027-01-30",
+      "time": "23:00",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "game",
+        "mode": "remote",
+        "experience": "beginner",
+        "ai": "prohibited",
+        "pay": "€1,000 flat",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original"
+      }
+    },
+    {
+      "id": "gfb-ghost-memory-1-2027",
+      "kind": "casting",
+      "title": "Ghost of a Memory – Mair and Elin",
+      "organization": "GFB1011 (independent creator)",
+      "location": "Remote; UK eligibility not stated",
+      "summary": "Two characters in a scene set in a Welsh coastal village, Mair Ellis and Elin. Natural West or South West Welsh English accent sought for Mair. Remote recording; US$100 per role. Creator prohibits AI training or cloning and says auditions are evaluation-only. Free audition; UK eligibility and independent producer credentials not confirmed.",
+      "url": "https://www.castingcall.club/projects/ghost-of-a-memory",
+      "date": "2027-01-01",
+      "time": "06:00",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "game",
+        "mode": "remote",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$100 flat per role",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 2
+      }
+    },
+    {
+      "id": "gfb-ghost-memory-2-2027",
+      "kind": "casting",
+      "title": "Ghost of a Memory – Rhys and Eleri",
+      "organization": "GFB1011 (independent creator)",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "Adult masculine and feminine roles, Rhys and Eleri. English dialogue; natural West or South West Welsh accent preferred, other accents accepted. US$100 each. Creator prohibits AI training or cloning and limits auditions to casting evaluation. Free audition; recording arrangements, UK eligibility and independent producer credentials not confirmed.",
+      "url": "https://www.castingcall.club/projects/ghost-of-a-memory-cast-call-2-71a926de-ed8a-48be-ae48-b0108a7ee1f6",
+      "date": "2027-01-01",
+      "time": "06:00",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$100 flat per role",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 2
+      }
+    },
+    {
+      "id": "nick-faro-fantasy-jrpg-voice-2026",
+      "kind": "casting",
+      "title": "Fantasy JRPG – English voice cast (NDA)",
+      "organization": "Nick Faro (independent casting notice)",
+      "location": "Remote; UK eligibility not stated",
+      "summary": "Four open casting categories for an unnamed game: one male lead and roughly eight supporting performers, not a fixed count of named parts. US$45 flat supporting, US$105 lead; home mono WAV, two takes, PayPal within seven days of delivery. British and French accents welcome in specified role categories. No voice AI or training according to caster. Free audition; verify licensing, contract and UK eligibility independently.",
+      "url": "https://www.castingcall.club/projects/english-voice-cast-for-a-fantasy-jrpg-paid-nda-copy",
+      "date": "2026-12-29",
+      "time": "08:00",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "game",
+        "mode": "remote",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$45 supporting; US$105 lead",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 1
+      }
+    },
+    {
+      "id": "sidyvi-dark-wizard-voice-2026",
+      "kind": "casting",
+      "title": "Indie Hero Shooter – Dark Wizard voice",
+      "organization": "SidyviStudios",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "One open male-sounding character role in an independent game project; six other roles are closed. US$75 flat; apply through the free account. Recording arrangements, UK eligibility, usage and AI rights not stated; independent studio credentials unconfirmed.",
+      "url": "https://www.castingcall.club/projects/indie-hero-shooter",
+      "date": "2026-12-31",
+      "time": "08:00",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$75 flat",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 1
+      }
+    },
+    {
+      "id": "daniel-indie-top-down-general-voice-2026",
+      "kind": "casting",
+      "title": "Indie action game – The General voice",
+      "organization": "Daniel (independent creator)",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "One named role for roughly 40 short lines plus vocal efforts; US$20 including up to two revisions. Final audio due 18 January. Creator says voice AI and training are prohibited but uses AI concept art. Free audition; recording arrangements, UK eligibility and producer credentials not independently confirmed.",
+      "url": "https://www.castingcall.club/projects/voice-actor-95d57c2f-cabb-47ff-a9b1-ff0f2842e3b2",
+      "date": "2026-12-29",
+      "time": "04:30",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$20 flat",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 1
+      }
+    },
+    {
+      "id": "kay-silent-grain-voice-2027",
+      "kind": "casting",
+      "title": "Silent Grain – three paid lead voices",
+      "organization": "Kay (independent creator)",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "Three named paid leads (Menna US$40; Oren and Elian US$30 each), approximately 45–90 lines. Other listed roles unpaid and excluded here. Half at script receipt, half on delivery, conditional launch bonus US$15–20. Creator prohibits voice AI/training; free audition. May close once filled before posted platform date. UK eligibility, recording arrangements and producer credentials unconfirmed.",
+      "url": "https://www.castingcall.club/projects/grafter",
+      "date": "2027-02-28",
+      "time": "07:00",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$30–40 flat per lead",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 3
+      }
+    },
+    {
+      "id": "spawnpoint-milo-chip-voice-2027",
+      "kind": "casting",
+      "title": "Milo & Chip: four character voice roles",
+      "organization": "Spawnpoint Media",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "Four paid character performances for the established children’s animated series: Whammy, Poppet, CeeCee and Milo understudy. US$100 per hour for each; the producer describes regular long-term work of one to two 7.6-hour days a week. Apply through the free specific casting page by 20:00 UK on 30 January (12:00 PST). Recording arrangements, experience requirements and AI terms are not stated; confirm before accepting.",
+      "url": "https://www.castingcall.club/projects/new-roles-milo-and-chip-1-kids-show-on-amazon-prime-uk-and-aus-youtube-kids",
+      "date": "2027-01-30",
+      "time": "20:00",
+      "added": "2026-12-28",
+      "voice": {
+        "type": "animation",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$100 per hour",
+        "verifiedOn": "2026-12-28",
+        "sourceKind": "original",
+        "roleCount": 4
+      }
+    },
+    {
+      "id": "cottonshed-inclusive-theatre-practitioner-2027",
+      "kind": "job",
+      "title": "Freelance inclusive theatre practitioner",
+      "organization": "CottonShed Theatre",
+      "location": "Haslingden and Waterfoot, Lancashire",
+      "summary": "£19.50 per hour for delivery and agreed preparation; January–July 2027, term time. Choose Monday or Tuesday sessions or both (seven paid hours weekly if both). Inclusive theatre workshop experience, disability access and safeguarding knowledge required. Send CV and short introduction.",
+      "url": "https://www.cottonshedtheatre.co.uk/jobs-opportunities",
+      "date": "2027-01-04",
+      "time": "12:00",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "countesthorpe-academy-theatre-technician-2027",
+      "kind": "job",
+      "title": "Theatre Technician",
+      "organization": "Countesthorpe Academy / LiFE Multi Academy Trust",
+      "location": "Countesthorpe, Leicestershire",
+      "summary": "Permanent part-time post: £11,170–£12,515 actual annual salary, 17 hours a week for 40 weeks. Support school and community performances and external bookings; theatre technical experience required, flexible evening/weekend work. No visa sponsorship. Apply via the trust’s Eteach route.",
+      "url": "https://www.eteach.com/careers/lifemultiacademytrust/job/theatre-technician-1591154/?lang=en-GB",
+      "date": "2027-01-06",
+      "time": "12:00",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "chichester-fringe-commissioning-grant-2027",
+      "kind": "participation",
+      "title": "Chichester Fringe commissioning grant",
+      "organization": "Chichester Fringe",
+      "location": "Chichester, West Sussex",
+      "summary": "£300 production-development grant for performers who face financial barriers to taking part. Main festival applications have closed; this is separate funding, not guaranteed paid employment. Apply via the official commissioning-grant form.",
+      "url": "https://www.chichesterfringe.co.uk/about-us/commissioning-grant-2027",
+      "date": "2027-01-04",
+      "time": "22:00",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "curve-pleasance-edinburgh-national-partnership-2027",
+      "kind": "participation",
+      "title": "Edinburgh National Partnership: Midlands artist/company",
+      "organization": "Curve Theatre / Pleasance Theatre",
+      "location": "Midlands / Edinburgh",
+      "summary": "£2,000 contribution to Fringe presentation costs for one Midlands artist or company, plus guaranteed programme inclusion, registration fee, rehearsal space, marketing and mentoring. Project support, not an acting vacancy. Complete application and equalities monitoring forms.",
+      "url": "https://www.curveonline.co.uk/vacancies/edinburgh-national-partnership-2027-callout/",
+      "date": "2027-01-12",
+      "time": null,
+      "added": "2026-12-28"
+    },
+    {
+      "id": "atg-ticketing-operations-specialist-permanent-2027",
+      "kind": "job",
+      "title": "Ticketing Operations Specialist (Permanent)",
+      "organization": "ATG Entertainment",
+      "location": "London WC2H 8AF",
+      "summary": "Permanent full-time, 40 hours a week, competitive salary not quantified. Create and maintain event listings in ticketing systems for West End shows, one-night events and tours; coordinate with programming, marketing and box-office teams. Distinct from the six-month fixed-term vacancy.",
+      "url": "https://uk-careers.atgentertainment.com/job-search/job-detail.html?jobid=334786",
+      "date": "2027-01-11",
+      "time": "23:59",
+      "added": "2026-12-28"
     }
   ]
 }

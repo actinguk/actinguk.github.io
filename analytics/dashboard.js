@@ -36,6 +36,17 @@ export const DASHBOARD = `<!doctype html>
 <table><thead><tr><th scope="col">Step</th><th scope="col">Selected period</th></tr></thead><tbody id="headshot-funnel-rows"></tbody></table>
 <p class="muted" id="headshot-funnel-note"></p>
 </section>
+<section class="panel" aria-labelledby="headshot-referral-title">
+<div class="heading"><h2 id="headshot-referral-title">Headshot referral details</h2><small>Private · clicks to kirill.co.uk</small></div>
+<p class="muted">Recent clicks show their exact received time in UTC, estimated country and region, platform, originating page, referring website and destination. VPNs, in-app browsers and missing referrers can affect these estimates. Individual click records without identifiers are retained for seven UTC calendar days; breakdowns persist as daily counts. Older archived clicks may only have totals.</p>
+<p class="muted" id="headshot-referral-note"></p>
+<div class="table-scroll"><table class="referral-table"><thead><tr><th>Time (UTC)</th><th>Country / region</th><th>Device / OS / browser</th><th>Acting UK page / edition</th><th>Referring site / channel</th><th>Destination</th><th>Clicks</th></tr></thead><tbody id="headshot-referral-rows"></tbody></table></div>
+<div class="twocol referral-breakdowns"><div><h3>Countries</h3><table><thead><tr><th>Country</th><th>Clicks</th></tr></thead><tbody id="referral-countries"></tbody></table></div><div><h3>Regions</h3><table><thead><tr><th>Country / region</th><th>Clicks</th></tr></thead><tbody id="referral-regions"></tbody></table></div>
+<div><h3>Devices</h3><table><thead><tr><th>Device</th><th>Clicks</th></tr></thead><tbody id="referral-devices"></tbody></table></div><div><h3>Operating systems</h3><table><thead><tr><th>System</th><th>Clicks</th></tr></thead><tbody id="referral-systems"></tbody></table></div>
+<div><h3>Browsers</h3><table><thead><tr><th>Browser</th><th>Clicks</th></tr></thead><tbody id="referral-browsers"></tbody></table></div><div><h3>Referring websites</h3><table><thead><tr><th>Source</th><th>Clicks</th></tr></thead><tbody id="referral-referrers"></tbody></table></div>
+<div><h3>Acting UK source pages</h3><table><thead><tr><th>Page</th><th>Clicks</th></tr></thead><tbody id="referral-pages"></tbody></table></div><div><h3>Destination on kirill.co.uk</h3><table><thead><tr><th>Path</th><th>Clicks</th></tr></thead><tbody id="referral-destinations"></tbody></table></div>
+<div><h3>Acquisition channels</h3><table><thead><tr><th>Channel</th><th>Clicks</th></tr></thead><tbody id="referral-channels"></tbody></table></div><div><h3>Language editions</h3><table><thead><tr><th>Edition</th><th>Clicks</th></tr></thead><tbody id="referral-editions"></tbody></table></div></div>
+</section>
 <section class="panel map-panel">
 <div class="heading"><h2>Where visits came from</h2><label for="map-metric">Map shows <select id="map-metric"><option value="visitors">Estimated visitor-days</option><option value="views">Pageviews</option></select></label></div>
 <p class="muted">Dots are placed at country markers, not at visitor locations. Busy countries are grouped and show their exact count.</p>
@@ -56,7 +67,7 @@ export const DASHBOARD = `<!doctype html>
 <p class="muted">Google hides some search queries. This separate snapshot shows real terms from your latest Search Console Queries CSV. It is not filtered by the visitor date picker and does not identify visitors.</p>
 <div class="import"><label for="csv">Import Search Console Queries CSV</label><input type="file" id="csv" accept=".csv,text/csv"><button type="button" id="import">Import</button><span id="import-status" role="status"></span></div>
 <div class="table-scroll"><table><thead><tr><th>Search query</th><th>Clicks</th><th>Impressions</th><th>CTR</th><th>Position</th></tr></thead><tbody id="keywords"></tbody></table></div></section>
-<footer class="foot">Data begins when the collector is activated. Visitor-days count anonymous daily estimates, not identifiable people; totals exclude blocked scripts and browsers respecting tracking opt-outs. Completed days are kept as aggregate totals without visitor identifiers. Individual event rows are removed after successful aggregation.</footer>
+<footer class="foot">Data begins when the collector is activated. Visitor-days count anonymous daily estimates, not identifiable people; totals exclude blocked scripts and browsers respecting tracking opt-outs. Completed days are kept as aggregate totals without visitor identifiers. Individual event rows are removed after successful aggregation; a short-lived headshot click log contains no visitor identifiers.</footer>
 </main><script src="/app.js" defer></script></body></html>`;
 export const STYLES = `:root{color-scheme:light;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f6f3ee;color:#242a29}*{box-sizing:border-box}
 body{margin:0;line-height:1.5}h1,h2,p{margin-top:0}h1{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:500;letter-spacing:-.045em;margin-bottom:0}h2{font-family:Georgia,serif;font-size:1.35rem;font-weight:500;letter-spacing:-.02em}
@@ -69,7 +80,7 @@ button{padding:10px 16px;border:0;background:#26312b;color:white;cursor:pointer}
 .metric{padding:22px}.metric span{display:block;color:#66706f;font-size:.79rem;margin-bottom:12px}.metric strong{font-size:clamp(1.55rem,2.6vw,2.3rem);font-weight:600;font-variant-numeric:tabular-nums}
 .panel{padding:24px;margin-bottom:16px;min-width:0}.heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.heading a{color:#406154;font-size:.8rem}.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 table{width:100%;border-collapse:collapse;text-align:left;font-size:.83rem}th,td{padding:9px 4px;border-bottom:1px solid #edf0ed;overflow-wrap:anywhere}
-th{color:#64716b;font-size:.75rem;font-weight:600}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}td:first-child{max-width:280px}tr:last-child td{border:0}.table-scroll{overflow-x:auto}
+th{color:#64716b;font-size:.75rem;font-weight:600}td:last-child,th:last-child{text-align:right;font-variant-numeric:tabular-nums}td:first-child{max-width:280px}tr:last-child td{border:0}.table-scroll{overflow-x:auto}.referral-table{min-width:850px}.referral-breakdowns{margin-top:24px}.referral-breakdowns h3{margin:0 0 5px;font-size:.92rem}.referral-breakdowns>div{min-width:0}
 .trend{min-height:182px;position:relative}.trend svg{display:block;width:100%;height:auto;overflow:visible}
 .chart-grid{stroke:#e5e9e4;stroke-width:1;vector-effect:non-scaling-stroke}
 .chart-axis{stroke:#aab4ad;stroke-width:1;vector-effect:non-scaling-stroke}
@@ -301,6 +312,21 @@ async function load(){
    trend(view,"trend-visitors",trends.visitors||[],"visitors",hourly?"estimated visitor":"estimated visitor-day",hourly?"estimated visitors":"estimated visitor-days");
    trend(view,"trend-headshots",trends.headshots||[],"headshots","headshot click","headshot clicks");
    trend(view,"trend-audio",trends.audio||[],"audio","audio play","audio plays");
+   const referrals=data.headshotReferrals;
+   if(referrals) {
+     const rows=referrals.recent||[];
+     const unknown=x=>x==="ZZ"||x==="XX"?"Unknown":countryName(x);
+     const detailed=(referrals.breakdown?.countries||[]).reduce((n,row)=>n+Number(row.value),0);
+     id("headshot-referral-note").textContent=fmt(detailed)+" clicks have detailed breakdowns in the selected period; "+fmt(find("headshot_click"))+" total clicks. "+
+       (referrals.truncated?"Showing the most recent "+referrals.recentLimit+" records.":"Showing all available recent records for the selected period.");
+     table("headshot-referral-rows",rows,[
+       x=>String(x.at||"").replace("T"," ").replace(/\\.\\d+Z$/,"").replace(/Z$/,""),
+       x=>unknown(x.country)+" / "+x.region,x=>[x.device,x.os,x.browser].join(" / "),
+       x=>x.page+" ("+x.edition+")",x=>x.referrer+" / "+x.channel,x=>x.destination,x=>fmt(x.count)
+     ]);
+     for(const key of ["countries","regions","devices","systems","browsers","referrers","pages","destinations","channels","editions"])
+       table("referral-"+key,referrals.breakdown[key]||[],[x=>key==="countries"?unknown(x.label):key==="regions"?unknown(x.label.slice(0,2))+x.label.slice(2):x.label,x=>fmt(x.value)]);
+   }
    const funnel=data.headshotFunnel;
    const hasFunnel=!!funnel&&[funnel.trackedViews,funnel.galleryViews,funnel.photoClicks,funnel.priceClicks,funnel.portfolioClicks].some(x=>x>0);
    const observed=key=>hasFunnel?fmt(funnel[key]):"—";

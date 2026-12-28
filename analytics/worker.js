@@ -10,6 +10,8 @@ const HOME_EVENTS = ["home_portrait_impression","home_portrait_click"];
 const SECTION_TARGETS = new Set(["jobs","actor-calendar","fringe-calendar"]);
 const MAX_CSV = 200000;
 const DAY_MS = 86400000;
+const REFERRAL_LOG_DAYS = 7;
+const REFERRAL_LOG_LIMIT = 250;
 const SESSION_MS = 12 * 60 * 60 * 1000;
 const encoder = new TextEncoder();
 
@@ -128,7 +130,7 @@ const DOT_READER_SPKI = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEH9b6H+pM99p9CRtlAGN
 const DOT_READER_ROUTE = "/api/dot-reader/v1/stats";
 const DOT_READER_AUDIENCE = "actinguk-analytics:dot-reader:v1";
 async function verifyDotReader(request,env) {
-  if(env.DOT_READER_DISABLED==="1" || request.method!=="GET")return false;
+  if(env.DOT_READER_ENABLED!=="1" || env.DOT_READER_DISABLED==="1" || request.method!=="GET")return false;
   const url=new URL(request.url);
   if(url.pathname!==DOT_READER_ROUTE || url.search.length>200)return false;
   const timestamp=request.headers.get("X-AU-Reader-Time")||"";
@@ -148,6 +150,9 @@ function device(agent) {
   return "Desktop";
 }
 function browserFamily(ua) {
+  if (/Instagram/i.test(ua)) return "Instagram in-app";
+  if (/FBAN|FBAV|FB_IAB/i.test(ua)) return "Facebook in-app";
+  if (/TikTok|BytedanceWebview/i.test(ua)) return "TikTok in-app";
   if (/Edg(?:e|A|iOS)?\//i.test(ua)) return "Edge";
   if (/OPR\/|Opera/i.test(ua)) return "Opera";
   if (/SamsungBrowser\//i.test(ua)) return "Samsung Internet";
@@ -187,9 +192,17 @@ function referer(value) {
     return u.hostname.slice(0, 80);
   } catch { return "Direct / unknown"; }
 }
+function headshotDetail(request, ua, ref, detail) {
+  const raw = request.cf?.region;
+  const region = typeof raw === "string" && /^[\p{L}\p{M}0-9 .,'’()\-]{1,80}$/u.test(raw) ? raw : "Unknown";
+  const destination = ["/", "/faq", "/headshot-prices"].includes(detail) ? detail : "Unknown / other";
+  return JSON.stringify({region, browser:browserFamily(ua), os:operatingSystem(ua), channel:channel(ref), destination});
+}
 async function collect(request, env) {
   const origin = request.headers.get("Origin") || "";
   if (!ALLOWED.has(origin)) return respond("", 403, "text/plain");
+  if (request.headers.get("Sec-GPC")==="1" || request.headers.get("DNT")==="1")
+    return respond("",204,"text/plain",{"Access-Control-Allow-Origin":origin,"Vary":"Origin"});
   const body=await readText(request,2048,["text/plain","application/json"]);
   let payload;
   try { payload=JSON.parse(body); } catch { return respond("",400,"text/plain"); }
@@ -198,6 +211,7 @@ async function collect(request, env) {
   const path = payload.path;
   if (!["pageview","audio_play","headshot_click","site_search",...HEADSHOT_EVENTS,...HOME_EVENTS,"section_navigation"].includes(type)) return respond("", 400, "text/plain");
   if (typeof path !== "string" || !path.startsWith("/") || path.startsWith("//") || path.length > 240 || /[\r\n<>]/.test(path)) return respond("", 400, "text/plain");
+  if (type==="headshot_click" && /[?#]/.test(path)) return respond("",400,"text/plain");
   if (HEADSHOT_EVENTS.includes(type) && !HEADSHOT_GUIDE_PATH.test(path)) return respond("",400,"text/plain");
   if (HOME_EVENTS.includes(type) && !HOME_ROUTE.test(path)) return respond("",400,"text/plain");
   if (type==="section_navigation" && !SECTION_TARGETS.has(payload.detail)) return respond("",400,"text/plain");
@@ -208,11 +222,11 @@ async function collect(request, env) {
   const at = now.toISOString();
   const day = at.slice(0,10);
   const key = await visitorKey(request, env, day);
-  const country = code(request.cf?.country || "ZZ").slice(0,2);
+  const country = /^[A-Z]{2}$/.test(request.cf?.country || "") ? request.cf.country : "ZZ";
   const ua = request.headers.get("User-Agent") || "";
   const ref = referer(payload.ref);
   // Never retain the text entered into the visitor-facing directory search box.
-  const detail = type==="pageview" ? JSON.stringify({browser:browserFamily(ua),os:operatingSystem(ua),engine:engine(ref),channel:channel(ref)}) : type==="section_navigation"?payload.detail:"";
+  const detail = type==="pageview" ? JSON.stringify({browser:browserFamily(ua),os:operatingSystem(ua),engine:engine(ref),channel:channel(ref)}) : type==="headshot_click" ? headshotDetail(request,ua,ref,payload.detail) : type==="section_navigation"?payload.detail:"";
   await env.DB.prepare(
     "INSERT INTO au_events (day, kind, path, referrer, country, device, daily_visitor, detail, at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)"
   ).bind(day, type, path, ref, country, device(ua), key, detail, at).run();
@@ -330,16 +344,58 @@ async function stats(env,range) {
   const discovery={homePortrait:{impressions:homeImpressions,clicks:homeClicks,ctr:homeImpressions>0&&homeClicks<=homeImpressions?homeClicks/homeImpressions:null,byEdition:by.home_portraits_by_edition},editions:by.editions,landingPages:by.landing_pages,organicLandingPages:by.organic_landing_pages,sectionNavigation:by.section_navigation};
   return {start,end,since:start,all,granularity,hourly,headshotFunnel,discovery,overview:{views:Number(by.views[0]?.value||0),visitor_days:Number(by.visitor_days[0]?.value||0)},daily:trends.views,trends,pages:by.pages,referrers:by.referrers,countries:by.countries,country_visitors:by.country_visitors,devices:by.devices,browsers:by.browsers,systems:by.systems,engines:by.engines,channels:by.channels,actions:by.actions,terms:rows[names.length+trendMetrics.length].results,days:Math.floor(period/DAY_MS)+1};
 }
+
+const REFERRALS = "FROM selected WHERE kind='headshot_click'";
+const referralGroup = (metric,field) => [metric,"SELECT day,'"+metric+"' AS metric,"+field+" AS label,COUNT(*) AS total "+REFERRALS+" GROUP BY day,label"];
+const REFERRAL_DIMENSIONS = {
+  countries:referralGroup("headshot_countries","country"),
+  regions:referralGroup("headshot_regions","country || ' / ' || "+jsonField("region")),
+  devices:referralGroup("headshot_devices","device"),
+  browsers:referralGroup("headshot_browsers",jsonField("browser")),
+  systems:referralGroup("headshot_systems",jsonField("os")),
+  channels:referralGroup("headshot_channels",jsonField("channel")),
+  referrers:referralGroup("headshot_referrers","referrer"),
+  pages:referralGroup("headshot_pages","path"),
+  editions:referralGroup("headshot_editions",EDITION),
+  destinations:referralGroup("headshot_destinations",jsonField("destination"))
+};
+const REFERRAL_EVENT = "json_object('at',at,'page',path,'country',country,'region',"+jsonField("region")+
+  ",'device',device,'browser',"+jsonField("browser")+",'os',"+jsonField("os")+
+  ",'referrer',referrer,'channel',"+jsonField("channel")+",'edition',"+EDITION+",'destination',"+jsonField("destination")+")";
+const RECENT_REFERRALS=referralGroup("headshot_recent",REFERRAL_EVENT);
+function referralCutoff(now=new Date()) {
+  return new Date(now.getTime()-(REFERRAL_LOG_DAYS-1)*DAY_MS).toISOString().slice(0,10);
+}
+async function headshotReport(env,range) {
+  const {start,end}=range;
+  const report = ([metric,raw],from=start,limit=100) => env.DB.prepare(
+    "WITH selected AS (SELECT * FROM au_events WHERE day BETWEEN ? AND ?), combined AS ("+raw+
+    " UNION ALL SELECT day,metric,label,total FROM au_daily_stats WHERE metric=? AND day BETWEEN ? AND ?) "+
+    "SELECT label,SUM(total) AS value FROM combined GROUP BY label ORDER BY "+
+    (metric==="headshot_recent" ? "json_extract(label,'$.at') DESC,label" : "value DESC,label") + " LIMIT "+limit
+  ).bind(from,end,metric,from,end);
+  const startRecent=referralCutoff()>start?referralCutoff():start;
+  const names=Object.keys(REFERRAL_DIMENSIONS);
+  const requests=names.map(n=>report(REFERRAL_DIMENSIONS[n],start,n==="countries"?260:100));
+  requests.push(report(RECENT_REFERRALS,startRecent,REFERRAL_LOG_LIMIT+1));
+  const results=await env.DB.batch(requests);
+  const breakdown=Object.fromEntries(names.map((n,i)=>[n,results[i].results]));
+  const recent=results.at(-1).results;
+  return {breakdown, recent:recent.slice(0,REFERRAL_LOG_LIMIT).map(x=>({...JSON.parse(x.label),count:x.value})),
+    recentStart:startRecent, recentLimit:REFERRAL_LOG_LIMIT, truncated:recent.length>REFERRAL_LOG_LIMIT};
+}
+
 async function archive(env) {
   // 03:11 UTC: archive completed days. Commit counters and erase raw rows
   // atomically per day. Never delete a day's rows if its summary failed.
   const pending=await env.DB.prepare("SELECT DISTINCT day FROM au_events WHERE day<date('now') ORDER BY day LIMIT 3").all();
   for (const {day} of pending.results) {
-    const counters=[...Object.values(METRICS),...Object.values(HOURLY)].map(([,raw])=>env.DB.prepare(
+    const counters=[...Object.values(METRICS),...Object.values(HOURLY),...Object.values(REFERRAL_DIMENSIONS),...(day>=referralCutoff()?[RECENT_REFERRALS]:[])].map(([,raw])=>env.DB.prepare(
       "INSERT OR REPLACE INTO au_daily_stats(day,metric,label,total) WITH selected AS (SELECT * FROM au_events WHERE day=?) "+raw
     ).bind(day));
     await env.DB.batch([...counters,env.DB.prepare("DELETE FROM au_events WHERE day=?").bind(day)]);
   }
+  await env.DB.prepare("DELETE FROM au_daily_stats WHERE metric='headshot_recent' AND day<?").bind(referralCutoff()).run();
   await env.DB.prepare("DELETE FROM au_login_attempts WHERE window_start < ?").bind(Date.now()-2*DAY_MS).run();
 }
 function parseCSV(text) {
@@ -392,7 +448,7 @@ export default {
     if(pathname==="/health" && request.method==="GET") {
       let ready=usable(env);
       if(ready) {try{await env.DB.prepare("SELECT 1 FROM au_events LIMIT 1").first();await env.DB.prepare("SELECT 1 FROM au_daily_stats LIMIT 1").first();}catch{ready=false;}}
-      return respond(JSON.stringify({ready}),200,"application/json; charset=utf-8",{"X-ActingUK-Analytics-Revision":"discovery-v1"});
+      return respond(JSON.stringify({ready}),200,"application/json; charset=utf-8",{"X-ActingUK-Analytics-Revision":"headshot-referrals-v1"});
     }
     if(!usable(env)) return respond("Analytics not configured",503,"text/plain");
     try {
@@ -418,7 +474,7 @@ export default {
       if(pathname==="/api/stats" && request.method==="GET") {
         const range=reportRange(new URL(request.url).searchParams);
         if(!range)return json({error:"Choose valid dates: start before or on end, and end no later than today (UTC)."},400);
-        return json(await stats(env,range));
+        return json({...await stats(env,range),headshotReferrals:await headshotReport(env,range)});
       }
       if(pathname==="/api/import" && request.method==="POST")return await importCSV(request,env);
       return respond("Not found",404,"text/plain");

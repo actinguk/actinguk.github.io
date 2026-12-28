@@ -9,8 +9,8 @@ import re
 ROUTE = "/privacy/"
 ASSET = "privacy-locale-full.js"
 LOCALES = frozenset(("de", "fr", "es", "ko", "zh-cn", "ja", "it", "uk"))
-CANONICAL = "306c6438a0dd9faa563f0b8477d52dcc0b7770dfd1683a7e80afe977f5fc95cf"
-ANALYTICS = "2f58cbe3a37ee89eed8970b9064ef76aabc49fca0b5997cd589b93064d349d5f"
+CANONICAL = "b1469068c9c5f5786fa0aaa2e7f47a6ae01ad45133f91c43595d9e4fd5bd1d3d"
+ANALYTICS = "8c3e612b5f08593dfbd73b849b6d03472459ca58b0c78781fb869f51b4bc2f46"
 KEYS = frozenset("on off title close closeAria settings explanation more preferences performance confirm decline accept intro".split())
 CONTROL = '<div id="google-analytics-controls" hidden>'
 SKIP = '<a class="skip" href="#main" data-au-privacy>'

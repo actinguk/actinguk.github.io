@@ -143,7 +143,24 @@
 /* Acting UK analytics: no cookies or persistent IDs. Public tracking only. */
 (() => {
   "use strict";
-  if (navigator.webdriver === true || navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
+  const optout = "acting-uk-private-statistics-off";
+  const disabled = () => { try { return localStorage.getItem(optout) === "1"; } catch { return false; } };
+  const controls = document.getElementById?.("private-statistics-controls");
+  if (controls) {
+    const update = () => {
+      const off = disabled() || navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1";
+      controls.querySelector("[data-private-statistics-off]").disabled = off;
+      controls.querySelector("[data-private-statistics-on]").disabled = !off;
+    };
+    controls.addEventListener("click", e => {
+      if (!e.target.matches("[data-private-statistics-off], [data-private-statistics-on]")) return;
+      try { if (e.target.hasAttribute("data-private-statistics-off")) localStorage.setItem(optout,"1"); else localStorage.removeItem(optout); } catch { return; }
+      update();
+    });
+    update();
+  }
+  const optedOut = () => disabled() || navigator.webdriver === true || navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || window.doNotTrack === "1";
+  if (optedOut()) return;
   if (location.pathname.startsWith("/statistics/")) return;
   if (document.querySelector('meta[http-equiv="refresh"]')) return;
   if (new URL(location.href).searchParams.get("au_analytics_test") === "1") return;
@@ -154,6 +171,7 @@
     catch { return ""; }
   })();
   function send(type, detail = "") {
+    if (optedOut()) return;
     const data = JSON.stringify({ type, path, ref, detail });
     try {
       if (navigator.sendBeacon) {
@@ -168,15 +186,20 @@
   document.addEventListener("play", e => {
     if (e.target instanceof HTMLAudioElement && e.target.closest(".article-audio")) send("audio_play");
   }, true);
-  document.addEventListener("click", e => {
-    if (!e.isTrusted) return;
+  const trackHeadshot = e => {
+    if (!e.isTrusted || (e.type === "auxclick" && e.button !== 1)) return;
     const link = e.target instanceof Element ? e.target.closest("a[href]") : null;
     if (!link) return;
     try {
-      const host = new URL(link.href, location.href).hostname.toLowerCase();
-      if (host === "kirill.co.uk" || host === "www.kirill.co.uk") send("headshot_click");
+      const target = new URL(link.href, location.href);
+      if ((target.hostname === "kirill.co.uk" || target.hostname === "www.kirill.co.uk") && target.protocol === "https:") {
+        const known = ["/","/faq","/headshot-prices"].includes(target.pathname);
+        send("headshot_click", known ? target.pathname : "Unknown / other");
+      }
     } catch { /* Ignore invalid URLs */ }
-  }, true);
+  };
+  document.addEventListener("click",trackHeadshot,true);
+  document.addEventListener("auxclick",trackHeadshot,true);
   // Count impressions of the home portrait feature (not the editorial guide).
   const homeRoute = /^\/(?:index\.html|(?:de|fr|es|ko|zh-cn|ja|it|uk)\/(?:index\.html)?)?$/;
   const portrait = homeRoute.test(path) ? document.querySelector(".portrait-feature") : null;

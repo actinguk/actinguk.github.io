@@ -232,7 +232,7 @@ test("dedicated signed reader rejects missing, wrong, stale and changed requests
      {key:pair.privateKey,dsaEncoding:"ieee-p1363"}).toString("base64url")
  });
  let batchCalls=0;
- const live={...env,DOT_READER_PUBLIC_KEY:pair.publicKey.export({type:"spki",format:"der"}).toString("base64"),
+ const live={...env,DOT_READER_ENABLED:"1",DOT_READER_PUBLIC_KEY:pair.publicKey.export({type:"spki",format:"der"}).toString("base64"),
      DB:{prepare(sql){
        assert.match(sql,/^SELECT |^WITH selected /);
        assert.doesNotMatch(sql,/\b(?:INSERT INTO|UPDATE au_|DELETE FROM)\b/);
@@ -248,9 +248,51 @@ test("dedicated signed reader rejects missing, wrong, stale and changed requests
  assert.equal(batchCalls,0);
  const ok=await worker.fetch(request(path,{headers:headersFor(path)}),live);
  assert.equal(ok.status,200);
- assert.equal((await ok.json()).overview.views,0);
+ const result=await ok.json();assert.equal(result.overview.views,0);assert.equal(result.headshotReferrals,undefined);
+ assert.equal((await worker.fetch(request(path,{headers:headersFor(path)}),{...live,DOT_READER_ENABLED:undefined})).status,401);
  assert.equal(batchCalls,1);
  assert.equal((await worker.fetch(request(path,{headers:headersFor(path)}),{...live,DOT_READER_DISABLED:"1"})).status,401);
  assert.equal((await worker.fetch(request("/api/stats",{headers:headersFor("/api/stats")}),live)).status,401);
  assert.equal(batchCalls,1);
+});
+
+test("private headshot referrals preserve seven days of coarse detail and long-term counts without identifiers",async()=>{
+  const {DatabaseSync}=await import("node:sqlite");
+  const {readFileSync}=await import("node:fs");
+  const sql=new DatabaseSync(":memory:");sql.exec(readFileSync(new URL("./schema.sql",import.meta.url),"utf8"));
+  const d1={prepare(query){const stmt=sql.prepare(query);return{
+    bind(...args){this.args=args;return this;},async first(){return stmt.get(...(this.args||[]));},async all(){return {results:stmt.all(...(this.args||[]))};},async run(){return stmt.run(...(this.args||[]));}};},
+    async batch(jobs){sql.exec("BEGIN");try{const out=[];for(const j of jobs)out.push(await j.all());sql.exec("COMMIT");return out;}catch(e){sql.exec("ROLLBACK");throw e;}}};
+  const live={...env,DB:d1};
+  const headers={Origin:"https://actinguk.com","Content-Type":"text/plain","User-Agent":"Mozilla/5.0 (iPhone) Instagram 123","CF-Connecting-IP":"192.0.2.100"};
+  const body=JSON.stringify({type:"headshot_click",path:"/fr/journal/acting-headshots-london.html",ref:"https://www.google.fr/search?q=private",detail:"/headshot-prices"});
+  const req=request("/collect",{method:"POST",headers,body});
+  Object.defineProperty(req,"cf",{value:{country:"GB",region:"England",city:"Private",latitude:"123",longitude:"456"}});
+  assert.equal((await worker.fetch(req,live)).status,204);
+  const row=sql.prepare("SELECT * FROM au_events").get();
+  assert.equal(row.country,"GB");assert.equal(row.device,"Mobile");
+  assert.deepEqual(JSON.parse(row.detail),{region:"England",browser:"Instagram in-app",os:"iOS / iPadOS",channel:"Organic search (referrer)",destination:"/headshot-prices"});
+  assert.equal(row.referrer,"www.google.fr");
+  assert.ok(!JSON.stringify(row).includes("192.0.2.100"));
+  const day=new Date(Date.now()-86400000).toISOString().slice(0,10);
+  sql.prepare("UPDATE au_events SET day=?,at=?").run(day,day+"T12:34:56.123Z");
+  const login=await worker.fetch(request("/login",{method:"POST",headers:{Origin:url},body:new URLSearchParams({password:env.ADMIN_PASSWORD})}),live);
+  const cookie=login.headers.get("Set-Cookie").split(";")[0];
+  const report=async()=> (await (await worker.fetch(request("/api/stats?period=all",{headers:{Cookie:cookie}}),live)).json()).headshotReferrals;
+  const before=await report();assert.equal(before.recent.length,1);
+  assert.deepEqual(before.breakdown.countries,[{label:"GB",value:1}]);
+  assert.equal(before.recent[0].at,day+"T12:34:56.123Z");
+  assert.equal(before.recent[0].edition,"fr");
+  assert.ok(!JSON.stringify(before).includes(row.daily_visitor));
+  assert.ok(!JSON.stringify(before).includes("private"));
+  let pending;await worker.scheduled({},live,{waitUntil(p){pending=p;}});await pending;
+  assert.equal(sql.prepare("SELECT COUNT(*) AS n FROM au_events").get().n,0);
+  assert.deepEqual(await report(),before);
+  assert.ok(!JSON.stringify(sql.prepare("SELECT * FROM au_daily_stats").all()).includes(row.daily_visitor));
+  sql.prepare("UPDATE au_daily_stats SET day='2020-01-01' WHERE metric='headshot_recent'").run();
+  await worker.scheduled({},live,{waitUntil(p){pending=p;}});await pending;
+  assert.equal(sql.prepare("SELECT COUNT(*) AS n FROM au_daily_stats WHERE metric='headshot_recent'").get().n,0);
+  const final=await report();assert.equal(final.recent.length,0);assert.deepEqual(final.breakdown.countries,[{label:"GB",value:1}]);
+  assert.equal((await worker.fetch(request("/collect",{method:"POST",headers:{...headers,"Sec-GPC":"1"},body}),live)).status,204);
+  assert.equal(sql.prepare("SELECT COUNT(*) AS n FROM au_events").get().n,0);
 });

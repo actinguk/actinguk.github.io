@@ -56,7 +56,7 @@ test('distinct price and portfolio links do not increment gallery click; legacy 
 });
 test('click without an observer implies exposure once, including middle-click and keyboard',()=>{
   const t=tracker({hasObserver:false});t.clicks(t.first,'auxclick',2);t.clicks(t.first,'auxclick',1);t.clicks(t.second);
-  assert.deepEqual(t.types(),['pageview','headshot_guide_view','headshot_gallery_view','headshot_gallery_click','headshot_click']);
+  assert.deepEqual(t.types(),['pageview','headshot_guide_view','headshot_click','headshot_gallery_view','headshot_gallery_click','headshot_click']);
 });
 test('hidden preloading does not count as seeing; theme reflow and synthetic events do not inflate measurement',()=>{
   const t=tracker({visible:false}); t.show();t.clicks(t.first,'click',0,false);

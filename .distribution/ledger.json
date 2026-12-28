@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "cf20019a98f35cf56b5c75ba30f16bc216c4d84b8ecf542dde9ddfe1916112e7",
+      "hash": "0db4f2f338a191b55e9ed03cd2183c8111cfd93fdbea5e562b917e73290bfe17",
       "status": 200,
-      "at": "2026-12-27T14:39:37.174Z"
+      "at": "2026-12-28T09:42:49.434242+00:00"
     },
     "https://actinguk.com/news/": {
-      "hash": "d33bbc8d6540e3ea6b7af43d7b1e7f9f2bced7d041f210a882d0d00382d3235d",
+      "hash": "8a307e0336e5fa4c70eb42f5ec206c4ef6de5c63d5840c9762946b5a6baead28",
       "status": 200,
-      "at": "2026-12-27T14:39:37.174Z"
+      "at": "2026-12-28T09:42:49.434242+00:00"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "d1b78802f5cf94a197d91710ed747479803287e1629f4cef141bbadca18001c6",
+      "hash": "462326e4245ed12cec894af4d987dd9c1be8a90b9e29c490f4bfde7eee71ef08",
       "status": 200,
-      "at": "2026-12-27T14:39:37.174Z"
+      "at": "2026-12-28T09:42:49.434242+00:00"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -1705,6 +1705,576 @@
       "hash": "fdac8d51730fc48717b293a5a7106fa9b1d3197f23d5aea74587e399fe1099e9",
       "status": 200,
       "at": "2026-12-27T14:39:37.174Z"
+    },
+    "https://actinguk.com/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "2128f19097e340ddc02c4f30ee577acf2b77dba9c82e83902c1e7d9a68230641",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "7e63ad6b04d9502ddb4d8c3723deaf111d26640bfe9731e3e6e06895fdf3a6a1",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "98abe9cca3e87940e0773866dbb59d9c36c13088b76100554e75858606f618b1",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "20b2d0aa322facbfa858119e86f13846c32105f60d76477b4fda7de4bf9884a0",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "57b03778d612e8bc2461dfe24ddd1ea4e7e06e3cd73baad643633e9925f94e38",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "76c1baa0506a899d849b5c2eedaf41d9ae77e135f36b1bb48b682e3ab26d6197",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "90669da3fd642ed8e25040b8220d7b8127b230575206bcddc48d363f324dad80",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "01b1721ff86d06b668bad7ce289d4a5e4f3eb31ec990ff1534adcb275b9a0eae",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "9753890040588e321d822d10066e39cc279e785d346dd1f2d890ff1a5bca279b",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "28cc23723ede6e26d09435ec73e759be8b2f08fa348332c96f088eadc7c933b2",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "8689db41ad71b4043543a098b0bccb8073e1b1055fbf23ee81af96991e81cd6f",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "f5b442857dcc99a803dfa68e296ee36f2daca1d80c6313f1e5361936ec9a8a44",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "f2fe82cb0e1cf3b3a4434d44f674c2e31b5c3771c30a5aace0acd6e6ff2ce3a9",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "4ea640184271bff7d3cf4c1514a2cf7ad1cc930b2d4caa5005ea9833c6b4d6ce",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "9b6d3b80ece3b24c607b04866a7047f96b570eef0ee47ffd806a689a086e325f",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "d2456a4bb87a216098705d61acbe32ac1b9d25b78d8f2006fcb028de89e334b2",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "d5a75884a23f66c3e02c06de56fddc6fb6b5d7cb71d02311396d18343594a375",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "48080cda5e5f6ad14bd5293b48dbf66249f15f2ca7fa9cfb77dd6913b51fbda6",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "3b15451ec6969a3267c69708c5c1fb64f3745f038f4fe54f8c2609f1965cd92c",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "1f2169ab15911755328ac13b2b62a95c07eca8ba1aad47e2d5ed0b800b9fe46d",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "f05b670d076ef15e4cd30cb9ba5290c84e007257a7b8857399e59ef4f16766bf",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "f138e472d2bbcb546bf74b637f681ed3c30207265f022724d3002a9017526f9d",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "2f8e0ee7e3bf8c8095039f4ded80e3e6cff8b96be0d878cf59d8156c3b4435f6",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "f60565ee0b4458c3500f9c15f4cd1a8898b50ac8d023e933b55979e6bb8fed4b",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "3ccdea02421a2045ace2c26d9c26f120f78bcd993c6c5be59880dfe986fb3f29",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "50b2f76ea11a620fed8ab2c2f9a0fb855c73afdba7f0edb97f8106b9ed4e3e47",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "155381a261065288991a2689b61503e204991e3e3cf86d40017b3a9304a5a69e",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "19dbd1b1a5adeb48642f9599e8f7a7043c2492b37a11185a81c48ba4515ab34d",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "013fd299a6050d7046edaf024bd9e1498c70bd1217935e14cf5d9ad962139270",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "e750f23fedd6df3a22789795e3b7705aa68b80c6985aab7f356f80672a70a713",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "cf69487a09093144e2d53115d869ea87c5231d2588ca8cbba35877e9ebea9595",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "20ba975a0110efba1b872b8a1e246f38298ea0a218225098fd62a3559a2ae402",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "1e089aeff3cf79989bbf0a30f5200c8e04062eb401f2db6d9e41a2d5b9dca2cf",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "62d25d30728a3411b06b96abfd3ee41d1adb8e0eb5bddc113581890cf21f81a0",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "3be81b27c9bb55f805f12e4c9ddf9a470869863833d72b56f1351525bb14df96",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "108e5be4583bad335df2aacd726efe1eb180ebe7fd48b9376f3c71c4d8d1f661",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "b9b0e10dbe076ed72dbdb8ca286fe73aace235ca37f2cf895562bf9323942cbb",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "f8c2f6c312630b6a4d18e951afa847c7c4b975170f84b0dea1e80ff82cf5d3d5",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "b086f395f98f59b648a113da9c9f43417ec7d381bf9924167013ec61a14f3d09",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "e8f218a95804c2183dcb840a3d5925ece6d588a1863f8e53352f1df09afa5cde",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "8bdf7151a0910b5d81669dcf34d1f3119eb26adc71a674f54f05298b67b5fdd3",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "6140f026ac1ffd1e60bcc235db99e1a25d763239eff1ec9f2c4d68068e3f457d",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "90a5663404ec9b977948c9661aada08793f6ab7ae4467e6b567761ba459c3f30",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "8a1cda3ba9cd09e84f03c3cba41a9283c40ebd22fb06c93a3614439a250b45cf",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "61c25cd88c7ad8192eadd400246b7b65ea7e48b26663270981f8694363f7944f",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "fddbc01b3f4b0b28c2e4d0f1513400f656441744c899690716f46657409961ee",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "e6498d3962549f5a6b20f3a35ff921776a6a7a2dff165b753b89a71b4da8263b",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "a7730d3cac7ebb8c47777aaa0ba23442622c80b498626bbcfc6e9b1c689de5c9",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "13c38fec0884cd02fcaf96105494002b34ac2c5d8ec7c6506008449019f85e55",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "39283eb8246e6d7ceb26b2b2270747aee14feb9571fab81e4a6e63cd099f2ec1",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "193d7d9c8f419960eada18d69f3b8615a108ebc528ba43d94780648111495895",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "c82e92619d9d8b77ab28f1846e5f9309e748520bab8c4b5ad3ace07a488c9d83",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "3856898abc336b5a3eff5d510fe86c85985743dddbec598a52a59d74c4074a19",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "ff03861f0d86b896af6bb1abdfa733677656f7b5ef5b5712402688bd2f641263",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "33bb2122530c7d6766df202a1e04d8882675293648989f72e1217d7301d8b317",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "be8725b9f3e3c42cf63137f7f18a30234c3e706eb756ca43405664f3f9e2542e",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "4ae1da72c0ce66781710840d281dce12fc6939e1b36711b7f4bfd1e3d3099458",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "95348bf6f3384d4bf1052bf11b6350eb186c6846f6e9a28f5a66ba3e866a0ae2",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "4ddc0a2eaa10da69976fd5e113b5b849d76a8b4d9d5cde7207a40609b5d82bcb",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "edafe26759c274a1590dbe2adfa1ef53a0f21add58d6fcd6d828fd81cdf9a091",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "88601fcf6505539d03c2005f6150ad9772b4194f5b7b08fb18a7503fe25033fc",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "a4f32631d907b34a711da501f25f9881c9ea440e8a37fdf7742ba4e45da0ba57",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "c9d72df972d181058431c55ff63c414f2bfca33f5a5f9475d94a961333869b75",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "620b02be0991e1820f949cb107fba7b96de2b260a90ce34eaf04e2facaa2f3d5",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "c5c7801d5cf60891eb2349cf27ea5bb31a4b3b25398542aec86e6328c2ddbe84",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "4beef239d329491e34dab14b818078d8f75e36ea47ab076db711ce9668ea330e",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "0e80d5396b0d07e2c0d791df4400966a6e960e3c8ef5343153b962ad45356733",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "cafcdb48ce7cc2e9d44bb95ff50b4eb3e677034d2a344fa1af3550b504fdebbb",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "daa871a2861c703d543b60050747312ea5d67a0ac4403c5025f4e406a920d171",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "317229e3cd8c9dbfd15b3099d7ba00bdcf09be192f89c138e46b5e7dd94ab880",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "8cc22f2ff1715f64af8f580926209804c19479f12e9795b2096d4c7566f5ab93",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "cd6bcb8aa6f9f29b829ca58b04af426c9eb521adb272ca20b13b6a5962b8ee79",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "fc1f5d23d6775879f4456439bdb414ce46f3816da3709d6c33092761b8be52b9",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "9fddd11e0c2bf97d584310b84a7b22d9d09386f4a68063d66b9b54f3cf592cac",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "2e95726c0f2b60695a2450a618897a742df22da3b27c50112427f36d1bbad39a",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "04c04a9a2826bc059a1083317bb4af3179b6959fed0de4bcb12c37cb33141b59",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "ff9f3282798a8027adc2f855de8f919238cfb888064fafd812c97f6a109753c5",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "5394aafa3d710ce8f777a8e60d9448f957171b0a7917fbd309b867c4a5f4e8ea",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "3337c639628369431b3a22f172404ccd54bf01faa8880790d0e288c04a6706d1",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "af020e6f5617c7b90ac96b033a4db447f0cf82e29c0151a796755daf0c4c6fbd",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html": {
+      "hash": "6cb9c32423e29bd45088c47d4cb8c3f95fbc087f377373191e2f345ed4b9d802",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/news/troubadour-stirling-studios-preferred-bidder-december-2026.html": {
+      "hash": "d54d05dda42406126676c0680465236cc363444d9fc1221a9f3bf916719a6f80",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html": {
+      "hash": "48974b5b025a5de273b1dc9533a84c1d6303137b12274776cdde60bdd4736a5d",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html": {
+      "hash": "70a58404326d973f04c20284f0e842ed110819a1066a6639c797b87a325f02b5",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/news/mayflower-sleeping-beauty-horwood-fulham-2027.html": {
+      "hash": "4eb02b643c510e91093b3c085ac2f70868b4455c114693036dca2416e2cd54be",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html": {
+      "hash": "0b5e3b3038eee896631a0a1ce1729f4b1aa099afbf9afa29252e84000e7619ea",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html": {
+      "hash": "e0fcc8cd09709ea2c787995f5fa9da09715319da95ae70b7ffb02d22d90390d0",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html": {
+      "hash": "a5bff013c11b7fd7231c66fcceaeb8108358d048a6cef578ff7c624565c28820",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html": {
+      "hash": "232e3ca9ac4ff690b6c1d616fa8f8afe22a908e9dfe9a681c1b56ffef5884443",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html": {
+      "hash": "9085aaeb6e191e2075ea9ba08873fe62b7a6c1d15b3e90498782179b3458c4dc",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/": {
+      "hash": "380e66905e2a4be316dd68211a2586462137f620c63f1f7d50e2f86822e2480e",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/": {
+      "hash": "2cc00e9434e29240a6081c8625afae95184a653e79ad8724c9cb58272b7a1b6e",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/": {
+      "hash": "a2448282c5241bc050f5686242098145fbd6cfe7e61a0811bd6e966317128c60",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/": {
+      "hash": "27543897a6ae4ca7853536f7dc863db43e88589fd6d708587b617d14042523b9",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/": {
+      "hash": "b96f2c2671c049e5eed5fc9b757809e16f5fad8043d520b469b10c35fad0c30b",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/": {
+      "hash": "3d9784000bc593cb59a9c4132b23636d74abb13c7c9c583c310e6f467fd32469",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/": {
+      "hash": "3cbf61fd7f14f58554008c1aee8f064d17435883734467518c96ac7c9c1831ff",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/": {
+      "hash": "1734bfe100a45d4146de6e9a45d6a63629e0dc841024bbeedef04902e1bdbd42",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/news/": {
+      "hash": "61b4a38480baf08c5331f4093b47f35389cafc7f3b013e22b2676ab54e4b9e0f",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/de/london-fringe-theatre/": {
+      "hash": "e3eaafcffd1a701ea61e8a5508dbcbe7c6220f6cd616cc425d93bdf43c6ad65b",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/news/": {
+      "hash": "0448fea621b8c86aea7845520105cf8aab655526827a074a19785802ff5661b0",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/fr/london-fringe-theatre/": {
+      "hash": "e43d96b6d7efd400b73398b05300b0b7e963d76f963edc8d4f02058af1f0e21b",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/news/": {
+      "hash": "14bde730749824dcc12d796aefa7d763610faa8055142752ffd9c7db30e517ab",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/es/london-fringe-theatre/": {
+      "hash": "65582be2d8629a34f857b1c1fbbcc2a62ccf093459f84c7567b59c67931293c6",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/news/": {
+      "hash": "f9cf9d3448c796f7b4e5d50d8ea376134fce380baa816ba38d1cdd44c63c0e24",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/it/london-fringe-theatre/": {
+      "hash": "6d0bcbe10e73817b91e584b49c4cc94c01e84659e856821eddee43552dd87110",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/news/": {
+      "hash": "2a9f6815c73571655e3f6158432ce6112ce095623f101483ae078b9ad5632c81",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ja/london-fringe-theatre/": {
+      "hash": "d95edcc5663b4e944e9ddf9c7201d26a916fb1a551d9e60a3bbbbea6f6626d59",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/news/": {
+      "hash": "f2bba66ba01667ae8053d58057dccf57b0259ee425556763d133c19f462e6162",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/ko/london-fringe-theatre/": {
+      "hash": "4666cfafc215722525118ef11a253edb1da00f845968074b20ce3ffb67e0aed8",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/news/": {
+      "hash": "3f53b55ba09a9c082b24b7895afe755aab764c10e0ebc4d946bf2735718532db",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/uk/london-fringe-theatre/": {
+      "hash": "f6bf0a2d645820438050c33034c29e44bdc55fde27f39ab80be4ae57c78ca412",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/news/": {
+      "hash": "bd4bccfef88cc476314f862dfede0bddb2887f3f7452d4b74d540e22e8595427",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/zh-cn/london-fringe-theatre/": {
+      "hash": "bbee1df4e345c94736110d5f78ce542a6e7803b208319868496ab82c6764a399",
+      "status": 200,
+      "at": "2026-12-28T09:42:49.434242+00:00"
     }
   },
   "websub": {
@@ -1725,12 +2295,6 @@
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T03:59:31.083Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/tair-rafiq-syd-hedgehog-performer-open-call-2027.html"
-    },
     {
       "at": "2026-12-10T04:00:16.652Z",
       "service": "live",
@@ -3510,6 +4074,130 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-28T09:42:49.434242+00:00",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/de/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/de/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/de/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/de/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/de/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/de/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/de/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/de/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/de/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/de/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/fr/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/fr/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/fr/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/fr/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/fr/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/fr/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/fr/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/fr/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/fr/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/fr/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/es/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/es/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/es/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/es/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/es/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/es/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/es/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/es/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/es/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/es/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/it/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/it/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/it/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/it/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/it/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/it/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/it/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/it/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/it/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/it/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/ja/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/ja/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/ja/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/ja/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/ja/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/ja/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/ja/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/ja/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/ja/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/ja/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/ko/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/ko/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/ko/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/ko/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/ko/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/ko/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/ko/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/ko/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/ko/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/ko/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/uk/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/uk/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/uk/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/uk/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/uk/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/uk/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/uk/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/uk/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/uk/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/uk/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/zh-cn/news/gladstone-girls-new-vic-rachel-shenton-ashley-fortune-2027.html",
+        "https://actinguk.com/zh-cn/news/troubadour-stirling-studios-preferred-bidder-december-2026.html",
+        "https://actinguk.com/zh-cn/news/nur-hiftu-quasem-raisah-ahmed-digital-drama-bbc-2027.html",
+        "https://actinguk.com/zh-cn/news/fiddler-on-the-roof-jordan-fein-barbican-return-2027.html",
+        "https://actinguk.com/zh-cn/news/mayflower-sleeping-beauty-horwood-fulham-2027.html",
+        "https://actinguk.com/zh-cn/london-fringe-theatre/meteor-incoming-right-track-golden-goose-january-2027.html",
+        "https://actinguk.com/zh-cn/london-fringe-theatre/matt-and-ben-kaling-withers-drayton-arms-january-2027.html",
+        "https://actinguk.com/zh-cn/london-fringe-theatre/flagpole-semaphore-operators-the-space-january-2027.html",
+        "https://actinguk.com/zh-cn/london-fringe-theatre/adryan-gerrits-serial-friendship-killer-etcetera-january-2027.html",
+        "https://actinguk.com/zh-cn/london-fringe-theatre/luke-rollason-alas-pleasance-work-in-progress-2027.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/de/",
+        "https://actinguk.com/fr/",
+        "https://actinguk.com/es/",
+        "https://actinguk.com/it/",
+        "https://actinguk.com/ja/",
+        "https://actinguk.com/ko/",
+        "https://actinguk.com/uk/",
+        "https://actinguk.com/zh-cn/",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/de/news/",
+        "https://actinguk.com/de/london-fringe-theatre/",
+        "https://actinguk.com/fr/news/",
+        "https://actinguk.com/fr/london-fringe-theatre/",
+        "https://actinguk.com/es/news/",
+        "https://actinguk.com/es/london-fringe-theatre/",
+        "https://actinguk.com/it/news/",
+        "https://actinguk.com/it/london-fringe-theatre/",
+        "https://actinguk.com/ja/news/",
+        "https://actinguk.com/ja/london-fringe-theatre/",
+        "https://actinguk.com/ko/news/",
+        "https://actinguk.com/ko/london-fringe-theatre/",
+        "https://actinguk.com/uk/news/",
+        "https://actinguk.com/uk/london-fringe-theatre/",
+        "https://actinguk.com/zh-cn/news/",
+        "https://actinguk.com/zh-cn/london-fringe-theatre/"
+      ]
     }
   ]
 }

@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "0db4f2f338a191b55e9ed03cd2183c8111cfd93fdbea5e562b917e73290bfe17",
+      "hash": "4545861574692a3246dd5cba305db24e1ec3daa33939136cb2e25520b902dcd1",
       "status": 200,
-      "at": "2026-12-28T09:42:49.434242+00:00"
+      "at": "2026-12-29T18:07:35.524Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "8a307e0336e5fa4c70eb42f5ec206c4ef6de5c63d5840c9762946b5a6baead28",
+      "hash": "b88087cb2aa68fc1a9a90fb6ac02e8e1b5079bf2b67a4b1ed325424bac543563",
       "status": 200,
-      "at": "2026-12-28T09:42:49.434242+00:00"
+      "at": "2026-12-29T18:07:35.524Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "462326e4245ed12cec894af4d987dd9c1be8a90b9e29c490f4bfde7eee71ef08",
+      "hash": "9fb9d41ae3d67ebebd6314cde4938afcb7bd72a8a3ed6c38f2a630d5b4df09e1",
       "status": 200,
-      "at": "2026-12-28T09:42:49.434242+00:00"
+      "at": "2026-12-29T18:07:35.524Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "316d167b75b2a94696fd846b0460b64b5667d4c48d4cf0365ad5d38756f09bad",
+      "hash": "5678157e88e03ac3636432b56974ba841e0715630714b1b3e45e3723aa828667",
       "status": 200,
-      "at": "2026-12-29T09:41:42.837Z"
+      "at": "2026-12-29T18:07:35.524Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "4211dbe3217ba58c6d200d38c95ee320a9a4551344f976a996385d2aba2a9e12",
@@ -2275,50 +2275,76 @@
       "hash": "bbee1df4e345c94736110d5f78ce542a6e7803b208319868496ab82c6764a399",
       "status": 200,
       "at": "2026-12-28T09:42:49.434242+00:00"
+    },
+    "https://actinguk.com/london-fringe-theatre/the-bird-lucy-havard-hope-2027.html": {
+      "hash": "9de64b90c0ea1f8ed1c07aea2b0a69f3d2a4bac5771a0d0d269426d9995d4fe2",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/news/screenskills-childrens-casting-inclusive-training-january-2027.html": {
+      "hash": "c17ba596616fab7d4b321334ec2dc4233e43a3f159cba30fd4411e2f7255a637",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/news/star-wars-welsh-dub-cardiff-voice-actors.html": {
+      "hash": "0129ba0b979869adeaae4bebe505b4433ca5a17897c46e656a18d8b177e6d074",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/news/national-theatre-music-theatre-project-2027-pilots.html": {
+      "hash": "ed8370d56876698fff9a9ecc14007059993eb1cd684e09f8f6280fbdd0703d40",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/news/summerhall-hugo-burge-new-theatre-writing-residency-2027.html": {
+      "hash": "a5f0ee3a4bf4393ae0790a9925b8052581dd61d1d552a61ce483e4054091cb85",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/news/tankrat-alex-jordan-neil-newbon-voice-cast-january.html": {
+      "hash": "923400d4233bab5c2c06d3aca4963a4f25c6979be46b554353dd1e3fd795075a",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/before-i-was-a-moth-hope-2027.html": {
+      "hash": "f08ce7784b819231ce39063eea6215718c144638c5d756f9919a9676832366f6",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/miryeml-drayton-arms-yiddish-2027.html": {
+      "hash": "2a9372d96331104baf2654d48f4344953ba42f46f8535c4c42bf4beaee3f27b3",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/greek-nightmare-etcetera-2027.html": {
+      "hash": "1415ac520ab486c3cda5578f8485fe5905d44484a0065f69142359f468c0b8df",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/ratbag-ratmageddon-pleasance-2027.html": {
+      "hash": "7166fb4bff05e63d33385cc84d3a1838eaee81d56907cfda7237b7cddeb74158",
+      "status": 200,
+      "at": "2026-12-29T18:07:35.524Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "6a74fb31732f5c6965cb983b5ceda0ca9e01a06a0691f59f61396dc6713efa98",
+      "hash": "6571a162c32f65ec7d6f46ae8ae16f830bbdddf0b22b1f85c14cf11c91e44d8d",
       "status": 204,
-      "at": "2026-12-28T17:53:58.697Z"
+      "at": "2026-12-29T18:07:36.560Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "b90f490b7a1410a2c4841d2d8e00b12a9489233063bf891baf1f16ebff8f25be",
+      "hash": "4d770e70b1ff78a350c79adc5697e2f4c3d2f6da0e039b81a99fbf384ee1c73b",
       "status": 204,
-      "at": "2026-12-28T17:53:59.739Z"
+      "at": "2026-12-29T18:07:37.610Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "90cf6bea182f1cbdfc9d2d457d6b656ddf848a25810529f71715da1a5f4de999",
+      "hash": "6cb8b6adc98fce2cb4004cfa94335bd23e740169b25fa160c14c6e45fc9d6188",
       "status": 204,
-      "at": "2026-12-28T17:54:00.965Z"
+      "at": "2026-12-29T18:07:38.886Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T04:00:16.947Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/reallynice-seesaw-2027-paid-performer-open-call.html"
-    },
-    {
-      "at": "2026-12-10T04:01:02.532Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/three-little-pigs-jacksons-lane-stuff-nonsense-2026.html"
-    },
-    {
-      "at": "2026-12-10T04:01:02.532Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/jack-studio-christmas-carol-2026.html"
-    },
-    {
-      "at": "2026-12-10T04:01:02.533Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/throbbin-hood-union-theatre-december-2026.html"
-    },
     {
       "at": "2026-12-10T04:01:02.630Z",
       "service": "live",
@@ -4204,6 +4230,45 @@
         "https://actinguk.com/casting-opportunities/",
         "https://actinguk.com/london-fringe-theatre/calendar/"
       ]
+    },
+    {
+      "at": "2026-12-29T18:07:35.523Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/the-bird-lucy-havard-hope-2027.html",
+        "https://actinguk.com/news/screenskills-childrens-casting-inclusive-training-january-2027.html",
+        "https://actinguk.com/news/star-wars-welsh-dub-cardiff-voice-actors.html",
+        "https://actinguk.com/news/national-theatre-music-theatre-project-2027-pilots.html",
+        "https://actinguk.com/news/summerhall-hugo-burge-new-theatre-writing-residency-2027.html",
+        "https://actinguk.com/news/tankrat-alex-jordan-neil-newbon-voice-cast-january.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/",
+        "https://actinguk.com/london-fringe-theatre/before-i-was-a-moth-hope-2027.html",
+        "https://actinguk.com/london-fringe-theatre/miryeml-drayton-arms-yiddish-2027.html",
+        "https://actinguk.com/london-fringe-theatre/greek-nightmare-etcetera-2027.html",
+        "https://actinguk.com/london-fringe-theatre/ratbag-ratmageddon-pleasance-2027.html",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
+    },
+    {
+      "at": "2026-12-29T18:07:36.559Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-29T18:07:37.609Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-29T18:07:38.886Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

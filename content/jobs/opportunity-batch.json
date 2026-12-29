@@ -5886,6 +5886,30 @@
       "time": null,
       "added": "2026-12-29",
       "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "summerhall-directors-showcase-2027",
+      "kind": "participation",
+      "title": "Directors Showcase 2027 – funded production development",
+      "organization": "Summerhall Arts",
+      "location": "Edinburgh, Scotland",
+      "summary": "Six directors working in Scotland, at any career stage, are selected to present 15 minutes of performance on 2 April. Fixed £840 production budget per selected team, based on £140 per person per day for two days for a director and up to two performers. A budget for the team, not a personal salary or open actor casting. Apply via the official short form.",
+      "url": "https://www.summerhallarts.co.uk/2026/12/summerhall-arts-directors-showcase-2027/",
+      "date": "2027-01-12",
+      "time": null,
+      "added": "2026-12-29"
+    },
+    {
+      "id": "summerhall-hbf-writing-residency-2027",
+      "kind": "participation",
+      "title": "New Writing for Theatre Residency",
+      "organization": "Summerhall Arts and The Hugo Burge Foundation",
+      "location": "Scottish Borders and Edinburgh",
+      "summary": "One UK-based writer at any career stage developing a new theatre piece. Four weeks in the Scottish Borders, with studio, accommodation and £350 weekly stipend, then a development week in Edinburgh with £1,100 to support the week and collaborators. Further presentation is not guaranteed; not a casting call. Apply via the official submission form.",
+      "url": "https://www.summerhallarts.co.uk/2026/12/summerhall-arts-x-hbf-new-writing-for-theatre-residency/",
+      "date": "2027-01-17",
+      "time": null,
+      "added": "2026-12-29"
     }
   ]
 }

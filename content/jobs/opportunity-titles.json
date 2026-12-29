@@ -433,7 +433,9 @@
     "aplus-c-brick-builders-2027": "Modellbau mit Klemmbausteinen",
     "dcm-operations-assistant": "Assistenz im operativen Bereich",
     "dcm-marketing-events-assistant": "Assistenz Marketing und Veranstaltungen",
-    "dcm-studios-creative-lead": "Kreativleitung DCM Studios"
+    "dcm-studios-creative-lead": "Kreativleitung DCM Studios",
+    "summerhall-directors-showcase-2027": "Directors Showcase 2027 – geförderte Produktionsentwicklung",
+    "summerhall-hbf-writing-residency-2027": "Schreibresidenz für neue Theaterstücke"
   },
   "fr": {
     "lambert-jackson-producer": "Producteur ou productrice",
@@ -869,7 +871,9 @@
     "aplus-c-brick-builders-2027": "Constructeur·rice de modèles en briques",
     "dcm-operations-assistant": "Assistant·e opérations",
     "dcm-marketing-events-assistant": "Assistant·e marketing et événements",
-    "dcm-studios-creative-lead": "Responsable créatif·ve DCM Studios"
+    "dcm-studios-creative-lead": "Responsable créatif·ve DCM Studios",
+    "summerhall-directors-showcase-2027": "Directors Showcase 2027 – développement de production financé",
+    "summerhall-hbf-writing-residency-2027": "Résidence d’écriture pour le théâtre"
   },
   "es": {
     "lambert-jackson-producer": "Productor/a",
@@ -1305,7 +1309,9 @@
     "aplus-c-brick-builders-2027": "Constructor/a de modelos con bloques de plástico",
     "dcm-operations-assistant": "Asistente de operaciones",
     "dcm-marketing-events-assistant": "Asistente de marketing y eventos",
-    "dcm-studios-creative-lead": "Responsable creativo/a de DCM Studios"
+    "dcm-studios-creative-lead": "Responsable creativo/a de DCM Studios",
+    "summerhall-directors-showcase-2027": "Directors Showcase 2027 – desarrollo de producción financiado",
+    "summerhall-hbf-writing-residency-2027": "Residencia de escritura para el teatro"
   },
   "it": {
     "reallynice-seesaw": "Artista di teatro fisico o di circo per SeeSaw",
@@ -1764,7 +1770,9 @@
     "aplus-c-brick-builders-2027": "Costruttore/trice di modelli in mattoncini",
     "dcm-operations-assistant": "Assistente operativo/a",
     "dcm-marketing-events-assistant": "Assistente marketing ed eventi",
-    "dcm-studios-creative-lead": "Responsabile creativo/a DCM Studios"
+    "dcm-studios-creative-lead": "Responsabile creativo/a DCM Studios",
+    "summerhall-directors-showcase-2027": "Directors Showcase 2027 – sviluppo di produzione finanziato",
+    "summerhall-hbf-writing-residency-2027": "Residenza di scrittura per il teatro"
   },
   "uk": {
     "reallynice-seesaw": "Виконавець фізичного театру або цирковий артист для SeeSaw",
@@ -2223,7 +2231,9 @@
     "aplus-c-brick-builders-2027": "Майстер/иня моделей із пластикових блоків",
     "dcm-operations-assistant": "Асистент/ка операційної діяльності",
     "dcm-marketing-events-assistant": "Асистент/ка маркетингу та заходів",
-    "dcm-studios-creative-lead": "Креативний/а керівник/ця DCM Studios"
+    "dcm-studios-creative-lead": "Креативний/а керівник/ця DCM Studios",
+    "summerhall-directors-showcase-2027": "Directors Showcase 2027 — фінансована розробка постановки",
+    "summerhall-hbf-writing-residency-2027": "Резиденція для написання нового театрального твору"
   },
   "ja": {
     "reallynice-seesaw": "『SeeSaw』フィジカルシアター／サーカスの出演者",
@@ -2682,7 +2692,9 @@
     "aplus-c-brick-builders-2027": "ブロック模型制作スタッフ",
     "dcm-operations-assistant": "オペレーションアシスタント",
     "dcm-marketing-events-assistant": "マーケティング・イベントアシスタント",
-    "dcm-studios-creative-lead": "DCM Studios クリエイティブリード"
+    "dcm-studios-creative-lead": "DCM Studios クリエイティブリード",
+    "summerhall-directors-showcase-2027": "Directors Showcase 2027 — 資金付き制作開発",
+    "summerhall-hbf-writing-residency-2027": "新作戯曲執筆レジデンシー"
   },
   "ko": {
     "reallynice-seesaw": "《SeeSaw》 신체극·서커스 공연자",
@@ -3141,7 +3153,9 @@
     "aplus-c-brick-builders-2027": "플라스틱 블록 모형 제작자",
     "dcm-operations-assistant": "운영 어시스턴트",
     "dcm-marketing-events-assistant": "마케팅 및 행사 어시스턴트",
-    "dcm-studios-creative-lead": "DCM Studios 크리에이티브 리드"
+    "dcm-studios-creative-lead": "DCM Studios 크리에이티브 리드",
+    "summerhall-directors-showcase-2027": "Directors Showcase 2027 – 제작 개발비 지원",
+    "summerhall-hbf-writing-residency-2027": "새 연극 집필 레지던시"
   },
   "zh-cn": {
     "reallynice-seesaw": "《SeeSaw》肢体剧场或马戏演员",
@@ -3600,6 +3614,8 @@
     "aplus-c-brick-builders-2027": "塑料积木模型制作师",
     "dcm-operations-assistant": "运营助理",
     "dcm-marketing-events-assistant": "市场营销与活动助理",
-    "dcm-studios-creative-lead": "DCM Studios 创意主管"
+    "dcm-studios-creative-lead": "DCM Studios 创意主管",
+    "summerhall-directors-showcase-2027": "Directors Showcase 2027——资助制作开发",
+    "summerhall-hbf-writing-residency-2027": "新剧作写作驻留项目"
   }
 }

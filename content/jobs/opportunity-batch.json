@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-29",
   "records": [
     {
       "id": "reallynice-seesaw",
@@ -1885,11 +1885,12 @@
       "title": "Assistant Producer",
       "organization": "Defibrillator",
       "location": "London / hybrid",
-      "summary": "£150 per day; an initial 15 days between January and March 2027, normally one day a week with additional days around the March workshop. Email a CV and a cover letter of up to one page with subject Assistant Producer.",
+      "summary": "£150 per day; an initial 15 days between January and March 2027, normally one day a week with additional days around the March workshop. Email a CV and a cover letter of up to one page with subject Assistant Producer. Employer says midnight on 31 December; apply before that date to avoid ambiguity.",
       "url": "https://www.artsjobs.org.uk/jobs/search/88536",
       "date": "2026-12-31",
       "time": null,
-      "added": "2026-12-20"
+      "added": "2026-12-20",
+      "expiryOverride": "2026-12-31T00:00:00Z"
     },
     {
       "id": "cc-london-music-biopic-extras",
@@ -4015,7 +4016,7 @@
       "organization": "M Samurai Games",
       "location": "Online audition",
       "summary": "US$700 for lead Nana and US$50 for supporting Kiko. English-language online auditions. The creator says final performances will not be used for cloning or AI training; the earlier demo used synthetic voices. Confirm recording arrangements and contract.",
-      "url": "https://www.reddit.com/r/VoiceActing/comments/1yquzdp/paid_casting_two_female_voice_actors_700_lead_50/",
+      "url": "https://www.castingcall.club/projects/don-t-go-offline-3",
       "date": "2027-01-31",
       "time": "08:00",
       "added": "2026-12-27",
@@ -4025,7 +4026,7 @@
         "experience": "unspecified",
         "ai": "prohibited",
         "pay": "US$700 lead; US$50 supporting",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 2
       }
@@ -4059,7 +4060,7 @@
       "organization": "Cappybarbar22",
       "location": "Online audition; UK eligibility not stated",
       "summary": "An independent animated pilot about neurodivergence seeks teenage and young adult voices. Eight roles remain open in the creator's linked application form, from leads to extras. AI terms are not stated.",
-      "url": "https://www.reddit.com/r/VoiceWork/comments/1yrafdq/hiring_projectreynasresilience_an_indie_animated/",
+      "url": "https://www.castingcall.club/projects/project-reynasresilience",
       "date": "2027-01-04",
       "time": "04:30",
       "added": "2026-12-27",
@@ -4069,7 +4070,7 @@
         "experience": "unspecified",
         "ai": "unspecified",
         "pay": "US$10–25 per hour, according to role",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 8
       }
@@ -4080,7 +4081,7 @@
       "title": "Indie game: deep British male voice",
       "organization": "Independent developer (name not published)",
       "location": "Online audition; UK eligibility not stated",
-      "summary": "The developer seeks a deep male British voice for approximately 150 words. Submit a voice sample via the original post. No fixed closing date or AI terms are published; check availability before applying.",
+      "summary": "The developer seeks a deep male British voice for approximately 150 words, paid €40 flat. Submit a voice sample via the original post. No fixed closing date or AI terms are published; check availability before applying.",
       "url": "https://www.reddit.com/r/VoiceActing/comments/1ysvq0u/hiring_deeper_voice_british_male/",
       "date": null,
       "time": null,
@@ -4091,11 +4092,11 @@
         "experience": "unspecified",
         "ai": "unspecified",
         "pay": "€40 flat",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 1
       },
-      "expiryOverride": "2027-01-03T00:00:00Z"
+      "expiryOverride": "2027-01-05T00:00:00Z"
     },
     {
       "id": "paige-vox-bo-wolf-audiobook-2026",
@@ -4239,7 +4240,7 @@
       "title": "Southern Gothic audiobook narrators",
       "organization": "e-Audio Productions",
       "location": "Online audition; UK eligibility not stated",
-      "summary": "Male and female character voices for a 99,000-word thriller. Submit raw WAV auditions and availability; consult the script for accents. UK eligibility not stated. Studio policy requires narrator consent for AI narration; confirm the contract.",
+      "summary": "Male and female character voices for a 99,000-word thriller. Submit raw WAV auditions and availability; consult the script for accents. UK eligibility not stated. Studio policy requires narrator consent for AI narration; confirm the contract. Advertised pay is US$165 per finished hour, payable on completion.",
       "url": "https://www.e-audioproductions.com/post/male-female-narrators-pa18854",
       "date": null,
       "time": null,
@@ -4250,11 +4251,11 @@
         "experience": "unspecified",
         "ai": "licensed",
         "pay": "US$165 per finished hour; payable on completion",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 2
       },
-      "expiryOverride": "2027-01-04T00:00:00Z"
+      "expiryOverride": "2027-01-05T00:00:00Z"
     },
     {
       "id": "e-audio-pa11126",
@@ -4318,11 +4319,11 @@
         "experience": "unspecified",
         "ai": "licensed",
         "pay": "US$165 per finished hour; 30% paid upfront",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 1
       },
-      "expiryOverride": "2027-01-04T00:00:00Z"
+      "expiryOverride": "2027-01-05T00:00:00Z"
     },
     {
       "id": "born-of-three-diviner-voices",
@@ -4503,7 +4504,7 @@
         "experience": "unspecified",
         "ai": "prohibited",
         "pay": "€30 flat for both clips",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 1
       }
@@ -4538,7 +4539,7 @@
         "experience": "unspecified",
         "ai": "unspecified",
         "pay": "US$20–390 flat per role",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 16
       }
@@ -5027,7 +5028,8 @@
       "url": "https://www.talenttalks.co.uk/audition/45859/",
       "date": "2027-01-01",
       "time": null,
-      "added": "2026-12-27"
+      "added": "2026-12-27",
+      "expiryOverride": "2027-01-01T00:00:00Z"
     },
     {
       "id": "hope-mill-community-choir-leader-2027",
@@ -5095,7 +5097,7 @@
       "title": "Overquill: The Unwriting – character voices",
       "organization": "PandaShock Games",
       "location": "Online audition; recording location and UK eligibility not stated",
-      "summary": "The developer advertises 17 named open parts plus a townsfolk ensemble slot for short English character lines (about 15–20 per part). One pickup round; PayPal on delivery. Most characters use American English, with British and Scottish accents among the options. The creator prohibits voice AI and training but discloses some AI artwork/music. Free account to audition; agreed terms and UK eligibility should be confirmed.",
+      "summary": "The developer advertises 18 named open parts plus a townsfolk ensemble slot for short English character lines (about 15–20 per part). One pickup round; PayPal on delivery. Most characters use American English, with British and Scottish accents among the options. The creator prohibits voice AI and training but discloses some AI artwork/music. Free account to audition; agreed terms and UK eligibility should be confirmed.",
       "url": "https://www.castingcall.club/projects/overquill-the-unwriting",
       "date": "2027-01-31",
       "time": "16:30",
@@ -5106,9 +5108,9 @@
         "experience": "unspecified",
         "ai": "prohibited",
         "pay": "US$50–100 flat per role",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
-        "roleCount": 17
+        "roleCount": 18
       }
     },
     {
@@ -5128,7 +5130,7 @@
         "experience": "beginner",
         "ai": "prohibited",
         "pay": "€1,000 flat",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original"
       }
     },
@@ -5171,7 +5173,7 @@
         "experience": "unspecified",
         "ai": "prohibited",
         "pay": "US$100 flat per role",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 2
       }
@@ -5259,7 +5261,7 @@
         "experience": "unspecified",
         "ai": "prohibited",
         "pay": "US$30–40 flat per lead",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 3
       }
@@ -5281,7 +5283,7 @@
         "experience": "unspecified",
         "ai": "unspecified",
         "pay": "US$100 per hour",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 4
       }
@@ -5596,10 +5598,294 @@
         "experience": "unspecified",
         "ai": "prohibited",
         "pay": "US$300 flat",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2026-12-29",
         "sourceKind": "original",
         "roleCount": 1
       }
+    },
+    {
+      "id": "huggingbird-fantasy-knight-voice-2027",
+      "kind": "casting",
+      "title": "Fantasy game – The Knight voice",
+      "organization": "HUGGINGBIRD",
+      "location": "Online audition",
+      "summary": "French indie studio welcomes worldwide talent for an English-speaking male hero, vocal age 35–40; British, American or Canadian accents accepted. €18 flat for six short lines, two takes each. Final WAV files due 15 days after contract and script. AI-assisted audio cleanup permitted, but written agreement prohibits cloning, synthetic voices and AI training. Final recording location not stated. Free audition.",
+      "url": "https://www.castingcall.club/projects/paid-fantasy-game-english-voice-acting",
+      "date": "2027-01-11",
+      "time": "07:30",
+      "added": "2026-12-29",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "licensed",
+        "pay": "€18 flat",
+        "verifiedOn": "2026-12-29",
+        "sourceKind": "original",
+        "roleCount": 1
+      }
+    },
+    {
+      "id": "rd120-secret-1998-voice-2026",
+      "kind": "casting",
+      "title": "Secret (1998) – three male voices",
+      "organization": "RD120",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "Three open English-speaking adult male roles for an interactive 1990s web mystery: Crazy Pete €45, realtor €85 and detective €90, each a flat fee. American/Ohio accents; detective audition includes eating an apple. NDA required before full script. Creator says audio and performances are human-made; AI imagery used, voice training and cloning terms unconfirmed. Recording arrangements and UK eligibility not stated. Free audition.",
+      "url": "https://www.castingcall.club/projects/this-project-is-a-complete-secret-1998",
+      "date": "2026-12-31",
+      "time": "08:00",
+      "added": "2026-12-29",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "€45–90 flat per role",
+        "verifiedOn": "2026-12-29",
+        "sourceKind": "original",
+        "roleCount": 3
+      }
+    },
+    {
+      "id": "wild-stars-silent-kingdom-2027",
+      "kind": "casting",
+      "title": "Wild Stars: Silent Kingdom – audio drama voice cast",
+      "organization": "Wild Stars",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "An independent fantasy audio drama seeks voices for nine named characters and additional roles, at US$25 per hour. Applicants must be 18+, have a good microphone and include their Discord details with the audition. Payment is by Cash App, Ko-fi or Chime only; check eligibility and payment arrangements before applying. Apply through the free Casting Call Club page. AI terms are not stated.",
+      "url": "https://www.castingcall.club/projects/wild-stars-silent-kingdom",
+      "date": "2027-01-04",
+      "time": "08:00",
+      "added": "2026-12-29",
+      "voice": {
+        "type": "audio-drama",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$25 per hour",
+        "verifiedOn": "2026-12-29",
+        "sourceKind": "original",
+        "roleCount": 9
+      }
+    },
+    {
+      "id": "prime-theatre-chief-executive-2027",
+      "kind": "job",
+      "title": "Chief Executive",
+      "organization": "Prime Theatre",
+      "location": "Swindon",
+      "summary": "£55,000–£60,000 per year; full-time 37.5 hours, with part-time arrangements considered. Lead the theatre’s strategic, financial and organisational development. Start April 2027.",
+      "url": "https://www.primetheatre.co.uk/wp-content/uploads/CEO-Recruitment-Pack-Dec-26.pdf",
+      "date": "2027-01-11",
+      "time": "10:00",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "prime-theatre-head-of-programme-2027",
+      "kind": "job",
+      "title": "Head of Programme",
+      "organization": "Prime Theatre",
+      "location": "Swindon",
+      "summary": "£40,000–£45,000 per year; full-time, 37.5 hours. Lead the creative programme and its delivery. Start March 2027. See the employer’s recruitment pack.",
+      "url": "https://www.primetheatre.co.uk/wp-content/uploads/HoP-Recruitment-Pack-Dec-26.pdf",
+      "date": "2027-01-11",
+      "time": "10:00",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "jewish-story-project-2027",
+      "kind": "participation",
+      "title": "The Jewish Story Project: Creative Development Commission",
+      "organization": "Jewish Culture Month / JW3",
+      "location": "London / UK",
+      "summary": "£6,000 inclusive of VAT to develop original family storytelling inspired by Jewish culture. UK-based performers and makers aged 18+ from all backgrounds may apply individually or as a company or collective. Artists should be paid at ITC rates; rehearsal space and sharing opportunities are included. Deadline time not published.",
+      "url": "https://jewishculturemonth.org.uk/the-jewish-story-project-a-6000-creative-development-opportunity-for-performers-makers/",
+      "date": "2027-01-04",
+      "time": null,
+      "added": "2026-12-29"
+    },
+    {
+      "id": "bread-roses-emerging-artist-2027",
+      "kind": "participation",
+      "title": "Emerging Artist Programme 2027",
+      "organization": "The Bread & Roses Theatre",
+      "location": "London",
+      "summary": "Voluntary creative development, not paid employment: mentoring, shadowing, rehearsal and venue support with a potential favourable box-office split. Applications close at midnight on 31 December as stated by the theatre; apply earlier to avoid ambiguity.",
+      "url": "https://www.breadandrosestheatre.co.uk/emerging-artist-2027.html",
+      "date": "2026-12-31",
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2026-12-31T00:00:00Z"
+    },
+    {
+      "id": "talent-talks-baby-formula-46009",
+      "kind": "casting",
+      "title": "Baby formula campaign: Asian or Indian mothers and babies",
+      "organization": "Talent Talks",
+      "location": "Photo submission; shoot location not stated",
+      "summary": "Asian or Indian mothers and babies aged 0–24 months are sought for a photo-based campaign. £1,680 if selected, including two years of UK and Ireland trade-only print and digital usage for healthcare professionals. Upload photos of mother and baby and give both ages. Free-profile application; commission 15% subscribed or 20% free members. Listed shoot and deadline 30 January 2027; no closing time stated.",
+      "url": "https://www.talenttalks.co.uk/audition/46009/",
+      "date": "2027-01-30",
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-30T00:00:00Z"
+    },
+    {
+      "id": "cc-london-age-18-30-music-biopic",
+      "kind": "casting",
+      "title": "Music biopic: background artistes aged 18–30",
+      "organization": "Casting Collective",
+      "location": "London and surrounding areas",
+      "summary": "Paid background work in music biopic shooting through March 2027; rate not published. UK right to work and National Insurance number required. No experience required; application and registration free, 20% commission plus VAT. Current artists can register interest in Organiser; no exact closing date.",
+      "url": "https://www.castingcollective.co.uk/artiste/casting-calls/18-30-London",
+      "date": null,
+      "time": null,
+      "expiryOverride": "2027-01-05T00:00:00Z",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "talent-talks-body-double-45984",
+      "kind": "casting",
+      "title": "Body double: mixed-heritage man, 6ft 4–6ft 6",
+      "organization": "Talent Talks",
+      "location": "London, likely Enfield",
+      "summary": "Mixed-heritage man aged 18–45, 6ft 4–6ft 6, athletic or medium build. £350 for ten hours; fitting 11 January, filming 12 January 2027. Exact location and call times to be confirmed. Free-profile application; commission 15% for subscribed members or 20% otherwise. The deadline is listed as 12 January; apply before the fitting.",
+      "url": "https://www.talenttalks.co.uk/audition/45984/",
+      "date": "2027-01-12",
+      "time": null,
+      "expiryOverride": "2027-01-11T00:00:00Z",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "talent-talks-body-double-45983",
+      "kind": "casting",
+      "title": "Body double: mixed-heritage or Black man, 6ft 2–6ft 4",
+      "organization": "Talent Talks",
+      "location": "London, likely Enfield",
+      "summary": "Mixed-heritage or Black man aged 18–45, 6ft 2–6ft 4, athletic build. £350 for ten hours; fitting 11 January, filming 12 January 2027. Exact location and call times to be confirmed. Free-profile application; commission 15% for subscribed members or 20% otherwise. The deadline is listed as 12 January; apply before the fitting.",
+      "url": "https://www.talenttalks.co.uk/audition/45983/",
+      "date": "2027-01-12",
+      "time": null,
+      "expiryOverride": "2027-01-11T00:00:00Z",
+      "added": "2026-12-29"
+    },
+    {
+      "id": "aplus-c-stop-motion-producer-2027",
+      "kind": "job",
+      "title": "Stop-motion Producer",
+      "organization": "A+C Studios",
+      "location": "Margate",
+      "summary": "Six-month studio contract starting January 2027. Three or more years producing commercials, series or features. Pay and application deadline not published.",
+      "url": "https://aplusc.tv/careers/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "aplus-c-animation-production-assistant-2027",
+      "kind": "job",
+      "title": "Production Assistant",
+      "organization": "A+C Studios",
+      "location": "Margate",
+      "summary": "Six-month studio contract starting January 2027. Suitable for an early-career applicant with around one year of industry experience. Pay and application deadline not published.",
+      "url": "https://aplusc.tv/careers/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "aplus-c-animation-production-coordinator-2027",
+      "kind": "job",
+      "title": "Animation Production Coordinator",
+      "organization": "A+C Studios",
+      "location": "Margate",
+      "summary": "Six-month studio contract starting January 2027. At least two years coordinating commercials, series or features. Pay and application deadline not published.",
+      "url": "https://aplusc.tv/careers/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "aplus-c-assistant-director-2027",
+      "kind": "job",
+      "title": "Assistant Director",
+      "organization": "A+C Studios",
+      "location": "Margate",
+      "summary": "Six-month studio contract starting January 2027. Experience of the stop-motion production process required. Pay and application deadline not published.",
+      "url": "https://aplusc.tv/careers/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "aplus-c-storyboard-animatic-artist-2027",
+      "kind": "job",
+      "title": "Storyboard / Animatic Artist",
+      "organization": "A+C Studios",
+      "location": "Worldwide remote",
+      "summary": "Two- to three-month contract starting January 2027, fully remote worldwide or in the Margate studio. At least three years of storyboard experience on series or features and a portfolio required. Pay and application deadline not published.",
+      "url": "https://aplusc.tv/careers/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "aplus-c-brick-builders-2027",
+      "kind": "job",
+      "title": "Brick Builders",
+      "organization": "A+C Studios",
+      "location": "Margate",
+      "summary": "One- to two-month studio contract starting January 2027. Design and build original plastic-brick sets, props and models for animation; portfolio of original free builds required. Pay and application deadline not published.",
+      "url": "https://aplusc.tv/careers/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "dcm-operations-assistant",
+      "kind": "job",
+      "title": "Operations Assistant",
+      "organization": "Digital Cinema Media",
+      "location": "London",
+      "summary": "Full-time London role in cinema advertising operations, £26,000 plus benefits and bonus. Recruitment day 28 January 2027; application deadline not published.",
+      "url": "https://www.dcm.co.uk/careers",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "dcm-marketing-events-assistant",
+      "kind": "job",
+      "title": "Marketing & Events Assistant",
+      "organization": "Digital Cinema Media",
+      "location": "London",
+      "summary": "Full-time London role supporting cinema advertising events and marketing, £26,000 plus benefits and bonus. Recruitment day 28 January 2027; application deadline not published.",
+      "url": "https://www.dcm.co.uk/careers",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "dcm-studios-creative-lead",
+      "kind": "job",
+      "title": "DCM Studios Creative Lead",
+      "organization": "Digital Cinema Media",
+      "location": "London",
+      "summary": "London creative leadership role in cinema advertising, approximately 9–12 months of maternity cover. £50,000 plus bonus. Application deadline not published.",
+      "url": "https://www.dcm.co.uk/careers",
+      "date": null,
+      "time": null,
+      "added": "2026-12-29",
+      "expiryOverride": "2027-01-05T00:00:00Z"
     }
   ]
 }

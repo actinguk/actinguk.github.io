@@ -38,6 +38,8 @@ PAY_TRANSLATIONS.update({'US$50–100 flat per role': ('50–100 US$ pauschal pr
 
 PAY_TRANSLATIONS.update({'€50 hourly': ('50 €/Stunde', '50 €/heure', '50 €/hora', '50 €/ora', '50 євро/год', '時給50ユーロ', '시간당 50유로', '每小时50欧元'), 'US$20 hourly': ('20 US$/Stunde', '20 $ US/heure', '20 US$/hora', '20 US$/ora', '20 дол. США/год', '時給20米ドル', '시간당 미화 20달러', '每小时20美元'), 'US$300 flat': ('300 US$ pauschal', '300 $ US forfaitaires', '300 US$ fijos', '300 US$ a forfait', '300 дол. США фіксовано', '固定300米ドル', '고정 미화 300달러', '固定300美元')})
 
+PAY_TRANSLATIONS.update({'€18 flat': ('18 € pauschal', '18 € forfaitaires', '18 € fijos', '18 € a forfait', '18 євро фіксовано', '固定18ユーロ', '고정 18유로', '固定18欧元'), '€45–90 flat per role': ('45–90 € pauschal je Rolle', '45–90 € forfaitaires par rôle', '45–90 € fijos por papel', '45–90 € a forfait per ruolo', '45–90 євро фіксовано за роль', '1役45～90ユーロの固定報酬', '배역당 45~90유로 정액', '每个角色固定45–90欧元'), 'US$25 per hour': ('25 US-Dollar pro Stunde', '25 $ US par heure', '25 USD por hora', '25 USD all’ora', '25 доларів США за годину', '時給25米ドル', '시간당 미화 25달러', '每小时25美元')})
+
 LOCALE_ORDER=('de','fr','es','it','uk','ja','ko','zh-cn')
 def localized_pay(x,locale):
     value=x["voice"]["pay"]

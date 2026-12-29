@@ -4344,6 +4344,71 @@
       "subjectKey": "production:tankrat-alpha-channel-2027",
       "developmentKey": "lead-voice-cast-game-awards-december-2026",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/the-bird-lucy-havard-hope-2027.html",
+      "date": "2026-12-29",
+      "title": "Lucy Havard puts a pigeon in the middle of a family crisis",
+      "description": "The Bird, a debut play about faith and changing family roles, gets a rehearsed reading at the Hope Theatre on 5th January.",
+      "category": "Preview",
+      "source": "https://www.thehopetheatre.com/thebird",
+      "storyKey": "production:thebird:2027-01-05/preview",
+      "subjectKey": "production:thebird:2027-01-05",
+      "developmentKey": "preview",
+      "venue": "The Hope Theatre, Islington",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/before-i-was-a-moth-hope-2027.html",
+      "date": "2026-12-29",
+      "title": "Before I Was a Moth gives two carers very different ideas of the future",
+      "description": "Mary Condon O’Connor’s two-hander reaches the Hope Theatre’s new-writing festival on 22nd and 23rd January.",
+      "category": "Preview",
+      "source": "https://www.thehopetheatre.com/beforeiwasamoth",
+      "storyKey": "production:beforeiwasamoth:2027-01-22/preview",
+      "subjectKey": "production:beforeiwasamoth:2027-01-22",
+      "developmentKey": "preview",
+      "venue": "The Hope Theatre, Islington",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/greek-nightmare-etcetera-2027.html",
+      "date": "2026-12-29",
+      "title": "Greek Nightmare turns a familiar act of betrayal into an actor’s dilemma",
+      "description": "A new telling of Ephialtes’ story is scheduled at the Etcetera Theatre in Camden on 31st January.",
+      "category": "Preview",
+      "source": "https://www.etceteratheatrecamden.com/events/greek-nightmare",
+      "storyKey": "production:greek-nightmare:2027-01-31/preview",
+      "subjectKey": "production:greek-nightmare:2027-01-31",
+      "developmentKey": "preview",
+      "venue": "Etcetera Theatre, Camden",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/ratbag-ratmageddon-pleasance-2027.html",
+      "date": "2026-12-29",
+      "title": "RATBAG tries out its next comic world in the Pleasance Studio",
+      "description": "A two-performer work in progress combines clown, sketch and character comedy at Pleasance London on 30th January.",
+      "category": "Preview",
+      "source": "https://www.pleasance.co.uk/event/ratbag-ratmageddon-work-progress",
+      "storyKey": "production:ratbag-ratmageddon-work-progress:2027-01-30/preview",
+      "subjectKey": "production:ratbag-ratmageddon-work-progress:2027-01-30",
+      "developmentKey": "preview",
+      "venue": "Pleasance London, Studio",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/miryeml-drayton-arms-yiddish-2027.html",
+      "date": "2026-12-29",
+      "title": "A long-unperformed Yiddish play reaches the Drayton Arms in English",
+      "description": "Tea Arciszewska’s Miryeml comes to the stage in Sonia Gollance’s translation from 26th to 31st January.",
+      "category": "Preview",
+      "source": "https://www.thedraytonarmstheatre.co.uk/miryeml",
+      "storyKey": "production:miryeml:2027-01-26/preview",
+      "subjectKey": "production:miryeml:2027-01-26",
+      "developmentKey": "preview",
+      "venue": "Drayton Arms Theatre, South Kensington",
+      "status": "published"
     }
   ],
   "removed": [

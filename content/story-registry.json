@@ -4534,6 +4534,19 @@
       "developmentKey": "etcetera-work-in-progress-january",
       "venue": "Etcetera Theatre, Camden",
       "status": "published"
+    },
+    {
+      "url": "/news/british-regional-accents-acting-dialect-ai.html",
+      "date": "2026-12-30",
+      "title": "The voice you bring to the room: British accents, acting and the age of AI",
+      "description": "From Liverpool to London, Glasgow to Cardiff and Belfast, a voice carries a history. Learning another accent can enlarge an actor's working life; the price should not be the disappearance of their own.",
+      "category": "Acting craft",
+      "source": "https://ppls.ed.ac.uk/linguistics-and-english-language/news/accents-still-act-as-a-barrier-to-social-mobility",
+      "storyKey": "craft:british-regional-accents/regional-voices-acting-ai-feature-2026",
+      "subjectKey": "craft:british-regional-accents",
+      "developmentKey": "regional-voices-acting-ai-feature-2026",
+      "editorialSupplement": true,
+      "status": "published"
     }
   ],
   "removed": [

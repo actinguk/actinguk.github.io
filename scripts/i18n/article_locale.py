@@ -11,6 +11,31 @@ LOCALES=("de","fr","es","ko","zh-cn","ja","it","uk")
 ORIGIN="https://actinguk.com"
 LANGS={"zh-cn":"zh-CN",**{k:k for k in LOCALES if k!="zh-cn"}}
 CONTENT=re.compile(r'(<div class="content">)((?:\s*<p>[^<]+</p>)+)(?=\s*<(?:aside class="actor-takeaway"|div class="sources"))',re.S)
+# The regional-accent feature is a separately authorised long-form editorial.
+# Preserve its source-controlled heading sequence and inline references without
+# relaxing the plain-text structure accepted for other newsroom articles.
+REGIONAL_ROUTE="/news/british-regional-accents-acting-dialect-ai.html"
+REGIONAL_BLOCK=re.compile(r'(<div class="content">)(.*?)((?:\s*</div>){2}\s*</article>)',re.S)
+REGIONAL_SEGMENT=re.compile(r'<(h2|p)>(.*?)</\1>',re.S)
+REGIONAL_REF=re.compile(r'<span class="voice-reference"><a href="(?:https://[^"<>]+|/coaches\.html)"(?: target="_blank" rel="noopener noreferrer")?>\[(\d+)\]</a></span>')
+REGIONAL_NUMBER=re.compile(r'\[(\d+)\]')
+
+def regional_segments(block):
+    rows=[]
+    for tag,inner in REGIONAL_SEGMENT.findall(block):
+        refs={int(m.group(1)):m.group(0) for m in REGIONAL_REF.finditer(inner)}
+        plain=REGIONAL_REF.sub(lambda m: "["+m.group(1)+"]",inner)
+        if "<" in plain or "\n" in plain:
+            raise ValueError("Unexpected regional article segment structure")
+        numbers=[int(x) for x in REGIONAL_NUMBER.findall(plain)]
+        if len(numbers)!=len(refs) or set(numbers)!=set(refs):
+            raise ValueError("Unexpected regional article reference markers")
+        rows.append((tag,unescape(plain),refs))
+    remainder=REGIONAL_SEGMENT.sub("",block).strip()
+    if remainder or not rows or rows[0][0]!="h2" or [k for _,_,refs in rows for k in refs]!=list(range(1,21)):
+        raise ValueError("Regional article structure or reference sequence differs")
+    return rows
+
 TAKEAWAY=re.compile(r'(<aside class="actor-takeaway">\s*<h2>)([^<]+)(</h2>\s*<p>)([^<]+)(</p>\s*</aside>)')
 FIELDS={
 "de":("Zum Inhalt springen","Hauptnavigation","Brotkrümelnavigation","Startseite","Branchennews","Londons freie Theaterszene","Journal","Redaktion von Acting UK","Bildquelle","Lizenz","Quellen und weitere Informationen","Primärquelle","Weitere Informationen","Was das für Schauspielschaffende bedeutet"),
@@ -32,7 +57,7 @@ def one(s, pattern):
 def extract(source, route):
     if not ROUTE.fullmatch(route): raise ValueError("Not a supported newsroom article URL")
     if f'href="{ORIGIN}{route}"' not in source: raise ValueError("Source route is not canonical")
-    block=CONTENT.search(source)
+    block=(REGIONAL_BLOCK if route==REGIONAL_ROUTE else CONTENT).search(source)
     if not block: raise ValueError("Unsupported newsroom paragraph structure")
     other=TAKEAWAY.search(source)
     figure=re.search(r'<img class="newsroom-lead"\s+[^>]*?\balt="([^"]*)"',source)
@@ -43,7 +68,7 @@ def extract(source, route):
       "display_date":unescape(one(source,r'<time datetime="\d{4}-\d{2}-\d{2}">([^<]+)</time>')),
       "image_alt":unescape(figure[1]) if figure else None,
       "takeaway":unescape(other[4]) if other else None,
-      "paragraphs":[unescape(v) for v in re.findall(r"<p>([^<]+)</p>",block[2])],
+      "paragraphs":[v for _,v,_ in regional_segments(block[2])] if route==REGIONAL_ROUTE else [unescape(v) for v in re.findall(r"<p>([^<]+)</p>",block[2])],
       "links":re.findall(r'<a href="(https://[^"]+)"[^>]*>',source)}
 
 def render(source, route, pack, locale):
@@ -68,7 +93,18 @@ def render(source, route, pack, locale):
     labels.update({en["title"]:d["title"],en["description"]:d["description"],
                    en["display_date"]:d["display_date"], section+" / "+en["category"]:labels[section]+" / "+d["category"],
                    "London Fringe":labels["London fringe"]})
-    html=CONTENT.sub(lambda m:m[1]+''.join("<p>"+safe(v)+"</p>" for v in d["paragraphs"]),source,count=1)
+    if route==REGIONAL_ROUTE:
+        def region_render(match):
+            rows=regional_segments(match[2]); segments=[]
+            for (tag,original,refs),value in zip(rows,d["paragraphs"]):
+                if REGIONAL_NUMBER.findall(original)!=REGIONAL_NUMBER.findall(value):
+                    raise ValueError("Regional translation reference order differs")
+                rendered=REGIONAL_NUMBER.sub(lambda m:refs[int(m.group(1))],safe(value))
+                segments.append("<"+tag+">"+rendered+"</"+tag+">")
+            return match[1]+"\n"+"\n".join(segments)+match[3]
+        html=REGIONAL_BLOCK.sub(region_render,source,count=1)
+    else:
+        html=CONTENT.sub(lambda m:m[1]+''.join("<p>"+safe(v)+"</p>" for v in d["paragraphs"]),source,count=1)
     if d["takeaway"] is not None: html=TAKEAWAY.sub(lambda m:m[1]+m[2]+m[3]+safe(d["takeaway"])+m[5],html,count=1)
     html=re.sub(r'>([^<>]+)<',lambda m:'>'+safe(labels[unescape(m[1])])+'<' if unescape(m[1]) in labels else m[0],html)
     html=re.sub(r'<title>.*?</title>',lambda _:f'<title>{safe(d["title"])} | Acting UK</title>',html,count=1,flags=re.S)
@@ -79,6 +115,14 @@ def render(source, route, pack, locale):
     html=re.sub(r'<meta (name|property)="([^"]+)" content="[^"]*">',lambda m:'<meta '+m[1]+'="'+m[2]+'" content="'+safe(attrs[m[1]+":"+m[2]])+'">' if m[1]+":"+m[2] in attrs else m[0],html)
     html=html.replace('<html lang="en-GB">','<html lang="'+LANGS[locale]+'">',1)
     html=re.sub(r'<script\b[^>]*>[\s\S]*?</script>','',html)
+    if route==REGIONAL_ROUTE:
+        raw_schema=one(source,r'<script type="application/ld\+json">(.*?)</script>')
+        schema=json.loads(raw_schema)
+        url=ORIGIN+"/"+locale+route
+        schema.update(headline=d["title"],description=d["description"],articleSection=d["category"],
+                      url=url,mainEntityOfPage={"@type":"WebPage","@id":url},inLanguage=LANGS[locale])
+        data=json.dumps(schema,ensure_ascii=False,indent=2).replace("<","\\u003c")
+        html=html.replace("</head>",'<script type="application/ld+json">'+data+'</script></head>',1)
     return html
 
 if __name__=="__main__":

@@ -8779,6 +8779,28 @@
         "height": 1735,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "title": "The voice you bring to the room: British accents, acting and the age of AI",
+      "description": "From Liverpool to London, Glasgow to Cardiff and Belfast, a voice carries a history. Learning another accent can enlarge an actor's working life; the price should not be the disappearance of their own.",
+      "category": "Acting craft",
+      "url": "/news/british-regional-accents-acting-dialect-ai.html",
+      "date": "2026-12-30",
+      "source": "https://ppls.ed.ac.uk/linguistics-and-english-language/news/accents-still-act-as-a-barrier-to-social-mobility",
+      "subjectKey": "craft:british-regional-accents",
+      "developmentKey": "regional-voices-acting-ai-feature-2026",
+      "storyKey": "craft:british-regional-accents/regional-voices-acting-ai-feature-2026",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Stephen_Graham_at_BAFTA_2026.jpg",
+        "alt": "Stephen Graham at the 2026 BAFTA Television Awards",
+        "credit": "Stephen Graham at the 2026 BAFTA Television Awards, JaceMerlyn / Wikimedia Commons, CC BY-SA 4.0 (unmodified)",
+        "source": "https://commons.wikimedia.org/wiki/File:Stephen_Graham_at_BAFTA_2026.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4559,
+        "height": 3039,
+        "kind": "contextual photograph"
+      },
+      "editorialSupplement": true
     }
   ]
 }

@@ -54,3 +54,32 @@ class ArticleTest(unittest.TestCase):
         pack['translations']['de']['takeaway']=None
         with self.assertRaisesRegex(ValueError,"structure"):
             render(source,self.route,pack,'de')
+
+
+class RegionalAccentArticleTest(unittest.TestCase):
+    def setUp(self):
+        from article_locale import REGIONAL_ROUTE
+        self.route=REGIONAL_ROUTE
+        root=Path(__file__).resolve().parents[2]
+        self.source=(root/self.route[1:]).read_text()
+        self.pack=json.loads((Path(__file__).parent/'reviewed/british-regional-accents-acting-dialect-ai.json').read_text())
+
+    def test_regional_headings_and_references_remain_aligned(self):
+        from article_locale import REGIONAL_BLOCK, regional_segments
+        before=extract(self.source,self.route)
+        for locale in LOCALES:
+            result=render(self.source,self.route,self.pack,locale)
+            after=extract(result,self.route)
+            self.assertEqual(after['links'],before['links'])
+            self.assertEqual(after['paragraphs'],self.pack['translations'][locale]['paragraphs'])
+            self.assertEqual(result.count('<h2>'),6)
+            self.assertEqual(result.count('class="voice-reference"'),20)
+            self.assertEqual(len(regional_segments(REGIONAL_BLOCK.search(result)[2])),31)
+            self.assertIn('https://actinguk.com/'+locale+self.route,result)
+            self.assertIn('"@type": "NewsArticle"',result)
+
+    def test_regional_moved_or_missing_reference_holds_translation(self):
+        bad=deepcopy(self.pack)
+        bad['translations']['de']['paragraphs'][2]=bad['translations']['de']['paragraphs'][2].replace('[1]','[2]')
+        with self.assertRaisesRegex(ValueError,'reference order'):
+            render(self.source,self.route,bad,'de')

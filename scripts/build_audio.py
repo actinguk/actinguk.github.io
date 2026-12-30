@@ -51,8 +51,9 @@ def extract(path,voice_editorial=False):
     if lead:
         parts.append(clean(lead.get_text(" ", strip=True)))
     # Work on a copy so removing spoken reference numbers cannot remove visible citations.
-    spoken_body=BeautifulSoup(str(body),"html.parser") if voice_editorial else body
-    if voice_editorial:
+    exclude_references=voice_editorial or path.name=="british-regional-accents-acting-dialect-ai.html"
+    spoken_body=BeautifulSoup(str(body),"html.parser") if exclude_references else body
+    if exclude_references:
         for citation in spoken_body.select(".voice-reference"):citation.decompose()
     for el in spoken_body.select("p,h2,h3,li,blockquote"):
         if el.find_parent(class_=["sources", "side"]):

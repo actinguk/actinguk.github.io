@@ -1,0 +1,72 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "harriet-richardson-creep-soho-january-2027",
+    "title": "Harriet Richardson’s Creep takes internet obsession back to the stage",
+    "description": "The performance artist’s Edinburgh Fringe debut has a January engagement at Soho Theatre, with a further London date in May.",
+    "category": "Theatre preview",
+    "venue": "Soho Theatre, Dean Street",
+    "startDate": "2027-01-04",
+    "endDate": "2027-01-09",
+    "subjectKey": "production:harriet-richardson-creep",
+    "developmentKey": "soho-january-engagement",
+    "source": "https://sohotheatre.com/events/harriet-richardson-creep/",
+    "sources": [
+      "https://harrietrichardson.com/about",
+      "https://harrietrichardson.com/liveshows/fringe",
+      "https://harrietrichardson.com/"
+    ],
+    "paragraphs": [
+      "Harriet Richardson’s Creep returns to Soho Theatre’s Dean Street venue for six performances from 4 to 9 January 2027, drawing on a subject that is both intimate and uncomfortably familiar: becoming fixated on someone through a screen. The 70-minute production sits between stand-up comedy and performance art, making the habits of online life a starting point for live storytelling.",
+      "Richardson develops work across digital and physical media. Her practice has included live performance at The Pleasance, the Slade School of Fine Art and the Barbican, according to her own artist biography. Her performance schedule shows a series of work-in-progress dates in early 2026 before the August Edinburgh Fringe run. The subsequent Soho booking is a reminder that a solo hour need not emerge fully formed. Its shape can be built through repeated encounters with different audiences, while material changes in response to what happens in the room.",
+      "There is a particular challenge for performers when comedy concerns a complicated personal experience: it requires a clear sense of the audience’s role in the story. The premise of Creep raises questions about what happens when a relationship mediated by a screen becomes the raw material of a live encounter. Richardson’s combination of artistic and comic practice offers an alternative to treating solo theatre and stand-up as separate forms.",
+      "Soho Theatre advises that the work is restricted to those aged 16 and over, with audience participation and adult content. When checked on 30 December, all six January dates were marked sold out; the theatre also lists a 14 May performance. Check the official booking page for returns and any further dates."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dean_Street_-_Old_Compton_Street_corner.JPG",
+      "alt": "The corner of Dean Street and Old Compton Street in Soho, London, photographed in 2015; contextual street scene, not a production photograph.",
+      "credit": "Archive street photograph: Philafrenzy / Wikimedia Commons, CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dean_Street_-_Old_Compton_Street_corner.JPG",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 4000,
+      "height": 3000
+    },
+    "actorTakeaway": "A solo show that combines stand-up and performance art can develop through a series of work-in-progress performances rather than beginning with a finished hour.",
+    "verifiedOn": "2026-12-30",
+    "publishFrom": "2027-01-02",
+    "expiresOn": "2027-01-03"
+  },
+  {
+    "section": "news",
+    "slug": "bafta-film-awards-2027-casting-chapter-performance-voting",
+    "title": "BAFTA’s casting specialists join acting voters as film longlists approach",
+    "description": "Before the 7 January 2027 announcement, a look at the revised process for selecting performers for this year’s BAFTA Film Awards.",
+    "category": "Film awards",
+    "subjectKey": "awards:bafta-film-2027",
+    "developmentKey": "performance-longlist-voting-rules-preview",
+    "source": "https://www.bafta.org/media-centre/press-releases/2027-film-awards-opens-for-entries/",
+    "sources": [
+      "https://www.bafta.org/awards/film-rules/",
+      "https://www.bafta.org/media-centre/press-releases/winners-announced-2026-film-awards/"
+    ],
+    "paragraphs": [
+      "The first significant date in the 2027 BAFTA Film Awards calendar is 7 January, when the longlists are due to be revealed. The changes to the performance categories, set out by BAFTA in July 2026, are particularly worth revisiting for actors: casting specialists are now part of the voting chapters for both the initial selection and the nominations round.",
+      "Previously the Acting Chapter took the specialist voting role. The two chapters will now jointly determine five names in each of the four performance longlists. A jury chooses the other five from those ranked sixth to fifteenth in that vote. There will still be six nominees per category. BAFTA says more than 700 performances are entered across the four categories, which helps explain why it has decided to extend the pool of specialist voters.",
+      "The changes also invite attention to the separate craft of recognising talent on screen. Casting professionals often have a perspective on an actor’s performance that is different from that of an audience or critic: what the role demanded, how an ensemble was assembled and what an individual performer brought to the material. The new voting arrangement adds that professional viewpoint to the process without making casting alone the deciding voice.",
+      "The nominations are scheduled to be announced on 19 January, and the London ceremony follows on 21 February. For actors watching the awards, the longlists offer a wider selection of performances to study before the eventual nominees are known. The results cannot be assumed from the changes to the rules."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/The_Royal_Festival_Hall_%288709496869%29.jpg",
+      "alt": "London’s Royal Festival Hall on the South Bank in April 2013, the venue for the 2026 BAFTA Film Awards; archive photograph, not a 2027 event image.",
+      "credit": "Archive venue photograph: Reading Tom / Wikimedia Commons, CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Royal_Festival_Hall_(8709496869).jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 3648,
+      "height": 2736
+    },
+    "actorTakeaway": "The performance longlists on 7 January will provide a broader study list of film performances than the eventual six nominees in each category.",
+    "verifiedOn": "2026-12-30",
+    "publishFrom": "2027-01-02",
+    "expiresOn": "2027-01-05"
+  }
+]

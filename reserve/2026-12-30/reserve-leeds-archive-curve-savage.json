@@ -1,0 +1,68 @@
+[
+  {
+    "section": "news",
+    "verifiedOn": "2026-12-30",
+    "publishFrom": "2026-12-31",
+    "expiresOn": "2027-01-01",
+    "slug": "staging-the-archive-leeds-playhouse-black-theatre-makers-2027",
+    "title": "Leeds Playhouse brings a generation of Black theatre-makers out of the archive",
+    "description": "A February festival combines staged historical extracts, archival research and practical workshops in the Bramall Rock Void.",
+    "category": "Regional theatre",
+    "subjectKey": "event:staging-the-archive-leeds-playhouse-2027",
+    "developmentKey": "february-festival-programme",
+    "source": "https://www.leedsplayhouse.org.uk/event/staging-the-archive/",
+    "sources": [
+      "https://www.leedsplayhouse.org.uk/leeds-playhouse-unveils-spring-summer-2027-season-with-acclaimed-productions-world-class-dance-and-major-comedy-names/"
+    ],
+    "paragraphs": [
+      "Leeds Playhouse is making room in its spring programme for theatre history that can too easily disappear from view. Staging the Archive, a five-day festival running from 23rd to 27th February 2027 in the Bramall Rock Void, connects performances of early twentieth-century works by Black theatre-makers in Britain with workshops about their preservation and interpretation. The programme appears alongside the theatre’s wider spring and summer season, which was announced on 12th November 2026.",
+      "Rather than presenting a single revival, the festival moves between genres and periods. Musical revues open the performance programme on 23rd February; Una Marson’s At What a Price follows on 25th February, and selected archival scenes conclude it on 27th February. Material from Anna Lucasta also features in the festival’s account of earlier Black theatrical success on both sides of the Atlantic. Alongside the theatre, researchers and curators will discuss material held by institutions including the V&A and the British Library.",
+      "We are particularly interested in the practical connection between research and performance. An archival script can become useful repertoire only if somebody takes the trouble to read it, understand its context and explore what it can do in a room with actors. A workshop on 27th February will introduce participants to documenting this history on Wikipedia, and another session that day is aimed at drama and English educators. The performances use a flexible contribution model, while the workshops are free to book. This is a programme concerned as much with the future circulation of the material as with its original history."
+    ],
+    "actorTakeaway": "For performers interested in historical repertoire, the staged extracts and free research sessions offer a way to discover material beyond familiar anthologies.",
+    "startDate": "2027-02-23",
+    "endDate": "2027-02-27",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Leeds_Playhouse._Photography_by_Anthony_Robling_%2810%29.jpg/1280px-Leeds_Playhouse._Photography_by_Anthony_Robling_%2810%29.jpg",
+      "alt": "Archive photograph of Leeds Playhouse illuminated at night in October 2019",
+      "credit": "Anthony Robling / Leeds Playhouse, archive photograph (2019), CC BY-SA 4.0; resized",
+      "source": "https://commons.wikimedia.org/wiki/File:Leeds_Playhouse._Photography_by_Anthony_Robling_(10).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 1280,
+      "height": 854
+    }
+  },
+  {
+    "section": "news",
+    "verifiedOn": "2026-12-30",
+    "publishFrom": "2026-12-31",
+    "expiresOn": "2027-01-01",
+    "slug": "savage-curve-leicester-danny-beard-paul-ogrady-2027",
+    "title": "Savage gives Paul O’Grady’s formative years a longer Leicester run",
+    "description": "Jonathan Harvey’s new play with Danny Beard opens its extended world premiere at Curve on 13th February 2027.",
+    "category": "Regional theatre",
+    "subjectKey": "production:savage-jonathan-harvey-curve-2027",
+    "developmentKey": "leicester-extended-premiere-company-november-2026",
+    "source": "https://www.curveonline.co.uk/article/full-cast-announced-for-savage/",
+    "sources": [
+      "https://www.curveonline.co.uk/shows/savage-2027/"
+    ],
+    "paragraphs": [
+      "Before Lily Savage became a household name, Paul O’Grady had to learn how to hold a room. Jonathan Harvey’s new play Savage looks towards those earlier years, taking the entertainer from Merseyside to the club circuit in London. Curve in Leicester confirmed the complete company and an extra week of performances on 19th November 2026. The world premiere is now scheduled for 13th February to 13th March 2027, ahead of a planned West End production.",
+      "Danny Beard, the winner of RuPaul’s Drag Race UK, plays O’Grady. Anton Bibby is Young Paul and Tim, while Michelle Butterly plays Aunty Chris. The ensemble also includes Bill Caple, John Caras, Sam Harrison, David Langham, Keddy Sutton and Heather Joy Tomlinson. Director Nikolai Foster works with movement director Tom Jackson Greaves, costume designer Ryan Dawson Laight and wigs, hair and make-up designer Mark Marson. ROYO, Hope Mill Theatre, Eilene Davidson Productions and Curve are producing the work.",
+      "For us, the interesting challenge is how to dramatise the invention of a public persona rather than simply impersonate a famous one. A comic alter ego changes in response to its audiences; it needs a private person behind the performance and a social world to push against. Harvey draws on O’Grady’s life and autobiographical writing, offering a framework in which those two identities can develop onstage together. The extension at Curve precedes any London opening: audiences outside the capital will see this new work in its first production, with its original ensemble, before it travels elsewhere."
+    ],
+    "actorTakeaway": "The play offers a useful case study in developing an alter ego through movement, costume and the relationship between performer and audience.",
+    "startDate": "2027-02-13",
+    "endDate": "2027-03-13",
+    "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Curve%2C_Leicester_-_5_September_2026.jpg/1280px-Curve%2C_Leicester_-_5_September_2026.jpg",
+      "alt": "Exterior of Curve theatre in Leicester photographed in September 2026",
+      "credit": "Aethonatic, archive venue photograph (2026), CC0 1.0; resized",
+      "source": "https://commons.wikimedia.org/wiki/File:Curve,_Leicester_-_5_September_2026.jpg",
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 1280,
+      "height": 1246
+    }
+  }
+]

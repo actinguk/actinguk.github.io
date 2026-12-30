@@ -143,20 +143,26 @@ def filter_page(html, now, stories=None, ids=None):
         if section == "productions-to-watch":
             continue
         value = attrs.get(CUTOFF_KEY)
+        known_application_deadline = False
         if CUTOFF_KEY not in attrs:
             id_ = attrs.get("id")
-            value = ids.get(id_) or LEGACY_ID.get(id_)
+            value = ids.get(id_)
+            known_application_deadline = value is not None
+            if value is None:
+                value = LEGACY_ID.get(id_)
             if value is None and "tile" in attrs.get("class", "").split():
                 source_paths = (m[1] for href in links if (m := STORY.fullmatch(href)))
                 value = next((stories[p] for p in source_paths if p in stories), None)
                 if value is None:
                     value = next((LEGACY_HREF[href] for href in links if href in LEGACY_HREF), None)
+                known_application_deadline = value is not None
         if value is None and CUTOFF_KEY not in attrs:
             continue
         if now >= cutoff(value):
             replacements.append((start, end, ""))
         elif CUTOFF_KEY not in attrs:
-            replacements.append((start, start + len(opening), opening[:-1] + f' {CUTOFF_KEY}="{value}">'))
+            marker = ' data-job-closing="true"' if known_application_deadline and attrs.get("data-job-kind") == "casting" and section == "paid-opportunities" else ""
+            replacements.append((start, start + len(opening), opening[:-1] + f' {CUTOFF_KEY}="{value}"' + marker + '>'))
             active_clock = True
         else:
             active_clock = True
@@ -171,7 +177,11 @@ def filter_page(html, now, stories=None, ids=None):
             counts["paid"]=counts.get("paid",0)+1
             if kind:
                 counts[kind]=counts.get(kind,0)+1
-        html = re.sub(r'(<span\b[^>]*data-job-count-for="([a-z-]+)"[^>]*>)\d*(</span>)',
+            if kind == "casting" and attrs.get("data-job-closing") == "true" and CUTOFF_KEY in attrs:
+                remaining = cutoff(attrs[CUTOFF_KEY]) - now
+                if timedelta(0) < remaining <= timedelta(hours=48):
+                    counts["closing48"] = counts.get("closing48", 0) + 1
+        html = re.sub(r'(<span\b[^>]*data-job-count-for="([a-z0-9-]+)"[^>]*>)\d*(</span>)',
                       lambda m: m[1] + str(counts.get(m[2], 0)) + m[3], html)
     if 'data-voice-rendered="true"' in html:
         active_voice = [attrs for _, _, _, attrs, _, _ in ArticleRanges(html).articles

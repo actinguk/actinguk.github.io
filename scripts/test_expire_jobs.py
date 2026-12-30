@@ -81,6 +81,31 @@ class JobsExpiryTests(unittest.TestCase):
             self.assertNotIn("<h3>MANUAL</h3>", closed)
             self.assertIn("<h3>NEWER</h3>", closed)
 
+    def test_closing48_build_count_only_verified_open_casting_deadline(self):
+        raw = '<html><body><section id="paid-opportunities"><span data-job-count-for="closing48"></span>'
+        def card(kind, id_, end, marker):
+            attr = (' data-job-expires="'+end+'"') if end else ''
+            attr += ' data-job-closing="true"' if marker else ''
+            return f'<article class="tile" id="{id_}" data-job-kind="{kind}"{attr}></article>'
+        raw += card("casting","at-boundary","2027-07-06T10:00:00Z",True)
+        raw += card("casting","too-far","2027-07-06T10:00:01Z",True)
+        raw += card("casting","expired","2027-07-04T10:00:00Z",True)
+        raw += card("job","offstage","2027-07-05T10:00:00Z",True)
+        raw += card("casting","review-cutoff","2027-07-05T10:00:00Z",False)
+        raw += card("casting","undated","",False)
+        raw += card("casting","manual-published","",False)
+        raw += '</section></body></html>'
+        now=cutoff("2027-07-04T10:00:00Z")
+        out=filter_page(raw,now,ids={"manual-published":date_cutoff("2027-07-04")})
+        self.assertIn('data-job-count-for="closing48">2<',out)
+        self.assertIn('id="manual-published" data-job-kind="casting" data-job-expires="2027-07-04T23:00:00Z" data-job-closing="true"',out)
+        self.assertNotIn('id="expired"',out)
+        self.assertIn('id="undated"',out)
+        self.assertEqual(filter_page(out,now),out)
+        # Both UTC and local clocks describe the same real instant, including BST.
+        local=now.astimezone(ZoneInfo("Europe/London"))
+        self.assertEqual(filter_page(raw,local,ids={"manual-published":date_cutoff("2027-07-04")}),out)
+
     def test_updates_every_edition_but_not_unrelated_routes(self):
         with tempfile.TemporaryDirectory() as d:
             work = Path(d)

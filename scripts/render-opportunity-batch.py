@@ -295,7 +295,10 @@ def render_card(x, locale, translations, copy, checked, original=None):
         details=f'<p>{esc(loc)}</p><p>{esc(summary)}</p>{button}'
         added=x.get("added",checked)
         if date:details+=f'<p class="opportunity-added">{esc(ADDED[locale])}: <time datetime="{added}">{esc(date_label(added,locale))}</time></p>'
-    return (f'<article class="tile opportunity-card" id="{esc(x["id"])}" data-job-expires="{expiry}" data-job-expiry-kind="{expiry_kind}" data-job-kind="{esc(x["kind"])}">'
+    # An expiryOverride may be an internal review date or a filming-date cutoff.
+    # Only an explicitly advertised application deadline is eligible for urgency.
+    closing = ' data-job-closing="true"' if x["kind"] == "casting" and date and not x.get("event") and "expiryOverride" not in x else ""
+    return (f'<article class="tile opportunity-card" id="{esc(x["id"])}" data-job-expires="{expiry}" data-job-expiry-kind="{expiry_kind}" data-job-kind="{esc(x["kind"])}"{closing}>'
             '<details class="opportunity-details"><summary>'
             f'<span class="opportunity-head"><strong>{esc(title)}</strong><span> · {esc(organization)}</span></span>'
             f'<span class="opportunity-meta">{esc(pay_label(x,locale))} <span aria-hidden="true">·</span> {deadline}</span>'
@@ -354,7 +357,18 @@ def transform(s, data, locale, pack, copy, now):
     count_separator = "：" if locale in {"ja", "zh-cn"} else "&thinsp;:&nbsp;" if locale == "fr" else ":&nbsp;"
     aliases=''.join(f'<span id="{id}" class="opportunity-anchor"></span>' for id in ("current-auditions","industry-jobs","additional-casting","additional-paid-jobs"))
     filters='<div class="opportunity-filters" data-job-filters hidden role="group" aria-label="'+esc(labels[1])+'">'
-    for kind,label in (("paid",board_title),("casting",labels[0]),("job",offstage)):
+    urgent={
+      "en":"Casting closing within 48 hours",
+      "de":"Castings mit Frist in den nächsten 48 Stunden",
+      "fr":"Auditions : clôture sous 48 h",
+      "es":"Audiciones que cierran en 48 horas",
+      "it":"Audizioni in scadenza entro 48 ore",
+      "uk":"Кастинги, що закриваються протягом 48 годин",
+      "ja":"48時間以内に締め切るオーディション",
+      "ko":"48시간 이내 마감 오디션",
+      "zh-cn":"48小时内截止的试镜",
+    }[locale]
+    for kind,label in (("paid",board_title),("casting",labels[0]),("job",offstage),("closing48",urgent)):
         filters+=f'<button type="button" data-job-filter="{kind}" aria-pressed="{str(kind=="paid").lower()}" aria-controls="paid-opportunity-grid">{esc(label)}{count_separator}<span data-job-count-for="{kind}"></span></button>'
     filters+='</div>'
     cast_text=CARD.sub('',cast[0])

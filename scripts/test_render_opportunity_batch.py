@@ -73,8 +73,24 @@ class CompactJobsTests(unittest.TestCase):
             with self.subTest(locale=locale):
                 out=app.transform(self.doc,{"checked":"2026-12-13","records":[]},locale,{},{}, "2026-12-13T15:00:00Z")
                 sep="：" if locale in {"ja","zh-cn"} else "&thinsp;:&nbsp;" if locale=="fr" else ":&nbsp;"
-                self.assertEqual(out.count(sep+'<span data-job-count-for='),3)
+                self.assertEqual(out.count(sep+'<span data-job-count-for='),4)
+                self.assertIn('data-job-filter="closing48" aria-pressed="false"',out)
                 self.assertIn(sep+'<span class="opportunity-total" data-job-count-for=',out)
+    def test_only_real_casting_application_deadlines_are_marked_urgent(self):
+        real=dict(self.r,kind="casting")
+        self.assertIn('data-job-closing="true"',app.render_card(real,"en",{},{},"2026-12-13"))
+        date_only=dict(real,time=None)
+        out=app.render_card(date_only,"en",{},{},"2026-12-13")
+        self.assertIn('data-job-closing="true"',out)
+        self.assertIn('data-job-expires="2027-06-08T23:00:00Z"',out)
+        self.assertNotIn('23:00',out.split('</summary>',1)[0].split('data-job-closing="true"',1)[1])
+        for r in (dict(real,date=None,time=None), dict(real,event=True),
+                  dict(real,expiryOverride="2027-06-07T00:00:00Z"),
+                  dict(real,date=None,time=None,expiryOverride="2027-06-07T00:00:00Z"),
+                  dict(real,kind="job"),dict(real,kind="participation")):
+            with self.subTest(r=r):
+                self.assertNotIn('data-job-closing=',app.render_card(r,"en",{},{},"2026-12-13"))
+
     def test_only_explicit_localized_notice_skips_board_renderer(self):
         doc = '<html lang="fr" data-au-jobs-unavailable="true"><head></head><body>Notice</body></html>'
         args = ({"checked":"2026-12-15","records":[]},)

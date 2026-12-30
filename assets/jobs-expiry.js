@@ -11,6 +11,15 @@
   const empty = document.getElementById('paid-filter-empty');
   const buttons = filterBar ? [...filterBar.querySelectorAll('button[data-job-filter]')] : [];
   let filter = 'paid';
+  const URGENT_WINDOW = 48 * 60 * 60 * 1000;
+  const hasUrgentFilter = buttons.some(button => button.getAttribute('data-job-filter') === 'closing48');
+  const hasClosingDeadline = item => item.getAttribute('data-job-kind') === 'casting' &&
+    item.getAttribute('data-job-closing') === 'true';
+  function isClosingSoon(item, now) {
+    if (!hasClosingDeadline(item)) return false;
+    const remaining = Date.parse(item.getAttribute('data-job-expires')) - now;
+    return remaining > 0 && remaining <= URGENT_WINDOW;
+  }
   const voiceBoard = document.getElementById('voice-job-grid');
   const voiceBar = document.querySelector('[data-voice-filters]');
   const voiceEmpty = document.getElementById('voice-filter-empty');
@@ -41,15 +50,17 @@
     if (voiceBar) voiceBar.hidden = !voiceFilters.some(select => !select.closest('label')?.hidden);
   }
   for (const select of voiceFilters) select.addEventListener('change', updateVoice);
-  function updateBoard() {
+  function updateBoard(now) {
     if (!board) return;
     const active = [...board.querySelectorAll('article[data-job-kind]')];
-    const counts = {paid: active.length, casting: 0, job: 0};
+    const counts = {paid: active.length, casting: 0, job: 0, closing48: 0};
     let matches = 0;
     for (const item of active) {
       const kind = item.getAttribute('data-job-kind');
       if (kind === 'casting' || kind === 'job') counts[kind]++;
-      item.hidden = filter !== 'paid' && filter !== kind;
+      const urgent = isClosingSoon(item, now);
+      if (urgent) counts.closing48++;
+      item.hidden = filter === 'closing48' ? !urgent : filter !== 'paid' && filter !== kind;
       if (!item.hidden) matches++;
     }
     for (const count of document.querySelectorAll('[data-job-count-for]')) {
@@ -60,7 +71,7 @@
   }
   for (const button of buttons) button.addEventListener('click', () => {
     filter = button.getAttribute('data-job-filter');
-    updateBoard();
+    refresh();
   });
   if (filterBar) filterBar.hidden = false;
   function refresh() {
@@ -70,9 +81,16 @@
     for (const {element, cutoff} of jobs) {
       if (!element.isConnected) continue;
       if (now >= cutoff) element.remove();
-      else next = Math.min(next, cutoff);
+      else {
+        next = Math.min(next, cutoff);
+        // Refresh at the instant a published casting deadline enters the window.
+        // Review cutoffs and event times do not generate urgency.
+        if (hasUrgentFilter && board?.contains(element) && hasClosingDeadline(element) && cutoff - URGENT_WINDOW > now) {
+          next = Math.min(next, cutoff - URGENT_WINDOW);
+        }
+      }
     }
-    updateBoard();
+    updateBoard(now);
     updateVoice();
     if (Number.isFinite(next)) {
       // Chunk large delays to avoid the signed 32-bit setTimeout ceiling.

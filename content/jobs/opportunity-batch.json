@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "records": [
     {
       "id": "reallynice-seesaw",
@@ -889,7 +889,8 @@
       "summary": "The venue accepts rolling applications for casual freelance technicians. The stated base rate is £13.50 an hour plus paid breaks; shifts are not guaranteed.",
       "url": "https://southwarkplayhouse.co.uk/",
       "date": null,
-      "time": null
+      "time": null,
+      "expiryOverride": "2027-01-29T00:00:00Z"
     },
     {
       "id": "phosphoros-young-company",
@@ -1966,7 +1967,7 @@
       "date": null,
       "time": null,
       "added": "2026-12-20",
-      "expiryOverride": "2027-01-09T00:00:00Z"
+      "expiryOverride": "2027-01-06T00:00:00Z"
     },
     {
       "id": "rws-global-london-dancers-january-2027",
@@ -2214,7 +2215,7 @@
       "date": null,
       "time": null,
       "added": "2026-12-23",
-      "expiryOverride": "2027-01-14T00:00:00Z"
+      "expiryOverride": "2027-01-05T00:00:00Z"
     },
     {
       "id": "rc-signature-shows-london-jan-2027",
@@ -3085,7 +3086,8 @@
       "summary": "Seasonal PAYE performance contract ending November 2027, paying £12.71 an hour before deductions. Acting in an interactive adventure, costumed character work and puppetry. Applicants must be 18+, have UK right to work and pass an enhanced DBS check. No closing date stated. Direct advert currently unavailable; check Filey in the employer’s job list before applying.",
       "url": "https://jobs.haven.com/entertainment-cast",
       "date": null,
-      "time": null
+      "time": null,
+      "expiryOverride": "2027-01-29T00:00:00Z"
     },
     {
       "kind": "casting",
@@ -4182,11 +4184,11 @@
         "experience": "beginner",
         "ai": "unspecified",
         "pay": "Paid freelance contract; rate agreed individually",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-30",
         "sourceKind": "original",
         "roleCount": 1
       },
-      "expiryOverride": "2027-01-03T00:00:00Z"
+      "expiryOverride": "2027-01-06T00:00:00Z"
     },
     {
       "id": "goaudio-freelance-narrator",
@@ -4205,11 +4207,11 @@
         "experience": "professional",
         "ai": "licensed",
         "pay": "Paid per project; rate not stated",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2026-12-30",
         "sourceKind": "original",
         "recruitment": true
       },
-      "expiryOverride": "2027-01-03T00:00:00Z"
+      "expiryOverride": "2027-01-06T00:00:00Z"
     },
     {
       "id": "relay-fantasy-audiobooks",
@@ -5910,6 +5912,347 @@
       "date": "2027-01-17",
       "time": null,
       "added": "2026-12-29"
+    },
+    {
+      "id": "reinvent-children-of-destiny-cataclysm-s2-2027",
+      "kind": "casting",
+      "title": "Children of Destiny: Cataclysm – season 2 voices",
+      "organization": "re:INVENT Productions",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "The second season of the fantasy audio drama has 12 episodes. Open English-speaking roles include Ar Im (male young adult, US$100 for 67 lines) and Carol Dixon (female adult, LGBTQIA+ performer, US$75 for five lines); any accent accepted for both. Record two or three takes per line in ABCABC order. Free audition through Casting Call Club; other role rates vary and some conflict, so confirm terms. UK eligibility, recording location and AI usage terms are not stated. Deadline 18:00 CST on 30 January, 00:00 UK on 31 January.",
+      "url": "https://www.castingcall.club/projects/children-of-destiny-cataclysm-season-2?roles=all",
+      "date": "2027-01-31",
+      "time": "00:00",
+      "added": "2026-12-30",
+      "voice": {
+        "type": "audio-drama",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$100 for Ar Im; US$75 for Carol Dixon; other role rates vary",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 2
+      }
+    },
+    {
+      "id": "neat-autumn-touring-2027",
+      "kind": "participation",
+      "title": "Autumn 2027 small-scale touring programme",
+      "organization": "North East Arts Touring",
+      "location": "North East Scotland",
+      "summary": "Submit small-scale productions for rural venues between September and November 2027, with December considered for festive work. Propose an all-inclusive fee per performance meeting industry minimum pay rates; NEAT guarantees the agreed fee for booked performances. Selection is not guaranteed. Apply through the production portal.",
+      "url": "https://neatshows.org.uk/submission/",
+      "date": "2027-01-31",
+      "time": "23:59",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "contact-greater-manchester-incubator-2027",
+      "kind": "participation",
+      "title": "Greater Manchester Incubator artist development",
+      "organization": "Contact Theatre",
+      "location": "Greater Manchester",
+      "summary": "£2,000 towards theatre or live performance development, two weeks of studio theatre access with technical support, mentoring and a public sharing opportunity. For Global Majority and female-identifying artists or companies based in Greater Manchester. Apply by email with practice, idea, rationale and work examples. Maximum two A4 pages or five minutes of audio/video, excluding examples. Closing hour not stated.",
+      "url": "https://contactmcr.com/news/greater-manchester-incubator-call-out",
+      "date": "2027-01-11",
+      "time": null,
+      "added": "2026-12-30"
+    },
+    {
+      "id": "shotput-sidekick-cove-park-2027",
+      "kind": "participation",
+      "title": "Sidekick residency for artist pairs",
+      "organization": "Shotput / Cove Park",
+      "location": "Argyll and Bute, Scotland",
+      "summary": "£750 per artist, accommodation, meals and travel reimbursement (£400 cap for travel from outside Scotland). Apply as a pair who have not created work together before: one works in dance or movement and the other another discipline; at least one is Scotland-based. Available for 22nd–28th March 2027. No specific project output required; no visa sponsorship. Apply jointly via the organiser’s form.",
+      "url": "https://www.shotput.org/sidekick",
+      "date": "2027-01-15",
+      "time": "10:00",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tt-45979-body-double",
+      "kind": "casting",
+      "title": "Body double: mixed-heritage man, 5ft 9–5ft 11",
+      "organization": "Talent Talks",
+      "location": "London, likely Enfield",
+      "summary": "Mixed-heritage man aged 18–45, 5ft 9–5ft 11, athletic, medium or slim build. £350 for ten hours; fitting 11 January, filming 12 January 2027, likely Enfield (exact venue and call times TBC). Free profile permitted; commission 15% subscribed or 20% otherwise. Listed deadline 12 January, no time stated; apply before fitting.",
+      "url": "https://www.talenttalks.co.uk/audition/45979/",
+      "date": "2027-01-12",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-11T00:00:00Z"
+    },
+    {
+      "id": "tt-45978-body-double",
+      "kind": "casting",
+      "title": "Body double: White man, 5ft 11–6ft 1",
+      "organization": "Talent Talks",
+      "location": "London, likely Enfield",
+      "summary": "White man aged 18–45, 5ft 11–6ft 1, athletic, medium or slim build. £350 for ten hours; fitting 11 January, filming 12 January 2027, likely Enfield (exact venue and call times TBC). Free profile permitted; commission 15% subscribed or 20% otherwise. Listed deadline 12 January, no time stated; apply before fitting.",
+      "url": "https://www.talenttalks.co.uk/audition/45978/",
+      "date": "2027-01-12",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-11T00:00:00Z"
+    },
+    {
+      "id": "tt-45973-body-double",
+      "kind": "casting",
+      "title": "Body double: White man, 5ft 7–5ft 9",
+      "organization": "Talent Talks",
+      "location": "London, likely Enfield",
+      "summary": "White man aged 18–45, 5ft 7–5ft 9, athletic, medium or slim build. £350 for ten hours; fitting 11 January, filming 12 January 2027, likely Enfield (exact venue and call times TBC). Free profile permitted; commission 15% subscribed or 20% otherwise. Listed deadline 12 January, no time stated; apply before fitting.",
+      "url": "https://www.talenttalks.co.uk/audition/45973/",
+      "date": "2027-01-12",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-11T00:00:00Z"
+    },
+    {
+      "id": "tt-46017-body-double",
+      "kind": "casting",
+      "title": "Black woman for stand-in and body double",
+      "organization": "Talent Talks",
+      "location": "London",
+      "summary": "Black woman aged 18+, exactly 5ft 3. Pre-light stand-in 7 January (£175), body double 8 January 2027 (£275); both days required. Free-profile application; commission 15% subscribed or 20% otherwise. Listed deadline 8 January, no time stated; apply before first day.",
+      "url": "https://www.talenttalks.co.uk/audition/46017/",
+      "date": "2027-01-08",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-07T00:00:00Z"
+    },
+    {
+      "id": "tt-45957-comedy-single-women",
+      "kind": "casting",
+      "title": "Single women for filmed comedy",
+      "organization": "Talent Talks",
+      "location": "London, exact venue TBC",
+      "summary": "Real single women aged 18–50, confident on camera; £200 for about three hours. London venue and filming dates in 2027 TBC. Free-profile application; commission 15% subscribed or 20% otherwise. Listed deadline 10 January, no time stated.",
+      "url": "https://www.talenttalks.co.uk/audition/45957/",
+      "date": "2027-01-10",
+      "time": null,
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tt-45955-comedy-footballers",
+      "kind": "casting",
+      "title": "Single male footballers for filmed comedy",
+      "organization": "Talent Talks",
+      "location": "London, exact venue TBC",
+      "summary": "Genuine single male footballers aged 18–50; £200 for about three hours. London venue and filming dates in 2027 TBC. Free-profile application; commission 15% subscribed or 20% otherwise. Listed deadline 10 January, no time stated.",
+      "url": "https://www.talenttalks.co.uk/audition/45955/",
+      "date": "2027-01-10",
+      "time": null,
+      "added": "2026-12-30"
+    },
+    {
+      "id": "talent-talks-body-double-45985",
+      "kind": "casting",
+      "title": "Body double: White man, 6ft–6ft 2",
+      "organization": "Talent Talks",
+      "location": "London, likely Enfield",
+      "summary": "White man aged 18–45, 6ft–6ft 2, athletic or medium build. £350 for ten hours; fitting 11 January, filming 12 January 2027. Exact location and call times to be confirmed. Free-profile application; commission 15% for subscribed members or 20% otherwise. The deadline is listed as 12 January; apply before the fitting.",
+      "url": "https://www.talenttalks.co.uk/audition/45985/",
+      "date": "2027-01-12",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-11T00:00:00Z"
+    },
+    {
+      "id": "talent-talks-body-double-45981",
+      "kind": "casting",
+      "title": "Body double: White man, 5ft 9–5ft 11",
+      "organization": "Talent Talks",
+      "location": "London, likely Enfield",
+      "summary": "White man aged 18–45, 5ft 9–5ft 11, athletic, medium or slim build. £350 for ten hours; fitting 11 January, filming 12 January 2027. Exact location and call times to be confirmed. Free-profile application; commission 15% for subscribed members or 20% otherwise. The deadline is listed as 12 January; apply before the fitting.",
+      "url": "https://www.talenttalks.co.uk/audition/45981/",
+      "date": "2027-01-12",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-11T00:00:00Z"
+    },
+    {
+      "id": "uve-concert-of-the-year-2027",
+      "kind": "casting",
+      "title": "Feature film event attendees: women aged 31–70",
+      "organization": "Uni-versal Extras",
+      "location": "Central London",
+      "summary": "FAA rates, catering provided. Women aged 31–70, height 5ft 3–5ft 9, UK dress size 8–12; natural look with no visible tattoos or brightly dyed hair. Filming 18–20 January 2027. Deadline not stated. Activated agency profile required; advance annual listing fees £25–£30, free for eligible full-time students; 18% commission plus applicable VAT.",
+      "url": "https://universalextras.co.uk/jobs/concert-of-the-year/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-18T00:00:00Z"
+    },
+    {
+      "id": "uve-eye-for-detail-2027",
+      "kind": "casting",
+      "title": "TV clerical worker: men aged 20–60",
+      "organization": "Uni-versal Extras",
+      "location": "Rochdale",
+      "summary": "PACT/Equity rates, catering provided. Men aged 20–60, chest 36–39in; natural look with no visible tattoos or brightly dyed hair. Required fitting 5–8 January and filming 23 February 2027. Deadline not stated. Activated agency profile required; advance annual listing fees £25–£30, free for eligible full-time students; 18% commission plus applicable VAT.",
+      "url": "https://universalextras.co.uk/jobs/eye-for-detail/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-05T00:00:00Z"
+    },
+    {
+      "id": "vault-under-siege-voices-2027",
+      "kind": "casting",
+      "title": "Vault Under Siege – five male voice listings",
+      "organization": "Damremcsiu",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "Student game seeks adult male English voices across five role listings; two listings seek multiple performers. Four advertise £10 flat and the dispatcher £5 flat, despite the project overview stating £10. Payment in advance by PayPal or Steam gift card. British accents accepted. Includes profanity and fictional violence vocal efforts. Free audition; confirm UK eligibility, recording arrangements and AI/voice-use terms.",
+      "url": "https://www.castingcall.club/projects/korrvane-a-survival-game",
+      "date": "2027-01-17",
+      "time": "08:00",
+      "added": "2026-12-30",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "£5–10 flat per role",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 5
+      }
+    },
+    {
+      "id": "scorpious-voice-cast-2027",
+      "kind": "casting",
+      "title": "SCORPIOUS – five English voice listings",
+      "organization": "Artemis",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "Five paid English-language voice listings in an independent animation, at US$200 flat each: Tyson (British male), Lukas (Scottish male), Lizzy (Texan female), Riley (Australian female) and scientists (varied voices). Free audition. Confirm UK eligibility, recording arrangements, producer credentials and AI/voice-use terms before accepting.",
+      "url": "https://www.castingcall.club/projects/scorpious",
+      "date": "2027-02-12",
+      "time": "20:30",
+      "added": "2026-12-30",
+      "voice": {
+        "type": "animation",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$200 flat per role",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 5
+      }
+    },
+    {
+      "id": "searizen-episode-2-voices-2027",
+      "kind": "casting",
+      "title": "SEARIZEN: Episode 2 – Judas and lobby announcer voices",
+      "organization": "Fuse",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "Two paid English voices for the indie Roblox game: Judas, an older conversational male scientist (US$120/hour), and lobby announcer (US$20 flat). All English accents accepted for Judas. Free audition; UK eligibility, recording arrangements and AI/voice-use terms are not stated.",
+      "url": "https://www.castingcall.club/projects/searizen-episode-2",
+      "date": "2027-03-01",
+      "time": "20:00",
+      "added": "2026-12-30",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$120/hour Judas; US$20 flat announcer",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 2
+      }
+    },
+    {
+      "id": "beach-bomb-voices-2027",
+      "kind": "casting",
+      "title": "Beach Bomb – four game voices",
+      "organization": "Kit",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "Four paid English voices for an independent 3D adventure platformer: Shaine, Gino, Kwee and Seforia, all US$50/hour. Free audition. UK eligibility, recording arrangements and AI/voice-use terms are not stated; confirm the contract and production schedule.",
+      "url": "https://www.castingcall.club/projects/beach-bomb",
+      "date": "2027-03-01",
+      "time": "08:00",
+      "added": "2026-12-30",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$50 hourly",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 4
+      }
+    },
+    {
+      "id": "blind-spot-eight-percent-voices-2027",
+      "kind": "casting",
+      "title": "Blind Spot: Episode 1.1 – three US-English voice listings",
+      "organization": "Ivan / Blind Spot",
+      "location": "Online audition; native US English required; UK eligibility not stated",
+      "summary": "Three non-union adult (18+) voice listings for an animated web series: Dan US$60, Sen plus two child background voices by the same adult performer US$80, Kai US$60 flat. Native US English required. Dry mono PCM WAV, 48kHz/24-bit. Invoice payable within three business days after approval. AI-assisted visuals; contract prohibits voice training, cloning and TTS. Free audition; UK-based native US speakers should confirm eligibility and invoicing.",
+      "url": "https://www.castingcall.club/projects/blind-spot-episode-1-1-eight-percent-paid-4k-animated-web-series-16",
+      "date": "2027-01-04",
+      "time": "17:00",
+      "added": "2026-12-30",
+      "voice": {
+        "type": "animation",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$60–80 flat per role",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 3
+      }
+    },
+    {
+      "id": "baltic-multilingual-character-dubbing-2027",
+      "kind": "casting",
+      "title": "Multilingual character dubbing voices",
+      "organization": "Baltic Casting Agency",
+      "location": "Worldwide remote",
+      "summary": "Paid ongoing character dubbing in native-level Spanish (Spain), French (France), Italian or Mandarin Chinese. Record from home or a studio in your own country. Send two contrasting MP3 samples of about 30 seconds each, maximum 4 MB combined, with name, country and recording setup. No video. Rate, role count, AI and usage terms not stated. Closing time not published.",
+      "url": "https://www.stage32.com/jobs/400157/PAID-VOICEOVER-and-DUBBING-4-languages",
+      "date": "2027-01-06",
+      "time": null,
+      "added": "2026-12-30",
+      "voice": {
+        "type": "dubbing",
+        "mode": "remote",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "Paid; rate not published",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "recruitment": true
+      }
+    },
+    {
+      "id": "nia-the-dump-character-voice",
+      "kind": "casting",
+      "title": "The Dump – two comedy characters, one voice actor",
+      "organization": "NIA Production",
+      "location": "Remote; UK eligibility not stated",
+      "summary": "One performer voices both hosts of an animated YouTube comedy series, delivering broadcast-ready audio from a treated home studio. Episode-based contract pays up to US$10 per finished minute, depending on experience. Submit an unedited two-minute audition of both characters and a separate voice reel. Human voices required; AI used for animation and preview audio, voice training and cloning terms not stated. No deadline published.",
+      "url": "https://www.nia-production.com/careers/voiceactor-thedump/",
+      "date": null,
+      "time": null,
+      "added": "2026-12-30",
+      "voice": {
+        "type": "animation",
+        "mode": "remote",
+        "experience": "professional",
+        "ai": "unspecified",
+        "pay": "Up to US$10 per finished minute, depending on experience",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 1
+      },
+      "expiryOverride": "2027-01-06T00:00:00Z"
     }
   ]
 }

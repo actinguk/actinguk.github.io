@@ -2418,8 +2418,8 @@
       "organization": "New Road Theatricals",
       "location": "London (occasional hybrid)",
       "summary": "Fixed-term, £30,000 per year. Previous industry experience required; some evening and weekend work.",
-      "url": "https://www.newroadtheatricals.com/thetraitors",
-      "date": "2027-01-03",
+      "url": "https://www.newroadtheatricals.com/joinus",
+      "date": "2027-01-10",
       "time": "18:00"
     },
     {
@@ -5100,10 +5100,10 @@
       "title": "Overquill: The Unwriting – character voices",
       "organization": "PandaShock Games",
       "location": "Online audition; recording location and UK eligibility not stated",
-      "summary": "The developer advertises 18 named open parts plus a townsfolk ensemble slot for short English character lines (about 15–20 per part). One pickup round; PayPal on delivery. Most characters use American English, with British and Scottish accents among the options. The creator prohibits voice AI and training but discloses some AI artwork/music. Free account to audition; agreed terms and UK eligibility should be confirmed.",
+      "summary": "14 named parts plus the townsfolk ensemble close 7 January at 04:59 UK time. Mera, Varren, Ilsa and The Carter close separately on 31 January. Short English character lines (about 15–20 per part), one pickup round, PayPal on delivery; mostly American English with some British and Scottish options. Voice AI/training prohibited; some artwork/music uses AI. Free account; confirm UK eligibility and contract.",
       "url": "https://www.castingcall.club/projects/overquill-the-unwriting",
-      "date": "2027-01-31",
-      "time": "16:30",
+      "date": "2027-01-07",
+      "time": "04:59",
       "added": "2026-12-28",
       "voice": {
         "type": "game",
@@ -5111,9 +5111,9 @@
         "experience": "unspecified",
         "ai": "prohibited",
         "pay": "US$50–100 flat per role",
-        "verifiedOn": "2026-12-29",
+        "verifiedOn": "2026-12-30",
         "sourceKind": "original",
-        "roleCount": 18
+        "roleCount": 14
       }
     },
     {
@@ -6990,6 +6990,113 @@
         "verifiedOn": "2026-12-30",
         "sourceKind": "original",
         "roleCount": 5
+      }
+    },
+    {
+      "id": "talent-talks-body-double-46018",
+      "kind": "casting",
+      "title": "Stand-in and body double",
+      "organization": "Talent Talks",
+      "location": "London",
+      "summary": "Black woman aged 40–60, 5ft 3in tall. Both 7 January (pre-light, £175) and 8 January (£275) required. Free profile to apply; commission 15% for subscribed members or 20% otherwise. Advertised deadline 8 January; apply before the first shoot.",
+      "url": "https://www.talenttalks.co.uk/audition/46018/",
+      "date": "2027-01-08",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-07T00:00:00Z"
+    },
+    {
+      "id": "citizens-theatre-swing-technician-2027",
+      "kind": "job",
+      "title": "Swing Technician",
+      "organization": "Citizens Theatre",
+      "location": "Glasgow",
+      "summary": "Multi-skilled production team role; one-year fixed-term contract, £30,488 FTE.",
+      "url": "https://citz.co.uk/opportunities/working-with-us/role-swing-technician-2/",
+      "date": "2027-01-08",
+      "time": "12:00",
+      "added": "2026-12-30"
+    },
+    {
+      "id": "west-end-in-schools-dance-leaders-2027",
+      "kind": "job",
+      "title": "Dance workshop leaders",
+      "organization": "West End in Schools",
+      "location": "UK-wide",
+      "summary": "Freelance workshops for professional dancers and musical theatre performers; £165 per day or £100 per half-day. Training required. No published closing date; individual bookings not guaranteed.",
+      "url": "https://westendinschools.org.uk/recruitment/dancers",
+      "date": null,
+      "time": null,
+      "added": "2026-12-30"
+    },
+    {
+      "id": "global-grooves-creative-producer-2027",
+      "kind": "job",
+      "title": "Creative Producer (age 16–25)",
+      "organization": "Global Grooves",
+      "location": "Mossley",
+      "summary": "£105 per day, up to two days weekly (7.5 hours per day), 200 days over 18 months. Applicants aged 16–25. Advertised deadline 8 January at midnight; apply early because midnight wording is ambiguous.",
+      "url": "https://www.globalgrooves.org/get-involved/work-with-us/",
+      "date": "2027-01-08",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-01-08T00:00:00Z"
+    },
+    {
+      "id": "global-grooves-creative-careers-oldham-2027",
+      "kind": "participation",
+      "title": "Creative Careers Oldham placement programme",
+      "organization": "Global Grooves",
+      "location": "Oldham",
+      "summary": "Arts and cultural placements for people aged 16–25 from Oldham and nearby areas. £3,000 bursary for a 200-hour placement (equivalent £15 per hour); not a job vacancy. Advertised close 1 February at midnight; apply early.",
+      "url": "https://www.globalgrooves.org/whats-on/creative-careers-oldham-round-1/",
+      "date": "2027-02-01",
+      "time": null,
+      "added": "2026-12-30",
+      "expiryOverride": "2027-02-01T00:00:00Z"
+    },
+    {
+      "id": "dusked-haven-sama-cat-voice-2027",
+      "kind": "casting",
+      "title": "Dusked Haven – Sama the Cat",
+      "organization": "Dusked Haven creator",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "French-accented cat voice. US$50 flat; free account to audition. Recording location, UK eligibility and AI-use terms not stated; confirm before agreeing.",
+      "url": "https://www.castingcall.club/projects/dusked-haven-issue-1-casting-call",
+      "date": "2027-01-11",
+      "time": "17:00",
+      "added": "2026-12-30",
+      "voice": {
+        "type": "other",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$50 flat",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 1
+      }
+    },
+    {
+      "id": "pandashock-overquill-four-late-voice-2027",
+      "kind": "casting",
+      "title": "Overquill: The Unwriting – Mera, Varren, Ilsa and The Carter",
+      "organization": "PandaShock Games",
+      "location": "Online audition; recording location and UK eligibility not stated",
+      "summary": "Four named roles Mera, Varren, Ilsa and The Carter stay open until 31 January; other roles close 7 January at 04:59 UK time. Short English character lines (about 15–20 per part), one pickup round, PayPal on delivery. Voice AI/training prohibited; some artwork/music uses AI. Free account; confirm UK eligibility and contract.",
+      "url": "https://www.castingcall.club/projects/overquill-the-unwriting",
+      "date": "2027-01-31",
+      "time": "16:30",
+      "added": "2026-12-30",
+      "voice": {
+        "type": "game",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "prohibited",
+        "pay": "US$50–100 flat per role",
+        "verifiedOn": "2026-12-30",
+        "sourceKind": "original",
+        "roleCount": 4
       }
     }
   ]

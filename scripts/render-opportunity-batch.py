@@ -158,6 +158,10 @@ def pay_label(x, locale):
     reviewed_pay.update({'cc-london-age-18-30-music-biopic': {'en': 'Paid; rate not published', 'de': 'Bezahlt; Gage nicht veröffentlicht', 'fr': 'Rémunéré ; tarif non communiqué', 'es': 'Remunerado; tarifa no publicada', 'it': 'Retribuito; compenso non pubblicato', 'uk': 'Оплачувана робота; ставку не оприлюднено', 'ja': '有償・報酬未公表', 'ko': '유급·보수 미공개', 'zh-cn': '有偿；报酬未公布'}})
     if key=="summerhall-directors-showcase-2027": return "£840"
     if key=="summerhall-hbf-writing-residency-2027": return f"£350 / {labs[15]} + £1,100"
+    if key=="talent-talks-body-double-46018": return "£175 + £275"
+    if key=="citizens-theatre-swing-technician-2027": return "£30,488 (FTE)"
+    if key=="west-end-in-schools-dance-leaders-2027": return f"£165 / {labs[14]} · £100"
+    if key=="global-grooves-creative-careers-oldham-2027": return "£3,000"
     if key in reviewed_pay: return reviewed_pay[key][locale]
     if key in {"death-note-barbican-head-sound-2027","death-note-barbican-head-wham-2027","death-note-barbican-head-video-2027"}:
         return "£50,000+"

@@ -72,7 +72,7 @@ def render(model,p,locale,html_lang,ready_article_html):
             run=c['run' if a else 'until'].format(span=span)
             ev[route]=(row,'<article class="tile"><span class="eyebrow">'+escape(venue)+' · '+escape(category)+'</span><h3><a href="'+escape(route)+'">'+escape(head)+'</a></h3><p>'+escape(deck)+'</p><p>'+escape(run)+'</p><p><a href="'+escape(j[1])+'" target="_blank" rel="noopener noreferrer">'+escape(c['production'])+'</a></p></article>')
     # Independently verify the group semantics (including monthly/year rollover).
-    for name, pred in [('wk',lambda a,z:bool(a and a<=end)),('later',lambda a,z:bool(a and a>end)),('unknown',lambda a,z:not a),('opening',lambda a,z:bool(a and d<=a<=end)),('closing',lambda a,z:z<=end and (not a or a<=end))]:
+    for name, pred in [('wk',lambda a,z:bool(a and a<=end)),('later',lambda a,z:bool(a and a>end)),('unknown',lambda a,z:not a),('opening',lambda a,z:bool(a and d<=a<=end)),('closing',lambda a,z:bool(a and a<=end and z<=end))]:
         expected={k for k,(e,_) in ev.items() if pred(strict_date(e['startDate']) if e.get('startDate') else None,strict_date(e['endDate']))}
         if expected!={e['url'] for e in model[name]}: raise ValueError('inconsistent schedule group: '+name)
     def E(k):return escape(c[k])
@@ -80,12 +80,14 @@ def render(model,p,locale,html_lang,ready_article_html):
     def grid(g,e):
         return '<div class="links-grid">'+''.join(ev[r['url']][1] for r in model[g])+'</div>' if model[g] else f'<p>{E(e)}</p>'
     span=p['range'].format(start=fmt(d,p),end=fmt(end,p))
-    def view(id,k,window,g,e,extra=''):
-        return f'<section id="{id}" class="calendar-view" aria-labelledby="{id}-title"><h2 id="{id}-title">{E(k)}</h2><p>{escape(window)}</p>{grid(g,e)}{extra}</section>'
-    extras=''.join('<h3>'+E(k)+'</h3>'+grid(k,'weekEmpty') for k in ('later','unknown') if model[k])
-    views=view('this-week','weekHead',span+'.','wk','weekEmpty',extras)+view('opening-soon','opening',c['openingWindow'].format(span=span),'opening','openingEmpty')+view('last-chance','closing',c['closingWindow'].format(span=span),'closing','closingEmpty')
+    def view(id,k,window,g,e):
+        intro=f'<p>{escape(window)}</p>' if window else ''
+        return f'<section id="{id}" class="calendar-view" aria-labelledby="{id}-title"><h2 id="{id}-title">{E(k)}</h2>{intro}{grid(g,e)}</section>'
+    extra_groups=(('opening-later','later'),('other-current-coverage','unknown'))
+    extras=''.join(view(id,k,'',k,'weekEmpty') for id,k in extra_groups if model[k])
+    views=view('this-week','weekHead',span+'.','wk','weekEmpty')+view('opening-soon','opening',c['openingWindow'].format(span=span),'opening','openingEmpty')+view('last-chance','closing',c['closingWindow'].format(span=span),'closing','closingEmpty')+extras
     nav=link('/news/','industry')+link('/london-fringe-theatre/','fringe')+link('/casting/','casting')+link('/follow/','follow')
-    jump=link('#this-week','week')+link('#opening-soon','opening')+link('#last-chance','closing')
+    jump=link('#this-week','week')+link('#opening-soon','opening')+link('#last-chance','closing')+''.join(link('#'+id,k) for id,k in extra_groups if model[k])
     return f'''<!doctype html>
 <html lang="{escape(html_lang)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E('title')} | Acting UK</title><meta name="description" content="{E('description')}"><link rel="canonical" href="https://actinguk.com{ROUTE}"><meta name="robots" content="index,follow,max-image-preview:large"><link rel="stylesheet" href="/assets/article.css"><link rel="stylesheet" href="/assets/fringe-calendar.css"><link rel="alternate" type="application/rss+xml" title="Acting UK News" href="/rss.xml"></head><body>{link('#main','skip')}<header><div class="wrap nav"><a class="logo" href="/">Acting<span> UK</span></a><nav class="navlinks">{nav}</nav></div></header><main class="wrap" id="main"><nav class="crumb">{link('/','home')} › <span aria-current="page">{E('title')}</span></nav><section class="hero"><span class="eyebrow">{E('section')}</span><h1>{E('title')}</h1><p class="lead">{E('description')}</p></section><section class="section"><nav class="calendar-links" aria-label="{E('quick')}">{jump}</nav><p>{link('/guides/actor-calendar/','ukCalendar')}</p><p>{E('warning')}</p><div class="calendar-views">{views}</div><p>{link('/london-fringe-theatre/','allCoverage')}</p></section></main><footer class="wrap footer"><a class="logo" href="/">Acting<span> UK</span></a><div>{link('/editorial-policy/','policy')} · {link('/contact/','contact')} · {link('/follow/','follow')}</div></footer></body></html>
 '''.replace('<a href="#main">','<a class="skip" href="#main">',1)

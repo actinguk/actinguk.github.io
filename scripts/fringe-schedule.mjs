@@ -9,7 +9,7 @@ export function fringeSchedule(rows,day){
  const theatre=rows.filter(x=>x.url.startsWith("/london-fringe-theatre/")&&isDate(x.endDate)&&x.endDate>=day&&(!x.startDate||(isDate(x.startDate)&&x.startDate<=x.endDate))&&https(x.source)&&x.venue).sort((a,b)=>a.endDate.localeCompare(b.endDate)||a.title.localeCompare(b.title));
  const wk=theatre.filter(x=>x.startDate&&x.startDate<=end),later=theatre.filter(x=>x.startDate&&x.startDate>end).sort((a,b)=>a.startDate.localeCompare(b.startDate)),unknown=theatre.filter(x=>!x.startDate);
  const opening=wk.filter(x=>x.startDate>=day).sort((a,b)=>a.startDate.localeCompare(b.startDate));
- const closing=theatre.filter(x=>x.endDate<=end&&(!x.startDate||x.startDate<=end));
+ const closing=wk.filter(x=>x.endDate<=end);
  return {schema:1,day,end,wk,later,unknown,opening,closing};
 }
 export function publicEditorialRows(index, day){

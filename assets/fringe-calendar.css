@@ -10,5 +10,7 @@
   main:not(:has(.calendar-view:target)) .calendar-links a[href="#this-week"],
   main:has(#this-week:target) .calendar-links a[href="#this-week"],
   main:has(#opening-soon:target) .calendar-links a[href="#opening-soon"],
-  main:has(#last-chance:target) .calendar-links a[href="#last-chance"]{background:#163647;color:#fff}
+  main:has(#last-chance:target) .calendar-links a[href="#last-chance"],
+  main:has(#opening-later:target) .calendar-links a[href="#opening-later"],
+  main:has(#other-current-coverage:target) .calendar-links a[href="#other-current-coverage"]{background:#163647;color:#fff}
 }

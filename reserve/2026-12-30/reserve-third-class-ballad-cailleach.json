@@ -1,0 +1,62 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "verifiedOn": "2026-12-30",
+    "publishFrom": "2026-12-31",
+    "expiresOn": "2027-01-03",
+    "category": "Theatre preview",
+    "slug": "third-class-titanic-russell-lucas-brockley-jack-2027",
+    "title": "Third Class puts an overlooked Titanic survivor centre stage in Brockley",
+    "description": "Russell Lucas’s solo drama examines Edward Dorking’s journey from passenger to survivor and vaudeville storyteller.",
+    "subjectKey": "production:third-class-titanic-russell-lucas-2027",
+    "developmentKey": "jack-studio-january-engagement",
+    "source": "https://brockleyjack.co.uk/jackstudio-entry/third-class-a-titanic-story/",
+    "venue": "Jack Studio Theatre, Brockley",
+    "startDate": "2027-01-26",
+    "endDate": "2027-01-30",
+    "paragraphs": [
+      "The Titanic has inspired countless retellings, but Third Class: A Titanic Story approaches the familiar history through a less familiar passenger. At the Jack Studio Theatre in Brockley, writer and performer Russell Lucas presents a solo drama based on Edward Dorking, who was openly gay and embarked on the ship on 10th April 1912. According to the venue’s synopsis, his parents arranged the passage in the hope that relatives in America would change him. The play follows his survival and the life he made afterwards.",
+      "Dorking subsequently told his story on the American vaudeville circuit, and the production explores why a survivor might feel compelled to speak about the unequal attention paid to passengers of different social classes. Lucas combines several kinds of stage language, including physical performance, projected material and music, alongside historical research. The challenge for a solo actor is not simply to recount events but to distinguish the person who experienced them from the performer who later chose how to present them.",
+      "The engagement runs from 26th to 30th January 2027 at 7.30pm, with a post-show conversation with Lucas on 27th January. The theatre lists a running time of 70 minutes without an interval, an age recommendation of 14 and over and an advisory for adult themes. For performers developing historical solo work, the conversation offers a potentially useful opportunity to hear how the writer and actor approached a complex individual within a story audiences may think they already know."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Brockley_Jack%2C_Brockley%2C_SE4_%282289060198%29.jpg",
+      "alt": "Archive exterior photograph of the Brockley Jack pub and theatre, 2008",
+      "credit": "Ewan Munro / Wikimedia Commons, archive venue photograph (2008), CC BY-SA 2.0; not a production still",
+      "source": "https://commons.wikimedia.org/wiki/File:Brockley_Jack,_Brockley,_SE4_(2289060198).jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 2560,
+      "height": 1920
+    }
+  },
+  {
+    "section": "london-fringe-theatre",
+    "verifiedOn": "2026-12-30",
+    "publishFrom": "2026-12-31",
+    "expiresOn": "2027-01-03",
+    "category": "Theatre preview",
+    "slug": "ballad-of-cailleach-erinn-mcdonnell-union-theatre-2027",
+    "title": "A new folk musical finds its winter landscape beneath Southwark’s railway arches",
+    "description": "Erinn McDonnell’s The Ballad of Cailleach brings an Irish family story and live musical textures to the Union Theatre on 30th and 31st January.",
+    "subjectKey": "production:ballad-of-cailleach-erinn-mcdonnell-2027",
+    "developmentKey": "union-theatre-january-engagement",
+    "source": "https://uniontheatre.biz/show/the-ballad-of-cailleach/",
+    "venue": "Union Theatre, Southwark",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-31",
+    "paragraphs": [
+      "A particularly hard winter becomes the setting for The Ballad of Cailleach, an original folk musical by Erinn McDonnell at the Union Theatre in Southwark. The story takes place in Roscommon, Ireland, during the 1920s, where a young woman called Aíne and her family contend with the season’s upheavals. The venue’s account suggests a world in which personal loss and the mythology of the surrounding woodland are closely entangled.",
+      "The production’s company list names Ellie Smith as Aíne, Chloe Puchert as Aoife, Erin Elliott as Ríona and Fiadh, and Sebastion Rudd as Aiden. The musical line-up includes Teresa Garcia Ribeiro on cello, percussionist Oliver Spicer and McDonnell on guitar. That combination of dramatic characters and named musicians makes the piece an interesting prospect for actors interested in the way musical narrative can operate on a small stage. A performer playing two roles, for instance, may be able to establish each character through a different physical rhythm or relationship with the score, rather than elaborate visual transformations.",
+      "The Union Theatre lists performances on 30th and 31st January 2027. Its published times include 7pm and 3pm on 31st January; the advertised running time is 80 minutes. Standard tickets are £8 and concessions £6. The compact engagement gives audiences a chance to encounter an original musical in a fringe setting, where intimate relationships and an acoustic musical vocabulary can be as much a part of the storytelling as the words."
+    ],
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Union_Theatre%2C_London.jpg",
+      "alt": "Archive photograph of the Union Theatre and Union Yard arches in Southwark, 2018",
+      "credit": "Jwslubbock / Wikimedia Commons, archive venue photograph (2018), CC BY-SA 3.0; not a production still",
+      "source": "https://commons.wikimedia.org/wiki/File:Union_Theatre,_London.jpg",
+      "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "width": 4032,
+      "height": 3024
+    }
+  }
+]

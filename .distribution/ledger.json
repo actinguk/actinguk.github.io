@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "4545861574692a3246dd5cba305db24e1ec3daa33939136cb2e25520b902dcd1",
+      "hash": "f556a203d5d5847a7cc4437906c37fc2edd475ca4f284fc04eceb08e79a0ed0b",
       "status": 200,
-      "at": "2026-12-29T18:07:35.524Z"
+      "at": "2026-12-30T15:15:59.931Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "b88087cb2aa68fc1a9a90fb6ac02e8e1b5079bf2b67a4b1ed325424bac543563",
+      "hash": "770b136bb713a1dd8f2d4f91e8187a20d46d62451560fd9f8492a84e4db202ab",
       "status": 200,
-      "at": "2026-12-29T18:07:35.524Z"
+      "at": "2026-12-30T15:15:59.931Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "9fb9d41ae3d67ebebd6314cde4938afcb7bd72a8a3ed6c38f2a630d5b4df09e1",
+      "hash": "980cb3d1f642e578e3fc108dbeffd96049640a5762a2fe907cadf445d08ae859",
       "status": 200,
-      "at": "2026-12-29T18:07:35.524Z"
+      "at": "2026-12-30T15:15:59.931Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "5678157e88e03ac3636432b56974ba841e0715630714b1b3e45e3723aa828667",
+      "hash": "e0a690ede1e42b2c62fe48a425b633bbc36cb83542e47e102b19d76c11cd9149",
       "status": 200,
-      "at": "2026-12-29T18:07:35.524Z"
+      "at": "2026-12-30T15:15:59.931Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "4211dbe3217ba58c6d200d38c95ee320a9a4551344f976a996385d2aba2a9e12",
+      "hash": "3a8ff34f516ed9b6a5af1a836935c6e3ebd9453501f6fcca4ff54f8bcc60fec5",
       "status": 200,
-      "at": "2026-12-29T09:41:42.837Z"
+      "at": "2026-12-30T15:15:59.931Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -2325,50 +2325,81 @@
       "hash": "7166fb4bff05e63d33385cc84d3a1838eaee81d56907cfda7237b7cddeb74158",
       "status": 200,
       "at": "2026-12-29T18:07:35.524Z"
+    },
+    "https://actinguk.com/news/snow-queen-laura-lindow-bristol-old-vic-2027.html": {
+      "hash": "bc43eb2f228f02e6b6f1ef8561d1d256ad776037843a2d62a7487ad27b57d9b9",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/news/mrs-browns-boys-four-part-glasgow-miniseries-2027.html": {
+      "hash": "36b8d0f194f191f2afca0bae93a28a1a175ed61c1b592292367ad4f1396e922e",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/process-of-satsui-barons-court-bilingual-2027.html": {
+      "hash": "246e931cbd893c39c2a9c467f563a9c57c14f483ceb5c1ca233c0dd8a8409ab8",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/news/hadestown-lyric-west-end-company-2027.html": {
+      "hash": "65af87c517ba95d5d4baf2c44afa1c6e3338a0b695e443e32dba08abb08034fd",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/news/em-dulson-theatr-clwyd-resident-director-2026.html": {
+      "hash": "49ad3caf11122cc1f3e7d3b035153e110778966cd2402d298aa6426ad179a54b",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/news/burlesque-manchester-homecoming-gracie-obrien-2027.html": {
+      "hash": "c92279febe7a37404eb330adc0f519f1b7cca293dfe319bba51365ce4440db32",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/news/british-regional-accents-acting-dialect-ai.html": {
+      "hash": "31b1174f9f4245a4b06aa8b7e214725dfa9896009a30d0984e5fa979a4e6ddb2",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/owen-oneill-yeah-like-that-happened-space-2027.html": {
+      "hash": "3557289a7db8ba50eaab8a23a2c044e022fd555326f10a55c05beaaaa80e1bbc",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/men-dont-blush-jose-parra-etcetera-2027.html": {
+      "hash": "83939f474834a092dfe2f7ae01795756478388623cc75c724c6b40a8c8e177a3",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/open-season-fifth-folio-golden-goose-2027.html": {
+      "hash": "692f872099261d639efd309f0d16c3e944c316f397c43294f61270962a8829cb",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/bulking-elena-wolfson-etcetera-wip-2027.html": {
+      "hash": "d05f86ef267f44689e77f2d70ed6c8104e5643afb6c312121bf98d81f7a345d2",
+      "status": 200,
+      "at": "2026-12-30T15:15:59.931Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "6571a162c32f65ec7d6f46ae8ae16f830bbdddf0b22b1f85c14cf11c91e44d8d",
+      "hash": "000781c2810d3b50909de7f82c28da3fb9014b4d0415ac628b3b5336db1bd1bf",
       "status": 204,
-      "at": "2026-12-29T18:07:36.560Z"
+      "at": "2026-12-30T15:16:00.925Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "4d770e70b1ff78a350c79adc5697e2f4c3d2f6da0e039b81a99fbf384ee1c73b",
+      "hash": "a849bb1f0d2e4d1dd94f1f04bd514e2163c58ce58c8e5e4657c96855cfa6a244",
       "status": 204,
-      "at": "2026-12-29T18:07:37.610Z"
+      "at": "2026-12-30T15:16:01.695Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "6cb8b6adc98fce2cb4004cfa94335bd23e740169b25fa160c14c6e45fc9d6188",
+      "hash": "a8c27e684795d6f291ab6fb98fdbdafcebede577bc97a030d66bc771fcfd5db5",
       "status": 204,
-      "at": "2026-12-29T18:07:38.886Z"
+      "at": "2026-12-30T15:16:02.781Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T04:01:02.630Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/barbican-theatre-open-lab-2027-applications.html"
-    },
-    {
-      "at": "2026-12-10T04:01:02.635Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/spencer-jones-dogs-soho-december-2026.html"
-    },
-    {
-      "at": "2026-12-10T04:01:02.657Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/jane-krakowski-oh-mary-trafalgar-december-2026.html"
-    },
-    {
-      "at": "2026-12-10T04:01:47.972Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/life-changing-southwark-players-december-2026.html"
-    },
     {
       "at": "2026-12-10T04:01:47.977Z",
       "service": "live",
@@ -4266,6 +4297,47 @@
     },
     {
       "at": "2026-12-29T18:07:38.886Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2026-12-30T15:15:59.930Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/snow-queen-laura-lindow-bristol-old-vic-2027.html",
+        "https://actinguk.com/news/mrs-browns-boys-four-part-glasgow-miniseries-2027.html",
+        "https://actinguk.com/london-fringe-theatre/process-of-satsui-barons-court-bilingual-2027.html",
+        "https://actinguk.com/news/hadestown-lyric-west-end-company-2027.html",
+        "https://actinguk.com/news/em-dulson-theatr-clwyd-resident-director-2026.html",
+        "https://actinguk.com/news/burlesque-manchester-homecoming-gracie-obrien-2027.html",
+        "https://actinguk.com/news/british-regional-accents-acting-dialect-ai.html",
+        "https://actinguk.com/london-fringe-theatre/owen-oneill-yeah-like-that-happened-space-2027.html",
+        "https://actinguk.com/london-fringe-theatre/men-dont-blush-jose-parra-etcetera-2027.html",
+        "https://actinguk.com/london-fringe-theatre/open-season-fifth-folio-golden-goose-2027.html",
+        "https://actinguk.com/london-fringe-theatre/bulking-elena-wolfson-etcetera-wip-2027.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/casting-opportunities/"
+      ]
+    },
+    {
+      "at": "2026-12-30T15:16:00.925Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2026-12-30T15:16:01.695Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2026-12-30T15:16:02.781Z",
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"

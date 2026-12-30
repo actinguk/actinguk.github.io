@@ -260,6 +260,28 @@ def render_card(x, locale, translations, copy, checked, original=None):
             styled=f'<p><a class="opportunity-apply"{attrs}>{esc(button_label)}</a></p>'
             details=details[:target.start()]+styled+details[target.end():]
         else:details+=button
+        # Retain source-critical details on editorial-derived cards.
+        if x["id"]=="talent-talks-biscuit-host-45954":
+            source_summary=x["summary"] if locale=="en" else copy.get(x["id"])
+            if not source_summary:
+                raise ValueError(f"Missing reviewed source details: {locale} {x['id']}")
+            details+=f'<p class="opportunity-source-detail">{esc(source_summary)}</p>'
+            if date and 'class="opportunity-added"' not in details:
+                added=x.get("added",checked)
+                details+=f'<p class="opportunity-added">{esc(ADDED[locale])}: <time datetime="{added}">{esc(date_label(added,locale))}</time></p>'
+        elif x["id"]=="camden-stages-of-change-producer":
+            caution={
+                "en":"The employer’s midnight wording is ambiguous; apply early.",
+                "de":"Die Formulierung des Arbeitgebers zu Mitternacht ist mehrdeutig; bewerben Sie sich frühzeitig.",
+                "fr":"La formulation de l’employeur concernant minuit est ambiguë ; postulez suffisamment tôt.",
+                "es":"La referencia del empleador a medianoche es ambigua; presenta tu solicitud con antelación.",
+                "it":"La formulazione del datore di lavoro relativa alla mezzanotte è ambigua; candidati in anticipo.",
+                "uk":"Формулювання роботодавця щодо опівночі неоднозначне; подавайте заявку завчасно.",
+                "ja":"募集元の「午前0時」という記載は曖昧なため、早めの応募を推奨します。",
+                "ko":"고용주의 자정 표기가 모호하므로 일찍 지원하는 것이 좋습니다.",
+                "zh-cn":"招聘方对午夜截止时间的表述不明确，建议尽早申请。"
+            }[locale]
+            details+=f'<p class="opportunity-source-detail">{esc(caution)}</p>'
     else:
         summary=x["summary"] if locale=="en" else copy.get(x["id"])
         if not summary:

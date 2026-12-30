@@ -33,6 +33,19 @@ class CompactJobsTests(unittest.TestCase):
         self.assertIn("Approved title",out)
         self.assertIn('src="/assets/original.jpg"',out)
         self.assertIn('class="opportunity-apply" href="https://example.org/original"',out)
+    def test_editorial_cards_preserve_source_critical_details(self):
+        original='<h3>Editorial title</h3><p>Editorial context.</p><p><a href="https://example.org/opening">Apply</a></p>'
+        r=dict(self.r,id="talent-talks-biscuit-host-45954",summary="Eligibility and commission terms.",added="2026-12-27")
+        en=app.render_card(r,"en",{},{},"2026-12-30",original)
+        self.assertIn("Editorial context.",en)
+        self.assertIn("Eligibility and commission terms.",en)
+        self.assertIn('datetime="2026-12-27"',en)
+        fr=app.render_card(r,"fr",{},{r["id"]:"Conditions et commission."},"2026-12-30",original)
+        self.assertIn("Conditions et commission.",fr)
+        r["id"]="camden-stages-of-change-producer"
+        en=app.render_card(r,"en",{},{},"2026-12-30",original)
+        self.assertIn("midnight wording is ambiguous",en)
+        self.assertIn("Editorial context.",en)
     def test_locale_details_and_local_money_unit(self):
         out=app.render_card(self.r,"fr",{"example-sound":"Régie son"},{"example-sound":"£625 par semaine."},"2026-12-13")
         self.assertIn("Régie son",out)

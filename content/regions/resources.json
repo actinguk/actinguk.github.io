@@ -1,0 +1,626 @@
+{
+  "uk": [
+    {
+      "name": "Equity",
+      "url": "https://www.equity.org.uk/get-involved/find-your-branch",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_membership"
+    },
+    {
+      "name": "BFI NETWORK",
+      "url": "https://www.bfi.org.uk/get-funding-support/bfi-network/connect-with-bfi-network",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "UK Theatre",
+      "url": "https://uktheatre.org/jobs/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    }
+  ],
+  "london": [
+    {
+      "name": "Camden People’s Theatre",
+      "url": "https://cptheatre.co.uk/Artist-Support",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "STAMP",
+      "url": "https://www.stamplondon.org/our-members",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_directory"
+    },
+    {
+      "name": "Film London Equal Access Network",
+      "url": "https://filmlondon.org.uk/skills/the-equal-access-network",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "United Agents",
+      "url": "https://www.unitedagents.co.uk/submission-guidelines/",
+      "kind": "agency",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_agent"
+    }
+  ],
+  "north-west": [
+    {
+      "name": "Screen Alliance North",
+      "url": "https://www.screenalliancenorth.co.uk/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "Liverpool Film Office",
+      "url": "https://liverpoolfilmoffice.tv/production-guide/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_directory"
+    },
+    {
+      "name": "Equity",
+      "url": "https://www.equity.org.uk/get-involved/find-your-branch",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_membership"
+    }
+  ],
+  "manchester": [
+    {
+      "name": "HOME",
+      "url": "https://www.homemcr.org/artist-opportunities-t7zc",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Royal Exchange Theatre",
+      "url": "https://www.royalexchange.co.uk/about-the-exchange/work-with-us/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    },
+    {
+      "name": "Equity Greater Manchester",
+      "url": "https://www.equity.org.uk/get-involved/find-your-branch/greater-manchester-branch",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_membership"
+    },
+    {
+      "name": "Alex Priestley Talent",
+      "url": "https://alexpriestleytalent.com/contact/",
+      "kind": "agency",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_agent"
+    }
+  ],
+  "liverpool": [
+    {
+      "name": "Everyman & Playhouse",
+      "url": "https://everymanplayhouse.com/for-artists/casting/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_casting"
+    },
+    {
+      "name": "Liverpool Film Office",
+      "url": "https://liverpoolfilmoffice.tv/production-guide/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_directory"
+    },
+    {
+      "name": "Theatremakers’ Newsletter",
+      "url": "https://everymanplayhouse.com/for-artists/theatremakers-newsletter/",
+      "kind": "news",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_news"
+    },
+    {
+      "name": "Meeting Points",
+      "url": "https://everymanplayhouse.com/for-artists/meeting-points/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_network"
+    }
+  ],
+  "west-midlands": [
+    {
+      "name": "Create Central Talent Hub",
+      "url": "https://www.createcentraluk.com/talenthub",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "Production Central WM",
+      "url": "https://productioncentralwm.com/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "West Midlands Combined Authority",
+      "url": "https://www.wmca.org.uk/news/cameras-set-to-roll-west-midlands-premieres-new-film-production-office-funded-by-the-mayor/",
+      "kind": "news",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_news"
+    }
+  ],
+  "birmingham": [
+    {
+      "name": "Birmingham Rep",
+      "url": "https://www.birmingham-rep.co.uk/about-us/jobs-vacancies/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    },
+    {
+      "name": "Birmingham Rep R&Ds",
+      "url": "https://www.birmingham-rep.co.uk/take-part/talent-development/r-and-ds/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Production Central WM",
+      "url": "https://productioncentralwm.com/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    }
+  ],
+  "yorkshire": [
+    {
+      "name": "Screen Yorkshire",
+      "url": "https://www.screenyorkshire.co.uk/about/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "Screen Yorkshire",
+      "url": "https://www.screenyorkshire.co.uk/production-support/crew-facilities-service/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_directory"
+    },
+    {
+      "name": "Screen Alliance North",
+      "url": "https://www.screenalliancenorth.co.uk/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    }
+  ],
+  "leeds": [
+    {
+      "name": "Leeds Playhouse",
+      "url": "https://www.leedsplayhouse.org.uk/for-artists/opportunities-events/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_casting"
+    },
+    {
+      "name": "Screen Yorkshire",
+      "url": "https://www.screenyorkshire.co.uk/jobs/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    },
+    {
+      "name": "Leeds Playhouse",
+      "url": "https://www.leedsplayhouse.org.uk/leeds-playhouse-appoints-lucy-casson-cdg-as-associate-casting-director/",
+      "kind": "news",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_news"
+    }
+  ],
+  "sheffield": [
+    {
+      "name": "Sheffield Theatres",
+      "url": "https://www.sheffieldtheatres.co.uk/for-artists/current-opportunities",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_casting"
+    },
+    {
+      "name": "Artist Café",
+      "url": "https://www.sheffieldtheatres.co.uk/for-artists/artist-cafe",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_workshops"
+    },
+    {
+      "name": "Sheffield City Council",
+      "url": "https://advertising.sheffield.gov.uk/filming-sheffield",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    }
+  ],
+  "north-east": [
+    {
+      "name": "North East Screen",
+      "url": "https://northeastscreen.org/about/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "North East Screen Bridge to Industry",
+      "url": "https://northeastscreen.org/crew-academy/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_workshops"
+    },
+    {
+      "name": "Screen Alliance North",
+      "url": "https://www.screenalliancenorth.co.uk/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    }
+  ],
+  "newcastle": [
+    {
+      "name": "Live Theatre",
+      "url": "https://www.live.org.uk/talent",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Northern Stage",
+      "url": "https://northernstage.co.uk/about-us/for-local-artists/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Newcastle Theatre Royal",
+      "url": "https://www.theatreroyal.co.uk/take-part/talent/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    }
+  ],
+  "east-midlands": [
+    {
+      "name": "Film Hub Midlands",
+      "url": "https://filmhubmidlands.org/about/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "In Good Company",
+      "url": "https://derbytheatre.co.uk/about-us/what-we-do/project-in-good-company/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Derby Theatre",
+      "url": "https://derbytheatre.co.uk/our-policies/casting/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_policy"
+    }
+  ],
+  "nottingham": [
+    {
+      "name": "Nottingham Playhouse",
+      "url": "https://nottinghamplayhouse.co.uk/about-us/jobs/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    },
+    {
+      "name": "Amplify",
+      "url": "https://nottinghamplayhouse.co.uk/for-artists/amplify/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "BFI NETWORK — Broadway",
+      "url": "https://www.broadway.org.uk/bfi-network",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "Nonsuch Studios",
+      "url": "https://www.nonsuchstudios.co.uk/creative/artists",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_workshops"
+    }
+  ],
+  "south-west": [
+    {
+      "name": "Film Hub South West",
+      "url": "https://watershed.co.uk/filmhub/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "Filming in England",
+      "url": "https://www.filminginengland.co.uk/regions/south-west/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "Film Hub South West",
+      "url": "https://watershed.co.uk/filmhub/news/film-hub-south-west-2025-26-reflections/",
+      "kind": "news",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_news"
+    }
+  ],
+  "bristol": [
+    {
+      "name": "Bristol Old Vic",
+      "url": "https://bristololdvic.org.uk/for-artists",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Bristol Film Office",
+      "url": "https://filmbristol.co.uk/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "Watershed",
+      "url": "https://www.watershed.co.uk/projects/film-hub-south-west",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    }
+  ],
+  "scotland": [
+    {
+      "name": "National Theatre of Scotland",
+      "url": "https://www.nationaltheatrescotland.com/for-artists/performers",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_casting"
+    },
+    {
+      "name": "Screen Scotland",
+      "url": "https://www.screen.scot/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_screen"
+    },
+    {
+      "name": "Brennan Artists",
+      "url": "https://www.brennanartists.com/what-we-do",
+      "kind": "agency",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_agent"
+    }
+  ],
+  "glasgow": [
+    {
+      "name": "Tron Theatre",
+      "url": "https://www.tron.co.uk/casting/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_casting"
+    },
+    {
+      "name": "Tron BUILD",
+      "url": "https://www.tron.co.uk/creative/build/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_workshops"
+    },
+    {
+      "name": "Brennan Artists",
+      "url": "https://www.brennanartists.com/what-we-do",
+      "kind": "agency",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_agent"
+    },
+    {
+      "name": "Glasgow Film Festival — Screen Scotland",
+      "url": "https://www.screen.scot/news/2026/december/glasgow-film-festival-reveals-2027-opening-gala",
+      "kind": "news",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_news"
+    }
+  ],
+  "edinburgh": [
+    {
+      "name": "Traverse Theatre",
+      "url": "https://www.traverse.co.uk/get-involved/artists-and-creatives/casting-information",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_casting"
+    },
+    {
+      "name": "Traverse Theatre",
+      "url": "https://www.traverse.co.uk/get-involved/artists-and-creatives",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Traverse Theatre",
+      "url": "https://www.traverse.co.uk/get-involved/bring-your-show-to-the-traverse",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    }
+  ],
+  "dundee": [
+    {
+      "name": "Dundee Rep",
+      "url": "https://dundeerep.co.uk/jobs",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    },
+    {
+      "name": "Dundee Rep",
+      "url": "https://dundeerep.co.uk/classes-courses",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_workshops"
+    },
+    {
+      "name": "TayScreen",
+      "url": "https://www.tayscreen.com/services",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_directory"
+    }
+  ],
+  "aberdeen": [
+    {
+      "name": "Aberdeen Arts Centre",
+      "url": "https://www.aberdeenartscentre.com/artist-development",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Ten Feet Tall Theatre",
+      "url": "https://www.tenfeettalltheatre.com/get-involved",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_workshops"
+    },
+    {
+      "name": "Aberdeen Performing Arts — Federation of Scottish Theatre",
+      "url": "https://www.scottishtheatre.org/members/profile/1158/aberdeen-performing-arts/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_directory"
+    }
+  ],
+  "wales": [
+    {
+      "name": "Creative Wales",
+      "url": "https://www.creative.wales/filming-wales/wales-production-directory",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_directory"
+    },
+    {
+      "name": "Creative Wales",
+      "url": "https://www.creative.wales/skills-and-talent/upskilling",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_workshops"
+    },
+    {
+      "name": "Creative Wales",
+      "url": "https://www.creative.wales/bang-post-production",
+      "kind": "news",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_news"
+    }
+  ],
+  "cardiff": [
+    {
+      "name": "Sherman Theatre",
+      "url": "https://www.shermantheatre.co.uk/artists/",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Wales Millennium Centre",
+      "url": "https://www.wmc.org.uk/what-we-do/our-building-and-people/careers-and-jobs",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    },
+    {
+      "name": "Chapter",
+      "url": "https://www.chapter.cymru/community/studios",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_directory"
+    }
+  ],
+  "northern-ireland": [
+    {
+      "name": "Arts Council of Northern Ireland",
+      "url": "https://artscouncil-ni.org/funding",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_funding"
+    },
+    {
+      "name": "Theatre and Dance NI",
+      "url": "https://theatreanddanceni.org/tdni-opportunities/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Theatre and Dance NI",
+      "url": "https://theatreanddanceni.org/invest-2026-27-artists-announced/",
+      "kind": "news",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_news"
+    },
+    {
+      "name": "Northern Ireland Screen",
+      "url": "https://northernirelandscreen.getgotjobs.co.uk/",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    }
+  ],
+  "belfast": [
+    {
+      "name": "Grand Opera House",
+      "url": "https://www.goh.co.uk/about-us/careers",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_jobs"
+    },
+    {
+      "name": "Lyric Theatre Belfast",
+      "url": "https://lyrictheatre.s3-assets.com/Casting-Policy-Lyric-Belfast.pdf",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_policy"
+    },
+    {
+      "name": "Accidental Theatre",
+      "url": "https://accidentaltheatre.co.uk/opportunities",
+      "kind": "theatre",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_development"
+    },
+    {
+      "name": "Tinderbox Theatre Company",
+      "url": "https://www.tinderbox.org.uk/play-school",
+      "kind": "network",
+      "verifiedOn": "2026-12-30",
+      "purpose": "purpose_workshops"
+    }
+  ]
+}

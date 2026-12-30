@@ -61,6 +61,8 @@ jobs:
           python3 scripts/affiliate_placements.py --site "$SITE_DIR"
           SITE_DIR="$SITE_DIR" node --test scripts/test_affiliate_placements.mjs
           python3 scripts/expire_jobs.py --source "$PWD" --site "$SITE_DIR"
+          python3 -m unittest discover -s scripts -p 'test_regional_opportunities.py'
+          python3 scripts/regional_opportunities.py --source "$PWD" --site "$SITE_DIR"
           python3 scripts/remove_public_sources.py --site "$SITE_DIR"
           python3 scripts/remove_public_sources.py --site "$SITE_DIR" --check
           node --test scripts/test_jobs_expiry_browser.test.mjs
@@ -72,6 +74,7 @@ jobs:
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ > /dev/null && break; sleep 1; done
           SITE_BASE=http://127.0.0.1:8765 node scripts/check_browser.mjs
           SITE_BASE=http://127.0.0.1:8765 node scripts/check_voice_launch_browser.mjs
+          SITE_BASE=http://127.0.0.1:8765 node scripts/check_regional_browser.mjs
           mkdir -p "$RUNNER_TEMP/affiliate-screens"
           SITE_BASE=http://127.0.0.1:8765 AFFILIATE_SCREENSHOTS="$RUNNER_TEMP/affiliate-screens" node scripts/check_affiliate_mobile.mjs
       - name: Upload actual rendered affiliate previews for editorial review

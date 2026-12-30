@@ -1,0 +1,190 @@
+{
+  "labels": {
+    "entry": "Esplora audizioni e lavori teatrali per regione",
+    "home": "Opportunità di recitazione per regione",
+    "parent": "Torna alla panoramica regionale",
+    "children": "Esplora le località",
+    "casting": "Opportunità retribuite per interpreti",
+    "offstage": "Lavori retribuiti dietro le quinte e in teatro",
+    "all_jobs": "Consulta tutte le offerte di lavoro e casting nel Regno Unito",
+    "cast_empty": "Al momento nel nostro catalogo non figurano opportunità retribuite per interpreti, aperte e verificate, in questa zona. Consulta le risorse locali ufficiali qui sotto e la bacheca nazionale per ampliare la ricerca.",
+    "offstage_empty": "Al momento nel nostro catalogo non figurano offerte di lavoro dietro le quinte, aperte e verificate, in questa zona. Consulta le risorse locali ufficiali qui sotto e la bacheca nazionale.",
+    "method": "Presentiamo una selezione delle opportunità attive del nostro catalogo nazionale verificato, in base alla località indicata nell'annuncio. Alcune riguardano audizioni, prove o tournée anziché un impiego con sede nella zona. Verifica le condizioni dell'organizzazione prima di candidarti. Per gli annunci a scadenza non definita indichiamo una data di nuova verifica editoriale, non una scadenza fissata dal datore di lavoro. L'elenco non è esaustivo.",
+    "resources": "Risorse locali ufficiali",
+    "theatre": "Teatro e produzione",
+    "agency": "Rappresentanza artistica",
+    "network": "Rete professionale",
+    "news": "Notizie e annunci",
+    "resource_note": "Questi collegamenti sono punti di partenza per la ricerca, non raccomandazioni né garanzie di audizioni, posti di lavoro o disponibilità delle agenzie. Segui le indicazioni aggiornate di ogni organizzazione per le candidature.",
+    "scope": "Aree attualmente coperte",
+    "updated": "Catalogo verificato",
+    "national": "Tutte le regioni del Regno Unito",
+    "more": "La bacheca nazionale può comprendere opportunità in altre località. Aggiungiamo pagine locali solo quando i dati consentono una copertura utile.",
+    "resource_scope": "Risorse verificate selezionate per questa zona",
+    "national_note": "Le pagine regionali integrano il registro nazionale. Un'opportunità può riguardare più aree se l'annuncio originale lo indica espressamente. Gli annunci nazionali e da remoto restano nella bacheca principale.",
+    "purpose_casting": "Canali ufficiali di casting",
+    "purpose_jobs": "Posti vacanti e selezioni teatrali",
+    "purpose_development": "Sviluppo artistico e bandi aperti",
+    "purpose_workshops": "Laboratori, formazione e networking artistico",
+    "purpose_agent": "Indicazioni per richiedere rappresentanza",
+    "purpose_screen": "Sostegno e networking nel settore audiovisivo",
+    "purpose_directory": "Elenco di produzione o degli iscritti",
+    "purpose_funding": "Finanziamenti e sostegno allo sviluppo",
+    "purpose_news": "Annunci e notizie del settore",
+    "purpose_policy": "Politica di casting pubblicata",
+    "purpose_network": "Rete professionale e sostegno tra colleghi",
+    "purpose_membership": "Sezione sindacale e assistenza agli iscritti"
+  },
+  "places": {
+    "uk": {
+      "name": "Regno Unito",
+      "title": "Opportunità di recitazione e lavoro teatrale per regione nel Regno Unito",
+      "description": "Esplora le opportunità di recitazione e lavoro teatrale per regione e città del Regno Unito, con annunci aperti verificati e risorse locali ufficiali.",
+      "intro": "Parti dai luoghi in cui puoi sostenere audizioni o lavorare. Esplora le nostre pagine regionali in Inghilterra, Scozia, Galles e Irlanda del Nord. Ogni pagina distingue le opportunità retribuite per interpreti dai lavori dietro le quinte e ti indirizza verso teatri locali, risorse di rappresentanza e notizie di settore."
+    },
+    "london": {
+      "name": "Londra",
+      "title": "Audizioni di recitazione e lavori teatrali a Londra",
+      "description": "Trova opportunità retribuite di recitazione e lavoro dietro le quinte a Londra, con risorse ufficiali locali di teatro, rappresentanza e settore.",
+      "intro": "Le opportunità londinesi spaziano dalle riprese pubblicitarie e dai casting audiovisivi al West End e ai teatri di dimensioni minori. Verifica se l'annuncio indica un'audizione a Londra, riprese entro la M25 o una tournée che inizia con prove nella capitale. Sono impegni diversi: un indirizzo londinese non garantisce che tutto il lavoro si svolga in città."
+    },
+    "north-west": {
+      "name": "Inghilterra nord-occidentale",
+      "title": "Audizioni di recitazione e lavori teatrali nell'Inghilterra nord-occidentale",
+      "description": "Esplora opportunità attuali e retribuite di recitazione e lavoro dietro le quinte nell'Inghilterra nord-occidentale, comprese Manchester e Liverpool, con risorse locali verificate.",
+      "intro": "Il Nord-Ovest comprende diversi centri di produzione. Usa le pagine di Manchester e Liverpool per ricerche mirate alle città e questa panoramica per gli annunci nel resto della regione, incluso il Lancashire. Verifica gli obblighi di viaggio e se l'annuncio indica una sede locale o un contratto di tournée."
+    },
+    "manchester": {
+      "name": "Manchester e Salford",
+      "title": "Casting e lavori teatrali a Manchester e Salford",
+      "description": "Consulta le opportunità retribuite di recitazione e teatro a Manchester e Salford, con risorse ufficiali locali di teatro e rappresentanza.",
+      "intro": "Gli annunci di Manchester e Salford possono riguardare produzioni audiovisive, tournée teatrali o spettacoli ed eventi in sedi locali. Includiamo le località indicate esplicitamente in entrambe le città; verifica l'indirizzo preciso di riprese, audizioni o prove invece di presumere che un impegno a Manchester sia nel centro cittadino."
+    },
+    "liverpool": {
+      "name": "Liverpool",
+      "title": "Casting e lavori teatrali a Liverpool",
+      "description": "Esplora opportunità retribuite e verificate di recitazione e lavoro dietro le quinte a Liverpool, oltre a teatri e risorse ufficiali del settore locale.",
+      "intro": "Usa questa pagina per gli annunci esplicitamente legati a Liverpool e per le risorse ufficiali del teatro e dell'industria cinematografica locali. Le riprese a Liverpool possono comportare anche prove costume o requisiti specifici per le comparse. Leggi le caratteristiche originali del ruolo e conferma le modalità di viaggio prima di impegnarti."
+    },
+    "scotland": {
+      "name": "Scozia",
+      "title": "Audizioni di recitazione e lavori teatrali in Scozia",
+      "description": "Esplora opportunità retribuite e verificate per interpreti e lavori teatrali in Scozia, con pagine di Glasgow ed Edimburgo e risorse ufficiali di settore.",
+      "intro": "Il settore della recitazione in Scozia comprende teatri cittadini, compagnie itineranti e progetti di comunità. La panoramica regionale include opportunità esplicitamente situate in Scozia oltre alle selezioni di Glasgow ed Edimburgo. Verifica nell'annuncio originale i requisiti di residenza locale e di viaggio, soprattutto quando una compagnia opera in più luoghi."
+    },
+    "glasgow": {
+      "name": "Glasgow",
+      "title": "Audizioni di recitazione e lavori teatrali a Glasgow",
+      "description": "Esplora le opportunità attuali di recitazione e teatro a Glasgow, le informazioni ufficiali delle sedi e le risorse di rappresentanza.",
+      "intro": "Il lavoro teatrale e audiovisivo a Glasgow comprende compagnie stabili e progetti itineranti. Un posto vacante a Glasgow può riguardare un ruolo tecnico o produttivo anziché interpretativo; le due categorie qui sotto restano separate. Verifica direttamente con l'agenzia i requisiti e le modalità aggiornate di candidatura."
+    },
+    "edinburgh": {
+      "name": "Edimburgo",
+      "title": "Audizioni di recitazione e lavori teatrali a Edimburgo",
+      "description": "Consulta le opportunità attuali di recitazione e teatro a Edimburgo, le risorse ufficiali delle sedi e gli annunci locali.",
+      "intro": "Edimburgo offre attività teatrale tutto l'anno oltre al lavoro durante i festival. La partecipazione a un festival non corrisponde necessariamente a un impiego retribuito di recitazione: questa pagina separa le opportunità retribuite e verificate e ti indirizza alle sedi e alle organizzazioni originali per programmi e bandi aggiornati."
+    },
+    "west-midlands": {
+      "name": "Midlands Occidentali",
+      "title": "Audizioni di recitazione e lavori teatrali nelle Midlands Occidentali",
+      "description": "Trova opportunità retribuite e verificate nelle Midlands Occidentali, compresa Birmingham, con risorse regionali ufficiali di teatro e audiovisivo.",
+      "intro": "Esplora le opportunità nelle Midlands Occidentali, comprese Birmingham e i centri produttivi vicini. Controlla la località precisa e se la candidatura richiede disponibilità locale o per una tournée. La pagina regionale comprende anche annunci al di fuori della selezione cittadina di Birmingham."
+    },
+    "birmingham": {
+      "name": "Birmingham",
+      "title": "Audizioni di recitazione e lavori teatrali a Birmingham",
+      "description": "Consulta opportunità retribuite e verificate di recitazione e teatro a Birmingham, sedi ufficiali e risorse regionali dell'audiovisivo.",
+      "intro": "Birmingham ospita teatri di produzione e attività del settore audiovisivo. Verifica se un annuncio riguarda un laboratorio, un'audizione, una prova o un incarico retribuito; le condizioni e gli impegni pratici sono diversi. Usa le risorse locali qui sotto per seguire i bandi ufficiali."
+    },
+    "yorkshire": {
+      "name": "Yorkshire e Humber",
+      "title": "Audizioni di recitazione e lavori teatrali nello Yorkshire e Humber",
+      "description": "Esplora opportunità retribuite e verificate per interpreti e dietro le quinte nello Yorkshire e Humber, comprese Leeds e Sheffield.",
+      "intro": "La regione dello Yorkshire e Humber ospita diversi centri produttivi e di tournée. Leeds e Sheffield hanno selezioni cittadine dedicate. Gli altri annunci regionali restano qui; controlla la località originale e gli obblighi di viaggio invece di presumere che l'etichetta regionale garantisca spostamenti brevi."
+    },
+    "leeds": {
+      "name": "Leeds",
+      "title": "Audizioni di recitazione e lavori teatrali a Leeds",
+      "description": "Consulta opportunità retribuite locali per interpreti e lavori teatrali a Leeds, con risorse ufficiali artistiche e audiovisive.",
+      "intro": "Gli annunci di Leeds possono riguardare teatro, danza, audiovisivo e sviluppo artistico. La bacheca retribuita qui sotto esclude i programmi di partecipazione non pagati. Consulta la fonte per verificare i materiali richiesti, i requisiti di candidatura e l'eventuale lavoro in altre località previsto dal contratto."
+    },
+    "sheffield": {
+      "name": "Sheffield",
+      "title": "Audizioni di recitazione e lavori teatrali a Sheffield",
+      "description": "Esplora casting e lavori dietro le quinte verificati a Sheffield, teatri locali e risorse regionali di settore.",
+      "intro": "Segui le organizzazioni teatrali e audiovisive locali per le opportunità a Sheffield. Se un annuncio indica una sede di prove o audizioni, potrebbe non descrivere l'intero incarico. La bacheca nazionale comprende anche ruoli in altre località dello Yorkshire o del Regno Unito."
+    },
+    "north-east": {
+      "name": "Inghilterra nord-orientale",
+      "title": "Audizioni di recitazione e lavori teatrali nell'Inghilterra nord-orientale",
+      "description": "Esplora opportunità retribuite e verificate di recitazione e lavoro dietro le quinte nell'Inghilterra nord-orientale, compresa Newcastle, con risorse regionali ufficiali.",
+      "intro": "Il Nord-Est dell'Inghilterra comprende diverse comunità teatrali e audiovisive locali. Questa panoramica include opportunità regionali al di fuori della selezione di Newcastle e lavori in più regioni espressamente indicati negli annunci. Controlla i requisiti di residenza locale, trasporto e tournée."
+    },
+    "newcastle": {
+      "name": "Newcastle upon Tyne",
+      "title": "Audizioni di recitazione e lavori teatrali a Newcastle",
+      "description": "Trova opportunità retribuite locali di recitazione e teatro a Newcastle upon Tyne e risorse ufficiali locali del teatro e del settore.",
+      "intro": "Le opportunità teatrali di Newcastle comprendono produzioni locali, compagnie itineranti, sviluppo artistico e lavoro dietro le quinte. Il programma generale per artisti di una sede non implica necessariamente un'audizione aperta e retribuita. Parti dagli annunci attuali e segui l'organizzazione originale per gli aggiornamenti."
+    },
+    "east-midlands": {
+      "name": "Midlands Orientali",
+      "title": "Audizioni di recitazione e lavori teatrali nelle Midlands Orientali",
+      "description": "Esplora opportunità retribuite e verificate di recitazione e lavoro dietro le quinte nelle Midlands Orientali, compresa Nottingham, con risorse regionali ufficiali.",
+      "intro": "Le Midlands Orientali comprendono diversi centri di produzione teatrale e audiovisiva. Consulta Nottingham per gli annunci cittadini e questa panoramica per le opportunità nel resto della regione. Per il lavoro in tournée, conferma l'itinerario completo e se alloggio o viaggio siano forniti."
+    },
+    "nottingham": {
+      "name": "Nottingham",
+      "title": "Audizioni di recitazione e lavori teatrali a Nottingham",
+      "description": "Consulta gli annunci attuali per interpreti e il lavoro dietro le quinte a Nottingham, le risorse teatrali e le informazioni di settore locali.",
+      "intro": "Le risorse teatrali e audiovisive di Nottingham sono utili per seguire sedi di produzione, formazione e sviluppo artistico. Gli annunci qui sotto riguardano opportunità retribuite verificate; consulta le risorse ufficiali per i nuovi bandi aperti e non presumere che ogni programma di sviluppo sia retribuito."
+    },
+    "south-west": {
+      "name": "Inghilterra sud-occidentale",
+      "title": "Audizioni di recitazione e lavori teatrali nell'Inghilterra sud-occidentale",
+      "description": "Esplora opportunità retribuite e verificate di recitazione e lavoro dietro le quinte nell'Inghilterra sud-occidentale, compresa Bristol, con risorse regionali ufficiali.",
+      "intro": "Il Sud-Ovest dell'Inghilterra comprende diversi centri teatrali e audiovisivi e sedi di spettacolo sulla costa. La pagina di Bristol è una selezione cittadina; la panoramica regionale copre altre località esplicitamente indicate. Verifica i trasporti rurali o costieri, le date dei contratti stagionali e le modalità di tournée."
+    },
+    "bristol": {
+      "name": "Bristol",
+      "title": "Audizioni di recitazione e lavori teatrali a Bristol",
+      "description": "Consulta le opportunità retribuite e verificate per interpreti e il lavoro teatrale a Bristol, oltre a teatri locali ufficiali e risorse del settore audiovisivo.",
+      "intro": "Bristol offre risorse teatrali, audiovisive e per spettacoli dal vivo. I ruoli possono essere legati a una sede di produzione locale o a un contratto di tournée fuori città. Verifica nell'annuncio originale dove e quando è richiesta la tua presenza e usa le risorse locali ufficiali per seguire i bandi attuali."
+    },
+    "wales": {
+      "name": "Galles",
+      "title": "Audizioni di recitazione e lavori teatrali in Galles",
+      "description": "Trova opportunità retribuite e verificate di recitazione e teatro in tutto il Galles, compresa Cardiff, con risorse ufficiali culturali e audiovisive.",
+      "intro": "Il Galles presenta contesti produttivi distinti in lingua inglese e gallese, oltre a comunità teatrali regionali. Questa panoramica comprende località gallesi esplicitamente indicate al di fuori di Cardiff oltre alla selezione della città. I requisiti linguistici, di presenza locale e di viaggio dipendono da ogni specifico annuncio."
+    },
+    "cardiff": {
+      "name": "Cardiff",
+      "title": "Audizioni di recitazione e lavori teatrali a Cardiff",
+      "description": "Consulta opportunità verificate per interpreti e lavori dietro le quinte a Cardiff, oltre a risorse ufficiali locali di teatro e audiovisivo.",
+      "intro": "Le risorse del teatro e dell'audiovisivo di Cardiff offrono accesso alla produzione e allo sviluppo locali. Alcune opportunità possono richiedere conoscenza del gallese; non presumere tale requisito se l'annuncio originale non lo indica. Gli annunci retribuiti qui sotto sono distinti dai programmi generali per artisti."
+    },
+    "northern-ireland": {
+      "name": "Irlanda del Nord",
+      "title": "Audizioni di recitazione e lavori teatrali in Irlanda del Nord",
+      "description": "Esplora opportunità retribuite e verificate di recitazione e lavoro dietro le quinte in Irlanda del Nord, compresa Belfast, con risorse ufficiali teatrali e audiovisive.",
+      "intro": "Il lavoro teatrale e audiovisivo in Irlanda del Nord comprende centri produttivi a Belfast e in altre località. La panoramica regionale include gli annunci collegati esplicitamente all'Irlanda del Nord; la pagina di Belfast offre una selezione più mirata. Verifica nella fonte originale viaggio, requisiti di lavoro ed eventuali accordi transfrontalieri."
+    },
+    "belfast": {
+      "name": "Belfast",
+      "title": "Audizioni di recitazione e lavori teatrali a Belfast",
+      "description": "Esplora casting e lavori teatrali verificati a Belfast, oltre a sedi locali ufficiali e risorse del settore audiovisivo.",
+      "intro": "Le organizzazioni teatrali e audiovisive di Belfast offrono notizie locali, sviluppo artistico e occasionali avvisi di casting. Un programma pubblico o la possibilità di iscriversi non sono garanzia di lavoro retribuito. I nostri annunci retribuiti attivi, quando disponibili, sono separati da queste risorse generali."
+    },
+    "dundee": {
+      "name": "Dundee",
+      "title": "Audizioni di recitazione e lavori teatrali a Dundee",
+      "description": "Consulta opportunità verificate per interpreti e lavori dietro le quinte a Dundee, teatri locali e risorse del settore scozzese.",
+      "intro": "Dundee ha una propria comunità teatrale e artistica, con lavori che possono anche portare in tournée fuori città. Controlla l'annuncio originale per le modalità di prove, produzione e viaggio. Segui le organizzazioni locali per nuovi lavori e sviluppo artistico, a prescindere dalla presenza di un'offerta retribuita attuale."
+    },
+    "aberdeen": {
+      "name": "Aberdeen",
+      "title": "Audizioni di recitazione e lavori teatrali ad Aberdeen",
+      "description": "Consulta opportunità retribuite e verificate per interpreti e lavori teatrali ad Aberdeen, informazioni ufficiali delle sedi e risorse di settore scozzesi.",
+      "intro": "Usa questa pagina cittadina per seguire le risorse teatrali locali di Aberdeen e gli eventuali annunci retribuiti verificati. Le produzioni cittadine e gli spettacoli itineranti hanno requisiti diversi. Verifica le istruzioni dell'organizzazione per le candidature e usa la pagina più ampia della Scozia per le opportunità altrove."
+    }
+  }
+}

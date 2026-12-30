@@ -179,6 +179,8 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_voice_sitemap.py'
           python3 scripts/voice_sitemap.py --site _site
           python scripts/expire_jobs.py --source . --site _site
+          python3 -m unittest discover -s scripts -p 'test_regional_opportunities.py'
+          python3 scripts/regional_opportunities.py --source . --site _site
       - name: Polish and validate the voice desk search graph
         if: steps.mode.outputs.deploy == 'true'
         run: |

@@ -1,0 +1,190 @@
+{
+  "labels": {
+    "entry": "Explore casting and theatre jobs by region",
+    "home": "Regional acting opportunities",
+    "parent": "Back to regional overview",
+    "children": "Explore places",
+    "casting": "Paid performance opportunities",
+    "offstage": "Paid offstage and theatre jobs",
+    "all_jobs": "See the complete UK jobs and casting board",
+    "cast_empty": "No verified open paid performance listings for this area in our catalogue at present. Check the official local resources below and the national board for wider opportunities.",
+    "offstage_empty": "No verified open offstage jobs for this area in our catalogue at present. Check the official local resources below and the national board.",
+    "method": "We show a selection of active opportunities from our verified national catalogue, using the location stated in each notice. Some relate to auditions, rehearsals or touring rather than employment based in the area. Check the provider’s terms before applying. A rolling notice has an editorial recheck date, not an employer deadline. This is not an exhaustive list.",
+    "resources": "Official local resources",
+    "theatre": "Theatre and production",
+    "agency": "Representation",
+    "network": "Industry network",
+    "news": "News and announcements",
+    "resource_note": "These links are starting points for research, not endorsements or promises of auditions, vacancies or agency availability. Follow each organisation’s current application guidance.",
+    "scope": "Current areas covered",
+    "updated": "Catalogue checked",
+    "national": "All UK regions",
+    "more": "Other locations may have opportunities on the national board; we add local pages only when the evidence supports useful coverage.",
+    "resource_scope": "Selected verified resources for this area",
+    "national_note": "The regional pages complement the national register. A single opportunity can be relevant to more than one area when the original notice explicitly says so. National and remote listings remain on the main board.",
+    "purpose_casting": "Official casting routes",
+    "purpose_jobs": "Theatre vacancies and recruitment",
+    "purpose_development": "Artist development and open calls",
+    "purpose_workshops": "Workshops, training and artist networking",
+    "purpose_agent": "Representation submission guidance",
+    "purpose_screen": "Screen industry support and networking",
+    "purpose_directory": "Production or membership directory",
+    "purpose_funding": "Funding and development support",
+    "purpose_news": "Industry announcements and news",
+    "purpose_policy": "Published casting policy",
+    "purpose_network": "Professional network and peer support",
+    "purpose_membership": "Union branch and member support"
+  },
+  "places": {
+    "uk": {
+      "name": "United Kingdom",
+      "title": "Regional acting opportunities and theatre jobs in the UK",
+      "description": "Explore local acting and theatre opportunities by UK region and city, with verified open listings and official local resources.",
+      "intro": "Start with where you can audition or work. Explore our regional coverage in England, Scotland, Wales and Northern Ireland. Each page separates paid performance from offstage jobs and connects you with local theatres, representation resources and industry news."
+    },
+    "london": {
+      "name": "London",
+      "title": "London acting auditions and theatre jobs",
+      "description": "Find paid acting opportunities and offstage theatre work in London, with official local theatre, representation and industry resources.",
+      "intro": "London’s opportunities range from commercial shoots and screen casting to West End and smaller-scale theatre. Check whether a brief specifies a London audition, filming within the M25 or a tour that starts with rehearsals in the capital. Those are different commitments, and a London address alone does not guarantee that all work is local."
+    },
+    "north-west": {
+      "name": "North West England",
+      "title": "Acting auditions and theatre jobs in North West England",
+      "description": "Explore current paid acting opportunities and offstage jobs in North West England, including Manchester and Liverpool, with verified local resources.",
+      "intro": "The North West has several distinct production centres. Use the Manchester and Liverpool pages for city-specific research, and this regional overview for listings elsewhere in the region, including Lancashire. Check travel requirements and whether the notice describes a local base or a touring contract."
+    },
+    "manchester": {
+      "name": "Manchester and Salford",
+      "title": "Manchester and Salford casting calls and theatre jobs",
+      "description": "Browse paid acting and theatre opportunities in Manchester and Salford, with official local theatre and representation resources.",
+      "intro": "Manchester and Salford listings may involve screen work, touring theatre, or productions and events at local venues. We include explicitly named locations in both cities; check the exact filming, audition or rehearsal address rather than assuming that a Manchester booking is in the city centre."
+    },
+    "liverpool": {
+      "name": "Liverpool",
+      "title": "Liverpool casting calls and theatre jobs",
+      "description": "Explore verified paid acting and offstage opportunities in Liverpool, alongside official theatres and local industry resources.",
+      "intro": "Use this page for notices explicitly associated with Liverpool and for official local theatre and film-industry resources. A Liverpool shoot may also involve fitting dates or specialist supporting-artist requirements. Read the original role specification and confirm travel arrangements before committing."
+    },
+    "scotland": {
+      "name": "Scotland",
+      "title": "Scottish acting auditions and theatre jobs",
+      "description": "Explore verified paid performance and theatre jobs in Scotland, with Glasgow and Edinburgh city pages and official industry resources.",
+      "intro": "Scotland’s acting industry spans city venues, touring companies and community projects. The regional view includes opportunities explicitly based in Scotland as well as the Glasgow and Edinburgh selections. Check local-base and travel requirements in the source notice, especially where a company works across several places."
+    },
+    "glasgow": {
+      "name": "Glasgow",
+      "title": "Glasgow acting auditions and theatre jobs",
+      "description": "Explore current Glasgow acting and theatre opportunities, official venue information and representation resources.",
+      "intro": "Glasgow’s theatre and screen work includes resident companies and touring projects. A vacancy in Glasgow may be for a technical or producing role rather than a performance; the two categories below remain separate. Check agency eligibility and current submission information directly with the agency."
+    },
+    "edinburgh": {
+      "name": "Edinburgh",
+      "title": "Edinburgh acting auditions and theatre jobs",
+      "description": "Browse current Edinburgh acting and theatre opportunities, official venue resources and local announcements.",
+      "intro": "Edinburgh offers year-round theatre activity alongside festival-season work. A festival participation opportunity is not necessarily a paid acting job, so this page lists verified paid opportunities separately and sends you to the original venues and organisations for current programmes and notices."
+    },
+    "west-midlands": {
+      "name": "West Midlands",
+      "title": "Acting auditions and theatre jobs in the West Midlands",
+      "description": "Find verified paid opportunities in the West Midlands, including Birmingham, with official regional theatre and screen resources.",
+      "intro": "Explore opportunities across the West Midlands, including Birmingham and nearby production centres. Look for the precise location and whether applications involve local availability or touring. The regional page includes notices beyond the Birmingham city selection."
+    },
+    "birmingham": {
+      "name": "Birmingham",
+      "title": "Birmingham acting auditions and theatre jobs",
+      "description": "Browse verified paid acting and theatre opportunities in Birmingham, official venues and regional screen resources.",
+      "intro": "Birmingham is home to producing theatres and screen-sector activity. Check whether a notice concerns a workshop, audition, rehearsal or a paid engagement; the terms and practical commitments differ. Use the local resources below to follow official calls."
+    },
+    "yorkshire": {
+      "name": "Yorkshire and the Humber",
+      "title": "Acting auditions and theatre jobs in Yorkshire and the Humber",
+      "description": "Explore verified paid performance and offstage opportunities across Yorkshire and the Humber, including Leeds and Sheffield.",
+      "intro": "The Yorkshire and Humber region includes several producing and touring centres. Leeds and Sheffield have their own city selections. Other regional notices remain here; check the original location and travel requirements rather than assuming a regional label guarantees a local commute."
+    },
+    "leeds": {
+      "name": "Leeds",
+      "title": "Leeds acting auditions and theatre jobs",
+      "description": "Browse paid local performance and theatre listings in Leeds and official arts and screen resources.",
+      "intro": "Leeds listings can span theatre, dance, screen and artist development. The paid board below excludes unpaid participation schemes. Check the source for exact application material, eligibility and whether a contract includes work elsewhere."
+    },
+    "sheffield": {
+      "name": "Sheffield",
+      "title": "Sheffield acting auditions and theatre jobs",
+      "description": "Explore verified Sheffield casting and offstage jobs, local theatres and regional industry resources.",
+      "intro": "Follow local theatre and screen organisations for opportunities in Sheffield. Where a listing names a rehearsal or audition venue, it may not describe the whole engagement. The national board also carries roles with wider Yorkshire or UK locations."
+    },
+    "north-east": {
+      "name": "North East England",
+      "title": "Acting auditions and theatre jobs in North East England",
+      "description": "Explore verified paid acting and offstage opportunities across North East England, including Newcastle, with official regional resources.",
+      "intro": "North East England includes distinct local theatre and screen communities. This overview includes regional opportunities outside the Newcastle selection as well as cross-region work explicitly identified in notices. Check requirements for local residence, transport and touring."
+    },
+    "newcastle": {
+      "name": "Newcastle upon Tyne",
+      "title": "Newcastle acting auditions and theatre jobs",
+      "description": "Find paid local acting and theatre opportunities in Newcastle upon Tyne and official local theatre and industry resources.",
+      "intro": "Newcastle’s theatre opportunities include local productions, touring companies, artist development and backstage work. A venue’s general artist programme does not necessarily indicate an open paid audition. Start with current notices and follow the original organisation for updates."
+    },
+    "east-midlands": {
+      "name": "East Midlands",
+      "title": "Acting auditions and theatre jobs in the East Midlands",
+      "description": "Explore verified paid acting and offstage opportunities in the East Midlands, including Nottingham, with official regional resources.",
+      "intro": "The East Midlands spans several theatre and screen production centres. Browse Nottingham for city-specific notices and this overview for opportunities elsewhere in the region. For touring work, confirm the full itinerary and whether accommodation or travel are provided."
+    },
+    "nottingham": {
+      "name": "Nottingham",
+      "title": "Nottingham acting auditions and theatre jobs",
+      "description": "Browse current Nottingham performance and offstage job listings, theatre resources and local industry information.",
+      "intro": "Nottingham theatre and screen resources are useful for tracking producing venues, training and artist development. The entries below focus on verified paid opportunities; check official resources for any new open calls and do not assume that every development scheme offers payment."
+    },
+    "south-west": {
+      "name": "South West England",
+      "title": "Acting auditions and theatre jobs in South West England",
+      "description": "Explore verified paid acting and offstage opportunities across South West England, including Bristol, with official regional resources.",
+      "intro": "South West England includes diverse theatre and screen centres and coastal performance venues. The Bristol page is a city-specific selection; the regional overview covers other explicitly named locations. Check rural or coastal transport, seasonal contract dates and touring arrangements."
+    },
+    "bristol": {
+      "name": "Bristol",
+      "title": "Bristol acting auditions and theatre jobs",
+      "description": "Browse verified Bristol paid performance and theatre jobs, alongside official local theatres and screen-sector resources.",
+      "intro": "Bristol offers theatre, screen and live-performance resources. Roles may be linked to a local producing venue or a contract touring beyond the city. Check the original brief for where and when you are needed, and use the official local resources for current calls."
+    },
+    "wales": {
+      "name": "Wales",
+      "title": "Acting auditions and theatre jobs in Wales",
+      "description": "Find verified paid acting and theatre opportunities across Wales, including Cardiff, with official cultural and screen-industry resources.",
+      "intro": "Wales has distinct English- and Welsh-language production contexts and regional theatre communities. This overview includes explicitly Welsh locations beyond Cardiff as well as the Cardiff selection. Language, local-base and travel requirements depend on each specific brief."
+    },
+    "cardiff": {
+      "name": "Cardiff",
+      "title": "Cardiff acting auditions and theatre jobs",
+      "description": "Browse verified Cardiff performance and offstage jobs and official local theatre and screen resources.",
+      "intro": "Cardiff’s theatre and screen resources provide routes into local production and development. Some opportunities may specify Welsh-language skills; never assume this requirement unless the original notice states it. The paid listings below are separate from general artist programmes."
+    },
+    "northern-ireland": {
+      "name": "Northern Ireland",
+      "title": "Acting auditions and theatre jobs in Northern Ireland",
+      "description": "Explore verified paid acting and offstage opportunities across Northern Ireland, including Belfast, and official theatre and screen resources.",
+      "intro": "Northern Ireland’s theatre and screen work includes production centres in Belfast and other locations. The regional overview includes notices explicitly connected with Northern Ireland; the Belfast page is a more focused view. Check travel, work eligibility and any cross-border arrangements in the original source."
+    },
+    "belfast": {
+      "name": "Belfast",
+      "title": "Belfast acting auditions and theatre jobs",
+      "description": "Explore verified Belfast casting and theatre jobs, alongside official local venues and screen-industry resources.",
+      "intro": "Belfast’s theatre and screen organisations provide local news, artist development and occasional casting notices. A public programme or membership route is not a promise of paid work. Our active paid listings, when available, are kept separate from these general resources."
+    },
+    "dundee": {
+      "name": "Dundee",
+      "title": "Dundee acting auditions and theatre jobs",
+      "description": "Browse verified Dundee performance and offstage jobs, local theatre and Scottish industry resources.",
+      "intro": "Dundee has a distinct theatre and arts community, including work that may tour beyond the city. Review the original notice for rehearsal, production and travel arrangements. Follow local organisations for new work and artist development, whether or not a current paid vacancy is listed."
+    },
+    "aberdeen": {
+      "name": "Aberdeen",
+      "title": "Aberdeen acting auditions and theatre jobs",
+      "description": "Browse verified Aberdeen performance and theatre jobs, official venue information and Scottish industry resources.",
+      "intro": "Use this city page to follow Aberdeen’s local theatre resources and any verified paid listings. City-based productions and touring shows have different requirements. Check the provider’s own application instructions and use the wider Scotland page for opportunities elsewhere."
+    }
+  }
+}

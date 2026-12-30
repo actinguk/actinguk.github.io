@@ -1,0 +1,190 @@
+{
+  "labels": {
+    "entry": "Castings und Theaterjobs nach Region entdecken",
+    "home": "Regionale Schauspielangebote",
+    "parent": "Zurück zur regionalen Übersicht",
+    "children": "Orte entdecken",
+    "casting": "Bezahlte Auftrittsmöglichkeiten",
+    "offstage": "Bezahlte Stellen hinter der Bühne und im Theater",
+    "all_jobs": "Alle Stellen- und Castingangebote im Vereinigten Königreich ansehen",
+    "cast_empty": "Derzeit enthält unser Verzeichnis keine geprüften offenen, bezahlten Auftrittsangebote für dieses Gebiet. Weitere Möglichkeiten findest du bei den offiziellen lokalen Anlaufstellen unten sowie in der landesweiten Übersicht.",
+    "offstage_empty": "Derzeit enthält unser Verzeichnis keine geprüften offenen Stellen hinter der Bühne für dieses Gebiet. Sieh bei den offiziellen lokalen Anlaufstellen unten sowie in der landesweiten Übersicht nach.",
+    "method": "Wir zeigen eine Auswahl aktueller Angebote aus unserem geprüften landesweiten Verzeichnis anhand des in jeder Ausschreibung genannten Ortes. Manche betreffen Vorsprechen, Proben oder Tourneen statt einer Beschäftigung vor Ort. Prüfe vor der Bewerbung die Bedingungen des Anbieters. Bei laufenden Ausschreibungen bezeichnet das Datum unsere redaktionelle Wiedervorlage, nicht eine Frist des Arbeitgebers. Die Liste erhebt keinen Anspruch auf Vollständigkeit.",
+    "resources": "Offizielle lokale Anlaufstellen",
+    "theatre": "Theater und Produktion",
+    "agency": "Agenturen und Vertretung",
+    "network": "Branchennetzwerk",
+    "news": "Nachrichten und Ankündigungen",
+    "resource_note": "Diese Links sind Ausgangspunkte für eigene Recherchen, keine Empfehlungen oder Zusagen für Vorsprechen, Stellen oder freie Plätze bei Agenturen. Beachte die aktuellen Bewerbungshinweise der jeweiligen Organisation.",
+    "scope": "Derzeit erfasste Gebiete",
+    "updated": "Verzeichnis geprüft am",
+    "national": "Alle Regionen des Vereinigten Königreichs",
+    "more": "Weitere Orte können in der landesweiten Übersicht vertreten sein; lokale Seiten ergänzen wir erst, wenn genügend Informationen für eine sinnvolle Abdeckung vorliegen.",
+    "resource_scope": "Ausgewählte geprüfte Anlaufstellen für dieses Gebiet",
+    "national_note": "Die regionalen Seiten ergänzen das landesweite Verzeichnis. Ein Angebot kann für mehrere Gebiete relevant sein, wenn die Originalausschreibung dies ausdrücklich angibt. Landesweite und remote auszuführende Angebote verbleiben in der Hauptübersicht.",
+    "purpose_casting": "Offizielle Castingwege",
+    "purpose_jobs": "Theaterstellen und Bewerbungen",
+    "purpose_development": "Künstlerische Entwicklung und Ausschreibungen",
+    "purpose_workshops": "Workshops, Weiterbildung und Vernetzung",
+    "purpose_agent": "Hinweise zur Bewerbung um Vertretung",
+    "purpose_screen": "Förderung und Vernetzung in der Filmbranche",
+    "purpose_directory": "Produktions- oder Mitgliederverzeichnis",
+    "purpose_funding": "Fördermittel und Entwicklungsangebote",
+    "purpose_news": "Branchenmeldungen und Nachrichten",
+    "purpose_policy": "Veröffentlichte Castingrichtlinien",
+    "purpose_network": "Berufliches Netzwerk und kollegialer Austausch",
+    "purpose_membership": "Gewerkschaftsgruppe und Unterstützung für Mitglieder"
+  },
+  "places": {
+    "uk": {
+      "name": "Vereinigtes Königreich",
+      "title": "Regionale Schauspielangebote und Theaterjobs im Vereinigten Königreich",
+      "description": "Entdecke lokale Schauspiel- und Theaterangebote nach Regionen und Städten im Vereinigten Königreich, mit geprüften offenen Stellen und offiziellen lokalen Anlaufstellen.",
+      "intro": "Beginne mit den Orten, an denen du vorsprechen oder arbeiten kannst. Entdecke unsere regionalen Seiten für England, Schottland, Wales und Nordirland. Jede Seite trennt bezahlte Auftrittsangebote von Stellen hinter der Bühne und verweist auf lokale Theater, Agenturen und Branchennachrichten."
+    },
+    "london": {
+      "name": "London",
+      "title": "Castings und Theaterjobs in London",
+      "description": "Finde bezahlte Schauspielangebote und Theaterarbeit hinter der Bühne in London mit offiziellen lokalen Theater-, Agentur- und Brancheninformationen.",
+      "intro": "Londons Angebote reichen von Werbedrehs und Besetzungen für Film und Fernsehen bis zum West End und kleineren Theatern. Prüfe, ob eine Ausschreibung ein Vorsprechen in London, Dreharbeiten innerhalb der M25 oder eine Tournee mit Probenbeginn in der Hauptstadt vorsieht. Das sind unterschiedliche Verpflichtungen; eine Londoner Adresse allein bedeutet nicht, dass sämtliche Arbeiten vor Ort stattfinden."
+    },
+    "north-west": {
+      "name": "Nordwestengland",
+      "title": "Castings und Theaterjobs in Nordwestengland",
+      "description": "Entdecke aktuelle bezahlte Schauspielangebote und Stellen hinter der Bühne in Nordwestengland, darunter Manchester und Liverpool, mit geprüften lokalen Anlaufstellen.",
+      "intro": "Der Nordwesten verfügt über mehrere eigenständige Produktionszentren. Nutze die Seiten für Manchester und Liverpool zur stadtspezifischen Recherche und diese regionale Übersicht für Angebote im übrigen Gebiet, einschließlich Lancashire. Prüfe die Reiseanforderungen und ob die Ausschreibung einen Arbeitsort vor Ort oder einen Tourneevertrag beschreibt."
+    },
+    "manchester": {
+      "name": "Manchester und Salford",
+      "title": "Castings und Theaterjobs in Manchester und Salford",
+      "description": "Entdecke bezahlte Schauspiel- und Theaterangebote in Manchester und Salford sowie offizielle lokale Theater- und Agenturinformationen.",
+      "intro": "Ausschreibungen in Manchester und Salford können Arbeiten für Film und Fernsehen, Tourneetheater oder Produktionen und Veranstaltungen an örtlichen Spielstätten betreffen. Wir berücksichtigen ausdrücklich genannte Orte in beiden Städten. Prüfe die genaue Dreh-, Vorsprech- oder Probenadresse, statt anzunehmen, dass ein Auftrag in Manchester im Stadtzentrum stattfindet."
+    },
+    "liverpool": {
+      "name": "Liverpool",
+      "title": "Castings und Theaterjobs in Liverpool",
+      "description": "Entdecke geprüfte bezahlte Schauspielangebote und Stellen hinter der Bühne in Liverpool sowie offizielle Theater und lokale Branchenanlaufstellen.",
+      "intro": "Nutze diese Seite für Ausschreibungen, die ausdrücklich mit Liverpool verbunden sind, und für offizielle lokale Theater- und Filmbrancheninformationen. Bei einem Dreh in Liverpool können auch Anprobetermine oder besondere Anforderungen an Komparsinnen und Komparsen anfallen. Lies die ursprüngliche Rollenbeschreibung und kläre die Reiseplanung, bevor du zusagst."
+    },
+    "scotland": {
+      "name": "Schottland",
+      "title": "Castings und Theaterjobs in Schottland",
+      "description": "Entdecke geprüfte bezahlte Auftrittsangebote und Theaterjobs in Schottland mit eigenen Seiten für Glasgow und Edinburgh und offiziellen Branchenanlaufstellen.",
+      "intro": "Die schottische Schauspielbranche umfasst städtische Spielstätten, Tourneeensembles und Projekte in Gemeinden. Die regionale Übersicht enthält ausdrücklich in Schottland angesiedelte Angebote sowie die Auswahl für Glasgow und Edinburgh. Prüfe die Vorgaben zum Wohn- oder Arbeitsort und zur Anreise in der Originalausschreibung, insbesondere wenn ein Ensemble an mehreren Orten arbeitet."
+    },
+    "glasgow": {
+      "name": "Glasgow",
+      "title": "Castings und Theaterjobs in Glasgow",
+      "description": "Entdecke aktuelle Schauspiel- und Theaterangebote in Glasgow, offizielle Informationen zu Spielstätten und Agenturen.",
+      "intro": "Glasgows Theater- und Filmbranche umfasst lokale Ensembles und Tourneeprojekte. Eine Stelle in Glasgow kann eine technische oder produktionstechnische Tätigkeit statt eines Auftritts sein; die beiden Kategorien unten bleiben getrennt. Prüfe Voraussetzungen und aktuelle Einreichungsmöglichkeiten direkt bei der Agentur."
+    },
+    "edinburgh": {
+      "name": "Edinburgh",
+      "title": "Castings und Theaterjobs in Edinburgh",
+      "description": "Entdecke aktuelle Schauspiel- und Theaterangebote in Edinburgh, offizielle Informationen zu Spielstätten und lokale Ankündigungen.",
+      "intro": "Edinburgh bietet neben der Festivalsaison ganzjährig Theateraktivitäten. Eine Möglichkeit zur Festivalteilnahme ist nicht zwangsläufig ein bezahlter Schauspieljob. Diese Seite führt deshalb geprüfte bezahlte Angebote gesondert auf und verweist für aktuelle Programme und Ausschreibungen auf die ursprünglichen Spielstätten und Organisationen."
+    },
+    "west-midlands": {
+      "name": "West Midlands",
+      "title": "Castings und Theaterjobs in den West Midlands",
+      "description": "Finde geprüfte bezahlte Angebote in den West Midlands, einschließlich Birmingham, und offizielle regionale Theater- und Filmbrancheninformationen.",
+      "intro": "Entdecke Angebote in den West Midlands, einschließlich Birmingham und benachbarter Produktionszentren. Achte auf den genauen Ort und darauf, ob Bewerbungen örtliche Verfügbarkeit oder Tourneetätigkeit voraussetzen. Die regionale Seite umfasst auch Ausschreibungen außerhalb der Auswahl für Birmingham."
+    },
+    "birmingham": {
+      "name": "Birmingham",
+      "title": "Castings und Theaterjobs in Birmingham",
+      "description": "Entdecke geprüfte bezahlte Schauspiel- und Theaterangebote in Birmingham, offizielle Spielstätten und regionale Filmbrancheninformationen.",
+      "intro": "Birmingham ist Standort produzierender Theater und der Film- und Fernsehbranche. Prüfe, ob es sich um einen Workshop, ein Vorsprechen, eine Probe oder ein bezahltes Engagement handelt; Bedingungen und Verpflichtungen unterscheiden sich. Verfolge Ausschreibungen bei den offiziellen lokalen Anlaufstellen unten."
+    },
+    "yorkshire": {
+      "name": "Yorkshire und Humber",
+      "title": "Castings und Theaterjobs in Yorkshire und Humber",
+      "description": "Entdecke geprüfte bezahlte Auftrittsangebote und Stellen hinter der Bühne in Yorkshire und Humber, einschließlich Leeds und Sheffield.",
+      "intro": "Yorkshire und Humber umfassen mehrere Produktions- und Tourneezentren. Leeds und Sheffield haben eigene Stadtübersichten. Weitere regionale Ausschreibungen stehen hier. Prüfe Ort und Reiseanforderungen der Originalanzeige; ein regionaler Begriff garantiert keinen kurzen Arbeitsweg."
+    },
+    "leeds": {
+      "name": "Leeds",
+      "title": "Castings und Theaterjobs in Leeds",
+      "description": "Entdecke bezahlte lokale Auftritts- und Theaterangebote in Leeds sowie offizielle Kunst- und Filmbrancheninformationen.",
+      "intro": "Anzeigen in Leeds können Theater, Tanz, Film und Fernsehen sowie künstlerische Entwicklung umfassen. Die bezahlte Übersicht unten schließt unbezahlte Teilnahmeprogramme aus. Prüfe die Originalquelle auf erforderliche Bewerbungsunterlagen, Eignungsvoraussetzungen und Arbeiten an anderen Orten."
+    },
+    "sheffield": {
+      "name": "Sheffield",
+      "title": "Castings und Theaterjobs in Sheffield",
+      "description": "Entdecke geprüfte Castings und Stellen hinter der Bühne in Sheffield sowie lokale Theater und regionale Brancheninformationen.",
+      "intro": "Erkundige dich bei den lokalen Theater- und Filmorganisationen nach Angeboten in Sheffield. Wenn die Anzeige einen Proben- oder Vorsprechort nennt, muss dieser nicht das gesamte Engagement beschreiben. Die landesweite Übersicht enthält auch Rollen in anderen Teilen Yorkshires und des Vereinigten Königreichs."
+    },
+    "north-east": {
+      "name": "Nordostengland",
+      "title": "Castings und Theaterjobs in Nordostengland",
+      "description": "Entdecke geprüfte bezahlte Schauspielangebote und Stellen hinter der Bühne in Nordostengland, einschließlich Newcastle, sowie offizielle regionale Anlaufstellen.",
+      "intro": "Nordostengland umfasst eigenständige lokale Theater- und Filmbranchen. Diese Übersicht enthält Angebote außerhalb der Auswahl für Newcastle sowie ausdrücklich genannte überregionale Tätigkeiten. Prüfe die Anforderungen an Wohnort, Verkehrsmittel und Tourneen."
+    },
+    "newcastle": {
+      "name": "Newcastle upon Tyne",
+      "title": "Castings und Theaterjobs in Newcastle upon Tyne",
+      "description": "Finde bezahlte lokale Schauspiel- und Theaterangebote in Newcastle upon Tyne sowie offizielle Theater- und Brancheninformationen.",
+      "intro": "Die Theaterangebote in Newcastle umfassen lokale Produktionen, Tourneeensembles, künstlerische Entwicklung und Arbeit hinter der Bühne. Ein allgemeines Künstlerprogramm eines Theaters bedeutet nicht zwangsläufig ein offenes bezahltes Vorsprechen. Beginne bei den aktuellen Ausschreibungen und verfolge weitere Informationen direkt bei der Organisation."
+    },
+    "east-midlands": {
+      "name": "East Midlands",
+      "title": "Castings und Theaterjobs in den East Midlands",
+      "description": "Entdecke geprüfte bezahlte Schauspielangebote und Stellen hinter der Bühne in den East Midlands, einschließlich Nottingham, sowie offizielle regionale Anlaufstellen.",
+      "intro": "Die East Midlands umfassen mehrere Theater- und Filmproduktionszentren. Nutze die Nottingham-Seite für städtische Ausschreibungen und diese Übersicht für Angebote im übrigen Gebiet. Kläre bei Tourneearbeit die gesamte Reiseroute und ob Unterkunft oder Transport gestellt werden."
+    },
+    "nottingham": {
+      "name": "Nottingham",
+      "title": "Castings und Theaterjobs in Nottingham",
+      "description": "Entdecke aktuelle Auftrittsangebote und Stellen hinter der Bühne in Nottingham sowie Theater- und Brancheninformationen.",
+      "intro": "Die Theater- und Filmanlaufstellen in Nottingham helfen bei der Recherche nach produzierenden Spielstätten, Ausbildung und künstlerischer Entwicklung. Die Einträge unten konzentrieren sich auf geprüfte bezahlte Angebote. Prüfe die offiziellen Informationen auf neue Ausschreibungen und setze nicht voraus, dass jedes Förderprogramm bezahlt ist."
+    },
+    "south-west": {
+      "name": "Südwestengland",
+      "title": "Castings und Theaterjobs in Südwestengland",
+      "description": "Entdecke geprüfte bezahlte Schauspielangebote und Stellen hinter der Bühne in Südwestengland, einschließlich Bristol, mit offiziellen regionalen Anlaufstellen.",
+      "intro": "Südwestengland umfasst vielfältige Theater- und Filmzentren sowie Spielstätten an der Küste. Die Bristol-Seite bietet eine städtische Auswahl; die regionale Übersicht enthält andere ausdrücklich genannte Orte. Prüfe Verkehrsverbindungen in ländlichen oder küstennahen Gebieten, saisonale Vertragsdaten und Tourneeplanung."
+    },
+    "bristol": {
+      "name": "Bristol",
+      "title": "Castings und Theaterjobs in Bristol",
+      "description": "Entdecke geprüfte bezahlte Auftrittsangebote und Theaterjobs in Bristol sowie offizielle lokale Theater- und Filmbrancheninformationen.",
+      "intro": "Bristol bietet Anlaufstellen für Theater, Film, Fernsehen und Live-Auftritte. Rollen können mit einem lokalen produzierenden Theater oder einem Tourneevertrag außerhalb der Stadt verbunden sein. Prüfe in der Originalausschreibung, wo und wann du benötigt wirst, und verfolge aktuelle Ausschreibungen bei offiziellen lokalen Anlaufstellen."
+    },
+    "wales": {
+      "name": "Wales",
+      "title": "Castings und Theaterjobs in Wales",
+      "description": "Finde geprüfte bezahlte Schauspiel- und Theaterangebote in Wales, einschließlich Cardiff, sowie offizielle Kultur- und Filmbrancheninformationen.",
+      "intro": "In Wales gibt es unterschiedliche englisch- und walisischsprachige Produktionskontexte und regionale Theatergemeinschaften. Die Übersicht enthält ausdrücklich genannte walisische Orte außerhalb Cardiffs sowie die Auswahl für Cardiff. Sprachkenntnisse, örtliche Verfügbarkeit und Reiseanforderungen hängen von der jeweiligen Ausschreibung ab."
+    },
+    "cardiff": {
+      "name": "Cardiff",
+      "title": "Castings und Theaterjobs in Cardiff",
+      "description": "Entdecke geprüfte Auftrittsangebote und Stellen hinter der Bühne in Cardiff sowie offizielle Theater- und Filmbrancheninformationen.",
+      "intro": "Cardiffs Theater- und Filmanlaufstellen eröffnen Wege in lokale Produktionen und künstlerische Entwicklung. Manche Angebote setzen Walisischkenntnisse voraus; gehe davon nur aus, wenn die Originalausschreibung es ausdrücklich verlangt. Die bezahlten Angebote unten sind von allgemeinen Künstlerprogrammen getrennt."
+    },
+    "northern-ireland": {
+      "name": "Nordirland",
+      "title": "Castings und Theaterjobs in Nordirland",
+      "description": "Entdecke geprüfte bezahlte Schauspielangebote und Stellen hinter der Bühne in Nordirland, einschließlich Belfast, sowie offizielle Theater- und Filmbrancheninformationen.",
+      "intro": "Nordirlands Theater- und Filmbranche hat Produktionszentren in Belfast und an weiteren Orten. Die regionale Übersicht enthält ausdrücklich mit Nordirland verbundene Ausschreibungen; die Belfast-Seite bietet eine gezieltere Auswahl. Prüfe Reiseanforderungen, Arbeitserlaubnis und etwaige grenzüberschreitende Vereinbarungen in der Originalquelle."
+    },
+    "belfast": {
+      "name": "Belfast",
+      "title": "Castings und Theaterjobs in Belfast",
+      "description": "Entdecke geprüfte Castings und Theaterjobs in Belfast sowie offizielle lokale Spielstätten und Filmbrancheninformationen.",
+      "intro": "Belfasts Theater- und Filmorganisationen bieten lokale Nachrichten, künstlerische Entwicklung und gelegentliche Castinganzeigen. Ein öffentliches Programm oder eine Mitgliedschaft garantiert keine bezahlte Arbeit. Unsere aktuellen bezahlten Angebote werden, wenn verfügbar, getrennt von diesen allgemeinen Ressourcen aufgeführt."
+    },
+    "dundee": {
+      "name": "Dundee",
+      "title": "Castings und Theaterjobs in Dundee",
+      "description": "Entdecke geprüfte Auftrittsangebote und Stellen hinter der Bühne in Dundee sowie lokale Theater und schottische Brancheninformationen.",
+      "intro": "Dundee hat eine eigenständige Theater- und Kunstgemeinschaft, deren Arbeit auch über die Stadt hinaus touren kann. Prüfe die Originalausschreibung hinsichtlich Proben, Produktion und Reiseplanung. Verfolge lokale Organisationen für neue Arbeiten und künstlerische Entwicklung, unabhängig davon, ob gerade eine bezahlte Stelle ausgeschrieben ist."
+    },
+    "aberdeen": {
+      "name": "Aberdeen",
+      "title": "Castings und Theaterjobs in Aberdeen",
+      "description": "Entdecke geprüfte Auftrittsangebote und Theaterjobs in Aberdeen sowie offizielle Spielstätten und schottische Brancheninformationen.",
+      "intro": "Nutze diese Stadtseite für Aberdeens lokale Theateranlaufstellen und alle geprüften bezahlten Angebote. Produktionen vor Ort und Tourneen stellen unterschiedliche Anforderungen. Prüfe die Bewerbungshinweise des Anbieters und nutze die Seite für ganz Schottland, um Angebote an anderen Orten zu entdecken."
+    }
+  }
+}

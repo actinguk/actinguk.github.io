@@ -40,6 +40,7 @@ try{
    ["/guides/headshots-cvs-and-showreels.html","wondershare","GB"],
    ["/share-your-news/","pressrelease","GB"],
    ["/guides/self-tape-editing-and-compression.html","corel","US"],
+   ["/guides/self-tape-editing-and-compression.html","filmora","GB"],
    ["/casting-opportunities/","corel","US"]
  ];
  const langs=["","/de","/fr","/es","/it","/ja","/ko","/uk","/zh-cn"];
@@ -60,7 +61,7 @@ try{
      await page.goto(base+lang+route,{waitUntil:"domcontentloaded"});
      const reject=page.getByText("Continue without accepting",{exact:true});
      if(await reject.count()&&await reject.isVisible())await reject.click();
-     const block=page.locator("[data-cj-market-banner]");
+     const block=page.locator('[data-cj-market-banner="'+id+'"]');
      assert.equal(await block.count(),1,lang+route);
      if(!eligible){
        await page.waitForTimeout(400);
@@ -84,6 +85,10 @@ try{
      assert.ok(await img.evaluate(e=>e.complete&&e.naturalWidth>0&&e.naturalHeight>0));
      const a=await link.boundingBox(),b=await block.boundingBox();
      assert.ok(a&&b&&a.x>=0&&a.x+a.width<=width+1);
+     if(id==="filmora"){
+       assert.ok(a.width<=601&&a.width>0);
+       assert.ok(Math.abs(a.width/a.height-600/448)<.015);
+     }
      if(id==="wondershare"){
        assert.ok(a.width<=301&&a.width>0);
        assert.ok(Math.abs(a.width/a.height-300/250)<.015);
@@ -96,7 +101,7 @@ try{
      if(route==="/casting-opportunities/")assert.ok(await page.locator("main a[href]").count()>5);
      if(route==="/share-your-news/")assert.equal(await page.locator("#pitch").count(),1);
      if(process.env.AFFILIATE_SCREENSHOTS&&screenshot){
-       const fname=process.env.AFFILIATE_SCREENSHOTS+"/market-"+(lang.slice(1)||"en")+"-"+route.replace(/\//g,"_").replace(/\.html$/,"").replace(/^_|_$/g,"")+"-"+width;
+       const fname=process.env.AFFILIATE_SCREENSHOTS+"/market-"+(lang.slice(1)||"en")+"-"+route.replace(/\//g,"_").replace(/\.html$/,"").replace(/^_|_$/g,"")+"-"+id+"-"+width;
        await block.screenshot({path:fname+".png"});
        await page.screenshot({path:fname+"-context.png"});
      }

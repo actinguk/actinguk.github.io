@@ -14,6 +14,7 @@
       const country=match[1];
       for(const block of blocks){
         if(!block.dataset.cjCountries.split(",").includes(country))continue;
+        if(block.dataset.cjExpires && !(Date.now() < Date.parse(block.dataset.cjExpires)))continue;
         const template=block.querySelector("template"), fragment=template?.content.cloneNode(true);
         const link=fragment?.querySelector("a[data-cj-href]");
         if(!link || !fragment)continue;

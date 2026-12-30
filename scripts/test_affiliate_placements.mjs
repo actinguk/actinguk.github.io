@@ -70,7 +70,12 @@ test("All reviewed market placements use inert templates, original creatives, an
   if(pre&&route==="/share-your-news/")continue;
   const raw=fs.readFileSync(root+pre+route+(route.endsWith("/")?"index.html":""),"utf8");
   const tags=raw.match(/<div class="cj-market-banner"[^>]*>\s*<template>[\s\S]*?<\/template><\/div>/g);
-  assert.equal(tags?.length,1,pre+route);
+  assert.equal(tags?.length,route==="/guides/self-tape-editing-and-compression.html"?2:1,pre+route);
+  if(tags.length===2){
+   const filmora=tags[1];assert.ok(filmora.includes('data-cj-market-banner="filmora"')&&filmora.includes('data-cj-countries="GB"')&&filmora.includes('data-cj-expires="2027-01-26T00:00:00Z"'));
+   assert.ok(filmora.includes('data-cj-href="https://www.anrdoezrs.net/click-101970860-17372586"')&&filmora.includes('width="600" height="448"'));
+   assert.equal(createHash("sha256").update(fs.readFileSync(root+"/assets/affiliate/filmora16-17372586.png")).digest("hex"),"c2880d9781a6d31768d3b6e33dcdcfa6af37f9f6555563dedcb192b92e89e7c1");
+  }
   assert.ok(tags[0].includes('data-cj-market-banner="'+name+'"'),pre+route);
   assert.ok(tags[0].includes('data-cj-countries="'+countries+'"'),pre+route);
   assert.ok(tags[0].includes(' hidden>'),pre+route);

@@ -5,6 +5,7 @@ from voice_sitemap import LANGS,filename,Page,BASE,prefix
 OFFERS={
  'wondershare':dict(href='https://www.anrdoezrs.net/click-101970860-17234742',image='wondershare-pdf-privacy-17234742.png',width=300,height=250,countries=['GB'],alt='Wondershare PDFelement – protect your PDFs, protect your privacy'),
  'pressrelease':dict(href='https://www.tkqlhce.com/click-101970860-10754734',image='pressrelease-10754734.jpg',width=200,height=200,countries=['GB','US','CA'],alt='24-7PressRelease.com — press release distribution'),
+ 'filmora':dict(href='https://www.anrdoezrs.net/click-101970860-17372586',image='filmora16-17372586.png',width=600,height=448,countries=['GB'],alt='Wondershare Filmora 16 — Edit as an Expert with Filmora & AI',expires='2027-01-26T00:00:00Z'),
  'corel':dict(href='https://www.dpbolvw.net/click-101970860-10726054',image='corel-10726054.jpg',width=300,height=250,countries=['US','CA'],alt='Corel — creative software'),
 }
 ROUTES={
@@ -40,10 +41,13 @@ def banner(locale,name,mode):
     o=OFFERS[name]
     alt=PDF_ALT[locale] if name=='wondershare' else o['alt']
     placement='article-banner' if mode=='article' else 'directory-banner'
-    return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}" hidden><template><a class="affiliate-banner-link" data-cj-href="{esc(o["href"])}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(alt)}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
+    expiry=f' data-cj-expires="{o["expires"]}"' if o.get('expires') else ''
+    return f'<div class="cj-market-banner" data-cj-market-banner="{name}" data-cj-mode="{mode}" data-cj-countries="{",".join(o["countries"])}" data-cj-placement="{placement}"{expiry} hidden><template><a class="affiliate-banner-link" data-cj-href="{esc(o["href"])}" target="_blank" rel="sponsored noopener noreferrer" referrerpolicy="no-referrer"><img src="/assets/affiliate/{o["image"]}" alt="{esc(alt)}" width="{o["width"]}" height="{o["height"]}" loading="eager" decoding="async"></a></template></div>'
 def insert(raw,locale,route,Content):
     name,mode=ROUTES[route]
     block=banner(locale,name,mode)
+    if route=="/guides/self-tape-editing-and-compression.html":
+        block+="\n"+banner(locale,"filmora",mode)
     if mode=='form':
         m=re.search(r'<p id="status"[^>]*>.*?</p>',raw,re.S);assert m,route
         offset=m.end()
@@ -80,6 +84,8 @@ def run(site,Content):
             p.write_text(updated,encoding='utf-8')
             o=OFFERS[name]
             table[prefix(locale)+route]=[dict(href=o['href'],advertiser=name,placement='article-banner' if mode=='article' else 'directory-banner',market=country) for country in o['countries']]
+            if route=='/guides/self-tape-editing-and-compression.html':
+                f=OFFERS['filmora'];table[prefix(locale)+route].extend(dict(href=f['href'],advertiser='filmora',placement='article-banner',market=country) for country in f['countries'])
     for locale in LANGS:
         p=filename(site,locale,'/privacy/')
         raw=p.read_text(encoding='utf-8');c=Content(raw)

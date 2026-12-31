@@ -2,7 +2,7 @@
   "schema": 1,
   "locale": "fr",
   "route": "/news/west-end/",
-  "source_sha256": "003e4e73ffda1db931ded8852c824cab32165bce8a6f042c00a32607b8dc0eec",
+  "source_sha256": "76ec359e2f3aeb7af16a7a38ee5fe2c2b9b6675361de78d5c30b27174befd39a",
   "reviewed": true,
   "translations": {
     "0": "Que voir dans le West End : pièces et comédies musicales à Londres en décembre 2026 | Acting UK",
@@ -27,7 +27,7 @@
     "19": "Que voir dans le West End",
     "20": "Des pièces, des comédies musicales et une scène voisine qui mérite le détour. Un regard d’interprète sur les spectacles à Londres.",
     "21": "Programmations consultées",
-    "22": "23 décembre 2026",
+    "22": "31 décembre 2026",
     "23": "Shaftesbury Avenue, dans le quartier des théâtres du West End à Londres",
     "24": "APK · CC BY 4.0 ·",
     "25": "Source",

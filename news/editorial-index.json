@@ -8909,13 +8909,14 @@
       "storyKey": "production:rabble-william-the-conqueror-2027/tour-announcement",
       "actorTakeaway": "Regional touring can bring together dramatic text, physical storytelling and specialist creative disciplines; build skills that support safe, repeatable performance.",
       "image": {
-        "src": "https://actinguk.com/news/rabble-william-conqueror-national-tour-2027-illustration.svg",
-        "alt": "Editorial illustration of a film clapperboard",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/news/rabble-william-conqueror-national-tour-2027.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/The_Hexagon%2C_Reading%2C_November_2022.jpg/1280px-The_Hexagon%2C_Reading%2C_November_2022.jpg",
+        "alt": "Archive photograph of the Hexagon theatre in Reading, November 2022; not a production still",
+        "credit": "Gazamp / Wikimedia Commons, archive venue photograph (2022), CC BY-SA 4.0; resized",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Hexagon,_Reading,_November_2022.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960,
+        "kind": "contextual photograph"
       }
     },
     {
@@ -9001,13 +9002,14 @@
       "endDate": "2027-01-05",
       "fringePickNote": "A chance to hear how three actors and a director navigate a new script built around contested memories and professional relationships.",
       "image": {
-        "src": "https://actinguk.com/london-fringe-theatre/thats-us-now-hope-theatre-reading-illustration.svg",
-        "alt": "Editorial illustration of an empty stage under a spotlight",
-        "credit": "Original editorial illustration: Acting UK",
-        "source": "https://actinguk.com/london-fringe-theatre/thats-us-now-hope-theatre-reading.html",
-        "width": 1200,
-        "height": 675,
-        "kind": "editorial illustration"
+        "src": "https://actinguk.com/assets/news/2026-12-16/the-definition-nay-oliver-murphy-hope-theatre-reading.jpg",
+        "alt": "Archive photograph of the Hope & Anchor, home of The Hope Theatre; not a production still",
+        "credit": "Archive photo (2016): Philafrenzy · CC BY-SA 4.0 · resized",
+        "source": "https://commons.wikimedia.org/wiki/File:Hope_%26_Anchor_pub%2C_Upper_Street%2C_Islington.jpg",
+        "width": 1120,
+        "height": 840,
+        "kind": "contextual photograph",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     {

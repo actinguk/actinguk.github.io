@@ -33,3 +33,60 @@
 #paid-opportunities { margin-block-start: .7rem; }
 #paid-opportunities > h2 { margin-block-end: .6rem; }
 #paid-opportunity-grid article[hidden] { display: none !important; }
+
+/* Approved Jobs shortcuts: full-width dark buttons with orange map/microphone symbols.
+   The reviewed labels and locale-specific hrefs are already injected by the existing renderers. */
+.hero > :is(.regional-contextual-link,.voice-contextual-link) {
+  margin: .5rem 0;
+  max-width: 34rem;
+}
+.hero > :is(.regional-contextual-link,.voice-contextual-link) > a {
+  display: grid;
+  grid-template-columns: 24px minmax(0,1fr) 12px;
+  align-items: center;
+  gap: .8rem;
+  box-sizing: border-box;
+  min-height: 56px;
+  width: 100%;
+  padding: .7rem .9rem;
+  border: 1px solid #193548;
+  border-radius: 5px;
+  color: #fff;
+  background-color: #193548;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.hero > :is(.regional-contextual-link,.voice-contextual-link) > a::before {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.hero > .regional-contextual-link > a::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ed992d' stroke-width='1.8' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E");
+}
+.hero > .voice-contextual-link > a::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ed992d' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='8' y='2' width='8' height='13' rx='4'/%3E%3Cpath d='M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8'/%3E%3C/svg%3E");
+}
+.hero > :is(.regional-contextual-link,.voice-contextual-link) > a::after {
+  content: "";
+  justify-self: center;
+  width: 8px;
+  height: 8px;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.hero > :is(.regional-contextual-link,.voice-contextual-link) > a:hover {
+  background-color: #274b5d;
+  border-color: #274b5d;
+  text-decoration: none;
+}
+.hero > :is(.regional-contextual-link,.voice-contextual-link) > a:focus-visible {
+  outline: 3px solid #ed992d;
+  outline-offset: 2px;
+}

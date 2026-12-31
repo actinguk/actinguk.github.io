@@ -51,3 +51,9 @@
 
 /* Keep Jane Krakowski’s face in the frame without altering the source photograph. */
 .call-sheet-image img[src$="/JaneKrakowski-byPhilipRomano3.jpg"]{aspect-ratio:4/3;object-position:50% 12%}
+
+/* Portrait crop QA: visually inspect actual lead images on desktop and mobile before publishing.
+   For people, all eyes and forehead must remain inside the visible frame; specify a focal position
+   and aspect ratio when the default crop would hide the face. Preserve original source/credit. */
+.call-sheet-image img[src*="Stephen_Graham_Springsteen-23_"]{aspect-ratio:4/3;object-position:50% 0%}
+.call-sheet-image img[src*="/Bella_Ramsey-3057.jpg/"]{object-position:50% 0%}

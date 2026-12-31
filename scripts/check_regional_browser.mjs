@@ -15,11 +15,25 @@ try {
     assert.equal(await page.locator('link[rel=alternate][hreflang]').count(),10,path);
     assert.equal(await page.locator('.language-chip a').count(),9,path);
     assert.ok(await page.locator('main a[target=_blank]').count()>=2,path);
-    const cards=await page.locator('article.tile[data-opportunity-id] h3 a').evaluateAll(links=>links.map(a=>({href:a.href,target:a.target,rel:a.rel})));
-    assert.ok(cards.every(a=>a.href.startsWith('https://')&&a.target==='_blank'&&a.rel.includes('noopener')),path+' direct external job links');
-    if(path==='/regional-casting/scotland/glasgow/') {
-     const link=page.locator('article[data-opportunity-id="scottish-opera-production-technician"] h3 a');
-     if(await link.count()) assert.equal(await link.getAttribute('href'),'https://www.scottishopera.org.uk/vacancies/production-technician/');
+    if(path!='/regional-casting/') {
+     assert.equal(await page.locator('main .regional-current-area[aria-current="location"]').count(),1,path);
+     assert.equal(await page.locator('main #paid-opportunity-grid').count(),1,path);
+     assert.equal(await page.locator('main button[data-job-filter]').count(),4,path);
+     const cards=await page.locator('#paid-opportunity-grid article.opportunity-card a.opportunity-apply').evaluateAll(links=>links.map(a=>({href:a.href,target:a.target,rel:a.rel})));
+     assert.equal(cards.length,await page.locator('#paid-opportunity-grid article.opportunity-card').count());
+     assert.ok(cards.every(a=>a.href.startsWith('https://')&&a.target==='_blank'&&a.rel.includes('noopener')),path+' direct external job links');
+     if(path==='/regional-casting/scotland/glasgow/') {
+      const card=page.locator('article#scottish-opera-production-technician');
+      if(await card.count()) {
+       await card.locator('summary').click();
+       assert.ok(await card.locator('a.opportunity-apply').isVisible());
+       assert.equal(await card.locator('a.opportunity-apply').getAttribute('href'),'https://www.scottishopera.org.uk/vacancies/production-technician/');
+      }
+     }
+     await page.locator('button[data-job-filter=casting]').click();
+     assert.equal(await page.locator('button[data-job-filter=casting]').getAttribute('aria-pressed'),'true');
+     assert.equal(await page.locator('#paid-opportunity-grid article[data-job-kind=job]:visible').count(),0);
+     await page.locator('button[data-job-filter=paid]').click();
     }
    } else {
     assert.equal(await page.locator('main a[href="/regional-casting/"]').count(),1,path);

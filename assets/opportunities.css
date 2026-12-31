@@ -90,3 +90,24 @@
   outline: 3px solid #ed992d;
   outline-offset: 2px;
 }
+
+/* Selected-area marker on region/city Jobs boards; the card grid and filters stay identical. */
+.hero .regional-current-area {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin: .55rem 0 0;
+  padding: .35rem .7rem;
+  border: 1px solid #b8ced2;
+  border-radius: 4px;
+  background: #dce9ec;
+  color: #193548;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.hero .regional-current-area::before {
+  content:"";
+  width: 18px;
+  height: 18px;
+  background: center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2397602c' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z'/%3E%3Ccircle cx='12' cy='9.5' r='2.5'/%3E%3C/svg%3E");
+}

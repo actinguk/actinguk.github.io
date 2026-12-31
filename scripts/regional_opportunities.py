@@ -22,7 +22,6 @@ JOBS = '/casting-opportunities/'
 LANG = {'en':'en-GB','de':'de','fr':'fr','es':'es','it':'it','uk':'uk','ja':'ja','ko':'ko','zh-cn':'zh-CN'}
 NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML = 'http://www.w3.org/1999/xhtml'
-LIMIT = 6
 CARD_RE = re.compile(r'<article\b([^>]*\bdata-job-kind="(?:job|casting)"[^>]*)>.*?</article>',re.S)
 NOINDEX = re.compile(r'<meta\b[^>]*(?:name="(?:robots|googlebot|bingbot)")[^>]*\bnoindex\b[^>]*>',re.I)
 
@@ -113,7 +112,36 @@ def link(href,label,external=False):
     return f'<a href="{esc(href)}"'+(' target="_blank" rel="noopener noreferrer"' if external else '')+'>'+esc(label)+'</a>'
 
 
-def render_page(area, locale, parents, resources, copy, board, cards, direct, all_members, checked, source_urls):
+def filtered_board(board, ids, source_urls, now):
+    match=re.search(r'<section\b[^>]*\bid="paid-opportunities"[^>]*>.*?</section>',board,re.S)
+    if not match: raise ValueError('Missing national Jobs structure')
+    counts={'paid':0,'casting':0,'job':0,'closing48':0}
+    seen=set()
+    timestamp=datetime.fromisoformat(now.replace('Z','+00:00'))
+    apply_re=re.compile(r'<a\b[^>]*\bclass="opportunity-apply"[^>]*>')
+    def filter_card(m):
+        attrs=m[1]; id_=attr(attrs,'id'); cutoff=attr(attrs,'data-job-expires'); kind=attr(attrs,'data-job-kind')
+        if id_ not in ids or not cutoff or cutoff<=now: return ''
+        if id_ in seen: raise ValueError('Duplicate regional job '+id_)
+        seen.add(id_);counts['paid']+=1;counts[kind]+=1
+        if kind=='casting' and attr(attrs,'data-job-closing')=='true':
+            delta=(datetime.fromisoformat(cutoff.replace('Z','+00:00'))-timestamp).total_seconds()
+            if 0<delta<=48*3600: counts['closing48']+=1
+        # Reuse the exact reviewed canonical card, including disclosure and all source details.
+        # The regional apply link must point straight to the original source in a new tab.
+        source=source_urls[id_]
+        opening=f'<a class="opportunity-apply" href="{esc(source)}" target="_blank" rel="noopener noreferrer">'
+        card,n=apply_re.subn(lambda _:opening,m[0])
+        if n!=1: raise ValueError('Missing or duplicated apply link in '+id_)
+        return card
+    section=CARD_RE.sub(filter_card,match[0])
+    if seen!=ids: raise ValueError('Regional card membership mismatch')
+    section=re.sub(r'(<span\b[^>]*\bdata-job-count-for="(paid|casting|job|closing48)"[^>]*>)\d+(</span>)',lambda m:m[1]+str(counts[m[2]])+m[3],section)
+    if not counts['paid']: section=section.replace('<p id="paid-filter-empty" hidden>','<p id="paid-filter-empty">')
+    return section
+
+
+def render_page(area, locale, parents, resources, copy, board, cards, direct, all_members, checked, source_urls, now):
     cfg=copy['places'][area]; labels=copy['labels']; route=route_for(area,parents); localroute=locale_path(locale,route); url=BASE+localroute
     chain=ancestors(area,parents); siblings=[k for k,p in parents.items() if p==area]
     shell,foot=shell_parts(board)
@@ -127,32 +155,21 @@ def render_page(area, locale, parents, resources, copy, board, cards, direct, al
         name=copy['places'][key]['name']; target=locale_path(locale,route_for(key,parents)); crumb.append(link(target,name) if key!=area else '<span aria-current="page">'+esc(name)+'</span>'); schema_crumb.append({'@type':'ListItem','position':i,'name':name,'item':BASE+target})
     schema={'@context':'https://schema.org','@graph':[{'@type':'CollectionPage','name':cfg['title'],'description':cfg['description'],'url':url,'inLanguage':LANG[locale],'publisher':{'@type':'Organization','name':'Acting UK','url':BASE+'/' }},{'@type':'BreadcrumbList','itemListElement':schema_crumb}]}
     metainfo=f'<meta name="description" content="{esc(cfg["description"])}"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:title" content="{esc(cfg["title"])}"><meta property="og:description" content="{esc(cfg["description"])}"><meta property="og:url" content="{esc(url)}"><meta property="og:site_name" content="Acting UK">'
-    head=f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#E6EFF0"><title>{esc(cfg["title"])} | Acting UK</title>{metainfo}{canonical}{alternates}<link rel="stylesheet" href="/assets/article.css"><link rel="stylesheet" href="/assets/language-chip.css?v=underline-sdr-1"><script src="/assets/language-chip.js?v=editions-1" defer></script><script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace("<",chr(92)+"u003c")}</script>'
+    head=f'<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#E6EFF0"><title>{esc(cfg["title"])} | Acting UK</title>{metainfo}{canonical}{alternates}<link rel="stylesheet" href="/assets/article.css"><link rel="stylesheet" href="/assets/opportunities.css"><link rel="stylesheet" href="/assets/language-chip.css?v=underline-sdr-1"><script src="/assets/language-chip.js?v=editions-1" defer></script><script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace("<",chr(92)+"u003c")}</script>'
     body=f'<main class="wrap" id="main"><nav class="crumb">{" › ".join(crumb)}</nav><section class="hero"><span class="eyebrow">{esc(labels["home"])}</span><h1>{esc(cfg["title"])}</h1><p class="lead">{esc(cfg["intro"])}</p></section>'
+    if area!='uk':
+        # The selected region is visibly identified; use the same four filters, counts, cards,
+        # accordion interaction and direct-source application links as on the main Jobs board.
+        active_ids=set(all_members[area]) & set(cards)
+        body=body.replace('</section>',f'<p class="regional-current-area" aria-current="location">{esc(cfg["name"])}</p></section>',1)
+        body+=filtered_board(board,active_ids,source_urls,now)
+        body+=f'<section class="section"><p>{esc(labels["method"])}</p><p>{esc(labels["updated"])}: <time datetime="{esc(checked)}">{esc(checked)}</time></p></section>'
     if siblings:
         body+=f'<section class="section"><h2>{esc(labels["scope"] if area=="uk" else labels["children"])}</h2><div class="links-grid">'
         for sibling in siblings:
             name=copy['places'][sibling]['name']; route_child=locale_path(locale,route_for(sibling,parents)); body+=f'<article class="tile"><h3>{link(route_child,name)}</h3><p>{esc(copy["places"][sibling]["description"])}</p></article>'
         body+='</div></section>'
     if area=='uk': body+=f'<section class="section"><p>{esc(labels["national_note"])}</p><p>{esc(labels["more"])}</p></section>'
-    else:
-        body+=f'<section class="section"><p>{esc(labels["method"])}</p><p>{esc(labels["updated"])}: <time datetime="{esc(checked)}">{esc(checked)}</time></p></section>'
-        for kind,kind_label,empty in [('casting','casting','cast_empty'),('job','offstage','offstage_empty')]:
-            # Regional overview prioritises its own non-city notices, then selected city notices.
-            chosen=[i for i in all_members[area] if i in cards and cards[i][1]==kind]
-            chosen.sort(key=lambda i:(i not in direct[area],cards[i][0],i)); chosen=chosen[:LIMIT]
-            body+=f'<section class="section"><h2>{esc(labels[kind_label])}</h2>'
-            if chosen:
-                body+='<div class="links-grid">'
-                for i in chosen:
-                    cutoff,_,title,meta,location=cards[i]
-                    # The title links directly to the verified original listing, not an internal Jobs anchor.
-                    # Retain the same card appearance and open the employer's page in a new tab.
-                    source=source_urls[i]
-                    body+=f'<article class="tile" data-job-expires="{esc(cutoff)}" data-opportunity-id="{esc(i)}"><h3><a href="{esc(source)}" target="_blank" rel="noopener noreferrer">{title}</a></h3><p>{esc(location)}</p><p>{meta}</p></article>'
-                body+='</div>'
-            else: body+=f'<p>{esc(labels[empty])}</p>'
-            body+='</section>'
     body+=f'<section class="section"><h2>{esc(labels["resources"])}</h2><p>{esc(labels["resource_note"])}</p><ul>'
     for r in resources[area]: body+=f'<li>{link(r["url"],r["name"],True)} — {esc(labels[r["purpose"]])}</li>'
     body+=f'</ul></section><section class="section"><p>{link(locale_path(locale,JOBS),labels["all_jobs"])}</p>'
@@ -193,7 +210,7 @@ def generate(source,site,now):
     for l,(boardpath,raw,cards) in boards.items():
         for key in parents:
             route=route_for(key,parents); target=path_at(site,l,route)
-            prepared[target]=render_page(key,l,parents,resources,copies[l],raw,cards,direct,members,data['checked'],source_urls);counts[l]+=1
+            prepared[target]=render_page(key,l,parents,resources,copies[l],raw,cards,direct,members,data['checked'],source_urls,now);counts[l]+=1
         entries[boardpath]=insert_entry(raw,l,copies[l]['labels']['entry'])
         # Supplement the existing casting resource page without changing global navigation.
         p=path_at(site,l,'/casting/')
@@ -212,7 +229,7 @@ def generate(source,site,now):
     for p,raw in entries.items(): p.write_text(raw,encoding='utf-8')
     (site/'regional-sitemap.xml').write_bytes(ET.tostring(sitemap,encoding='utf-8',xml_declaration=True)+b'\n');robots=site/'robots.txt';original=robots.read_text(encoding='utf-8'); line='Sitemap: '+BASE+'/regional-sitemap.xml'
     if line not in original: robots.write_text(original.rstrip()+'\n'+line+'\n',encoding='utf-8')
-    print('Regional collections:',dict(counts),'total',len(prepared)); print('Active mapped inventory (not displayed as counts):', {k:sum(i in boards['en'][2] for i in members[k]) for k in parents}); return len(prepared)
+    print('Regional collections:',dict(counts),'total',len(prepared)); print('Active mapped inventory:', {k:sum(i in boards['en'][2] for i in members[k]) for k in parents}); return len(prepared)
 
 
 if __name__=='__main__':

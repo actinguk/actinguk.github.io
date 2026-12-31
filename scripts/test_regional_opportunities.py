@@ -49,17 +49,41 @@ class RegionalTests(unittest.TestCase):
         self.assertEqual(set(x),{'live'})
         self.assertEqual(x['live'][-1],'Glasgow')
 
-    def test_regional_card_links_go_directly_to_verified_listing_in_new_tab(self):
+    def test_regional_cards_use_full_jobs_board_and_direct_links(self):
         parents, resources, copy, _ = regional.model(ROOT)
-        shell='<body><header></header><main></main><footer></footer></body>'
         id_='scottish-opera-production-technician'
         source='https://www.scottishopera.org.uk/vacancies/production-technician/'
+        def card(i,kind,cutoff,closing=''):
+            return (f'<article class="tile opportunity-card" id="{i}" data-job-kind="{kind}" data-job-expires="{cutoff}" {closing}>'
+                    '<details class="opportunity-details"><summary>Production Technician</summary>'
+                    '<div class="opportunity-body"><p>Details</p><a class="opportunity-apply" href="https://old.example/">Apply</a></div>'
+                    '</details></article>')
+        now='2026-12-31T11:30:00Z'
         cards={id_:('2027-01-07T12:00:00Z','job','Production Technician','Paid','Glasgow')}
         members={k:set() for k in parents};members['glasgow'].add(id_)
+        shell='<body><header></header><main><section id="paid-opportunities"><h2>Jobs: <span data-job-count-for="paid">3</span></h2><div data-job-filters><button data-job-filter="job">Jobs: <span data-job-count-for="job">3</span></button></div><div id="paid-opportunity-grid">'+card(id_,'job','2027-01-07T12:00:00Z')+card('other','job','2027-01-15T12:00:00Z')+'</div></section></main><footer></footer></body>'
         for locale in regional.LANG:
-            raw=regional.render_page('glasgow',locale,parents,resources,copy[locale],shell,cards,members,members,'2026-12-31',{id_:source})
-            self.assertIn('data-opportunity-id="'+id_+'"',raw)
-            self.assertIn('href="'+source+'" target="_blank" rel="noopener noreferrer">Production Technician',raw)
+            raw=regional.render_page('glasgow',locale,parents,resources,copy[locale],shell,cards,members,members,'2026-12-31',{id_:source},now)
+            self.assertIn('class="regional-current-area" aria-current="location"',raw)
+            self.assertIn('class="opportunity-details"',raw)
+            self.assertIn('href="'+source+'" target="_blank" rel="noopener noreferrer">Apply',raw)
+            self.assertIn('data-job-count-for="paid">1</span>',raw)
+            self.assertIn('data-job-count-for="job">1</span>',raw)
+            self.assertNotIn('id="other"',raw)
             self.assertNotIn('/casting-opportunities/#'+id_,raw)
+            self.assertIn('/assets/opportunities.css',raw)
+
+    def test_filter_counts_urgency_only_real_casting_deadline(self):
+        now='2026-12-31T11:30:00Z'
+        urls={str(i):'https://example.org/job/'+str(i) for i in range(10)}
+        def card(i):
+            return f'<article id="{i}" data-job-kind="casting" data-job-expires="2027-01-01T12:00:00Z" data-job-closing="{"true" if i==0 else "false"}"><a class="opportunity-apply" href="https://example.org/">Apply</a></article>'
+        raw='<section id="paid-opportunities"><span data-job-count-for="paid">10</span><span data-job-count-for="casting">10</span><span data-job-count-for="job">10</span><span data-job-count-for="closing48">10</span>'+''.join(card(i) for i in range(10))+'</section>'
+        out=regional.filtered_board(raw,set(urls),urls,now)
+        self.assertEqual(out.count('<article '),10)
+        self.assertIn('data-job-count-for="paid">10</span>',out)
+        self.assertIn('data-job-count-for="casting">10</span>',out)
+        self.assertIn('data-job-count-for="job">0</span>',out)
+        self.assertIn('data-job-count-for="closing48">1</span>',out)
 
 if __name__ == '__main__': unittest.main()

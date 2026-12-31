@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/baret-magarian-the-fever-white-bear-january-2027.html",
+  "source_sha256": "a0f6cd9fd5e652792572a765719a64e884cd2e55f2ca299649e4655b093cbf5e",
+  "translations": {
+    "de": {
+      "title": "Roberto Zibetti bringt einen Wüstenmonolog nach Kennington",
+      "description": "Baret Magarians The Fever kommt nach französischen und italienischen Fassungen desselben Solostücks ins White Bear Theatre.",
+      "category": "Solotheater",
+      "display_date": "31. Dezember 2026",
+      "image_alt": "Archivaufnahme des White Bear Theatre in Kennington, 2014",
+      "takeaway": null,
+      "paragraphs": [
+        "Eine einsame Reise durch die Mojave-Wüste bildet den Ausgangspunkt für The Fever, einen Monolog von Baret Magarian, den Roberto Zibetti am 17. und 18. Januar im White Bear Theatre spielt. In einem am 23. Dezember bei Salt erschienenen Essay führt Magarian die Zusammenarbeit auf das Jahr 2016 in Rom zurück. Aus einer eher schlichten Aufführung in Florenz entwickelte sich schließlich ein aufwendigeres Theaterstück.",
+        "Die Geschichte handelt von einem Kurier, der das Manuskript eines zurückgezogen lebenden Schriftstellers nach Los Angeles bringen soll. Ein Zwischenstopp in einem Motel erschüttert sein Wirklichkeitsempfinden. Zibetti spielte das Stück 2024 in Paris auf Französisch und 2026 in Rom auf Italienisch; in Kennington wird es auf Englisch aufgeführt. Die Londoner Inszenierung arbeitet mit elektronischer Musik von Marrara und Tortora, dem Sounddesign von Paolo Ballarini und Projektionen von Robert Hulland.",
+        "Für Schauspielschaffende ist vor allem das Verhältnis von Sprache und körperlicher Spielpartitur interessant. Derselbe Schauspieler konnte jahrelang an derselben Erzählung arbeiten, während sich Klang, Rhythmus und sprachlicher Ausdruck veränderten. Das ist eine ganz andere Herausforderung, als einen erfolgreichen Monolog einfach zu wiederholen. Das White Bear gibt eine Spieldauer von 55 Minuten und einen Eintrittspreis von 15 Pfund an."
+      ]
+    },
+    "fr": {
+      "title": "Roberto Zibetti apporte un monologue du désert à Kennington",
+      "description": "The Fever de Baret Magarian arrive au White Bear après des versions française et italienne de ce même seul-en-scène.",
+      "category": "Théâtre en solo",
+      "display_date": "31 décembre 2026",
+      "image_alt": "Photographie d’archives du White Bear Theatre à Kennington, 2014",
+      "takeaway": null,
+      "paragraphs": [
+        "Un voyage solitaire à travers le désert des Mojaves est le point de départ de The Fever, le monologue de Baret Magarian que Roberto Zibetti interprète les 17 et 18 janvier au White Bear Theatre. Dans un essai publié le 23 décembre par Salt, Magarian fait remonter leur collaboration à Rome en 2016. Une représentation relativement dépouillée à Florence a fini par devenir une œuvre théâtrale plus élaborée.",
+        "L’histoire suit un coursier chargé d’acheminer à Los Angeles le manuscrit d’un écrivain vivant en reclus. Une halte dans un motel ébranle sa perception de la réalité. Zibetti a joué la pièce en français à Paris en 2024, puis en italien à Rome en 2026 ; elle sera donnée en anglais à Kennington. La production londonienne fait appel à la musique électronique de Marrara et Tortora, à la création sonore de Paolo Ballarini et aux projections de Robert Hulland.",
+        "Pour les interprètes, l’enjeu passionnant réside dans le rapport entre la langue et la partition corporelle. Un même acteur a disposé de plusieurs années pour travailler le même récit, dont les sonorités, le rythme et les expressions ont évolué. C’est un tout autre défi que de simplement reprendre un monologue qui a fait ses preuves. Le White Bear indique une durée de 55 minutes et des places à 15 £."
+      ]
+    },
+    "es": {
+      "title": "Roberto Zibetti lleva a Kennington un monólogo en el desierto",
+      "description": "The Fever, de Baret Magarian, llega al White Bear tras las versiones francesa e italiana de la misma obra unipersonal.",
+      "category": "Teatro unipersonal",
+      "display_date": "31 de diciembre de 2026",
+      "image_alt": "Fotografía de archivo del teatro White Bear de Kennington, 2014",
+      "takeaway": null,
+      "paragraphs": [
+        "Un viaje en solitario por el desierto de Mojave es el punto de partida de The Fever, el monólogo de Baret Magarian que Roberto Zibetti interpreta en el White Bear Theatre los días 17 y 18 de enero. En un ensayo publicado por Salt el 23 de diciembre, Magarian sitúa el origen de la colaboración en Roma, en 2016. Una representación relativamente despojada en Florencia acabó convirtiéndose en una propuesta teatral más elaborada.",
+        "La historia gira en torno a un mensajero que lleva a Los Ángeles el manuscrito de un escritor solitario. Una parada en un motel altera su percepción de la realidad. Zibetti interpretó la obra en francés en París en 2024 y en italiano en Roma en 2026; las funciones de Kennington serán en inglés. El montaje londinense incorpora música electrónica de Marrara y Tortora, diseño sonoro de Paolo Ballarini y proyecciones de Robert Hulland.",
+        "Para los intérpretes, lo interesante es la relación entre la lengua y la partitura física. El mismo actor ha tenido años para trabajar una misma narración mientras cambiaban su sonoridad, su ritmo y su expresión idiomática. Es un reto bastante distinto del que supone repetir un monólogo de éxito. El White Bear anuncia una duración de 55 minutos y entradas a £15."
+      ]
+    },
+    "ko": {
+      "title": "로베르토 지베티, 사막을 배경으로 한 독백극을 케닝턴 무대에 올린다",
+      "description": "바렛 마가리안의 1인극 『The Fever』가 프랑스어와 이탈리아어 공연을 거쳐 화이트 베어 극장에 찾아온다.",
+      "category": "1인극",
+      "display_date": "2026년 12월 31일",
+      "image_alt": "2014년 케닝턴 화이트 베어 극장의 기록 사진",
+      "takeaway": null,
+      "paragraphs": [
+        "모하비 사막을 홀로 가로지르는 여정은 바렛 마가리안의 독백극 『The Fever』의 출발점이다. 로베르토 지베티는 1월 17일과 18일 화이트 베어 극장에서 이 작품을 공연한다. 마가리안은 12월 23일 솔트에 기고한 에세이에서 두 사람의 협업이 2016년 로마에서 시작됐다고 밝혔다. 피렌체에서 비교적 단출하게 선보였던 공연은 이후 더욱 정교한 연극 작품으로 발전했다.",
+        "이야기는 은둔 작가의 원고를 로스앤젤레스로 전달하는 배달원을 중심으로 전개된다. 모텔에 잠시 머무는 동안 그의 현실 감각이 흔들린다. 지베티는 2024년 파리에서 프랑스어로, 2026년 로마에서 이탈리아어로 공연했으며, 케닝턴에서는 영어로 선보인다. 런던 공연에는 마라라와 토르토라의 전자음악, 파올로 발라리니의 사운드 디자인, 로버트 헐랜드의 영상 투사가 활용된다.",
+        "배우들에게 흥미로운 지점은 언어와 신체 동작의 구성 사이에 놓인 관계다. 한 배우가 수년에 걸쳐 같은 서사를 탐구하는 동안 그 소리와 리듬, 표현 방식은 달라졌다. 이는 성공한 독백극을 단순히 반복 공연하는 것과는 상당히 다른 도전이다. 화이트 베어 극장에 따르면 공연 시간은 55분이며 입장권은 £15다."
+      ]
+    },
+    "zh-cn": {
+      "title": "罗伯托·齐贝蒂将一场沙漠独白带到肯宁顿",
+      "description": "巴雷特·马加里安的独角戏《The Fever》继法语和意大利语版本之后，将在白熊剧院上演。",
+      "category": "独角戏",
+      "display_date": "2026年12月31日",
+      "image_alt": "2014年肯宁顿白熊剧院的档案照片",
+      "takeaway": null,
+      "paragraphs": [
+        "独自穿越莫哈维沙漠是一切的起点。《The Fever》是巴雷特·马加里安（Baret Magarian）创作的独白，罗伯托·齐贝蒂（Roberto Zibetti）将于1月17日和18日在白熊剧院演出。马加里安在12月23日由 Salt 发表的文章中，将这段合作追溯至2016年的罗马。作品最初在佛罗伦萨以相对简约的形式演出，后来逐渐发展为更复杂的戏剧作品。",
+        "故事讲述一名信使将隐居作家的手稿送往洛杉矶。途中在汽车旅馆的停留，使他对现实的感知开始动摇。齐贝蒂曾于2024年在巴黎用法语演出该剧，并于2026年在罗马用意大利语演出；此次肯宁顿演出采用英语。伦敦版运用了 Marrara 与 Tortora 的电子音乐、Paolo Ballarini 的声音设计以及 Robert Hulland 的投影。",
+        "对演员而言，特别值得关注的是语言与身体动作编排的关系。同一位演员多年来不断探索相同的故事，而其声音、节奏和语言表达方式却在变化。这与简单重复一场成功的独白演出截然不同。白熊剧院公布的演出时长为55分钟，票价15英镑。"
+      ]
+    },
+    "ja": {
+      "title": "ロベルト・ジベッティ、砂漠を舞台にしたモノローグをケニントンで上演",
+      "description": "バレット・マガリアンの一人芝居『The Fever』が、フランス語版とイタリア語版を経てホワイト・ベア劇場に登場する。",
+      "category": "一人芝居",
+      "display_date": "2026年12月31日",
+      "image_alt": "ケニントンのホワイト・ベア劇場の記録写真（2014年）",
+      "takeaway": null,
+      "paragraphs": [
+        "モハーヴェ砂漠を一人で旅することから始まるバレット・マガリアンのモノローグ『The Fever』を、ロベルト・ジベッティが1月17日と18日にホワイト・ベア劇場で上演する。12月23日にSaltが掲載したエッセイで、マガリアンは両者の協働の始まりを2016年のローマにさかのぼって振り返っている。フィレンツェでの比較的簡素な上演は、やがてより緻密な演劇作品へと発展した。",
+        "物語の主人公は、世捨て人のような作家の原稿をロサンゼルスまで運ぶ配達人だ。途中で立ち寄ったモーテルで現実感覚が揺らぎ始める。ジベッティは2024年にパリでフランス語、2026年にローマでイタリア語による上演を行ったが、ケニントン公演は英語となる。ロンドン公演ではマッラーラとトルトーラの電子音楽、パオロ・バッラリーニの音響デザイン、ロバート・ハランドの映像投影が用いられる。",
+        "俳優にとって興味深いのは、言語と身体表現の構成との関係だ。同じ俳優が、音、リズム、語法が変化する中で、何年も同じ物語を掘り下げてきた。これは成功したモノローグを単に再演するのとはかなり異なる挑戦である。ホワイト・ベア劇場によれば、上演時間は55分、チケットは15ポンド。"
+      ]
+    },
+    "it": {
+      "title": "Roberto Zibetti porta a Kennington un monologo nel deserto",
+      "description": "The Fever di Baret Magarian arriva al White Bear dopo le versioni francese e italiana dello stesso spettacolo solista.",
+      "category": "Teatro solista",
+      "display_date": "31 dicembre 2026",
+      "image_alt": "Fotografia d’archivio del teatro White Bear di Kennington, 2014",
+      "takeaway": null,
+      "paragraphs": [
+        "Un viaggio solitario attraverso il deserto del Mojave è il punto di partenza di The Fever, il monologo di Baret Magarian che Roberto Zibetti interpreta al White Bear Theatre il 17 e il 18 gennaio. In un saggio pubblicato da Salt il 23 dicembre, Magarian fa risalire la collaborazione a Roma nel 2016. Da una messinscena relativamente essenziale a Firenze si è sviluppato un lavoro teatrale più elaborato.",
+        "La vicenda riguarda un corriere incaricato di portare a Los Angeles il manoscritto di uno scrittore schivo. Una sosta in un motel turba il suo senso della realtà. Zibetti ha interpretato il lavoro in francese a Parigi nel 2024 e in italiano a Roma nel 2026; a Kennington andrà in scena in inglese. La produzione londinese si avvale della musica elettronica di Marrara e Tortora, del disegno sonoro di Paolo Ballarini e delle proiezioni di Robert Hulland.",
+        "Per gli interpreti, l’aspetto più intrigante è il rapporto tra la lingua e la partitura fisica. Lo stesso attore ha avuto anni per approfondire la medesima narrazione mentre ne cambiavano il suono, il ritmo e le espressioni idiomatiche. È una sfida ben diversa dal semplice riproporre un monologo di successo. Il White Bear indica una durata di 55 minuti e biglietti a £15."
+      ]
+    },
+    "uk": {
+      "title": "Роберто Зібетті привозить монолог про пустелю до Кеннінгтона",
+      "description": "The Fever Барета Магаряна доходить до White Bear після французької та італійської версій цієї моновистави.",
+      "category": "Моновистава",
+      "display_date": "31 грудня 2026 року",
+      "image_alt": "Архівне фото театру White Bear у Кеннінгтоні, 2014 рік",
+      "takeaway": null,
+      "paragraphs": [
+        "Самотня подорож пустелею Мохаве — відправна точка монологу The Fever Барета Магаряна, який Роберто Зібетті виконає в White Bear Theatre 17 і 18 січня. В есе, опублікованому видавництвом Salt 23 грудня, Магарян простежує початок співпраці до Рима 2016 року. Досить аскетична вистава у Флоренції згодом перетворилася на складнішу театральну роботу.",
+        "Історія розповідає про кур'єра, який везе рукопис письменника-відлюдника до Лос-Анджелеса. Зупинка в мотелі підриває його відчуття реальності. Зібетті виконував твір французькою у Парижі 2024 року та італійською в Римі 2026 року; у Кеннінгтоні він гратиме англійською. Лондонська постановка спирається на електронну музику Маррари й Тортори, звукове оформлення Паоло Балларіні та проєкції Роберта Галланда.",
+        "Для виконавців цікаве саме співвідношення мови й фізичної партитури. Один і той самий актор роками працював над тією самою історією, тоді як її звучання, ритм і мовні звороти змінювалися. Це зовсім інше завдання, ніж просте повторення успішного монологу. White Bear зазначає тривалість вистави 55 хвилин і вартість квитків £15."
+      ]
+    }
+  }
+}

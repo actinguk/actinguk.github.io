@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/adi-parmar-sunny-boy-soho-january-2027.html",
+  "source_sha256": "12ae58db343f0c1e1c8a1322156594f7cefff86ffc2a4fbeb1fe07e123dbdb0c",
+  "translations": {
+    "de": {
+      "title": "Adi Parmar bringt seine Geschichte vom Vaterwerden ins Soho Upstairs",
+      "description": "Sunny Boy verbindet die Kindheit in Indien mit dem Vaterwerden in den Niederlanden – in einem Solo-Comedy-Programm im Januar.",
+      "category": "Solo-Comedy",
+      "display_date": "31. Dezember 2026",
+      "image_alt": "Archivaufnahme des Eingangs zum Soho Theatre in der Dean Street bei Nacht",
+      "takeaway": null,
+      "paragraphs": [
+        "Adi Parmars Sunny Boy kommt für drei Abende vom 7. bis 9. Januar auf die Upstairs-Bühne des Soho Theatre, präsentiert von Pierrot Productions. Das einstündige Programm behandelt zwei Phasen im Leben des Comedians: das Aufwachsen in Nordindien und das unerwartete Vaterwerden in den Niederlanden. Die Komik entsteht aus der Distanz zwischen diesen Erfahrungen, statt eine herkömmliche Familiengeschichte zu versprechen.",
+        "Auch Parmars Weg in die Dean Street verdient Beachtung. Das Soho Theatre führt ihn als Absolventen seines Comedy Lab Plus, Gewinner eines niederländischen Comedy-Nachwuchspreises 2024 und Träger eines wöchentlich vergebenen Emerging Artist Award beim Adelaide Fringe 2026. Das sind drei unterschiedliche kulturelle Umfelder, in denen sich seine Arbeit entwickelt hat oder Anerkennung fand.",
+        "Für Schauspielende, die autobiografisches Material entwickeln, kann ein Comedy-Set eine sinnvolle Ergänzung zu einem Solotheaterstück sein. Der Darsteller wechselt von der erinnerten Erfahrung zur gemeinsam erlebten Erzählung, ohne dass eine weitere Figur körperlich anwesend ist. Ein Lachen kann Vertrautheit schaffen und anschließend einem unbequemeren Moment weichen. Entscheidend ist, ob die Übergänge nachvollziehbar und stimmig wirken, nicht ob jede Minute eine Pointe enthält. Das Soho Theatre nennt 20.30 Uhr als Beginn, empfiehlt die Vorstellung ab 16 Jahren und bietet Karten ab 19 Pfund an."
+      ]
+    },
+    "fr": {
+      "title": "Adi Parmar raconte son expérience de la paternité au Soho Upstairs",
+      "description": "Sunny Boy relie une enfance en Inde à l’arrivée d’un enfant aux Pays-Bas dans un seul-en-scène comique programmé en janvier.",
+      "category": "Comédie en solo",
+      "display_date": "31 décembre 2026",
+      "image_alt": "Photographie d’archives de l’entrée du Soho Theatre sur Dean Street, de nuit",
+      "takeaway": null,
+      "paragraphs": [
+        "Sunny Boy d’Adi Parmar arrive pour trois soirées, du 7 au 9 janvier, dans la salle à l’étage du Soho Theatre, présenté par Pierrot Productions. Ce spectacle d’une heure raconte deux périodes de la vie de l’humoriste : son enfance dans le nord de l’Inde et son accession inattendue à la paternité aux Pays-Bas. Il puise sa matière comique dans la distance entre ces expériences plutôt que de proposer un récit classique de la vie de famille.",
+        "Le parcours de Parmar jusqu’à Dean Street mérite lui aussi l’attention. Le Soho Theatre indique qu’il est passé par son Comedy Lab Plus, qu’il a remporté un prix de comédie pour les nouveaux talents aux Pays-Bas en 2024 et qu’il a reçu un prix hebdomadaire Emerging Artist à l’Adelaide Fringe en 2026. Trois contextes différents dans lesquels son travail a été développé ou reconnu.",
+        "Pour les comédiens qui élaborent des œuvres autobiographiques, un numéro d’humour peut constituer un complément précieux au seul-en-scène. L’interprète passe du souvenir personnel à un récit partagé, sans qu’un autre personnage soit physiquement présent. Un rire peut créer une complicité, puis faire place à quelque chose de plus inconfortable. L’essentiel est que ces changements de ton paraissent justes, plutôt que de multiplier les chutes à chaque minute. Le Soho annonce des représentations à 20 h 30, un âge recommandé de 16 ans et plus et des places à partir de 19 £."
+      ]
+    },
+    "es": {
+      "title": "Adi Parmar lleva su historia de paternidad a Soho Upstairs",
+      "description": "Sunny Boy enlaza la infancia en la India con la experiencia de ser padre en los Países Bajos en una serie de funciones de comedia unipersonal en enero.",
+      "category": "Comedia unipersonal",
+      "display_date": "31 de diciembre de 2026",
+      "image_alt": "Fotografía nocturna de archivo de la entrada del Soho Theatre en Dean Street",
+      "takeaway": null,
+      "paragraphs": [
+        "Sunny Boy, de Adi Parmar, llega a la sala superior del Soho Theatre durante tres noches, del 7 al 9 de enero, presentado por Pierrot Productions. La obra, de una hora, aborda dos periodos de la vida del cómico: crecer en el norte de la India y convertirse inesperadamente en padre en los Países Bajos. La comedia nace de la distancia entre esas experiencias, en lugar de ofrecer un relato convencional de la vida familiar.",
+        "La trayectoria de Parmar hasta Dean Street merece atención. Según Soho, ha pasado por su programa Comedy Lab Plus, ganó un premio de comedia para artistas revelación en los Países Bajos en 2024 y recibió un premio semanal Emerging Artist en Adelaide Fringe en 2026. Son tres entornos diferentes en los que su trabajo se ha desarrollado o ha obtenido reconocimiento.",
+        "Para los actores que desarrollan material autobiográfico, un número de comedia puede ser un complemento útil a una obra unipersonal. El intérprete pasa de la experiencia recordada a un relato compartido sin otro personaje físicamente presente. Una risa puede crear complicidad y dar paso después a algo más incómodo. Lo importante es que esas transiciones resulten justificadas, no que haya un remate cómico cada minuto. Soho anuncia funciones a las 20:30, recomendadas a partir de los 16 años, y entradas desde £19."
+      ]
+    },
+    "ko": {
+      "title": "아디 파르마르, 아버지가 된 이야기를 소호 업스테어스에서 풀어낸다",
+      "description": "1월에 공연되는 1인 코미디 『Sunny Boy』는 인도에서의 어린 시절과 네덜란드에서 아버지가 된 경험을 연결한다.",
+      "category": "1인 코미디",
+      "display_date": "2026년 12월 31일",
+      "image_alt": "소호 극장 딘 스트리트 입구의 야간 기록 사진",
+      "takeaway": null,
+      "paragraphs": [
+        "피에로 프로덕션이 선보이는 아디 파르마르의 『Sunny Boy』가 1월 7일부터 9일까지 사흘 저녁 소호 극장 위층 공연장에 오른다. 한 시간 동안 진행되는 이 작품은 코미디언의 삶에서 두 시기를 다룬다. 인도 북부에서 성장한 시절과 네덜란드에서 뜻밖에 아버지가 된 때다. 전형적인 가족 이야기를 약속하기보다 두 경험 사이의 간극에서 웃음을 끌어낸다.",
+        "파르마르가 딘 스트리트에 이르기까지의 과정도 주목할 만하다. 소호 극장에 따르면 그는 코미디 랩 플러스 출신으로, 2024년 네덜란드의 신인 코미디상과 2026년 애들레이드 프린지의 주간 신진 예술가상을 받았다. 서로 다른 세 환경에서 작품이 발전하거나 인정받은 셈이다.",
+        "자전적 소재를 개발하는 배우에게 코미디 무대는 1인극을 보완하는 유용한 경험이 될 수 있다. 공연자는 다른 인물이 실제로 곁에 없는 상태에서 개인의 기억을 관객과 나누는 이야기로 바꾼다. 웃음이 공감대를 형성한 뒤 한층 불편한 감정으로 이어질 수도 있다. 매 순간 웃음을 유발하는 대사가 있는지보다 이러한 전환이 자연스럽고 설득력 있는지가 중요하다. 소호 극장에 따르면 공연은 오후 8시 30분에 시작하며, 16세 이상 관람을 권장하고 입장권은 £19부터다."
+      ]
+    },
+    "zh-cn": {
+      "title": "阿迪·帕尔马将自己的父亲故事带到苏豪剧院楼上剧场",
+      "description": "一月的单人喜剧《Sunny Boy》串联起印度童年与在荷兰初为人父的经历。",
+      "category": "单人喜剧",
+      "display_date": "2026年12月31日",
+      "image_alt": "苏豪剧院迪恩街入口的夜间档案照片",
+      "takeaway": null,
+      "paragraphs": [
+        "由 Pierrot Productions 呈现的阿迪·帕尔马（Adi Parmar）单人作品《Sunny Boy》将于1月7日至9日连续三个晚上登陆苏豪剧院的楼上剧场。这场一小时的演出讲述了这位喜剧演员人生中的两个阶段：在印度北部长大，以及在荷兰意外成为父亲。喜剧的着眼点在于这两段经历之间的距离，而非传统的家庭生活叙事。",
+        "帕尔马走到迪恩街的经历也值得关注。苏豪剧院介绍，他曾参加该剧院的 Comedy Lab Plus 项目，获得2024年荷兰新人喜剧奖，并在2026年阿德莱德艺穗节获得某周的新锐艺术家奖。这是他的作品得以发展或受到认可的三种不同环境。",
+        "对于正在创作自传性素材的演员而言，一段单人喜剧可以为独角戏提供有益的参照。没有其他角色在场，表演者需要把回忆转化为观众能够共同体验的故事。笑声可以先建立默契，随后转向更令人不安的内容。重要的是这些转折是否自然可信，而不是每一分钟是否都有笑点。苏豪剧院公布演出时间为晚上8点30分，建议16岁及以上观众观看，票价19英镑起。"
+      ]
+    },
+    "ja": {
+      "title": "アディ・パーマー、父親になった自身の物語をソーホー・アップステアーズで語る",
+      "description": "1月公演の一人コメディ『Sunny Boy』は、インドでの少年時代とオランダで親になった経験を結び付ける。",
+      "category": "一人コメディ",
+      "display_date": "2026年12月31日",
+      "image_alt": "夜のディーン・ストリートにあるソーホー・シアターの入口の記録写真",
+      "takeaway": null,
+      "paragraphs": [
+        "ピエロ・プロダクションズが手掛けるアディ・パーマーの『Sunny Boy』は、1月7日から9日までの3夜、ソーホー・シアターの上階の劇場で上演される。1時間の作品は、北インドで育った少年時代と、オランダで思いがけず父親になった時期という、コメディアンの人生の二つの時期を描く。ありきたりな家族生活の物語ではなく、その二つの経験の隔たりに笑いの源を見いだす。",
+        "パーマーがディーン・ストリートに至った道のり自体も注目に値する。ソーホー・シアターによると、彼は同劇場のコメディ・ラボ・プラスの卒業生で、2024年にオランダの新人コメディ賞を受賞し、2026年にアデレード・フリンジの新進アーティスト週間賞を受賞している。作品が発展したり評価されたりした三つの異なる環境だ。",
+        "自伝的な題材に取り組む俳優にとって、コメディの舞台は一人芝居と併せて学ぶ価値がある。演者は別の登場人物がその場にいないまま、記憶にある経験を観客と共有する物語へと変換する。笑いで共感を築き、やがて居心地の悪い話題に移ることもできる。大事なのは毎分オチがあるかどうかではなく、その変化に必然性が感じられるかどうかだ。ソーホー・シアターによれば、開演は午後8時30分、推奨年齢は16歳以上、チケットは19ポンドから。"
+      ]
+    },
+    "it": {
+      "title": "Adi Parmar porta al Soho Upstairs il suo racconto della paternità",
+      "description": "Sunny Boy collega l’infanzia in India all’esperienza di diventare padre nei Paesi Bassi, in una serie di spettacoli comici solisti a gennaio.",
+      "category": "Comicità solista",
+      "display_date": "31 dicembre 2026",
+      "image_alt": "Fotografia notturna d’archivio dell’ingresso del Soho Theatre in Dean Street",
+      "takeaway": null,
+      "paragraphs": [
+        "Sunny Boy di Adi Parmar arriva nella sala al piano superiore del Soho Theatre per tre serate, dal 7 al 9 gennaio, presentato da Pierrot Productions. Lo spettacolo, della durata di un’ora, racconta due periodi della vita del comico: l’infanzia nell’India settentrionale e l’esperienza inattesa di diventare padre nei Paesi Bassi. La comicità nasce dalla distanza fra queste esperienze, anziché proporre un racconto convenzionale della vita familiare.",
+        "Il percorso che ha portato Parmar in Dean Street merita attenzione. Il Soho ricorda la sua partecipazione al Comedy Lab Plus, un premio per comici esordienti nei Paesi Bassi nel 2024 e un premio settimanale Emerging Artist all’Adelaide Fringe nel 2026. Sono tre contesti diversi in cui il suo lavoro si è sviluppato o ha ottenuto riconoscimenti.",
+        "Per gli attori che sviluppano materiale autobiografico, un numero comico può essere un utile complemento a uno spettacolo solista. L’interprete trasforma un’esperienza ricordata in una storia condivisa senza avere un altro personaggio fisicamente presente. Una risata può creare complicità e poi lasciare spazio a qualcosa di più scomodo. Conta che questi passaggi risultino motivati, non che ogni minuto contenga una battuta. Il Soho indica spettacoli alle 20:30, consigliati dai 16 anni in su, e biglietti a partire da £19."
+      ]
+    },
+    "uk": {
+      "title": "Аді Пармар привозить історію свого батьківства до Soho Upstairs",
+      "description": "У січневій серії сольних комедійних виступів Sunny Boy поєднує дитинство в Індії та досвід батьківства в Нідерландах.",
+      "category": "Сольна комедія",
+      "display_date": "31 грудня 2026 року",
+      "image_alt": "Архівне нічне фото входу до Soho Theatre на Дін-стріт",
+      "takeaway": null,
+      "paragraphs": [
+        "Sunny Boy Аді Пармара покажуть у верхній залі Soho Theatre протягом трьох вечорів, з 7 до 9 січня, за участю Pierrot Productions. Годинний виступ розповідає про два періоди життя коміка: дитинство на півночі Індії та несподіване батьківство в Нідерландах. Комедія розгортається в проміжку між цими переживаннями, а не обіцяє звичну розповідь про сімейне життя.",
+        "Сам шлях Пармара до Дін-стріт також заслуговує на увагу. Soho називає його випускником своєї програми Comedy Lab Plus, переможцем нідерландської комедійної премії для новачків 2024 року та лауреатом щотижневої премії Emerging Artist на Adelaide Fringe 2026 року. Це три різні середовища, у яких його робота розвивалася або здобула визнання.",
+        "Для акторів, які розробляють автобіографічний матеріал, комедійний виступ може стати корисним доповненням до моновистави. Виконавець переходить від особистих спогадів до спільної з глядачем історії без фізичної присутності іншого персонажа. Сміх може створити відчуття співучасті, а потім поступитися місцем чомусь незручнішому. Важливо, щоб ці переходи здавалися виправданими, а не щоб кожна хвилина завершувалася жартом. Soho зазначає початок виступів о 20:30, рекомендований вік від 16 років і квитки від £19."
+      ]
+    }
+  }
+}

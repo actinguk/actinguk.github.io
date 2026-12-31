@@ -84,6 +84,8 @@ BASIC_LOCATION['Doniford Bay Holiday Park, Watchet, Somerset'] = ('Doniford Bay 
 LOCAL_JOIN=(" und "," et "," y "," e "," і ","・"," 및 ","和")
 UK_TIME={"en":"UK","de":"brit. Zeit","fr":"heure du Royaume-Uni","es":"hora británica","it":"ora del Regno Unito","uk":"час Великої Британії","ja":"英国時間","ko":"영국 시간","zh-cn":"英国时间"}
 
+BASIC_LOCATION.update({'Plymouth / South West / Edinburgh': ('Plymouth / Südwestengland / Edinburgh', 'Plymouth / Sud-Ouest / Édimbourg', 'Plymouth / suroeste de Inglaterra / Edimburgo', 'Plymouth / Inghilterra sud-occidentale / Edimburgo', 'Плімут / південний захід Англії / Единбург', 'プリマス／イングランド南西部／エディンバラ', '플리머스 / 잉글랜드 남서부 / 에든버러', '普利茅斯／英格兰西南部／爱丁堡'), 'Manchester, North West England': ('Manchester, Nordwestengland', 'Manchester, Nord-Ouest de l’Angleterre', 'Mánchester, noroeste de Inglaterra', 'Manchester, Inghilterra nord-occidentale', 'Манчестер, північний захід Англії', 'マンチェスター、イングランド北西部', '맨체스터, 잉글랜드 북서부', '曼彻斯特，英格兰西北部'), 'UK and international engagements': ('Engagements im Vereinigten Königreich und international', 'Engagements au Royaume-Uni et à l’international', 'Actuaciones en Reino Unido e internacionales', 'Ingaggi nel Regno Unito e internazionali', 'Виступи у Великій Британії та за кордоном', '英国および海外公演', '영국 및 국제 공연', '英国及国际演出'), 'International tour and corporate events': ('Internationale Tournee und Firmenveranstaltungen', 'Tournée internationale et événements d’entreprise', 'Gira internacional y eventos corporativos', 'Tour internazionale ed eventi aziendali', 'Міжнародні гастролі та корпоративні заходи', '国際ツアーおよび企業イベント', '국제 순회 및 기업 행사', '国际巡演及企业活动'), 'Remote worldwide': ('Weltweit remote', 'À distance dans le monde entier', 'Remoto mundial', 'Da remoto in tutto il mondo', 'Дистанційно по всьому світу', '世界各地からリモート', '전 세계 원격', '全球远程'), 'Sheffield': ('Sheffield', 'Sheffield', 'Sheffield', 'Sheffield', 'Шеффілд', 'シェフィールド', '셰필드', '谢菲尔德'), 'Cove Park, Argyll & Bute, Scotland': ('Cove Park, Argyll & Bute, Schottland', 'Cove Park, Argyll & Bute, Écosse', 'Cove Park, Argyll & Bute, Escocia', 'Cove Park, Argyll & Bute, Scozia', 'Коув-Парк, Аргайл і Б’ют, Шотландія', 'スコットランド、アーガイル・アンド・ビュートのCove Park', '스코틀랜드 아가일 앤드 뷰트 Cove Park', '苏格兰阿盖尔-比特 Cove Park'), 'Colchester, Essex': ('Colchester, Essex', 'Colchester, Essex', 'Colchester, Essex', 'Colchester, Essex', 'Колчестер, Ессекс', 'エセックス州コルチェスター', '에식스주 콜체스터', '埃塞克斯郡科尔切斯特')})
+
 def local_place(value, locale):
     if locale=="en":
         return value
@@ -164,6 +166,16 @@ def pay_label(x, locale):
     if key=="citizens-theatre-swing-technician-2027": return "£30,488 (FTE)"
     if key=="west-end-in-schools-dance-leaders-2027": return f"£165 / {labs[14]} · £100"
     if key=="global-grooves-creative-careers-oldham-2027": return "£3,000"
+    if key in {"plymouth-pleasance-edinburgh-national-partnership-2027","turn-manchester-2027-call"}:
+        amount={"plymouth-pleasance-edinburgh-national-partnership-2027":"£1,500 + £500","turn-manchester-2027-call":"£300"}[key]
+        prefix={"en":"Up to","de":"Bis zu","fr":"Jusqu’à","es":"Hasta","it":"Fino a","uk":"До","ja":"上限","ko":"최대","zh-cn":"最高"}[locale]
+        return prefix+" "+amount
+    if key=="byre-st-andrews-playwriting-award-2027": return "£8,610"
+    if key=="magnetic-north-space-time-2027": return "£648"
+    if key in {"eiff-industry-manager-2027","eiff-guest-services-manager-2027","sheffield-docfest-film-programme-assistant-2027","sheffield-docfest-guest-services-manager-2027","sheffield-docfest-communications-coordinator-2027"}:
+        amount={"eiff-industry-manager-2027":"£35,000","eiff-guest-services-manager-2027":"£35,000","sheffield-docfest-film-programme-assistant-2027":"£25,760","sheffield-docfest-guest-services-manager-2027":"£29,000","sheffield-docfest-communications-coordinator-2027":"£27,400"}[key]
+        pro={"en":"pro rata","de":"anteilig","fr":"au prorata","es":"proporcional","it":"pro rata","uk":"пропорційно","ja":"按分","ko":"비례 지급","zh-cn":"按比例"}[locale]
+        return amount+" ("+pro+")"
     if key in reviewed_pay: return reviewed_pay[key][locale]
     if key in {"death-note-barbican-head-sound-2027","death-note-barbican-head-wham-2027","death-note-barbican-head-video-2027"}:
         return "£50,000+"

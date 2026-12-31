@@ -211,6 +211,11 @@ jobs:
         run: |
           python scripts/install_public_security.py --site _site
           python scripts/protect_contact.py _site
+      - name: Complete and validate every public SEO head
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_complete_page_heads.py'
+          python3 scripts/complete_page_heads.py --site _site
+          python3 scripts/complete_page_heads.py --site _site --check
       - name: Stamp the exact release for live checks
         if: steps.mode.outputs.deploy == 'true'
         run: printf '%s\n' "$GITHUB_SHA" > _site/release-id.txt

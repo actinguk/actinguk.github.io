@@ -102,3 +102,34 @@ Owner's 28 December advertising rule (supersedes prior discretionary copy guidan
 
 ## Market-specific approved affiliates
 Approved offers may now use the existing Cloudflare country eligibility endpoint without a country selector. Never persist IP, country or visitor identifiers for this feature; fail closed on unavailable or ineligible country, respect GPC/DNT, do not contact CJ before a visitor chooses the link. Use only original advertiser artwork and exact Acting UK CJ links. Directory/form/job application links remain intact; the one-click rule applies only to eligible editorial article views. Test eligible and ineligible countries in every rendered locale on phone and desktop before release, and review the visual artifacts. Never reintroduce NordPass.
+
+
+## Shared public SEO head template (31 December 2026)
+
+Every indexable published page, in every language, must have a clean, page-specific
+HTML head. Use the homepage's structure as the standard, not its literal title
+or description. The final Pages build runs `scripts/complete_page_heads.py`
+after all reviewed locale, casting, regional, affiliate, and security overlays;
+this protects generated pages as well as manually written articles. A second
+`--check` run must pass before deployment. Preserve all existing URLs, body
+markup, styles, approved ads, audio, and executable script payloads.
+
+- UTF-8, viewport, unique descriptive title and description, self-canonical
+  HTTPS URL, deliberate robots instructions, language, theme, Open Graph and
+  Twitter metadata, real editorial image/alt or the existing Acting UK logo.
+- Valid JSON-LD: Article/NewsArticle/BlogPosting only where the reviewed English
+  original has that type; translations use their own title, description,
+  URL and language, with verified original publication dates and author.
+  Use CollectionPage for jobs boards and regional indexes; never JobPosting
+  for a list containing multiple jobs. Do not invent dates, employers, salaries,
+  images or individual job URLs.
+- Keep reviewed hreflang and intentional noindex availability, redirects,
+  private statistics, technical tests and 404 pages intact. Publish the
+  generated languages-sitemap.xml only for real, indexable translated routes,
+  alongside the existing English and specialist sitemaps.
+- Format head elements on individual lines with readable JSON-LD; retain the
+  existing CSS and executable script order and preserve the content security
+  policy. In source files, continue existing two-space editorial HTML formatting.
+  Run `python3 -m unittest discover -s scripts -p 'test_complete_page_heads.py'`,
+  `python3 scripts/complete_page_heads.py --site <rendered-site>`, and
+  `python3 scripts/complete_page_heads.py --site <rendered-site> --check`.

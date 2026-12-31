@@ -15,6 +15,12 @@ try {
     assert.equal(await page.locator('link[rel=alternate][hreflang]').count(),10,path);
     assert.equal(await page.locator('.language-chip a').count(),9,path);
     assert.ok(await page.locator('main a[target=_blank]').count()>=2,path);
+    const cards=await page.locator('article.tile[data-opportunity-id] h3 a').evaluateAll(links=>links.map(a=>({href:a.href,target:a.target,rel:a.rel})));
+    assert.ok(cards.every(a=>a.href.startsWith('https://')&&a.target==='_blank'&&a.rel.includes('noopener')),path+' direct external job links');
+    if(path==='/regional-casting/scotland/glasgow/') {
+     const link=page.locator('article[data-opportunity-id="scottish-opera-production-technician"] h3 a');
+     if(await link.count()) assert.equal(await link.getAttribute('href'),'https://www.scottishopera.org.uk/vacancies/production-technician/');
+    }
    } else {
     assert.equal(await page.locator('main a[href="/regional-casting/"]').count(),1,path);
     assert.equal(await page.locator('button[data-job-filter=closing48]').count(),1,path);

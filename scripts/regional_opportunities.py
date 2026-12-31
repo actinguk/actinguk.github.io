@@ -113,7 +113,7 @@ def link(href,label,external=False):
     return f'<a href="{esc(href)}"'+(' target="_blank" rel="noopener noreferrer"' if external else '')+'>'+esc(label)+'</a>'
 
 
-def render_page(area, locale, parents, resources, copy, board, cards, direct, all_members, checked):
+def render_page(area, locale, parents, resources, copy, board, cards, direct, all_members, checked, source_urls):
     cfg=copy['places'][area]; labels=copy['labels']; route=route_for(area,parents); localroute=locale_path(locale,route); url=BASE+localroute
     chain=ancestors(area,parents); siblings=[k for k,p in parents.items() if p==area]
     shell,foot=shell_parts(board)
@@ -146,9 +146,10 @@ def render_page(area, locale, parents, resources, copy, board, cards, direct, al
                 body+='<div class="links-grid">'
                 for i in chosen:
                     cutoff,_,title,meta,location=cards[i]
-                    # Compact titles/pay/deadline only; the complete verified details remain on the canonical Jobs register.
-                    detail=locale_path(locale,JOBS)+'#'+i
-                    body+=f'<article class="tile" data-job-expires="{esc(cutoff)}"><h3><a href="{esc(detail)}">{title}</a></h3><p>{esc(location)}</p><p>{meta}</p></article>'
+                    # The title links directly to the verified original listing, not an internal Jobs anchor.
+                    # Retain the same card appearance and open the employer's page in a new tab.
+                    source=source_urls[i]
+                    body+=f'<article class="tile" data-job-expires="{esc(cutoff)}" data-opportunity-id="{esc(i)}"><h3><a href="{esc(source)}" target="_blank" rel="noopener noreferrer">{title}</a></h3><p>{esc(location)}</p><p>{meta}</p></article>'
                 body+='</div>'
             else: body+=f'<p>{esc(labels[empty])}</p>'
             body+='</section>'
@@ -172,6 +173,12 @@ def generate(source,site,now):
     parents,resources,copies,by_location=model(source)
     data=read(source/'content/jobs/opportunity-batch.json'); direct,members=area_members(data['records'],parents,by_location)
     locations={r['id']:r['location'] for r in data['records']}
+    source_urls={r['id']:r['url'] for r in data['records']}
+    for key, source_url in source_urls.items():
+        u=urlsplit(source_url)
+        if u.scheme!='https' or not u.hostname or u.username or u.password:
+            raise ValueError('Invalid verified application URL '+key)
+
     spec=importlib.util.spec_from_file_location('regional_shared_jobs_renderer',source/'scripts/render-opportunity-batch.py'); shared=importlib.util.module_from_spec(spec); spec.loader.exec_module(shared)
     boards={}
     # All-or-nothing: no translated doorway/English substitute on language-layer failure.
@@ -186,7 +193,7 @@ def generate(source,site,now):
     for l,(boardpath,raw,cards) in boards.items():
         for key in parents:
             route=route_for(key,parents); target=path_at(site,l,route)
-            prepared[target]=render_page(key,l,parents,resources,copies[l],raw,cards,direct,members,data['checked']);counts[l]+=1
+            prepared[target]=render_page(key,l,parents,resources,copies[l],raw,cards,direct,members,data['checked'],source_urls);counts[l]+=1
         entries[boardpath]=insert_entry(raw,l,copies[l]['labels']['entry'])
         # Supplement the existing casting resource page without changing global navigation.
         p=path_at(site,l,'/casting/')

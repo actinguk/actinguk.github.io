@@ -1,0 +1,30 @@
+[
+  {
+    "section": "london-fringe-theatre",
+    "slug": "krapps-last-tape-stockard-channing-omnibus-2027",
+    "date": "2026-12-31",
+    "title": "Stockard Channing’s Beckett production comes to Clapham for an intimate afternoon",
+    "description": "David Westhead performs Krapp’s Last Tape at Omnibus Theatre on 24th January, with a discussion listed after the performance.",
+    "category": "London fringe theatre",
+    "subjectKey": "production:krapps-last-tape-westhead-omnibus:2027-01-24",
+    "developmentKey": "london-tour-date-and-discussion",
+    "source": "https://www.omnibus-clapham.org/whatson/krapps-last-tape",
+    "venue": "Omnibus Theatre, Clapham",
+    "startDate": "2027-01-24",
+    "endDate": "2027-01-24",
+    "paragraphs": [
+      "Omnibus Theatre has scheduled a single afternoon performance of Samuel Beckett’s Krapp’s Last Tape on Sunday 24th January 2027 at 4pm. Stockard Channing directs David Westhead in the version presented by Wilton Pictures. The Clapham engagement follows the production’s international touring life and a January date in Durham that we covered earlier in December.",
+      "Krapp listens to recordings made by his younger self on his sixty-ninth birthday. The performance demands an unusually particular kind of listening: a character must react not only to the sound of a voice but to the knowledge that it once belonged to him. The interval between the person making the recording and the person listening to it makes even silence consequential. Westhead, whose credits range across stage and television, carries this encounter alone.",
+      "For actors, the production has an additional attraction in the theatre’s listing of a discussion after the 50-minute performance. There is a chance to consider the directorial choices that shape a one-person play and how the material changes when brought into a small venue. Omnibus announces tickets at £20 or £25 according to tier, with £18 or £20 concessions, and recommends an audience aged 16 and above. The performance spaces are wheelchair accessible."
+    ],
+    "image": {
+      "src": "https://actinguk.com/assets/edition-2026-12-10/omnibus.webp",
+      "alt": "The former Clapham library building now housing Omnibus Theatre",
+      "credit": "Reading Tom / Wikimedia Commons, archive venue photograph, CC BY 2.0; resized web version, not a production photograph",
+      "source": "https://commons.wikimedia.org/wiki/File:Former_Library_(8714311291).jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 1080,
+      "height": 810
+    }
+  }
+]

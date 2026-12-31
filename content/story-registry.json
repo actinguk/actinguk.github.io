@@ -4547,6 +4547,18 @@
       "developmentKey": "regional-voices-acting-ai-feature-2026",
       "editorialSupplement": true,
       "status": "published"
+    },
+    {
+      "url": "/news/maya-channel-four-january-2027-scottish-production.html",
+      "date": "2026-12-31",
+      "title": "Channel 4 sets January date for Maya, a Scottish production led by Daisy Haggard",
+      "description": "Screen Scotland confirms the thriller’s 12th January launch and £400,000 in production support, spotlighting its Scottish locations and cast.",
+      "category": "Television",
+      "source": "https://www.screen.scot/film-in-scotland/made-in-scotland/tv/2027/maya",
+      "storyKey": "maya-channel-4-daisy-haggard/january-transmission-and-scottish-production-support",
+      "subjectKey": "maya-channel-4-daisy-haggard",
+      "developmentKey": "january-transmission-and-scottish-production-support",
+      "status": "published"
     }
   ],
   "removed": [

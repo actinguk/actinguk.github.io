@@ -8801,6 +8801,27 @@
         "kind": "contextual photograph"
       },
       "editorialSupplement": true
+    },
+    {
+      "url": "/news/maya-channel-four-january-2027-scottish-production.html",
+      "date": "2026-12-31",
+      "title": "Channel 4 sets January date for Maya, a Scottish production led by Daisy Haggard",
+      "description": "Screen Scotland confirms the thriller’s 12th January launch and £400,000 in production support, spotlighting its Scottish locations and cast.",
+      "category": "Television",
+      "source": "https://www.screen.scot/film-in-scotland/made-in-scotland/tv/2027/maya",
+      "subjectKey": "maya-channel-4-daisy-haggard",
+      "developmentKey": "january-transmission-and-scottish-production-support",
+      "storyKey": "maya-channel-4-daisy-haggard/january-transmission-and-scottish-production-support",
+      "image": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Bella_Ramsey-3057.jpg/1280px-Bella_Ramsey-3057.jpg",
+        "alt": "Bella Ramsey at the Berlin International Film Festival in February 2026",
+        "credit": "Harald Krichel / Wikimedia Commons, archive photograph (2026), CC BY-SA 4.0; not a production image",
+        "source": "https://commons.wikimedia.org/wiki/File:Bella_Ramsey-3057.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 960,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

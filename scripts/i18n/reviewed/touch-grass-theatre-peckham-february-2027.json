@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "route": "/london-fringe-theatre/touch-grass-theatre-peckham-february-2027.html",
+  "source_sha256": "30053d1a6e2e1604612d129c59eac1e6c65bbb480cf67cc9cdc77978b9140d76",
+  "reviewed": true,
+  "translations": {
+    "de": {
+      "title": "Touch Grass bringt eine Online-Freundschaft als Zweipersonenstück auf die Bühne",
+      "description": "Liberty Dearsley und David Mensah spielen in einem mit jungen Menschen entwickelten Stück, das am 8. Februar im Theatre Peckham gastiert.",
+      "category": "Londoner Theater",
+      "display_date": "1. Januar 2027",
+      "image_alt": "Das ehemalige Gebäude des Theatre Peckham, fotografiert 2009",
+      "takeaway": null,
+      "paragraphs": [
+        "Wenn sich eine Freundschaft überwiegend am Bildschirm abspielt, was geschieht mit dem Bild, das man sich vom anderen gemacht hat, sobald der Bildschirm wegfällt? Touch Grass, am 8. Februar mit einer Nachmittags- und einer Abendvorstellung im Theatre Peckham geplant, nähert sich dieser Frage über einen jungen Menschen, der sich auf eine ausgesprochen körperliche Reise begibt.",
+        "Das von Christopher York geschriebene und von Eleanor Manners inszenierte Stück entstand in Zusammenarbeit mit jungen Menschen aus verschiedenen Teilen des Vereinigten Königreichs. David Mensah spielt Steen, der sich auf die Suche nach seinem abwesenden Online-Freund macht; Liberty Dearsley ist für die Rollen Megs und BB aufgeführt. Zum Team gehören neben der Bühnenbildnerin Erin C Guan und dem Tongestalter Jammz auch der Videospieldesigner Thomas White, was auf eine Theatersprache jenseits des herkömmlichen Dialogs hindeutet.",
+        "Zwei Darsteller, die in einer Geschichte über virtuelle und reale Begegnungen spielen, stehen vor besonderen Anforderungen. Das Publikum muss die vorgestellten Identitäten von den Figuren unterscheiden können, die tatsächlich im Raum sind; die unterschiedlichen Formen von Nähe müssen glaubwürdig bleiben. Wir sind gespannt, wie die Darsteller und das Kreativteam mit dieser Sprache umgehen, ohne die alltägliche Bildschirmnutzung wortwörtlich nachzubilden.",
+        "Das Theater gibt eine Spieldauer von einer Stunde an und empfiehlt das Stück ab zwölf Jahren. Die Vorstellungen sind für 14 und 19 Uhr angekündigt."
+      ]
+    },
+    "fr": {
+      "title": "Touch Grass fait d’une amitié en ligne une pièce pour deux interprètes",
+      "description": "Liberty Dearsley et David Mensah jouent dans une pièce élaborée avec des jeunes, à découvrir au Theatre Peckham le 8 février.",
+      "category": "Théâtre londonien",
+      "display_date": "1er janvier 2027",
+      "image_alt": "Ancien bâtiment du Theatre Peckham, photographié en 2009",
+      "takeaway": null,
+      "paragraphs": [
+        "Lorsqu’une amitié s’est essentiellement nouée à travers un écran, que devient la perception de l’autre au moment où cet écran disparaît ? Touch Grass, programmé le 8 février au Theatre Peckham en matinée et en soirée, aborde cette question à travers un jeune qui entreprend un voyage résolument physique.",
+        "Écrite par Christopher York et mise en scène par Eleanor Manners, la production a été élaborée avec des jeunes de différentes régions du Royaume-Uni. David Mensah incarne Steen, qui part à la recherche de son ami en ligne absent, tandis que Liberty Dearsley est créditée dans les rôles de Megs et BB. Outre la scénographe Erin C Guan et le concepteur sonore Jammz, l’équipe comprend le concepteur de jeux vidéo Thomas White, ce qui suggère un vocabulaire théâtral dépassant le dialogue classique.",
+        "Deux interprètes engagés dans un récit de rencontres virtuelles et physiques font face à des exigences particulières. Le public doit pouvoir distinguer les identités imaginées des personnages qui occupent réellement l’espace ; les différentes formes d’intimité doivent rester crédibles. Nous avons hâte de voir comment les comédiens et l’équipe artistique négocient ce langage sans s’appuyer sur une reconstitution littérale de l’usage quotidien des écrans.",
+        "Le théâtre annonce une durée d’une heure et recommande le spectacle à partir de 12 ans. Les représentations sont annoncées à 14 h et 19 h."
+      ]
+    },
+    "es": {
+      "title": "Touch Grass lleva una amistad virtual a una obra para dos intérpretes",
+      "description": "Liberty Dearsley y David Mensah aparecen en una obra desarrollada con jóvenes que llega al Theatre Peckham el 8 de febrero.",
+      "category": "Teatro londinense",
+      "display_date": "1 de enero de 2027",
+      "image_alt": "Antiguo edificio del Theatre Peckham, fotografiado en 2009",
+      "takeaway": null,
+      "paragraphs": [
+        "Cuando una amistad ha transcurrido principalmente a través de una pantalla, ¿qué sucede con la percepción que una persona tiene de la otra en cuanto desaparece esa pantalla? Touch Grass, con funciones de tarde y noche en el Theatre Peckham el 8 de febrero, aborda esa pregunta a través de un joven que emprende un viaje decididamente físico.",
+        "Escrita por Christopher York y dirigida por Eleanor Manners, la producción se desarrolló con jóvenes de distintas partes del Reino Unido. David Mensah interpreta a Steen, que sale en busca de su amigo virtual ausente, mientras que Liberty Dearsley figura como Megs y BB. La obra cuenta con Thomas White como diseñador de videojuegos, junto a la diseñadora Erin C Guan y Jammz como diseñador de sonido, lo que sugiere un lenguaje teatral que va más allá del diálogo convencional.",
+        "Dos intérpretes que trabajan en un relato sobre encuentros virtuales y físicos se enfrentan a exigencias particulares. El público debe poder distinguir las identidades imaginadas de los personajes que ocupan la sala, y las distintas formas de intimidad deben resultar creíbles. Tenemos ganas de ver cómo los actores y el equipo creativo resuelven ese lenguaje sin recurrir a una reconstrucción literal del uso cotidiano de las pantallas.",
+        "El teatro indica una duración de una hora y recomienda el espectáculo para mayores de 12 años. Las funciones se anuncian a las 14:00 y a las 19:00."
+      ]
+    },
+    "ko": {
+      "title": "Touch Grass, 온라인 우정을 두 배우의 연극으로",
+      "description": "청소년들과 함께 발전시킨 작품에 리버티 디어즐리와 데이비드 멘사가 출연한다. 2월 8일 시어터 페컴에서 열린다.",
+      "category": "런던 연극",
+      "display_date": "2027년 1월 1일",
+      "image_alt": "2009년에 촬영한 시어터 페컴의 옛 건물",
+      "takeaway": null,
+      "paragraphs": [
+        "주로 화면을 통해 이어진 우정에서 화면이 사라지는 순간 상대를 이해하는 방식에는 어떤 변화가 생길까? 2월 8일 시어터 페컴에서 낮과 저녁 공연을 예정한 Touch Grass는 현실에서 직접 길을 나서는 한 젊은이의 이야기를 통해 이 질문에 접근한다.",
+        "크리스토퍼 요크가 집필하고 엘리너 매너스가 연출한 이 작품은 영국 각지의 젊은이들과 함께 발전시켰다. 데이비드 멘사는 연락이 끊긴 온라인 친구를 찾아 나서는 스틴 역을 맡고, 리버티 디어즐리는 메그스와 BB 역을 맡는다. 디자이너 에린 C 관과 음향 디자이너 잼즈 외에 비디오 게임 디자이너 토머스 화이트도 참여한다는 점은 전통적인 대화를 넘어서는 무대 표현을 예고한다.",
+        "가상과 현실의 만남을 다룬 이야기를 두 배우가 연기하려면 특별한 과제가 따른다. 관객은 상상 속 정체성과 실제 공간에 있는 인물을 구분할 수 있어야 하며 서로 다른 형태의 친밀감도 설득력 있게 유지돼야 한다. 배우와 창작진이 일상적인 화면 사용을 그대로 재현하지 않고 어떻게 그런 표현 방식을 풀어낼지 기대된다.",
+        "극장은 공연 시간을 1시간으로 안내하며 만 12세 이상 관람을 권장한다. 공연은 오후 2시와 7시로 공지됐다."
+      ]
+    },
+    "zh-cn": {
+      "title": "《Touch Grass》将网络友谊搬上双人戏剧舞台",
+      "description": "Liberty Dearsley与David Mensah出演这部与年轻人共同打磨的剧目，2月8日将在Theatre Peckham上演。",
+      "category": "伦敦戏剧",
+      "display_date": "2027年1月1日",
+      "image_alt": "Theatre Peckham原剧院建筑，摄于2009年",
+      "takeaway": null,
+      "paragraphs": [
+        "当一段友谊主要发生在屏幕上，屏幕消失的那一刻，人们对于彼此的理解又会如何改变？《Touch Grass》将于2月8日在Theatre Peckham举行午场和晚场演出，通过一位年轻人踏上一段切实的现实旅程来探讨这一问题。",
+        "作品由Christopher York编剧、Eleanor Manners执导，在创作过程中与英国不同地区的年轻人共同打磨。David Mensah饰演Steen，他出发寻找失去联系的网络朋友；Liberty Dearsley饰演Megs和BB。创作团队还包括电子游戏设计师Thomas White、设计师Erin C Guan和声音设计师Jammz，这意味着其戏剧语言不局限于传统对白。",
+        "两位演员共同演绎一个有关虚拟与现实相遇的故事，面临着特殊的表演要求。观众必须能够区分想象中的身份与实际身处舞台空间的角色，而不同形式的亲密关系也必须令人信服。我们期待看到演员与创作团队如何探索这种表演语言，而不依赖对日常屏幕使用情景的照搬。",
+        "剧院公布的演出时长为一小时，建议12岁及以上观众观看。演出时间为14:00和19:00。"
+      ]
+    },
+    "ja": {
+      "title": "『Touch Grass』、オンラインの友情を二人芝居で描く",
+      "description": "若者たちとともにつくり上げた戯曲にリバティ・ディアーズリーとデイヴィッド・メンサーが出演。2月8日にTheatre Peckhamで上演される。",
+      "category": "ロンドンの演劇",
+      "display_date": "2027年1月1日",
+      "image_alt": "2009年に撮影されたTheatre Peckhamの旧劇場",
+      "takeaway": null,
+      "paragraphs": [
+        "友情の大部分が画面越しに育まれたとき、その画面がなくなった瞬間、相手に対する理解はどう変わるのだろう。2月8日にTheatre Peckhamで昼夜2回の上演が予定されている『Touch Grass』は、一人の若者が実際に身体を動かして旅に出るという物語を通じて、その問いに向き合う。",
+        "クリストファー・ヨーク作、エレノア・マナーズ演出の本作は、英国各地の若者たちとともにつくり上げられた。デイヴィッド・メンサーは姿を消したオンライン上の友人を探しに出かけるスティーンを演じ、リバティ・ディアーズリーはメグスとBBの役でクレジットされている。美術のエリン・C・グアン、音響のジャムズに加えてゲームデザイナーのトーマス・ホワイトが参加していることからも、従来の台詞だけにとどまらない舞台表現が期待される。",
+        "仮想空間と現実世界の出会いを描く物語に取り組む二人の俳優には特有の課題が待ち受ける。観客が想像上の人物像とその場にいる登場人物を区別でき、なおかつ異なる種類の親密さが説得力を持ち続ける必要がある。日常の画面利用をそのまま再現することに頼らず、俳優とクリエイティブチームがその表現をどう成立させるのか、楽しみにしたい。",
+        "劇場の案内では上演時間は1時間、推奨年齢は12歳以上。午後2時と午後7時開演の公演が告知されている。"
+      ]
+    },
+    "it": {
+      "title": "Touch Grass porta un’amicizia online in uno spettacolo per due interpreti",
+      "description": "Liberty Dearsley e David Mensah recitano in un testo sviluppato con giovani, in arrivo al Theatre Peckham l’8 febbraio.",
+      "category": "Teatro londinese",
+      "display_date": "1 gennaio 2027",
+      "image_alt": "Il precedente edificio del Theatre Peckham, fotografato nel 2009",
+      "takeaway": null,
+      "paragraphs": [
+        "Quando un’amicizia si è svolta soprattutto attraverso uno schermo, che cosa accade alla percezione che una persona ha dell’altra nel momento in cui quello schermo scompare? Touch Grass, in programma al Theatre Peckham l’8 febbraio con una replica pomeridiana e una serale, affronta la domanda attraverso un giovane che intraprende un viaggio decisamente fisico.",
+        "Scritto da Christopher York e diretto da Eleanor Manners, lo spettacolo è stato sviluppato con giovani di diverse aree del Regno Unito. David Mensah interpreta Steen, alla ricerca dell’amico online assente, mentre Liberty Dearsley figura nei ruoli di Megs e BB. Fra i collaboratori vi sono il designer di videogiochi Thomas White, la designer Erin C Guan e il sound designer Jammz, indizio di un vocabolario teatrale che va oltre il dialogo convenzionale.",
+        "Due interpreti impegnati in una storia di incontri virtuali e fisici affrontano esigenze particolari. Il pubblico deve saper distinguere le identità immaginate dai personaggi che occupano la sala, e le diverse forme di intimità devono restare credibili. Attendiamo di vedere come gli attori e il team creativo affrontano quel linguaggio senza ricostruire letteralmente l’uso quotidiano degli schermi.",
+        "Il teatro indica una durata di un’ora e consiglia lo spettacolo dai 12 anni in su. Le repliche sono annunciate alle 14:00 e alle 19:00."
+      ]
+    },
+    "uk": {
+      "title": "Touch Grass переносить дружбу в інтернеті на сцену у виставі для двох акторів",
+      "description": "Ліберті Дірслі та Девід Менса грають у п’єсі, створеній за участі молоді; її покажуть у Theatre Peckham 8 лютого.",
+      "category": "Лондонський театр",
+      "display_date": "1 січня 2027 року",
+      "image_alt": "Колишня будівля Theatre Peckham, сфотографована 2009 року",
+      "takeaway": null,
+      "paragraphs": [
+        "Коли дружба переважно існує на екрані, що відбувається з уявленням людини про іншу в ту мить, коли екрана більше немає? Touch Grass, яку покажуть у Theatre Peckham 8 лютого вдень і ввечері, розглядає це питання через історію молодої людини, яка вирушає в цілком реальну подорож.",
+        "Постановку за п’єсою Крістофера Йорка та під режисурою Елеонор Меннерс формували разом із молоддю з різних частин Великої Британії. Девід Менса грає Стіна, який вирушає на пошуки зниклого друга з інтернету, а Ліберті Дірслі виконує ролі Мегс і Бі-Бі. У постановці працюють дизайнер відеоігор Томас Вайт, художниця Ерін Сі Гуан і звукорежисер Jammz — це свідчить про театральну мову, ширшу за звичайний діалог.",
+        "Два виконавці, які розповідають історію про віртуальні та реальні зустрічі, стикаються з особливими вимогами. Глядачі мають відрізняти уявні образи від персонажів, які фізично перебувають у тому самому просторі, а різні форми близькості повинні залишатися переконливими. Нам цікаво, як актори й творча команда упораються з цією мовою без буквального відтворення повсякденного користування екранами.",
+        "Театр повідомляє, що вистава триває одну годину, і рекомендує її глядачам від 12 років. Покази оголошено на 14:00 та 19:00."
+      ]
+    }
+  }
+}

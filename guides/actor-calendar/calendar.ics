@@ -180,6 +180,20 @@ URL:https://actinguk.com/guides/actor-calendar/2027-01-06.html#hidden-door-
  lab
 END:VEVENT
 BEGIN:VEVENT
+UID:lbt-artist-development-2027@actinguk.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270106T120000Z
+SUMMARY:Lawrence Batley Theatre Artist in Development applications close
+DESCRIPTION:Huddersfield’s Lawrence Batley Theatre offers a free one-to-t
+ wo-week residency and mentoring for emerging artists or companies. No arti
+ st fee is specified\; this is development support\, not a casting call. Ou
+ tline an achievable idea for the residency and the audiences you want to r
+ each. Apply by noon UK time. Official information: https://www.thelbt.org/
+ get-involved/
+URL:https://actinguk.com/guides/actor-calendar/2027-01-06.html#lbt-artist-d
+ evelopment-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-07-5@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270107

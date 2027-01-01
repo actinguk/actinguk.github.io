@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "ccd0c8d6d0031d72c17249f79b44c0e04fcda286767c8494e5963796e19d3496",
+  "source_sha256": "f227367c419c705d28838908f576c2ee2925184a3e24f2882445474659f1f290",
   "locale": "fr",
   "route": "/guides/actor-calendar/2027-01-06.html",
   "reviewed": true,
@@ -43,13 +43,22 @@
     "35": "Comment postuler",
     "36": "Utilisez le formulaire de manifestation d’intérêt de Hidden Door. Présentez votre proposition en moins de 300 mots, montrez un exemple pertinent de votre travail et confirmez votre présence au laboratoire. La participation ne garantit pas une commande pour le festival.",
     "37": "Informations officielles et prochaines étapes",
-    "38": "Retour à l’agenda",
-    "39": "Acting",
-    "40": "UK",
-    "41": "Charte éditoriale",
-    "42": "·",
-    "43": "Contact",
-    "44": "·",
-    "45": "Suivre"
+    "38": "Candidatures et dates limites · midi, heure du Royaume-Uni",
+    "39": "Clôture des candidatures Artist in Development au Lawrence Batley Theatre",
+    "40": "L’essentiel",
+    "41": "Le programme Artist in Development printemps-été 2027 offre gratuitement un espace de répétition au Cellar ou à l’Attic Theatre pendant une à deux semaines, un mentorat adapté et, si souhaité, une présentation à un public invité. Aucun résultat final n’est exigé et aucun cachet d’artiste n’est indiqué.",
+    "42": "Ce que cela peut vous apporter",
+    "43": "Les artistes et compagnies émergents peuvent développer une idée nouvelle ou inachevée avec un accompagnement. Le théâtre s’intéresse particulièrement aux projets menés par des créatifs de Kirklees, d’origine sud-asiatique ou issus de la majorité mondiale, ainsi qu’aux thèmes environnementaux.",
+    "44": "Comment postuler",
+    "45": "Avant midi, heure du Royaume-Uni, le 6 janvier, envoyez votre candidature à l’adresse de programmation publiée par le théâtre : une page A4 au maximum ou une vidéo de deux minutes au maximum. Décrivez votre parcours, votre idée, pourquoi le moment est opportun, votre projet de résidence et vos publics cibles. Les décisions sont attendues le 15 janvier.",
+    "46": "Informations officielles et prochaines étapes",
+    "47": "Retour à l’agenda",
+    "48": "Acting",
+    "49": "UK",
+    "50": "Charte éditoriale",
+    "51": "·",
+    "52": "Contact",
+    "53": "·",
+    "54": "Suivre"
   }
 }

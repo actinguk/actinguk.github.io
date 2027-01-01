@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "ccd0c8d6d0031d72c17249f79b44c0e04fcda286767c8494e5963796e19d3496",
+  "source_sha256": "f227367c419c705d28838908f576c2ee2925184a3e24f2882445474659f1f290",
   "locale": "de",
   "route": "/guides/actor-calendar/2027-01-06.html",
   "reviewed": true,
@@ -43,13 +43,22 @@
     "35": "So bewirbst du dich",
     "36": "Nutze das Formular von Hidden Door zur Interessensbekundung. Beschreibe deine Idee in weniger als 300 Wörtern, zeige eine passende Arbeitsprobe und bestätige, dass du persönlich am Labor teilnehmen kannst. Die Teilnahme garantiert keinen Festivalauftrag.",
     "37": "Offizielle Infos und nächste Schritte",
-    "38": "Zurück zum Kalender",
-    "39": "Acting",
-    "40": "UK",
-    "41": "Redaktionelle Grundsätze",
-    "42": "·",
-    "43": "Kontakt",
-    "44": "·",
-    "45": "Folgen"
+    "38": "Bewerbungen und Fristen · 12 Uhr mittags britischer Ortszeit",
+    "39": "Bewerbungsschluss für Artist in Development am Lawrence Batley Theatre",
+    "40": "Auf einen Blick",
+    "41": "Das Artist-in-Development-Programm für Frühjahr/Sommer 2027 bietet ein bis zwei Wochen kostenlosen Probenraum im Cellar oder Attic Theatre, individuelles Mentoring und optional eine Präsentation vor eingeladenem Publikum. Ein konkretes Endergebnis ist nicht vorgeschrieben; ein Künstlerhonorar ist nicht angegeben.",
+    "42": "Warum sich ein Blick lohnt",
+    "43": "Aufstrebende Kunstschaffende und Ensembles können mit Unterstützung eine neue oder noch unfertige Idee entwickeln. Das Theater interessiert sich insbesondere für Projekte unter Leitung von Kreativen aus Kirklees, südasiatischen Kreativen oder Angehörigen der Global Majority sowie für Projekte zu Umweltthemen.",
+    "44": "So bewirbst du dich",
+    "45": "Sende bis zum 6. Januar um 12 Uhr mittags britischer Ortszeit eine Bewerbung an die veröffentlichte Programm-E-Mail-Adresse des Theaters: maximal eine A4-Seite oder ein höchstens zweiminütiges Video. Beschreibe deinen Hintergrund, deine künstlerische Idee, warum jetzt der richtige Zeitpunkt ist, deine Pläne für die Residenz und dein Zielpublikum. Entscheidungen sollen bis 15. Januar fallen.",
+    "46": "Offizielle Infos und nächste Schritte",
+    "47": "Zurück zum Kalender",
+    "48": "Acting",
+    "49": "UK",
+    "50": "Redaktionelle Grundsätze",
+    "51": "·",
+    "52": "Kontakt",
+    "53": "·",
+    "54": "Folgen"
   }
 }

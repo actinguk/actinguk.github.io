@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "8fbf5310c3664911a9c153b45e528bc56299e8f3c8b5aa410b103897932774b4",
-    "data": "770f3d16d2768fdbd35e3a286cb9817e8649ede55f13c9be20996b61dee6bc61"
+    "html": "3df6bae1b9f85bf6ca1240920fc8fe24e41fdc4df9f33eff8cf637d4498bb862",
+    "data": "f95f3326394e3697cec276707142025f942d4cb0fcc11b508023055d1617fc61"
   },
   "ui": {
     "eyebrow": "The Actor’s Paper / Wichtige Termine",
@@ -305,6 +305,10 @@
     "theatrefest-alternative-applications-2027": {
       "title": "Bewerbungsfrist für alternative Spielstätten beim Fringe TheatreFest",
       "summary": "Das Festival in Barnstaple nimmt Vorschläge für ungewöhnliche Spielorte in der Reihenfolge ihres Eingangs an; die Plätze können schon vor Fristende vergeben sein."
+    },
+    "lbt-artist-development-2027": {
+      "title": "Bewerbungsschluss für Artist in Development am Lawrence Batley Theatre",
+      "summary": "Das Lawrence Batley Theatre in Huddersfield bietet aufstrebenden Kunstschaffenden oder Ensembles eine kostenlose ein- bis zweiwöchige Residenz und Mentoring. Ein Künstlerhonorar ist nicht angegeben; dies ist Entwicklungsförderung, kein Casting-Aufruf."
     }
   },
   "locale": "de",

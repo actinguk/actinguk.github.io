@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "ccd0c8d6d0031d72c17249f79b44c0e04fcda286767c8494e5963796e19d3496",
+  "source_sha256": "f227367c419c705d28838908f576c2ee2925184a3e24f2882445474659f1f290",
   "locale": "es",
   "route": "/guides/actor-calendar/2027-01-06.html",
   "reviewed": true,
@@ -43,13 +43,22 @@
     "35": "Cómo postular",
     "36": "Utiliza el formulario de manifestación de interés de Hidden Door. Describe tu propuesta en menos de 300 palabras, adjunta una muestra pertinente y confirma que puedes asistir al laboratorio presencial. Participar no garantiza un encargo para el festival.",
     "37": "Información oficial y próximos pasos",
-    "38": "Volver al calendario",
-    "39": "Acting",
-    "40": "UK",
-    "41": "Política editorial",
-    "42": "·",
-    "43": "Contacto",
-    "44": "·",
-    "45": "Seguir"
+    "38": "Solicitudes y plazos · mediodía, hora del Reino Unido",
+    "39": "Cierre de solicitudes para Artist in Development del Lawrence Batley Theatre",
+    "40": "De un vistazo",
+    "41": "El programa Artist in Development de primavera/verano de 2027 ofrece espacios de ensayo gratuitos durante una o dos semanas en el Cellar o el Attic Theatre, mentoría personalizada y una muestra opcional ante público invitado. No exige un resultado final ni especifica honorarios para artistas.",
+    "42": "Por qué puede interesarte",
+    "43": "Los artistas y compañías emergentes pueden desarrollar una idea nueva o inacabada con apoyo. El teatro presta especial interés a proyectos liderados por creativos de Kirklees, del sur de Asia o pertenecientes a la mayoría global, o que aborden cuestiones medioambientales.",
+    "44": "Cómo postular",
+    "45": "Antes del mediodía del 6 de enero, hora británica, envía a la dirección de programación publicada por el teatro una solicitud escrita de una página A4 como máximo o un vídeo de hasta dos minutos. Describe tu trayectoria, idea creativa, por qué es el momento oportuno, tus planes para la residencia y el público al que deseas llegar. Las decisiones se esperan el 15 de enero.",
+    "46": "Información oficial y próximos pasos",
+    "47": "Volver al calendario",
+    "48": "Acting",
+    "49": "UK",
+    "50": "Política editorial",
+    "51": "·",
+    "52": "Contacto",
+    "53": "·",
+    "54": "Seguir"
   }
 }

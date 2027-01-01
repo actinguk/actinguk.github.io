@@ -4736,6 +4736,67 @@
       "developmentKey": "london-engagement-2027",
       "venue": "Theatre Peckham",
       "status": "published"
+    },
+    {
+      "url": "/news/dalziel-pascoe-kerry-godliman-nina-singh-winter-2027.html",
+      "date": "2027-01-01",
+      "title": "Kerry Godliman and Nina Singh bring a new partnership to Dalziel and Pascoe",
+      "description": "ITV’s winter slate places a six-part reimagining of Reginald Hill’s detective stories alongside its returning crime dramas.",
+      "category": "Screen acting",
+      "source": "https://www.itv.com/presscentre/media-releases/kerry-godliman-and-nina-singh-take-iconic-roles-dalziel-and-pascoe-itv-and-britbox",
+      "storyKey": "production:dalziel-pascoe-itv-britbox-2027/winter-2027-transmission-window",
+      "subjectKey": "production:dalziel-pascoe-itv-britbox-2027",
+      "developmentKey": "winter-2027-transmission-window",
+      "status": "published"
+    },
+    {
+      "url": "/news/national-theatre-at-home-electra-persona-january-2027.html",
+      "date": "2027-01-01",
+      "title": "National Theatre opens its year online with Blanchett, Hoss and Wright",
+      "description": "Four stage recordings have confirmed streaming dates in January and February, widening access to performances beyond London.",
+      "category": "Stage and screen",
+      "source": "https://images.nationaltheatre.org.uk/uploads/2026/12/National-Theatre-at-Home-announces-New-Year-Season-Streaming-in-2027.pdf",
+      "storyKey": "event:national-theatre-at-home-new-year-2027/january-streaming-dates",
+      "subjectKey": "event:national-theatre-at-home-new-year-2027",
+      "developmentKey": "january-streaming-dates",
+      "status": "published"
+    },
+    {
+      "url": "/news/birdcatcher-pentabus-lucy-mangan-2027-tour.html",
+      "date": "2027-01-01",
+      "title": "Birdcatcher takes a new solo drama from rural venues to city stages",
+      "description": "Lucy Mangan is listed as the performer in Laura Waldren’s play, with a UK tour resuming in January.",
+      "category": "Regional theatre",
+      "source": "https://pentabus.co.uk/whats-on/birdcatcher/",
+      "storyKey": "production:birdcatcher-pentabus-2027/spring-theatre-tour",
+      "subjectKey": "production:birdcatcher-pentabus-2027",
+      "developmentKey": "spring-theatre-tour",
+      "status": "published"
+    },
+    {
+      "url": "/news/monument-royal-court-sherman-cardiff-january-2027.html",
+      "date": "2027-01-01",
+      "title": "Monument prepares to move its village debate from London to Cardiff",
+      "description": "Rhys Warrington’s seven-actor play transfers to the Sherman Theatre on 29th January, with an audience vote shaping its ending.",
+      "category": "Regional theatre",
+      "source": "https://www.shermantheatre.co.uk/event/monument/",
+      "storyKey": "production:monument-rhys-warrington-2026-27/cardiff-transfer-january",
+      "subjectKey": "production:monument-rhys-warrington-2026-27",
+      "developmentKey": "cardiff-transfer-january",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/little-bulb-nutcracker-mouse-king-walthamstow-2027.html",
+      "date": "2027-01-01",
+      "title": "Little Bulb’s Nutcracker makes its last weekend a lesson in playful stagecraft",
+      "description": "The Olivier Award-winning company’s musical family show continues at Soho Theatre Walthamstow until Sunday 3rd January.",
+      "category": "London theatre",
+      "source": "https://sohotheatre.com/events/the-nutcracker-and-the-mouse-king-tickets-family-theatre-soho-theatre/",
+      "storyKey": "production:little-bulb-nutcracker-mouse-king-walthamstow-2026-27/final-london-weekend",
+      "subjectKey": "production:little-bulb-nutcracker-mouse-king-walthamstow-2026-27",
+      "developmentKey": "final-london-weekend",
+      "venue": "Soho Theatre Walthamstow",
+      "status": "published"
     }
   ],
   "removed": [

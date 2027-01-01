@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "9f09f9ed5bdaa5ccb56f8021871ae48a6cf8745fc335193b62a8116f4425c503",
+      "hash": "a596d7512622aa5a265e58225ddc976eb184027a8a92d695e260254dc18f0c39",
       "status": 200,
-      "at": "2026-12-31T18:51:15.287Z"
+      "at": "2027-01-01T08:29:17.158Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "2a64f380d7827521c850846b8802c932dccbd6041fef47ca3e731e0609adab6e",
+      "hash": "4a089e72746d1835178c2ec87e62d292938ce8bffd78d95b3f4dfb5e4e00ecd5",
       "status": 200,
-      "at": "2026-12-31T18:51:15.287Z"
+      "at": "2027-01-01T08:29:17.158Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -2451,12 +2451,6 @@
   },
   "attempts": [
     {
-      "at": "2026-12-10T04:01:48.204Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/bonnie-langford-mary-cassatt-little-dancer-west-end-2027.html"
-    },
-    {
       "at": "2026-12-10T04:02:33.912Z",
       "service": "live",
       "status": "unconfirmed",
@@ -4407,6 +4401,15 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2027-01-01T08:29:17.158Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/casting-opportunities/",
+        "https://actinguk.com/london-fringe-theatre/calendar/"
+      ]
     }
   ]
 }

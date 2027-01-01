@@ -4684,6 +4684,58 @@
       "subjectKey": "production:saviour-itv-2027",
       "developmentKey": "2027-winter-slate-and-liverpool-production",
       "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/jarman-mark-farrelly-brockley-january-2027.html",
+      "date": "2027-01-01",
+      "title": "Mark Farrelly brings Derek Jarman’s artistic life to Brockley",
+      "description": "The writer-performer returns to the Jack Studio with a 75-minute solo portrait of the filmmaker, painter and activist.",
+      "category": "London theatre",
+      "source": "https://brockleyjack.co.uk/jackstudio-entry/jarman-3/",
+      "storyKey": "production:jarman-mark-farrelly-2027/london-engagement-2027",
+      "subjectKey": "production:jarman-mark-farrelly-2027",
+      "developmentKey": "london-engagement-2027",
+      "venue": "Jack Studio Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/ghost-light-orange-works-brockley-january-2027.html",
+      "date": "2027-01-01",
+      "title": "Ghost Light puts the actor’s face in the hands of the storyteller",
+      "description": "Orange Works brings a Victorian ghost story to the Jack Studio, where lanterns rather than a conventional lighting rig shape the performance.",
+      "category": "London theatre",
+      "source": "https://brockleyjack.co.uk/jackstudio-entry/ghost-light/",
+      "storyKey": "production:ghost-light-orange-works-2027/london-engagement-2027",
+      "subjectKey": "production:ghost-light-orange-works-2027",
+      "developmentKey": "london-engagement-2027",
+      "venue": "Jack Studio Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/hannah-maxwell-phones-off-soho-january-2027.html",
+      "date": "2027-01-01",
+      "title": "Hannah Maxwell brings a payphone and an urgent monologue to Soho",
+      "description": "The award-winning solo show Turn Your F*cking Phones Off makes its London premiere at Soho Upstairs.",
+      "category": "London theatre",
+      "source": "https://sohotheatre.com/events/turn-your-fcking-phones-off/",
+      "storyKey": "production:hannah-maxwell-phones-off-2027/london-engagement-2027",
+      "subjectKey": "production:hannah-maxwell-phones-off-2027",
+      "developmentKey": "london-engagement-2027",
+      "venue": "Soho Theatre",
+      "status": "published"
+    },
+    {
+      "url": "/london-fringe-theatre/touch-grass-theatre-peckham-february-2027.html",
+      "date": "2027-01-01",
+      "title": "Touch Grass puts an online friendship into a two-person theatre piece",
+      "description": "Liberty Dearsley and David Mensah appear in a play shaped with young people, coming to Theatre Peckham on 8th February.",
+      "category": "London theatre",
+      "source": "https://theatrepeckham.co.uk/show/touch-grass/",
+      "storyKey": "production:touch-grass-theatre-peckham-2027/london-engagement-2027",
+      "subjectKey": "production:touch-grass-theatre-peckham-2027",
+      "developmentKey": "london-engagement-2027",
+      "venue": "Theatre Peckham",
+      "status": "published"
     }
   ],
   "removed": [

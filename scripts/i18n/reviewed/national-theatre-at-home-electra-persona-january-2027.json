@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "route": "/news/national-theatre-at-home-electra-persona-january-2027.html",
+  "source_sha256": "d3249ad8d4e36ce50188536c7b6bad505ff19cf2120fae4274a780b56980029e",
+  "reviewed": true,
+  "translations": {
+    "de": {
+      "title": "Das National Theatre eröffnet sein Online-Jahr mit Blanchett, Hoss und Wright",
+      "description": "Für vier Bühnenaufzeichnungen stehen die Streamingtermine im Januar und Februar fest, wodurch die Aufführungen auch außerhalb Londons einem breiteren Publikum zugänglich werden.",
+      "category": "Bühne und Film",
+      "display_date": "1. Januar 2027",
+      "image_alt": "Cate Blanchett beim Toronto International Film Festival 2024; Archivporträt",
+      "takeaway": "Nutzen Sie aufgezeichnetes Theater, um Zuhören, räumliches Bewusstsein und die Wirkung großer Bühnengesten vor der Kamera wiederholt zu studieren.",
+      "paragraphs": [
+        "Die ersten großen Veröffentlichungen des Jahres auf National Theatre at Home bieten Schauspielschaffenden, die nicht regelmäßig an die South Bank kommen können, eine abwechslungsreiche Auswahl an Aufführungen zum Studium. In einer Mitteilung vom 1. Dezember bestätigte das National Theatre vier Ergänzungen seines Streamingangebots, beginnend nächste Woche.",
+        "Electra/Persona in der Inszenierung von Benedict Andrews ist ab dem 5. Januar verfügbar. Cate Blanchett und Nina Hoss führen ein Ensemble an, zu dem auch Ella Lily Hyland und Patrick Robinson gehören. Die Aufzeichnung stammt aus der Lyttelton-Spielzeit der Produktion 2026. Am 12. Januar folgt The Story, das von Clint Dyer inszenierte Stück von Tracey Scott Wilson, in dem Letitia Wright während der letztjährigen Aufführungen am Olivier Theatre ihr Debüt am National Theatre gab.",
+        "Ebenfalls ab dem 12. Januar zu sehen ist Emma Rices Wise Children, 2019 am York Theatre Royal aufgezeichnet. Rices Inszenierung von The Flying Lovers of Vitebsk folgt am 11. Februar mit einer Aufzeichnung der Wiederaufnahme von 2021.",
+        "Die unterschiedlichen Formate machen diesen Monat besonders geeignet, um Bühnenaufführungen zu vergleichen: eine zeitgenössische Bearbeitung eines klassischen Mythos, ein amerikanisches Drama aus der Welt einer Zeitungsredaktion und Arbeiten mit einer ausgeprägt körperlichen und musikalischen Bühnensprache. Eine Aufzeichnung kann das Erlebnis des gemeinsamen Raums nicht ersetzen, ermöglicht aber wiederholtes Studium. Wir würden besonders darauf achten, wie die Darstellungen ihre große Bühnenwirkung behalten und zugleich für eine Kamera in Nahaufnahme präzise genug bleiben. Diese Veröffentlichungen sind im Abonnement erhältlich und keine kostenlosen öffentlichen Übertragungen."
+      ]
+    },
+    "fr": {
+      "title": "Le National Theatre ouvre son année en ligne avec Blanchett, Hoss et Wright",
+      "description": "Quatre captations théâtrales ont des dates de diffusion confirmées en janvier et février, élargissant l’accès aux spectacles au-delà de Londres.",
+      "category": "Scène et écran",
+      "display_date": "1er janvier 2027",
+      "image_alt": "Cate Blanchett au Festival international du film de Toronto en 2024 ; portrait d’archives",
+      "takeaway": "Utilisez les captations théâtrales pour étudier à plusieurs reprises l’écoute, la conscience de l’espace et la manière dont l’ampleur du jeu scénique apparaît à l’écran.",
+      "paragraphs": [
+        "Les premières grandes sorties de l’année sur National Theatre at Home offrent aux interprètes qui ne peuvent pas se rendre régulièrement sur la South Bank un ensemble varié de spectacles à étudier. Dans un communiqué daté du 1er décembre, le National Theatre a confirmé quatre ajouts à son catalogue de streaming, à partir de la semaine prochaine.",
+        "Electra/Persona, mis en scène par Benedict Andrews, sera disponible le 5 janvier. Cate Blanchett et Nina Hoss mènent une distribution qui comprend aussi Ella Lily Hyland et Patrick Robinson. La captation provient des représentations de 2026 au Lyttelton. Le 12 janvier, le service ajoute The Story, pièce de Tracey Scott Wilson mise en scène par Clint Dyer, dans laquelle Letitia Wright a fait ses débuts au National Theatre lors des représentations de l’année dernière à l’Olivier Theatre.",
+        "Le 12 janvier arrive également Wise Children d’Emma Rice, enregistré au York Theatre Royal en 2019. La mise en scène par Rice de The Flying Lovers of Vitebsk suivra le 11 février, avec une captation de la reprise de 2021.",
+        "La diversité des formes fait de ce mois un excellent moment pour comparer les interprétations scéniques : adaptation contemporaine d’un mythe classique, drame dans une rédaction américaine et spectacles au vocabulaire théâtral fortement physique et musical. Une captation ne peut reproduire l’expérience du partage d’une salle, mais elle permet une étude répétée. Nous porterions une attention particulière à la manière dont le jeu conserve son ampleur tout en restant assez précis pour une caméra rapprochée. Il s’agit de sorties accessibles par abonnement, et non d’une diffusion publique gratuite."
+      ]
+    },
+    "es": {
+      "title": "National Theatre abre el año en internet con Blanchett, Hoss y Wright",
+      "description": "Cuatro grabaciones teatrales cuentan con fechas confirmadas de estreno en streaming durante enero y febrero, ampliando el acceso más allá de Londres.",
+      "category": "Escena y pantalla",
+      "display_date": "1 de enero de 2027",
+      "image_alt": "Cate Blanchett en el Festival Internacional de Cine de Toronto en 2024; retrato de archivo",
+      "takeaway": "Utiliza el teatro filmado para estudiar repetidamente la escucha, la conciencia espacial y la dimensión escénica ante la cámara.",
+      "paragraphs": [
+        "Los primeros grandes estrenos del año en National Theatre at Home ofrecen a los actores que no pueden visitar con frecuencia South Bank un repertorio variado de interpretaciones para estudiar. En un comunicado fechado el 1 de diciembre, el National Theatre confirmó cuatro incorporaciones al catálogo de streaming, a partir de la próxima semana.",
+        "Electra/Persona, dirigida por Benedict Andrews, estará disponible el 5 de enero. Cate Blanchett y Nina Hoss encabezan una compañía que incluye a Ella Lily Hyland y Patrick Robinson. La grabación procede de las funciones de 2026 en el Lyttelton. El 12 de enero el servicio añade The Story, de Tracey Scott Wilson, dirigida por Clint Dyer, en la que Letitia Wright debutó en el National Theatre el año pasado durante su paso por el Olivier Theatre.",
+        "También llega el 12 de enero Wise Children, de Emma Rice, grabada en el York Theatre Royal en 2019. A continuación, el 11 de febrero, se estrena su producción The Flying Lovers of Vitebsk, con una grabación de la reposición de 2021.",
+        "La variedad de formatos hace de este un mes especialmente bueno para comparar interpretaciones teatrales: un tratamiento contemporáneo de un mito clásico, un drama estadounidense sobre una redacción periodística y un trabajo con un vocabulario teatral muy físico y musical. Una producción filmada no reproduce la experiencia de compartir la sala, pero permite estudiarla repetidamente. Prestaríamos especial atención a las formas en que las interpretaciones mantienen la amplitud escénica y a la vez son lo bastante precisas para una cámara cercana. Son estrenos por suscripción, no emisiones públicas gratuitas."
+      ]
+    },
+    "ko": {
+      "title": "내셔널 시어터, 블란쳇·호스·라이트의 무대 영상으로 새해 온라인 시즌 시작",
+      "description": "네 편의 무대 공연 영상이 1월과 2월 스트리밍 공개 일정을 확정하며 런던 밖에서도 공연을 접할 기회가 늘어난다.",
+      "category": "무대와 영상",
+      "display_date": "2027년 1월 1일",
+      "image_alt": "2024년 토론토 국제영화제에 참석한 케이트 블란쳇의 자료 사진",
+      "takeaway": "영상으로 기록된 연극을 반복해 보며 듣는 연기, 공간 감각, 무대의 규모가 카메라에 담기는 방식을 연구해 보자.",
+      "paragraphs": [
+        "내셔널 시어터 앳 홈의 올해 첫 주요 공개작들은 사우스뱅크를 자주 방문하기 어려운 배우들에게 다양한 공연을 연구할 기회를 제공한다. 내셔널 시어터는 12월 1일 자 발표에서 다음 주부터 스트리밍 목록에 네 작품을 추가한다고 밝혔다.",
+        "베네딕트 앤드루스가 연출한 Electra/Persona는 1월 5일 공개된다. 케이트 블란쳇과 니나 호스가 주연을 맡고 엘라 릴리 하일랜드와 패트릭 로빈슨도 출연한다. 이 영상은 2026년 리틀턴 극장 공연을 기록한 것이다. 1월 12일에는 클린트 다이어가 연출한 트레이시 스콧 윌슨의 연극 The Story가 추가된다. 레티샤 라이트는 지난해 올리비에 극장에서 열린 이 공연으로 내셔널 시어터 무대에 데뷔했다.",
+        "1월 12일에는 2019년 요크 시어터 로열에서 기록한 에마 라이스의 Wise Children도 공개된다. 2월 11일에는 라이스가 연출한 The Flying Lovers of Vitebsk의 2021년 재공연 영상이 뒤를 잇는다.",
+        "서로 다른 형식의 공연 덕분에 이번 달은 무대 연기를 비교하기에 특히 좋다. 고전 신화를 현대적으로 재해석한 작품, 미국 뉴스룸을 배경으로 한 드라마, 신체적이고 음악적인 무대 언어가 두드러지는 작품들이 있다. 공연 영상은 같은 공간을 함께하는 경험을 재현할 수 없지만 반복적으로 연구할 수 있게 해 준다. 특히 무대 연기의 규모를 유지하면서도 클로즈업 카메라에 충분히 섬세하게 담기는 방식에 주목할 만하다. 무료 공개 방송이 아닌 구독 서비스의 공개작들이다."
+      ]
+    },
+    "zh-cn": {
+      "title": "英国国家剧院线上新年片单迎来Blanchett、Hoss和Wright",
+      "description": "四部舞台录制作品确定将在1月和2月上线，为伦敦以外的观众提供更多观看演出的机会。",
+      "category": "舞台与影视",
+      "display_date": "2027年1月1日",
+      "image_alt": "2024年多伦多国际电影节上的Cate Blanchett，档案肖像",
+      "takeaway": "利用戏剧录制作品反复研究倾听、空间意识，以及舞台表演的尺度在镜头中的呈现方式。",
+      "paragraphs": [
+        "National Theatre at Home的首批新年重磅上线作品，为无法经常到访伦敦南岸的演员带来多种值得研究的表演。英国国家剧院在12月1日发布的公告中确认，流媒体片库将从下周起新增四部作品。",
+        "由Benedict Andrews执导的《Electra/Persona》将于1月5日上线。Cate Blanchett与Nina Hoss领衔演出，演员阵容还包括Ella Lily Hyland和Patrick Robinson。录制素材来自该剧2026年在Lyttelton剧场的演出。1月12日平台将上线《The Story》，该剧由Tracey Scott Wilson创作、Clint Dyer执导；Letitia Wright在去年Olivier剧场演出期间凭借此作完成了英国国家剧院首秀。",
+        "同样于1月12日上线的还有Emma Rice的《Wise Children》，该剧录制于2019年York Theatre Royal的演出。2月11日则将上线Rice的《The Flying Lovers of Vitebsk》，来自2021年复排演出的录制版本。",
+        "这些不同形式的作品使本月尤其适合对比研究舞台表演：对古典神话的当代演绎、一部美国新闻编辑室题材戏剧，以及采用浓厚肢体与音乐戏剧语言的作品。录制演出无法再现与演员同处一室的体验，却让反复研究成为可能。我们尤其建议关注演员如何保持舞台表演的尺度，同时足够精准地适应近距离镜头。这些作品需要订阅观看，并非免费公开播出。"
+      ]
+    },
+    "ja": {
+      "title": "ナショナル・シアターの新年配信、ブランシェット、ホス、ライトが登場",
+      "description": "1月と2月に舞台収録作品4本の配信日が決定。ロンドン以外からも舞台に触れる機会が広がる。",
+      "category": "舞台と映像",
+      "display_date": "2027年1月1日",
+      "image_alt": "2024年のトロント国際映画祭でのケイト・ブランシェット。資料写真",
+      "takeaway": "舞台収録作品を繰り返し見ることで、相手の演技を受ける姿勢、空間認識、舞台上のスケール感がカメラにどう映るかを学べる。",
+      "paragraphs": [
+        "National Theatre at Homeの新年最初の主要配信作品は、サウスバンクの劇場に頻繁に足を運べない俳優に、多彩な演技を研究する機会を与えてくれる。ナショナル・シアターは12月1日付の発表で、来週から配信カタログに4作品を追加することを明らかにした。",
+        "ベネディクト・アンドリューズ演出の『Electra/Persona』は1月5日から配信される。ケイト・ブランシェットとニーナ・ホスを中心とする出演陣には、エラ・リリー・ハイランドとパトリック・ロビンソンも名を連ねる。2026年のリトルトン劇場公演を収録したものだ。1月12日にはトレイシー・スコット・ウィルソン作、クリント・ダイアー演出の『The Story』が加わる。レティーシャ・ライトが昨年のオリヴィエ劇場公演でナショナル・シアター初出演を果たした作品である。",
+        "1月12日にはエマ・ライスの『Wise Children』も登場する。こちらは2019年にヨーク・シアター・ロイヤルで収録されたものだ。続いて2月11日には、ライス演出の『The Flying Lovers of Vitebsk』の2021年再演映像が配信される。",
+        "古典神話の現代的な解釈、米国の報道編集部を舞台にしたドラマ、身体表現と音楽に深く根ざした演劇と、異なる形式の舞台を比較するにはうってつけの時期と言える。映像で舞台と同じ空間を共有する体験を再現することはできないが、繰り返し研究することはできる。特に、カメラが近くに寄っても十分に繊細な表現を保ちながら、舞台で必要なスケール感を持続させる方法に注目したい。なお、これらは定額制サービスでの配信であり、無料の一般公開放送ではない。"
+      ]
+    },
+    "it": {
+      "title": "Il National Theatre apre l’anno online con Blanchett, Hoss e Wright",
+      "description": "Quattro registrazioni teatrali hanno date di streaming confermate a gennaio e febbraio, ampliando l’accesso agli spettacoli oltre Londra.",
+      "category": "Palcoscenico e schermo",
+      "display_date": "1 gennaio 2027",
+      "image_alt": "Cate Blanchett al Toronto International Film Festival nel 2024; ritratto d’archivio",
+      "takeaway": "Usate il teatro filmato per studiare più volte l’ascolto, la consapevolezza dello spazio e la resa dell’ampiezza scenica davanti alla cinepresa.",
+      "paragraphs": [
+        "Le prime grandi uscite dell’anno su National Theatre at Home offrono agli attori che non possono recarsi regolarmente al South Bank una varietà di interpretazioni da studiare. In un comunicato del 1° dicembre il National Theatre ha confermato quattro aggiunte al catalogo streaming, a partire dalla prossima settimana.",
+        "Electra/Persona, per la regia di Benedict Andrews, sarà disponibile dal 5 gennaio. Cate Blanchett e Nina Hoss guidano una compagnia che comprende Ella Lily Hyland e Patrick Robinson. La registrazione proviene dalle repliche del 2026 al Lyttelton. Il 12 gennaio il servizio aggiunge The Story, di Tracey Scott Wilson, diretto da Clint Dyer, in cui Letitia Wright ha debuttato al National Theatre durante le repliche all’Olivier Theatre dello scorso anno.",
+        "Il 12 gennaio arriva anche Wise Children di Emma Rice, registrato allo York Theatre Royal nel 2019. L’11 febbraio seguirà la produzione di Rice The Flying Lovers of Vitebsk, con una registrazione della ripresa del 2021.",
+        "I diversi formati rendono questo mese particolarmente adatto a confrontare interpretazioni teatrali: una rilettura contemporanea di un mito classico, un dramma americano ambientato in una redazione giornalistica e un lavoro con un vocabolario teatrale fortemente fisico e musicale. Uno spettacolo filmato non riproduce l’esperienza di condividere la sala, ma consente uno studio ripetuto. Presteremmo particolare attenzione al modo in cui le interpretazioni mantengono l’ampiezza scenica pur conservando la precisione richiesta da una cinepresa ravvicinata. Sono uscite in abbonamento, non trasmissioni pubbliche gratuite."
+      ]
+    },
+    "uk": {
+      "title": "National Theatre розпочинає рік онлайн із Бланшетт, Госс і Райт",
+      "description": "Підтверджено дати виходу чотирьох відеозаписів вистав у січні та лютому, що розширює доступ до театру за межами Лондона.",
+      "category": "Сцена й екран",
+      "display_date": "1 січня 2027 року",
+      "image_alt": "Кейт Бланшетт на Міжнародному кінофестивалі в Торонто 2024 року; архівний портрет",
+      "takeaway": "Використовуйте відеозаписи вистав, щоб неодноразово вивчати вміння слухати, відчуття простору та те, як сценічний масштаб сприймається в кадрі.",
+      "paragraphs": [
+        "Перші великі новинки року на National Theatre at Home пропонують акторам, які не можуть регулярно відвідувати Саут-Бенк, розмаїті вистави для вивчення. У повідомленні від 1 грудня National Theatre підтвердив чотири поповнення стримінгового каталогу, починаючи з наступного тижня.",
+        "Electra/Persona у постановці Бенедикта Ендрюса стане доступною 5 січня. Кейт Бланшетт і Ніна Госс очолюють трупу, до якої також входять Елла Лілі Гайленд і Патрік Робінсон. Запис зроблено під час показів на сцені Lyttelton у 2026 році. 12 січня сервіс додасть The Story, п’єсу Трейсі Скотт Вілсон у постановці Клінта Даєра, в якій Летиція Райт дебютувала в National Theatre під час торішніх показів на сцені Olivier Theatre.",
+        "Також 12 січня вийде Wise Children Емми Райс, записана 2019 року в York Theatre Royal. 11 лютого до неї приєднається постановка Райс The Flying Lovers of Vitebsk — запис відновленої вистави 2021 року.",
+        "Різні формати роблять цей місяць особливо вдалим для порівняння сценічної гри: сучасне прочитання класичного міфу, американська драма про редакцію новин і робота з виразною пластичною та музичною театральною мовою. Відеозапис не відтворить відчуття спільного простору театру, але дасть змогу повертатися до матеріалу. Ми б особливо придивилися до того, як актори зберігають масштаб сценічної гри й водночас точність, необхідну для камери зблизька. Це випуски за передплатою, а не безкоштовні публічні трансляції."
+      ]
+    }
+  }
+}

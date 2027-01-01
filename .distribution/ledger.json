@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "90dad54df6a970efe1efcffc7505b64af5e464418dbc218f345a025501e27242",
+      "hash": "a99cbfc6a9f0f89fc8a33c7392685c7ec67cb0b8f6999e3a1d1e9f89e24f77d2",
       "status": 200,
-      "at": "2026-12-31T18:51:15.287Z"
+      "at": "2027-01-01T17:30:47.501Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "3d2cb7ec68f076415d08f8b09a2b0cb36c160bb17dcc4117d322dc6fe31b161e",
+      "hash": "66da6083ffdac4bc44d11ad007059e461835da295719ce1dcfab17c1366a8037",
       "status": 200,
-      "at": "2026-12-31T18:51:15.287Z"
+      "at": "2027-01-01T17:30:47.501Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "062213232d89df8be5428d824b9f4a9fc61a1e021df7e56a3f084e5f79c1d5b1",
+      "hash": "65077c23fc1582f5c698842fb8e9c50461fdcd8a6d11453da2f1d0a57e468737",
       "status": 200,
-      "at": "2026-12-31T18:51:15.287Z"
+      "at": "2027-01-01T17:30:47.501Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,9 +82,9 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "a596d7512622aa5a265e58225ddc976eb184027a8a92d695e260254dc18f0c39",
+      "hash": "e9f3fda5b307ad787f37e639fb250b8c0c9a084e349a960656a582007a930831",
       "status": 200,
-      "at": "2027-01-01T08:29:17.158Z"
+      "at": "2027-01-01T17:30:47.501Z"
     },
     "https://actinguk.com/casting-opportunities/": {
       "hash": "4a089e72746d1835178c2ec87e62d292938ce8bffd78d95b3f4dfb5e4e00ecd5",
@@ -2430,50 +2430,76 @@
       "hash": "e32ab866966654e45fa0e40c399f319ec4617e7e18dcc02d033a9e1491d93d88",
       "status": 200,
       "at": "2026-12-31T18:51:15.287Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/jarman-mark-farrelly-brockley-january-2027.html": {
+      "hash": "9b875093b634c4bd0e2d1d83814790b76fa7f75a4130c88e30d70db1599b346a",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/news/saviour-anjli-mohindra-liverpool-itv-2027.html": {
+      "hash": "42f85b965ced73ada65c986ebe0ae11a5a4eae42beb59318764aeade137b732a",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/hannah-maxwell-phones-off-soho-january-2027.html": {
+      "hash": "fca5117d0a83cade1673c589e7f15f44c9820832aee0bd8ecb7ef329d0ac3ab0",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/ghost-light-orange-works-brockley-january-2027.html": {
+      "hash": "7532f3aaf3ba9f6dda132442d8fe971ddbd07a813fe19ffa91df90aff7001e11",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/touch-grass-theatre-peckham-february-2027.html": {
+      "hash": "30053d1a6e2e1604612d129c59eac1e6c65bbb480cf67cc9cdc77978b9140d76",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/news/dalziel-pascoe-kerry-godliman-nina-singh-winter-2027.html": {
+      "hash": "075c7f6525db61e6c7d699453cec7ac346cd8823920bf036bee3e2a2a365fd78",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/news/national-theatre-at-home-electra-persona-january-2027.html": {
+      "hash": "d3249ad8d4e36ce50188536c7b6bad505ff19cf2120fae4274a780b56980029e",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/news/birdcatcher-pentabus-lucy-mangan-2027-tour.html": {
+      "hash": "6c0d87f4fefecd6bb712f89678178a3f3aba57a0cb73488f5c683851a43c31ab",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/news/monument-royal-court-sherman-cardiff-january-2027.html": {
+      "hash": "2fb56b3fcb07e7cab53908e680e70a3967b84e02c0a3a6bec6abdd55127cb2c6",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/little-bulb-nutcracker-mouse-king-walthamstow-2027.html": {
+      "hash": "5735ac0f799544c5dce73a76f90412e87bab201cca681a5f5c2f478dc7f5b058",
+      "status": 200,
+      "at": "2027-01-01T17:30:47.501Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "4cb2e52401a7a8fe596eaa032a83ee56890873f74f11b20957117ed5579a2b08",
+      "hash": "f49440ce9a96a955bc6c6943a77c79a3ea90319159d90a3c53d413645360ba08",
       "status": 204,
-      "at": "2026-12-31T18:51:16.256Z"
+      "at": "2027-01-01T17:30:48.147Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "fbd4a9806d24c9201697c9b580d3d6bace72aed99fbaad66cdcc58f3ac950da1",
+      "hash": "11c9f0edd58c46fb8573c7fa8021837da2af0a7403bda4138503194c7eff71c1",
       "status": 204,
-      "at": "2026-12-31T18:51:17.610Z"
+      "at": "2027-01-01T17:30:49.374Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "c86754d1fa44694327f2146261b9e1d078a4ad94ae4b02dc9ff9615921d3143f",
+      "hash": "f84fd84f75a7ee73d765d52ec64cc19b340ae56f1fdaa22af97f5badb620aa00",
       "status": 204,
-      "at": "2026-12-31T18:51:18.526Z"
+      "at": "2027-01-01T17:30:50.175Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T04:02:33.912Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/northern-broadsides-crime-and-punishment-tour-2027.html"
-    },
-    {
-      "at": "2026-12-10T04:02:33.914Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/camp-as-christmas-purcell-room-december-2026.html"
-    },
-    {
-      "at": "2026-12-10T04:02:33.916Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/notebook-younger-noah-allie-cast-2027.html"
-    },
-    {
-      "at": "2026-12-10T04:02:33.994Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/cinderella-theatre-royal-plymouth-2026.html"
-    },
     {
       "at": "2026-12-10T04:02:34.002Z",
       "service": "live",
@@ -4410,6 +4436,45 @@
         "https://actinguk.com/casting-opportunities/",
         "https://actinguk.com/london-fringe-theatre/calendar/"
       ]
+    },
+    {
+      "at": "2027-01-01T17:30:47.501Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/london-fringe-theatre/jarman-mark-farrelly-brockley-january-2027.html",
+        "https://actinguk.com/news/saviour-anjli-mohindra-liverpool-itv-2027.html",
+        "https://actinguk.com/london-fringe-theatre/hannah-maxwell-phones-off-soho-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/ghost-light-orange-works-brockley-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/touch-grass-theatre-peckham-february-2027.html",
+        "https://actinguk.com/news/dalziel-pascoe-kerry-godliman-nina-singh-winter-2027.html",
+        "https://actinguk.com/news/national-theatre-at-home-electra-persona-january-2027.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/news/birdcatcher-pentabus-lucy-mangan-2027-tour.html",
+        "https://actinguk.com/news/monument-royal-court-sherman-cardiff-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/little-bulb-nutcracker-mouse-king-walthamstow-2027.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/london-fringe-theatre/"
+      ]
+    },
+    {
+      "at": "2027-01-01T17:30:48.147Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2027-01-01T17:30:49.374Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2027-01-01T17:30:50.174Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

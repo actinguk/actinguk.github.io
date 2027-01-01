@@ -2501,18 +2501,6 @@
   },
   "attempts": [
     {
-      "at": "2026-12-10T04:02:34.002Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/dog-man-musical-uk-tour-cast-2027.html"
-    },
-    {
-      "at": "2026-12-10T04:02:35.717Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/side-by-side-sondheim-gatehouse-december-2026.html"
-    },
-    {
       "at": "2026-12-10T04:02:35.718Z",
       "service": "IndexNow",
       "status": "queued",
@@ -4475,6 +4463,18 @@
       "service": "WebSub",
       "status": 204,
       "detail": "https://actinguk.com/fringe-rss.xml"
+    },
+    {
+      "at": "2027-01-01T23:47:00.314Z",
+      "service": "IndexNow",
+      "status": "key unavailable",
+      "detail": "Error: /a94f64d2b7e148d9b22083a954e720cf.txt HTTP 503 / https://actinguk.com/a94f64d2b7e148d9b22083a954e720cf.txt"
+    },
+    {
+      "at": "2027-01-01T23:47:00.315Z",
+      "service": "IndexNow",
+      "status": "blocked",
+      "detail": "Public verification key not confirmed"
     }
   ]
 }

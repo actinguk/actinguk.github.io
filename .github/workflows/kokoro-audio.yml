@@ -216,6 +216,11 @@ jobs:
           python3 -m unittest discover -s scripts -p 'test_complete_page_heads.py'
           python3 scripts/complete_page_heads.py --site _site
           python3 scripts/complete_page_heads.py --site _site --check
+      - name: Prepare dormant AdSense positions without rendering ads
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_prepare_ad_slots.py'
+          python3 scripts/prepare_ad_slots.py --site _site
+          python3 scripts/prepare_ad_slots.py --site _site --check
       - name: Stamp the exact release for live checks
         if: steps.mode.outputs.deploy == 'true'
         run: printf '%s\n' "$GITHUB_SHA" > _site/release-id.txt

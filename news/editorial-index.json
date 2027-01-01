@@ -9035,6 +9035,28 @@
         "height": 3024,
         "kind": "contextual photograph"
       }
+    },
+    {
+      "url": "/news/saviour-anjli-mohindra-liverpool-itv-2027.html",
+      "date": "2027-01-01",
+      "title": "Anjli Mohindra leads a Liverpool-made legal thriller in ITV’s 2027 slate",
+      "description": "Saviour brings a substantial British ensemble to a six-part courtroom drama backed by the Liverpool City Region Production Fund.",
+      "category": "Screen acting",
+      "source": "https://www.itv.com/presscentre/media-releases/first-look-anjli-mohindra-leads-cast-itvs-high-stakes-legal-thriller-saviour-coming",
+      "subjectKey": "production:saviour-itv-2027",
+      "developmentKey": "2027-winter-slate-and-liverpool-production",
+      "storyKey": "production:saviour-itv-2027/2027-winter-slate-and-liverpool-production",
+      "actorTakeaway": "Follow Liverpool Film Office’s production activity for regional screen work; Saviour itself has already filmed.",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Anjli_Mohindra_in_2013.jpg",
+        "alt": "Anjli Mohindra at Collectormania in Milton Keynes in 2013; archive portrait",
+        "credit": "Archive photograph: BennyOnTheLoose / Wikimedia Commons, CC BY-SA 4.0; not a production still",
+        "source": "https://commons.wikimedia.org/wiki/File:Anjli_Mohindra_in_2013.jpg",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1384,
+        "height": 2183,
+        "kind": "contextual photograph"
+      }
     }
   ]
 }

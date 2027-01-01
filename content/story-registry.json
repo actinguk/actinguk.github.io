@@ -4672,6 +4672,18 @@
       "developmentKey": "union-theatre-january-engagement",
       "venue": "Union Theatre, Southwark",
       "status": "published"
+    },
+    {
+      "url": "/news/saviour-anjli-mohindra-liverpool-itv-2027.html",
+      "date": "2027-01-01",
+      "title": "Anjli Mohindra leads a Liverpool-made legal thriller in ITV’s 2027 slate",
+      "description": "Saviour brings a substantial British ensemble to a six-part courtroom drama backed by the Liverpool City Region Production Fund.",
+      "category": "Screen acting",
+      "source": "https://www.itv.com/presscentre/media-releases/first-look-anjli-mohindra-leads-cast-itvs-high-stakes-legal-thriller-saviour-coming",
+      "storyKey": "production:saviour-itv-2027/2027-winter-slate-and-liverpool-production",
+      "subjectKey": "production:saviour-itv-2027",
+      "developmentKey": "2027-winter-slate-and-liverpool-production",
+      "status": "published"
     }
   ],
   "removed": [

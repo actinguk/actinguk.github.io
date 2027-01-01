@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "route": "/casting-opportunities/",
-  "source_sha256": "2a64f380d7827521c850846b8802c932dccbd6041fef47ca3e731e0609adab6e",
+  "source_sha256": "4a089e72746d1835178c2ec87e62d292938ce8bffd78d95b3f4dfb5e4e00ecd5",
   "locale": "ko",
   "reviewed": true,
   "translations": {
@@ -23,7 +23,7 @@
     "0f48ced20245f207e932": "영국 배우 캘린더에서 미리 일정 확인하기",
     "946c2f831cbaaed738aa": "(확정된 축제 및 업계 마감 일정 안내).",
     "2b89ef7442de071c356b": "Acting UK 공고 확인일:",
-    "3086b0622ac41eeba992": "2026년 12월 31일",
+    "c700ed5ea71a2436f463": "2027년 1월 1일",
     "adb9f85e5662e991d618": "런던 홍보 행사에서 유급 비스킷 버틀러를 모집합니다",
     "4a040ccc673a003d8402": "Talent Talks가 유급 홍보 행사 진행자 역할의 공개 지원을 받고 있습니다. 마감일은 1월 1일입니다.",
     "7d65d6eda62c65220798": "마감: 2027년 1월 1일",

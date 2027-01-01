@@ -1,31 +1,243 @@
 {
   "parents": {
-    "uk": null, "london": "uk", "north-west": "uk", "manchester": "north-west", "liverpool": "north-west", "west-midlands": "uk", "birmingham": "west-midlands", "yorkshire": "uk", "leeds": "yorkshire", "sheffield": "yorkshire", "north-east": "uk", "newcastle": "north-east", "east-midlands": "uk", "nottingham": "east-midlands", "south-west": "uk", "bristol": "south-west", "scotland": "uk", "glasgow": "scotland", "edinburgh": "scotland", "dundee": "scotland", "aberdeen": "scotland", "wales": "uk", "cardiff": "wales", "northern-ireland": "uk", "belfast": "northern-ireland"
+    "uk": null,
+    "london": "uk",
+    "north-west": "uk",
+    "manchester": "north-west",
+    "liverpool": "north-west",
+    "west-midlands": "uk",
+    "birmingham": "west-midlands",
+    "yorkshire": "uk",
+    "leeds": "yorkshire",
+    "sheffield": "yorkshire",
+    "north-east": "uk",
+    "newcastle": "north-east",
+    "east-midlands": "uk",
+    "nottingham": "east-midlands",
+    "south-west": "uk",
+    "bristol": "south-west",
+    "scotland": "uk",
+    "glasgow": "scotland",
+    "edinburgh": "scotland",
+    "dundee": "scotland",
+    "aberdeen": "scotland",
+    "wales": "uk",
+    "cardiff": "wales",
+    "northern-ireland": "uk",
+    "belfast": "northern-ireland"
   },
   "locations": {
-    "london": ["London", "London and Edinburgh in summer", "Peckham and Canada Water, London", "Hackney Wick, London", "Wimbledon, London", "Wembley, London", "Richmond, London", "Remote, London, Sheffield and venues across England", "Battersea and Nine Elms, London", "London; programme across England", "Waterloo, London", "Borough, London", "Lyceum Theatre, London", "Royal Opera House, London", "Battersea, London", "The Manor LDN Dance Studio, London", "Cambridge Theatre, London WC2H 9HU", "London Coliseum, London WC2N 4ES", "Barbican Centre, London EC2Y 8DS", "London / hybrid", "London and surrounding areas", "Central London", "Dance Attic, Fulham, London (auditions); UK and US contracts", "Pineapple Dance Studios, Covent Garden, London (auditions); cruise contracts", "Kensington, London", "Newcastle, Manchester and London", "Peckham, London", "Harrow and Brent, London", "The Manor LDN, London (audition); cruise ships worldwide", "London and other UK/European events", "Farnham, Surrey; London interviews", "Stratford, London", "London (occasional hybrid)", "Prince Edward Theatre, London", "West End, London", "Wyndham’s Theatre, London", "Islington, London", "London auditions; international cruise ships", "Victoria, London SW1E 5JA", "Canning Town, London", "Barnes, London SW13 9JT", "Fleet Street, London / hybrid", "London WC2H 8AF", "London Coliseum; Greater Manchester travel when required", "London Coliseum; other locations as required", "London Coliseum", "Finsbury Park and across London", "London (TBC)", "London and UK touring", "London and South East touring", "UK touring and London", "London, South East and Glastonbury touring", "Chiswick, London", "Blackheath, Dulwich and Northwood, London", "Kensal Rise, London NW10", "Shoreditch, London N1", "Jacksons Lane, London (audition); UK holiday parks", "Barbican, London", "Duchess Theatre, London", "Sloane Square, London", "Haggerston, London N1", "Covent Garden, London", "London (likely Enfield)", "South West London", "London SE1 9DT", "London and Suffolk", "Enfield, London", "London, exact venue TBC", "London Palladium", "London, likely Enfield", "London, Marylebone Theatre and UK tours", "Westminster, London", "Dominion Theatre, London", "London rehearsals; UK, Ireland and Europe tour", "London / remote", "White City, London / hybrid", "London and Brighton", "Enfield", "London (within M25)", "London; The Cockpit"],
-    "north-west": ["Burnley, Lancashire", "Blackburn / hybrid", "Waterfoot, Lancashire / remote", "Warrington", "Marton Mere, Blackpool, Lancashire", "Middleton", "Haslingden and Waterfoot, Lancashire", "Blackpool", "Rochdale", "Ellesmere Port", "Mossley"],
-    "manchester": ["Manchester", "Newcastle, Manchester and London", "Manchester / remote project work", "Salford", "Ancoats, Manchester"],
-    "liverpool": ["Liverpool"],
-    "west-midlands": ["East and West Midlands", "Alton Towers, Staffordshire", "Solihull"],
-    "birmingham": ["Birmingham", "Birmingham and West Bromwich"],
-    "yorkshire": ["Rotherham schools tour", "Reighton Sands, Filey, North Yorkshire", "Blue Dolphin Holiday Park, Filey, North Yorkshire", "Somerset, East Yorkshire and North Lincolnshire"],
-    "leeds": ["Leeds and Oxford", "Leeds and touring", "Bramley, Leeds", "Leeds / Leicester", "North West Leeds (LS16 5JT)"],
-    "sheffield": ["Remote, London, Sheffield and venues across England", "Sheffield"],
-    "north-east": ["Blyth, Northumberland", "Sunderland"],
-    "newcastle": ["Newcastle upon Tyne", "Newcastle, Manchester and London"],
-    "east-midlands": ["Derby", "Northampton", "East and West Midlands", "Leicester; UK tour", "Leeds / Leicester", "Leicester", "Countesthorpe, Leicestershire", "Northampton; East Midlands"],
-    "nottingham": ["Nottingham"],
-    "south-west": ["Bath", "Burnham-on-Sea, Somerset", "Exmouth, Devon", "Weymouth Bay, Dorset", "Truro, Cornwall", "Perran Sands, Perranporth, Cornwall", "South West England / touring", "Christchurch, Dorset", "Somerset, East Yorkshire and North Lincolnshire", "Weymouth", "Swindon", "Doniford Bay Holiday Park, Watchet, Somerset", "London, South East and Glastonbury touring"],
-    "bristol": ["Bristol", "Bristol / Winchester"],
-    "scotland": ["Ayr, Scotland", "Forfar, Angus", "Inverness and Highlands", "Isle of Mull, Scotland"],
-    "glasgow": ["Glasgow", "Dundee, Glasgow and Scottish tour", "Glasgow and touring"],
-    "edinburgh": ["Edinburgh", "London and Edinburgh in summer"],
-    "dundee": ["Dundee, Glasgow and Scottish tour"],
+    "london": [
+      "London",
+      "London and Edinburgh in summer",
+      "Peckham and Canada Water, London",
+      "Hackney Wick, London",
+      "Wimbledon, London",
+      "Wembley, London",
+      "Richmond, London",
+      "Remote, London, Sheffield and venues across England",
+      "Battersea and Nine Elms, London",
+      "London; programme across England",
+      "Waterloo, London",
+      "Borough, London",
+      "Lyceum Theatre, London",
+      "Royal Opera House, London",
+      "Battersea, London",
+      "The Manor LDN Dance Studio, London",
+      "Cambridge Theatre, London WC2H 9HU",
+      "London Coliseum, London WC2N 4ES",
+      "Barbican Centre, London EC2Y 8DS",
+      "London / hybrid",
+      "London and surrounding areas",
+      "Central London",
+      "Dance Attic, Fulham, London (auditions); UK and US contracts",
+      "Pineapple Dance Studios, Covent Garden, London (auditions); cruise contracts",
+      "Kensington, London",
+      "Newcastle, Manchester and London",
+      "Peckham, London",
+      "Harrow and Brent, London",
+      "The Manor LDN, London (audition); cruise ships worldwide",
+      "London and other UK/European events",
+      "Farnham, Surrey; London interviews",
+      "Stratford, London",
+      "London (occasional hybrid)",
+      "Prince Edward Theatre, London",
+      "West End, London",
+      "Wyndham’s Theatre, London",
+      "Islington, London",
+      "London auditions; international cruise ships",
+      "Victoria, London SW1E 5JA",
+      "Canning Town, London",
+      "Barnes, London SW13 9JT",
+      "Fleet Street, London / hybrid",
+      "London WC2H 8AF",
+      "London Coliseum; Greater Manchester travel when required",
+      "London Coliseum; other locations as required",
+      "London Coliseum",
+      "Finsbury Park and across London",
+      "London (TBC)",
+      "London and UK touring",
+      "London and South East touring",
+      "UK touring and London",
+      "London, South East and Glastonbury touring",
+      "Chiswick, London",
+      "Blackheath, Dulwich and Northwood, London",
+      "Kensal Rise, London NW10",
+      "Shoreditch, London N1",
+      "Jacksons Lane, London (audition); UK holiday parks",
+      "Barbican, London",
+      "Duchess Theatre, London",
+      "Sloane Square, London",
+      "Haggerston, London N1",
+      "Covent Garden, London",
+      "London (likely Enfield)",
+      "South West London",
+      "London SE1 9DT",
+      "London and Suffolk",
+      "Enfield, London",
+      "London, exact venue TBC",
+      "London Palladium",
+      "London, likely Enfield",
+      "London, Marylebone Theatre and UK tours",
+      "Westminster, London",
+      "Dominion Theatre, London",
+      "London rehearsals; UK, Ireland and Europe tour",
+      "London / remote",
+      "White City, London / hybrid",
+      "London and Brighton",
+      "Enfield",
+      "London (within M25)",
+      "London; The Cockpit",
+      "London (venue not yet announced)",
+      "Apollo Victoria Theatre, London"
+    ],
+    "north-west": [
+      "Burnley, Lancashire",
+      "Blackburn / hybrid",
+      "Waterfoot, Lancashire / remote",
+      "Warrington",
+      "Marton Mere, Blackpool, Lancashire",
+      "Middleton",
+      "Haslingden and Waterfoot, Lancashire",
+      "Blackpool",
+      "Rochdale",
+      "Ellesmere Port",
+      "Mossley",
+      "Blackpool, Wyre and Fylde"
+    ],
+    "manchester": [
+      "Manchester",
+      "Newcastle, Manchester and London",
+      "Manchester / remote project work",
+      "Salford",
+      "Ancoats, Manchester",
+      "Manchester (hybrid)"
+    ],
+    "liverpool": [
+      "Liverpool"
+    ],
+    "west-midlands": [
+      "East and West Midlands",
+      "Alton Towers, Staffordshire",
+      "Solihull"
+    ],
+    "birmingham": [
+      "Birmingham",
+      "Birmingham and West Bromwich"
+    ],
+    "yorkshire": [
+      "Rotherham schools tour",
+      "Reighton Sands, Filey, North Yorkshire",
+      "Blue Dolphin Holiday Park, Filey, North Yorkshire",
+      "Somerset, East Yorkshire and North Lincolnshire"
+    ],
+    "leeds": [
+      "Leeds and Oxford",
+      "Leeds and touring",
+      "Bramley, Leeds",
+      "Leeds / Leicester",
+      "North West Leeds (LS16 5JT)"
+    ],
+    "sheffield": [
+      "Remote, London, Sheffield and venues across England",
+      "Sheffield"
+    ],
+    "north-east": [
+      "Blyth, Northumberland",
+      "Sunderland"
+    ],
+    "newcastle": [
+      "Newcastle upon Tyne",
+      "Newcastle, Manchester and London"
+    ],
+    "east-midlands": [
+      "Derby",
+      "Northampton",
+      "East and West Midlands",
+      "Leicester; UK tour",
+      "Leeds / Leicester",
+      "Leicester",
+      "Countesthorpe, Leicestershire",
+      "Northampton; East Midlands",
+      "Leicester Forest East"
+    ],
+    "nottingham": [
+      "Nottingham"
+    ],
+    "south-west": [
+      "Bath",
+      "Burnham-on-Sea, Somerset",
+      "Exmouth, Devon",
+      "Weymouth Bay, Dorset",
+      "Truro, Cornwall",
+      "Perran Sands, Perranporth, Cornwall",
+      "South West England / touring",
+      "Christchurch, Dorset",
+      "Somerset, East Yorkshire and North Lincolnshire",
+      "Weymouth",
+      "Swindon",
+      "Doniford Bay Holiday Park, Watchet, Somerset",
+      "London, South East and Glastonbury touring"
+    ],
+    "bristol": [
+      "Bristol",
+      "Bristol / Winchester"
+    ],
+    "scotland": [
+      "Ayr, Scotland",
+      "Forfar, Angus",
+      "Inverness and Highlands",
+      "Isle of Mull, Scotland"
+    ],
+    "glasgow": [
+      "Glasgow",
+      "Dundee, Glasgow and Scottish tour",
+      "Glasgow and touring"
+    ],
+    "edinburgh": [
+      "Edinburgh",
+      "London and Edinburgh in summer"
+    ],
+    "dundee": [
+      "Dundee, Glasgow and Scottish tour"
+    ],
     "aberdeen": [],
-    "wales": ["Swansea", "Newport, Wales (invited auditions)", "Abergavenny, Wales", "Presthaven Beach, Prestatyn, Wales", "Quay West, New Quay, Wales"],
-    "cardiff": ["Cardiff"],
-    "northern-ireland": ["Derry/Londonderry"],
-    "belfast": ["Belfast / hybrid", "Belfast, Northern Ireland"]
+    "wales": [
+      "Swansea",
+      "Newport, Wales (invited auditions)",
+      "Abergavenny, Wales",
+      "Presthaven Beach, Prestatyn, Wales",
+      "Quay West, New Quay, Wales"
+    ],
+    "cardiff": [
+      "Cardiff"
+    ],
+    "northern-ireland": [
+      "Derry/Londonderry"
+    ],
+    "belfast": [
+      "Belfast / hybrid",
+      "Belfast, Northern Ireland"
+    ]
   }
 }

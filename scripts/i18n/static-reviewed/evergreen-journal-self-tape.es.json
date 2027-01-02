@@ -2,7 +2,7 @@
   "schema": 1,
   "locale": "es",
   "route": "/journal/self-tape.html",
-  "source_sha256": "9b01d9389b25a66ade5c15b3bdfd3aae335c96d8911ed124a01ece591bb6330b",
+  "source_sha256": "141b3a395efff787c69918e7e5013c0c19c67a30cceb570d79a5a09b792b6f73",
   "reviewed": true,
   "translations": {
     "0": "¿Necesitas un equipo caro para grabar una audición? | Acting UK",
@@ -30,7 +30,7 @@
     "22": "Publicado el",
     "23": "13 de noviembre de 2026",
     "24": "Usa una cámara o un móvil estables, una habitación silenciosa, un fondo sencillo y una luz suave en la cara. Sigue las indicaciones del casting sobre encuadre, orientación, formato de archivo, presentación y plazo.",
-    "25": "Trabaja con alguien que te dé la réplica si lo piden las instrucciones. Su función es apoyar la escena, no competir con ella. Antes de grabar, ensaya la relación, la intención y el punto de inflexión. Revisa la toma para ver si se entiende, no para juzgar tu aspecto sin parar.",
+    "25": "Trabaja con alguien que te dé la réplica si te resulta útil y está disponible. Su función es apoyar la escena, no competir con ella. Antes de grabar, ensaya la relación, la intención y el punto de inflexión. Revisa la toma para ver si se entiende, no para juzgar tu aspecto sin parar.",
     "26": "Mantén la grabación privada y envía el archivo solicitado o un enlace seguro. Puedes pedir aclaraciones sobre peticiones poco razonables, avisos con poco margen o contenido que te ponga en riesgo. La guía de Equity sobre audiciones es un buen punto de partida para conocer tus límites.",
     "27": "Fuentes y lecturas complementarias",
     "28": "Equity: casting y audiciones",

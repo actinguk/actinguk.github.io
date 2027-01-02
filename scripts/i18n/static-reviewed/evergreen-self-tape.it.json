@@ -2,7 +2,7 @@
   "schema": 1,
   "locale": "it",
   "route": "/journal/self-tape.html",
-  "source_sha256": "9b01d9389b25a66ade5c15b3bdfd3aae335c96d8911ed124a01ece591bb6330b",
+  "source_sha256": "141b3a395efff787c69918e7e5013c0c19c67a30cceb570d79a5a09b792b6f73",
   "reviewed": true,
   "translations": {
     "0": "Serve un’attrezzatura costosa per un self-tape? | Acting UK",
@@ -30,7 +30,7 @@
     "22": "Pubblicato il",
     "23": "13 novembre 2026",
     "24": "Usate una videocamera o uno smartphone ben fermo, una stanza silenziosa, uno sfondo semplice e una luce morbida sul viso. Seguite le indicazioni del casting su inquadratura, orientamento, formato del file, presentazione iniziale e scadenza.",
-    "25": "Se richiesto, lavorate con qualcuno che legga le battute dell’altro personaggio. Dovrebbe sostenere la scena, non competere con voi. Prima di registrare provate la relazione, l’intenzione e il punto di svolta. Riguardate la ripresa per verificarne la chiarezza, non per giudicare all’infinito il vostro aspetto.",
+    "25": "Lavorate con qualcuno che legga le battute dell’altro personaggio se è utile e possibile. Dovrebbe sostenere la scena, non competere con voi. Prima di registrare provate la relazione, l’intenzione e il punto di svolta. Riguardate la ripresa per verificarne la chiarezza, non per giudicare all’infinito il vostro aspetto.",
     "26": "Non rendete pubblica la registrazione. Inviate il file richiesto o un link sicuro. Potete chiedere chiarimenti su richieste irragionevoli, preavvisi troppo brevi o contenuti che potrebbero mettervi a rischio. Le indicazioni di Equity sui provini sono un buon punto di partenza per conoscere i vostri limiti.",
     "27": "Fonti e approfondimenti",
     "28": "Equity – casting e provini",

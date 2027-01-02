@@ -3,7 +3,7 @@
   "locale": "fr",
   "route": "/",
   "reviewed": true,
-  "shell_sha256": "edaff8c106aae0e77e18ef2f9fdeec7aa7034c63df9eb48ca51ad0f7f7583f6c",
+  "shell_sha256": "1388a5984a92df385b82a823f470bcc21b2f3892863b3618fd084949232b7ab8",
   "js_sha256": "7527250d938134170c34726992e288be83dd5a684342d470e4468f19a27095b5",
   "translations": {
     "b6536a755b03b3076cf58ff38e38e3d580ec407ccf345266f7ba70bacbb67e32": ". Compilation éditoriale : 13 novembre 2026.",
@@ -323,7 +323,9 @@
     "89714663ee294dbcea5ddae99f6fc1fe11853e889072a2a92b0f130716ebf299": "ne répond vraiment.",
     "6da1a8dbfa88aaf9dcac5d1c93a9daf29333f1d6c345ae9dae98f55a14a4adf0": "{total} ressources · {showing} affichées",
     "bd7b0b0db1fe5d901046de52863fa788cac471882e4f89593d1576ba2f8f938a": "© 2026 Acting UK. Visuels éditoriaux originaux.",
-    "0601e16defb550f9e3eedc3ac156a52b3c6f818583e91f0de957b83b5c8cdeea": "Emplois voix off"
+    "0601e16defb550f9e3eedc3ac156a52b3c6f818583e91f0de957b83b5c8cdeea": "Emplois voix off",
+    "2e6fd2fc7595bc85b83bb9889cf9ba475384ca0b9d9da10ee09f862d18ef9767": "Formation, frais de scolarité, financement, visas et conseils professionnels pour les comédiens qui viennent au Royaume-Uni.",
+    "ec509cce4c34ed7ef202dc01d6f7119779ea75a7f5a05f8c3b5b2f0a222eca0f": "Comédiens internationaux"
   },
   "edition": {
     "reviewed": true,

@@ -11,7 +11,9 @@ VOICE_ROUTES = frozenset("/voice-acting-jobs/"+s+".html" for s in (
     "ai-voice-cloning-performer-rights-uk",
     "hitchcock-blackmail-1929-history-of-voice-acting",
 ))
-GUIDE_ROUTES = frozenset({"/guides/should-actors-keep-their-natural-accent.html"})
+INTERNATIONAL_ACCENT = "/guides/auditioning-in-english-with-an-international-accent.html"
+INTERNATIONAL_GUIDE = "/guides/international-students-acting-in-the-uk.html"
+GUIDE_ROUTES = frozenset({"/guides/should-actors-keep-their-natural-accent.html", INTERNATIONAL_GUIDE, INTERNATIONAL_ACCENT})
 EVERGREEN_ROUTES = VOICE_ROUTES | GUIDE_ROUTES
 MP3 = re.compile(r"/assets/audio/[a-f0-9]{64}\.mp3\Z")
 LABELS = {
@@ -36,7 +38,7 @@ def localized_players(site):
     manifest=site/"assets/audio/manifest.json"
     if not manifest.is_file():
         return 0
-    rows={r["article"]:r for r in json.loads(manifest.read_text()).get("articles",[]) if r["article"] in VOICE_ROUTES}
+    rows={r["article"]:r for r in json.loads(manifest.read_text()).get("articles",[]) if r["article"] in VOICE_ROUTES or r["article"] in {INTERNATIONAL_GUIDE, INTERNATIONAL_ACCENT}}
     total=0
     for route,row in rows.items():
         mp3=row["audio"]

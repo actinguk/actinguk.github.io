@@ -4185,11 +4185,11 @@
         "experience": "beginner",
         "ai": "unspecified",
         "pay": "Paid freelance contract; rate agreed individually",
-        "verifiedOn": "2026-12-30",
+        "verifiedOn": "2027-01-02",
         "sourceKind": "original",
         "roleCount": 1
       },
-      "expiryOverride": "2027-01-06T00:00:00Z"
+      "expiryOverride": "2027-01-09T00:00:00Z"
     },
     {
       "id": "goaudio-freelance-narrator",
@@ -4231,11 +4231,11 @@
         "experience": "professional",
         "ai": "unspecified",
         "pay": "Competitive project rates; amount not stated",
-        "verifiedOn": "2026-12-27",
+        "verifiedOn": "2027-01-02",
         "sourceKind": "original",
         "recruitment": true
       },
-      "expiryOverride": "2027-01-03T00:00:00Z"
+      "expiryOverride": "2027-01-09T00:00:00Z"
     },
     {
       "id": "e-audio-pa1885",
@@ -4277,11 +4277,11 @@
         "experience": "unspecified",
         "ai": "licensed",
         "pay": "US$150 per finished hour; payable on completion",
-        "verifiedOn": "2026-12-28",
+        "verifiedOn": "2027-01-02",
         "sourceKind": "original",
         "roleCount": 1
       },
-      "expiryOverride": "2027-01-04T00:00:00Z"
+      "expiryOverride": "2027-01-09T00:00:00Z"
     },
     {
       "id": "purgatorians-demetrius-recast",
@@ -4322,11 +4322,11 @@
         "experience": "unspecified",
         "ai": "licensed",
         "pay": "US$165 per finished hour; 30% paid upfront",
-        "verifiedOn": "2026-12-29",
+        "verifiedOn": "2027-01-02",
         "sourceKind": "original",
         "roleCount": 1
       },
-      "expiryOverride": "2027-01-05T00:00:00Z"
+      "expiryOverride": "2027-01-09T00:00:00Z"
     },
     {
       "id": "born-of-three-diviner-voices",
@@ -4361,8 +4361,8 @@
       "url": "https://inktheatre.org/get-involved",
       "date": null,
       "time": null,
-      "expiryOverride": "2027-01-04T00:00:00Z",
-      "verifiedOn": "2026-12-28",
+      "expiryOverride": "2027-01-09T00:00:00Z",
+      "verifiedOn": "2027-01-02",
       "added": "2026-12-27"
     },
     {
@@ -5513,8 +5513,8 @@
       "date": null,
       "time": null,
       "added": "2026-12-28",
-      "verifiedOn": "2026-12-28",
-      "expiryOverride": "2027-01-04T00:00:00Z"
+      "verifiedOn": "2027-01-02",
+      "expiryOverride": "2027-01-09T00:00:00Z"
     },
     {
       "id": "tag-tui-river-cruise-host-2027",
@@ -5810,7 +5810,8 @@
       "date": null,
       "time": null,
       "added": "2026-12-29",
-      "expiryOverride": "2027-01-05T00:00:00Z"
+      "expiryOverride": "2027-01-09T00:00:00Z",
+      "verifiedOn": "2027-01-02"
     },
     {
       "id": "aplus-c-assistant-director-2027",
@@ -5836,7 +5837,8 @@
       "date": null,
       "time": null,
       "added": "2026-12-29",
-      "expiryOverride": "2027-01-05T00:00:00Z"
+      "expiryOverride": "2027-01-09T00:00:00Z",
+      "verifiedOn": "2027-01-02"
     },
     {
       "id": "aplus-c-brick-builders-2027",
@@ -5888,7 +5890,8 @@
       "date": null,
       "time": null,
       "added": "2026-12-29",
-      "expiryOverride": "2027-01-05T00:00:00Z"
+      "expiryOverride": "2027-01-09T00:00:00Z",
+      "verifiedOn": "2027-01-02"
     },
     {
       "id": "summerhall-directors-showcase-2027",
@@ -7110,8 +7113,8 @@
       "date": null,
       "time": null,
       "added": "2026-12-30",
-      "verifiedOn": "2026-12-30",
-      "expiryOverride": "2027-01-06T00:00:00Z"
+      "verifiedOn": "2027-01-02",
+      "expiryOverride": "2027-01-09T00:00:00Z"
     },
     {
       "id": "plymouth-pleasance-edinburgh-national-partnership-2027",
@@ -7831,6 +7834,410 @@
       "date": "2027-01-11",
       "time": "23:59",
       "added": "2027-01-01"
+    },
+    {
+      "id": "dorchester-arts-finance-operations-director-2027",
+      "kind": "job",
+      "title": "Finance and Operations Director",
+      "organization": "Dorchester Arts",
+      "location": "Dorchester",
+      "summary": "£28,800 per year for four days a week (£36,000 full-time equivalent). Oversee finance, operations and governance at Dorchester Corn Exchange. Apply with CV and cover letter as instructed.",
+      "url": "https://www.dorchesterarts.org.uk/jobsandvolunteering/",
+      "date": "2027-01-04",
+      "time": "09:00",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-marketing-press-assistant-2027",
+      "kind": "job",
+      "title": "Marketing and Press Assistant",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£25,000 per year, permanent and full time. Help deliver marketing, sales and audience research campaigns. Apply with CV and cover letter or video; reference 2612MPA. May close early.",
+      "url": "https://www.cft.org.uk/jobs/marketing-and-press-assistant",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "yard-mrs-dalloway-assistant-director-2027",
+      "kind": "job",
+      "title": "Assistant Director – Mrs Dalloway",
+      "organization": "The Yard Theatre",
+      "location": "Hackney Wick, London",
+      "summary": "£4,000 freelance fee. Support the director and rehearsals from 1 February to 10 April 2027; full-time to 16 March, then one performance weekly. Apply using the official form.",
+      "url": "https://www.theyardtheatre.co.uk/work-at-the-yard",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "somerset-isolation-room-creative-producer-2027",
+      "kind": "job",
+      "title": "Creative Producer – The Isolation Room",
+      "organization": "Somerset Youth Theatre",
+      "location": "Somerset",
+      "summary": "Paid freelance creative role for the funded research and development of The Isolation Room with young people. Fee details are in the official role pack; amount not independently confirmed. See the employer’s jobs page for application instructions.",
+      "url": "https://somersetyt.co.uk/jobs-opportunities/",
+      "date": "2027-01-07",
+      "time": "12:00",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "somerset-isolation-room-director-2027",
+      "kind": "job",
+      "title": "Director – The Isolation Room",
+      "organization": "Somerset Youth Theatre",
+      "location": "Somerset",
+      "summary": "Paid freelance creative role for the funded research and development of The Isolation Room with young people. Fee details are in the official role pack; amount not independently confirmed. See the employer’s jobs page for application instructions.",
+      "url": "https://somersetyt.co.uk/jobs-opportunities/",
+      "date": "2027-01-07",
+      "time": "12:00",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "somerset-isolation-room-access-specialist-2027",
+      "kind": "job",
+      "title": "Access Specialist – The Isolation Room",
+      "organization": "Somerset Youth Theatre",
+      "location": "Somerset",
+      "summary": "Paid freelance creative role for the funded research and development of The Isolation Room with young people. Fee details are in the official role pack; amount not independently confirmed. See the employer’s jobs page for application instructions.",
+      "url": "https://somersetyt.co.uk/jobs-opportunities/",
+      "date": "2027-01-18",
+      "time": "12:00",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "itv-utv-show-presenter-2027",
+      "kind": "job",
+      "title": "Presenter, The UTV Show",
+      "organization": "ITV / UTV",
+      "location": "Belfast",
+      "summary": "Permanent part-time presenting role (16 hours over two days weekly); competitive salary, amount not stated. Experienced studio presenter with strong current affairs knowledge, digital production skills and showreel. DBS check required.",
+      "url": "https://careers.itv.com/jobs/presenter-the-utv-show-in-belfast.3854",
+      "date": "2027-01-15",
+      "time": null,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "nfts-documentary-co-head-2027",
+      "kind": "job",
+      "title": "Co-Head of Directing Documentary",
+      "organization": "National Film and Television School",
+      "location": "Beaconsfield",
+      "summary": "Part-time department co-lead for documentary filmmaking education, 21 hours per week. Approximately £39,000 annually (£65,000 full-time equivalent). Experienced filmmaker/educator; UK right to work required.",
+      "url": "https://nfts.co.uk/jobs",
+      "date": "2027-01-03",
+      "time": null,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "nfts-apprenticeship-coordinator-2027",
+      "kind": "job",
+      "title": "Apprenticeship Coordinator",
+      "organization": "National Film and Television School",
+      "location": "Beaconsfield",
+      "summary": "Full-time administration and coordination of film-school apprenticeship programmes, £28,000 per year. Previous apprenticeship experience desirable, not essential; UK right to work required.",
+      "url": "https://nfts.co.uk/jobs",
+      "date": "2027-01-10",
+      "time": null,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "stables-sorry-not-a-winner-audition-2027",
+      "kind": "participation",
+      "title": "Sorry, You’re Not a Winner – community theatre auditions",
+      "organization": "Stables Theatre",
+      "location": "Hastings, East Sussex",
+      "summary": "Community production with four characters of late-teen or early-twenties playing ages. Book an audition slot for 10 January from 10:00; performances 4–8 May. No pay advertised; membership requirements are not specified in the audition notice.",
+      "url": "https://stablestheatre.co.uk/sorry-youre-not-a-winner/",
+      "date": "2027-01-10",
+      "time": "10:00",
+      "event": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "stables-quiz-community-auditions-2027",
+      "kind": "participation",
+      "title": "Quiz – community theatre auditions",
+      "organization": "Stables Theatre",
+      "location": "Hastings, East Sussex",
+      "summary": "Community theatre production of James Graham’s Quiz. Book a first-round slot on 3 January (12:00–14:00) or 8 January (18:00–21:00); invited recalls on 11 January. Performances 25 June–3 July. No pay advertised; membership requirements not specified.",
+      "url": "https://stablestheatre.co.uk/quiz/",
+      "date": "2027-01-08",
+      "time": "18:00",
+      "event": true,
+      "added": "2027-01-02"
+    },
+    {
+      "id": "lucid-episode-one-voices-2027",
+      "kind": "casting",
+      "title": "LUCID – eleven animated character voices",
+      "organization": "Kyle / LUCID",
+      "location": "Online audition; UK eligibility not stated",
+      "summary": "Independent animated series seeks eleven supporting and minor English-speaking voices for episode one, including child and adult characters. US$20–50 per role, depending on part. Two leads already cast. Submit clean audition audio without effects; UK eligibility, recording arrangements, experience and AI-use terms not stated. Free audition through the creator’s notice.",
+      "url": "https://www.castingcall.club/projects/lucid-8a70cb89-d04a-4fca-8293-1d1dbb80dba7",
+      "date": "2027-01-10",
+      "time": "20:00",
+      "added": "2027-01-02",
+      "voice": {
+        "type": "animation",
+        "mode": "unspecified",
+        "experience": "unspecified",
+        "ai": "unspecified",
+        "pay": "US$20–50 flat per named role",
+        "verifiedOn": "2027-01-02",
+        "sourceKind": "original",
+        "roleCount": 11
+      }
+    },
+    {
+      "id": "mortal-covenant-arjuna-yama-2027",
+      "kind": "casting",
+      "title": "Mortal Covenant – Arjuna and Yama",
+      "organization": "Mortal Covenant / Dustin C. Parks",
+      "location": "Remote, English-language; UK eligibility not explicitly stated",
+      "summary": "Two open male English-language roles with American accents in an independent supernatural anime. Each role lists US$20 flat, while the narrative says terms are negotiable; confirm rate and rights before recording. Remote recording; experienced and emerging actors welcomed. AI-assisted animation is disclosed; voice cloning and training terms are not stated. Free audition.",
+      "url": "https://www.castingcall.club/projects/mortal-covenant",
+      "date": "2027-01-13",
+      "time": "17:00",
+      "added": "2027-01-02",
+      "voice": {
+        "type": "animation",
+        "mode": "remote",
+        "experience": "open",
+        "ai": "unspecified",
+        "pay": "US$20 flat per role",
+        "verifiedOn": "2027-01-02",
+        "sourceKind": "original",
+        "roleCount": 2
+      }
+    },
+    {
+      "id": "peachbone-ms-lovely-valentine-2027",
+      "kind": "casting",
+      "title": "Ms. Lovely’s Valentine Radio Show – four recurring performers",
+      "organization": "Peachbone Archives",
+      "location": "Remote, English-language; UK eligibility not explicitly stated",
+      "summary": "Two women and two men for rotating roles in a romantic comedy anthology planned for February. Adult performers, newcomers welcome; Black talent especially encouraged. US$10–20 per brief gig, work and fee agreed before recording. Producer uses AI for script editing/writing but explicitly excludes voice cloning, training and generated performances. Free account; confirm UK eligibility and contract.",
+      "url": "https://www.castingcall.club/projects/ms-lovely-s-valentine-radio-show-paid-voice-acting",
+      "date": "2027-01-11",
+      "time": "07:30",
+      "voice": {
+        "type": "audio-drama",
+        "mode": "remote",
+        "experience": "open",
+        "ai": "prohibited",
+        "pay": "US$10–20 per brief gig",
+        "verifiedOn": "2027-01-02",
+        "sourceKind": "original",
+        "roleCount": 4
+      },
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-wardrobe-manager",
+      "kind": "job",
+      "title": "Running Wardrobe Manager",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£711 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-wardrobe",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-wardrobe-deputy",
+      "kind": "job",
+      "title": "Running Wardrobe Deputy",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£685 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-wardrobe",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-wardrobe-assistant",
+      "kind": "job",
+      "title": "Assistant Wardrobe",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£659 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-wardrobe",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-dressers",
+      "kind": "job",
+      "title": "Dressers",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£515.20 per week plus subsistence where applicable; average 40 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-wardrobe",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-wardrobe-maintenance",
+      "kind": "job",
+      "title": "Wardrobe Maintenance",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£381.30 per week plus subsistence where applicable; average 30 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-wardrobe",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-wham-manager",
+      "kind": "job",
+      "title": "Running WHAM Manager",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£711 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-wardrobe",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-wham-deputy",
+      "kind": "job",
+      "title": "Running WHAM Deputy",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£685 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-wardrobe",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-wham-assistant",
+      "kind": "job",
+      "title": "Assistant WHAM",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£659 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-wardrobe",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-stage-supervisor",
+      "kind": "job",
+      "title": "Stage Supervisor",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£711 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-stage",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-stage-technician",
+      "kind": "job",
+      "title": "Stage Technician",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£659 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-stage",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-stage-crew",
+      "kind": "job",
+      "title": "Stage Crew",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£610.08 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-stage",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-transport-logistics",
+      "kind": "job",
+      "title": "Transport and Logistics Assistant",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£549.17 per week plus subsistence where applicable; average 40 hours weekly. Seasonal contract, starting from mid-March 2027. Full clean UK driving licence essential; job-share possible.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-stage",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-senior-lighting-technician",
+      "kind": "job",
+      "title": "Senior Lighting Technician",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£711 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-lighting",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-lighting-technician",
+      "kind": "job",
+      "title": "Lighting Technician",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£659 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-lighting",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-sound-no1",
+      "kind": "job",
+      "title": "Sound No 1",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£901.25 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-sound",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-senior-sound-technician",
+      "kind": "job",
+      "title": "Senior Sound Technician",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£711 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-sound",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cft-f27-sound-technician",
+      "kind": "job",
+      "title": "Sound Technician",
+      "organization": "Chichester Festival Theatre",
+      "location": "Chichester, West Sussex",
+      "summary": "£659 per week plus subsistence where applicable; average 48 hours weekly. Seasonal contract, starting from mid-March 2027.",
+      "url": "https://www.cft.org.uk/jobs/seasonal-backstage-f27-sound",
+      "date": "2027-01-10",
+      "time": "23:30",
+      "added": "2027-01-02"
     }
   ]
 }

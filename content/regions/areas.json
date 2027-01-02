@@ -197,7 +197,9 @@
       "Weymouth",
       "Swindon",
       "Doniford Bay Holiday Park, Watchet, Somerset",
-      "London, South East and Glastonbury touring"
+      "London, South East and Glastonbury touring",
+      "Dorchester",
+      "Somerset"
     ],
     "bristol": [
       "Bristol",
@@ -237,7 +239,8 @@
     ],
     "belfast": [
       "Belfast / hybrid",
-      "Belfast, Northern Ireland"
+      "Belfast, Northern Ireland",
+      "Belfast"
     ]
   }
 }

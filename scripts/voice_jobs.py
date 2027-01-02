@@ -51,6 +51,8 @@ PAY_TRANSLATIONS.update({'US$25–35 flat per role': ('25–35 US$ pauschal pro 
 
 PAY_TRANSLATIONS.update({'US$15–20 flat per role': ('15–20 US$ pauschal je Rolle', '15–20 $ US forfaitaires par rôle', '15–20 US$ fijos por papel', '15–20 USD a forfait per ruolo', '15–20 дол. США за роль', '1役15～20米ドル固定', '배역당 미화 15~20달러 정액', '每个角色固定15–20美元'), 'US$50 flat per role': ('50 US$ pauschal je Rolle', '50 $ US forfaitaires par rôle', '50 US$ fijos por papel', '50 USD a forfait per ruolo', '50 дол. США за роль', '1役50米ドル固定', '배역당 미화 50달러 정액', '每个角色固定50美元'), 'US$20–50 flat per named role': ('20–50 US$ pauschal je genannter Rolle', '20–50 $ US forfaitaires par rôle nommé', '20–50 US$ fijos por papel identificado', '20–50 USD a forfait per ruolo indicato', '20–50 дол. США за названу роль', '明示された1役20～50米ドル固定', '명시된 배역당 미화 20~50달러 정액', '每个明确角色固定20–50美元')})
 
+PAY_TRANSLATIONS.update({'US$10–20 per brief gig': ('10–20 US$ pro kurzem Auftrag', '10–20 $ US par courte prestation', '10–20 USD por encargo breve', '10–20 USD per breve incarico', '10–20 дол. США за коротку роботу', '短い案件1件10～20米ドル', '짧은 건당 미화 10~20달러', '每项短时工作10–20美元'), 'US$20 flat per role': ('20 US$ pauschal je Rolle', '20 $ US forfaitaires par rôle', '20 US$ fijos por papel', '20 USD a forfait per ruolo', '20 дол. США за роль', '1役20米ドル固定', '배역당 미화 20달러 정액', '每个角色固定20美元')})
+
 def localized_pay(x,locale):
     value=x["voice"]["pay"]
     return PAY_TRANSLATIONS[value][LOCALE_ORDER.index(locale)] if locale in LOCALE_ORDER and value in PAY_TRANSLATIONS else value

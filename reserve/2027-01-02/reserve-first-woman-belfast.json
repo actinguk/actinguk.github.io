@@ -1,0 +1,31 @@
+[
+  {
+    "section": "news",
+    "slug": "first-woman-belfast-virtual-production-2027",
+    "title": "First Woman brings the moon to Belfast’s virtual production stage",
+    "description": "ITV’s 2027 drama slate includes a six-part lunar thriller led by Andrea Riseborough and Ashley Walters, made with support from Northern Ireland Screen.",
+    "category": "Screen production",
+    "subjectKey": "production:first-woman-itv",
+    "developmentKey": "2027-winter-slate-virtual-production",
+    "source": "https://www.itv.com/presscentre/presscentre/presscentre/presscentre/presscentre/presscentre/media-packs/itvs-winter-highlights-2027",
+    "sources": ["https://www.itv.com/presscentre/presscentre/presscentre/media-releases/jennifer-ehle-and-alex-hassell-join-cast-itvs-propulsive-lunar-thriller-first-woman"],
+    "paragraphs": [
+      "ITV's winter programme announcement places First Woman among the dramas arriving later in 2027. Andrea Riseborough plays Claire Reith, a scientist on a lunar mission who vanishes, while Ashley Walters plays her husband Ben. Rather than treating space exploration as the whole subject of the thriller, the premise puts the relationship between two people at its centre. Jennifer Ehle and Alex Hassell complete the principal cast announced by ITV.",
+      "The six-part series, created by Lydia Yeoman and George Oakes and directed by Philip Martin, has an important connection to Northern Ireland. The broadcaster confirmed in May 2026 that filming was under way in Belfast, with the fictional lunar environment built using Studio Ulster's virtual production facilities. Mammoth Screen, Alcon Television Group and ZDF are production partners, with support from Northern Ireland Screen.",
+      "For actors interested in ambitious screen drama, this is a useful production to make a note of. A virtual environment can present performers with a convincing horizon while requiring precise eyelines and continuity across shots. The challenge here is also an emotional one: how to establish a credible marriage when the characters spend so much of the story apart. ITV has included the series in its 2027 plans but has not specified a transmission date in the winter announcement. It is a production to follow, not an open casting opportunity."
+    ],
+    "actorTakeaway": "Look at how virtual production and separated characters affect eyelines, continuity and the emotional connection between performers.",
+    "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Andrea_Riseborough_(8463796117).jpg",
+      "alt": "Andrea Riseborough at the 2013 BAFTA awards; archive photograph, not a First Woman production still",
+      "credit": "Sean Reynolds / Wikimedia Commons, CC BY 2.0; archive photograph",
+      "source": "https://commons.wikimedia.org/wiki/File:Andrea_Riseborough_(8463796117).jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 1024,
+      "height": 683
+    },
+    "verifiedOn": "2027-01-02",
+    "publishFrom": "2027-01-03",
+    "expiresOn": "2027-01-06"
+  }
+]

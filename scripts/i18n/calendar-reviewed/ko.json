@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "3df6bae1b9f85bf6ca1240920fc8fe24e41fdc4df9f33eff8cf637d4498bb862",
-    "data": "f95f3326394e3697cec276707142025f942d4cb0fcc11b508023055d1617fc61"
+    "html": "28d815fc3916920c8780bc57834843a9e3ebe80ec5b945be9252ff4270f6ff03",
+    "data": "9980238cfad5da79228c3eeaf3b08b5b1dd08201ddab8700717d25df79f1138d"
   },
   "ui": {
     "eyebrow": "배우 신문 / 주요 일정",
@@ -309,6 +309,10 @@
     "lbt-artist-development-2027": {
       "title": "로런스 배틀리 극장 Artist in Development 지원 마감",
       "summary": "허더즈필드의 로런스 배틀리 극장이 신진 예술가나 극단에 1~2주 무료 레지던시와 멘토링을 제공합니다. 예술가에 대한 사례비는 명시되지 않았으며, 캐스팅 공고가 아닌 창작 개발 지원입니다."
+    },
+    "equity-students-graduates-agents-2027": {
+      "title": "Equity 학생·졸업생을 위한 에이전트 안내",
+      "summary": "Equity는 런던 Guild House에서 영국 시간 오후 4시부터 6시까지 학생과 졸업생을 대상으로 에이전트 계약에 관한 대면 안내 세션을 개최합니다. 캐스팅 모집이 아닌 진로 안내 행사입니다."
     }
   },
   "locale": "ko",

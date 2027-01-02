@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "3df6bae1b9f85bf6ca1240920fc8fe24e41fdc4df9f33eff8cf637d4498bb862",
-    "data": "f95f3326394e3697cec276707142025f942d4cb0fcc11b508023055d1617fc61"
+    "html": "28d815fc3916920c8780bc57834843a9e3ebe80ec5b945be9252ff4270f6ff03",
+    "data": "9980238cfad5da79228c3eeaf3b08b5b1dd08201ddab8700717d25df79f1138d"
   },
   "ui": {
     "eyebrow": "The Actor’s Paper / Wichtige Termine",
@@ -309,6 +309,10 @@
     "lbt-artist-development-2027": {
       "title": "Bewerbungsschluss für Artist in Development am Lawrence Batley Theatre",
       "summary": "Das Lawrence Batley Theatre in Huddersfield bietet aufstrebenden Kunstschaffenden oder Ensembles eine kostenlose ein- bis zweiwöchige Residenz und Mentoring. Ein Künstlerhonorar ist nicht angegeben; dies ist Entwicklungsförderung, kein Casting-Aufruf."
+    },
+    "equity-students-graduates-agents-2027": {
+      "title": "Equity: Leitfaden zu Agenturen für Studierende und Absolventen",
+      "summary": "Equity veranstaltet im Guild House in London von 16 bis 18 Uhr britischer Zeit einen Präsenztermin für Studierende und Absolventen zu Agenturverträgen. Es handelt sich um eine Beratung, nicht um ein Casting."
     }
   },
   "locale": "de",

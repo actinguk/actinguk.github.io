@@ -363,6 +363,20 @@ URL:https://actinguk.com/guides/actor-calendar/2027-01-22.html#lsff-festiva
  l
 END:VEVENT
 BEGIN:VEVENT
+UID:equity-students-graduates-agents-2027@actinguk.com
+DTSTAMP:20270102T000000Z
+DTSTART:20270125T160000Z
+SUMMARY:Equity guide to agents for students and graduates
+DESCRIPTION:Equity holds an in-person session for students and graduates on
+  agent contracts at Guild House\, London\, from 4 to 6 p.m. UK time. This 
+ is guidance\, not a casting call. Book through Equity’s event page and b
+ ring questions about agent contracts. Official information: https://www.eq
+ uity.org.uk/get-involved/events/students-and-graduates-guide-to-agents-in-
+ person
+URL:https://actinguk.com/guides/actor-calendar/2027-01-25.html#equity-stude
+ nts-graduates-agents-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-27-12@actinguk.com
 DTSTAMP:20261206T000000Z
 DTSTART;VALUE=DATE:20270127

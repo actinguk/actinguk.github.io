@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "3df6bae1b9f85bf6ca1240920fc8fe24e41fdc4df9f33eff8cf637d4498bb862",
-    "data": "f95f3326394e3697cec276707142025f942d4cb0fcc11b508023055d1617fc61"
+    "html": "28d815fc3916920c8780bc57834843a9e3ebe80ec5b945be9252ff4270f6ff03",
+    "data": "9980238cfad5da79228c3eeaf3b08b5b1dd08201ddab8700717d25df79f1138d"
   },
   "ui": {
     "eyebrow": "《演员报》／重要日期",
@@ -309,6 +309,10 @@
     "lbt-artist-development-2027": {
       "title": "劳伦斯·巴特利剧院 Artist in Development 申请截止",
       "summary": "哈德斯菲尔德的劳伦斯·巴特利剧院为新锐艺术家或团体提供一至两周免费驻留及指导。未注明艺术家报酬；这是创作发展支持，并非选角。"
+    },
+    "equity-students-graduates-agents-2027": {
+      "title": "Equity：学生及毕业生的经纪人指南",
+      "summary": "Equity将在伦敦Guild House举办面向学生及毕业生的线下经纪合同讲座，时间为英国当地时间16:00至18:00。这是职业指导，并非选角招募。"
     }
   },
   "locale": "zh-cn",

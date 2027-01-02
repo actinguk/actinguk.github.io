@@ -2,8 +2,8 @@
   "format": 1,
   "route": "/guides/actor-calendar/",
   "sourceSha256": {
-    "html": "3df6bae1b9f85bf6ca1240920fc8fe24e41fdc4df9f33eff8cf637d4498bb862",
-    "data": "f95f3326394e3697cec276707142025f942d4cb0fcc11b508023055d1617fc61"
+    "html": "28d815fc3916920c8780bc57834843a9e3ebe80ec5b945be9252ff4270f6ff03",
+    "data": "9980238cfad5da79228c3eeaf3b08b5b1dd08201ddab8700717d25df79f1138d"
   },
   "ui": {
     "eyebrow": "Le journal des comédiens / Les dates à retenir",
@@ -309,6 +309,10 @@
     "lbt-artist-development-2027": {
       "title": "Clôture des candidatures Artist in Development au Lawrence Batley Theatre",
       "summary": "Le Lawrence Batley Theatre de Huddersfield propose aux artistes et compagnies émergents une résidence gratuite d’une à deux semaines et un accompagnement. Aucun cachet d’artiste n’est indiqué ; il s’agit d’un soutien au développement, pas d’un casting."
+    },
+    "equity-students-graduates-agents-2027": {
+      "title": "Equity : comprendre les agents pour les étudiants et les jeunes diplômés",
+      "summary": "Equity organise une rencontre en présentiel sur les contrats d’agent, destinée aux étudiants et aux jeunes diplômés, à Guild House, Londres, de 16 h à 18 h (heure britannique). Il s’agit de conseils, non d’un casting."
     }
   },
   "locale": "fr",

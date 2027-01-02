@@ -62,19 +62,19 @@
       "at": "2026-12-12T23:16:59.932Z"
     },
     "https://actinguk.com/": {
-      "hash": "a99cbfc6a9f0f89fc8a33c7392685c7ec67cb0b8f6999e3a1d1e9f89e24f77d2",
+      "hash": "af01f3e3543d4502fca7b1cfa14fa66063e0ed13387f282746f4ecb46c66b217",
       "status": 200,
-      "at": "2027-01-01T17:30:47.501Z"
+      "at": "2027-01-02T14:36:38.304Z"
     },
     "https://actinguk.com/news/": {
-      "hash": "66da6083ffdac4bc44d11ad007059e461835da295719ce1dcfab17c1366a8037",
+      "hash": "8668ed414b5f115102dfada946f918b1cdb6fe745388b5eacf703b98ffbc8fae",
       "status": 200,
-      "at": "2027-01-01T17:30:47.501Z"
+      "at": "2027-01-02T14:36:38.304Z"
     },
     "https://actinguk.com/london-fringe-theatre/": {
-      "hash": "65077c23fc1582f5c698842fb8e9c50461fdcd8a6d11453da2f1d0a57e468737",
+      "hash": "39187df704cc139d88dd77eb2870c23f446a1100472e6bb3a9baec7c70aebb27",
       "status": 200,
-      "at": "2027-01-01T17:30:47.501Z"
+      "at": "2027-01-02T14:36:38.304Z"
     },
     "https://actinguk.com/follow/": {
       "hash": "f9cedbcd9d2ab7bd4efed47f4274447fc8d06320f8d8412f11e6c13a4a4fe121",
@@ -82,14 +82,14 @@
       "at": "2026-12-10T22:33:45.854Z"
     },
     "https://actinguk.com/london-fringe-theatre/calendar/": {
-      "hash": "e9f3fda5b307ad787f37e639fb250b8c0c9a084e349a960656a582007a930831",
+      "hash": "7859668c0349a62b536ebfd2b720cf572ba7ccf17187a9e48659184678ac9fdd",
       "status": 200,
-      "at": "2027-01-01T17:30:47.501Z"
+      "at": "2027-01-02T14:36:38.304Z"
     },
     "https://actinguk.com/casting-opportunities/": {
-      "hash": "4a089e72746d1835178c2ec87e62d292938ce8bffd78d95b3f4dfb5e4e00ecd5",
+      "hash": "dde9290e1be3776e87a0f3bfb7e63c69d1771d6e79514a2f2e6e46d21db25bd4",
       "status": 200,
-      "at": "2027-01-01T08:29:17.158Z"
+      "at": "2027-01-02T14:36:38.304Z"
     },
     "https://actinguk.com/london-fringe-theatre/lear-ian-mckellen-yard.html": {
       "hash": "06f1cfba636dc6b02eb08d3e94acfcb783d30767d2a0832d34494264de627615",
@@ -2480,50 +2480,76 @@
       "hash": "5735ac0f799544c5dce73a76f90412e87bab201cca681a5f5c2f478dc7f5b058",
       "status": 200,
       "at": "2027-01-01T17:30:47.501Z"
+    },
+    "https://actinguk.com/news/bollywoof-david-jonsson-voice-ensemble-january-2027.html": {
+      "hash": "8e0adb4a91b0820c6dfc04f95651fd80335a40d21648ce25d56099d784fabf66",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/news/all-that-glitters-peter-lavery-cinema-january-2027.html": {
+      "hash": "809e672e254ebce9f34edab7b367f1958a48dbaee0a6a7f796a50e67145d10ba",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/news/equity-rulebook-2027-membership-contact-details.html": {
+      "hash": "bb42047b29afc44b53cdf5ad38ee09df893ec0f1ba64d91f0ec09f35a7a8fa37",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/news/romeo-juliet-chelsea-walker-edinburgh-tour-2027.html": {
+      "hash": "26eb77ed09fe007751638cb11d5134e4e16896f6fbe234ce2420af324c50f3d3",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/three-rent-boys-hope-theatre-january-2027.html": {
+      "hash": "3893344b82c32e675a6d064131da8cd69bf3ac110fc28ac3ab43e58b2453f8aa",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/midnight-train-to-nowhere-tabard-january-2027.html": {
+      "hash": "3ef042dd6f9ca418dfbe3cd1222f22e34ccaff4a7a5ad3dcd51a9f905e0592d3",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/pretend-night-omnibus-unscripted-theatre-january-2027.html": {
+      "hash": "35475ff4fc986109509ef19f3d40a1c49cc9bd0dce4fc50d33fd3defa6e0ccb7",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/news/theatre-by-the-lake-2027-regional-coproductions.html": {
+      "hash": "24379ebbd9bc0c3107a6eafb99e25e7a0f24d74c13d1d4f33b59e6d7702d019d",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/six-kinds-of-wednesday-sleaze-courtyard-2027.html": {
+      "hash": "cbba1a606febe86f07a9243c0d6f275c5de37fe8a724fa3aecad0c836cb31244",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
+    },
+    "https://actinguk.com/london-fringe-theatre/connected-kulvinder-gill-hope-theatre-2027.html": {
+      "hash": "85e929b250d8a55a1bbb0dcfc43d547e9b0ec042be07b83c4d5fcc6b6954c82a",
+      "status": 200,
+      "at": "2027-01-02T14:36:38.304Z"
     }
   },
   "websub": {
     "https://actinguk.com/rss.xml": {
-      "hash": "f49440ce9a96a955bc6c6943a77c79a3ea90319159d90a3c53d413645360ba08",
+      "hash": "1926b47144e7427b82c53755d6f1958cf49e6ee8a6bfdfba999ba55fc7f2d07d",
       "status": 204,
-      "at": "2027-01-01T17:30:48.147Z"
+      "at": "2027-01-02T14:36:39.305Z"
     },
     "https://actinguk.com/industry-rss.xml": {
-      "hash": "11c9f0edd58c46fb8573c7fa8021837da2af0a7403bda4138503194c7eff71c1",
+      "hash": "1546ebcc7dd04df8323e887bb63b96c0e878a2db501be31e2fbc3679e2533b9f",
       "status": 204,
-      "at": "2027-01-01T17:30:49.374Z"
+      "at": "2027-01-02T14:36:40.539Z"
     },
     "https://actinguk.com/fringe-rss.xml": {
-      "hash": "f84fd84f75a7ee73d765d52ec64cc19b340ae56f1fdaa22af97f5badb620aa00",
+      "hash": "bb640ed26b2f553630e7e2b776f64df15f602264465ca9e5ec40cd3c4bc9f77e",
       "status": 204,
-      "at": "2027-01-01T17:30:50.175Z"
+      "at": "2027-01-02T14:36:41.823Z"
     }
   },
   "attempts": [
-    {
-      "at": "2026-12-10T04:02:35.718Z",
-      "service": "IndexNow",
-      "status": "queued",
-      "detail": 134
-    },
-    {
-      "at": "2026-12-10T06:00:50.606Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/london-fringe-theatre/dick-whittington-adults-only-guest-nights-kings-head.html"
-    },
-    {
-      "at": "2026-12-10T06:00:50.738Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/making-noise-evelyn-glennie-film-manchester.html"
-    },
-    {
-      "at": "2026-12-10T06:00:50.746Z",
-      "service": "live",
-      "status": "unconfirmed",
-      "detail": "https://actinguk.com/news/august-osage-county-full-cast-west-end-2027.html"
-    },
     {
       "at": "2026-12-10T06:00:50.853Z",
       "service": "live",
@@ -4475,6 +4501,46 @@
       "service": "IndexNow",
       "status": "blocked",
       "detail": "Public verification key not confirmed"
+    },
+    {
+      "at": "2027-01-02T14:36:38.304Z",
+      "service": "IndexNow",
+      "status": 200,
+      "detail": [
+        "https://actinguk.com/news/bollywoof-david-jonsson-voice-ensemble-january-2027.html",
+        "https://actinguk.com/news/all-that-glitters-peter-lavery-cinema-january-2027.html",
+        "https://actinguk.com/news/equity-rulebook-2027-membership-contact-details.html",
+        "https://actinguk.com/news/romeo-juliet-chelsea-walker-edinburgh-tour-2027.html",
+        "https://actinguk.com/london-fringe-theatre/three-rent-boys-hope-theatre-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/midnight-train-to-nowhere-tabard-january-2027.html",
+        "https://actinguk.com/london-fringe-theatre/pretend-night-omnibus-unscripted-theatre-january-2027.html",
+        "https://actinguk.com/news/theatre-by-the-lake-2027-regional-coproductions.html",
+        "https://actinguk.com/london-fringe-theatre/six-kinds-of-wednesday-sleaze-courtyard-2027.html",
+        "https://actinguk.com/news/",
+        "https://actinguk.com/london-fringe-theatre/connected-kulvinder-gill-hope-theatre-2027.html",
+        "https://actinguk.com/",
+        "https://actinguk.com/london-fringe-theatre/",
+        "https://actinguk.com/london-fringe-theatre/calendar/",
+        "https://actinguk.com/casting-opportunities/"
+      ]
+    },
+    {
+      "at": "2027-01-02T14:36:39.305Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/rss.xml"
+    },
+    {
+      "at": "2027-01-02T14:36:40.539Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/industry-rss.xml"
+    },
+    {
+      "at": "2027-01-02T14:36:41.823Z",
+      "service": "WebSub",
+      "status": 204,
+      "detail": "https://actinguk.com/fringe-rss.xml"
     }
   ]
 }

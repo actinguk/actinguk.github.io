@@ -191,7 +191,8 @@ for(const width of [1440,390]){
  await page.getByRole('button',{name:'Show more',exact:true}).click();
  if(!(await page.locator('#entries .entry').count()>initial)||count<1)errors.push('Directory pagination failed '+width);
  if(await page.locator('#plan,#clearData,#guideGrid .guide-art').count())errors.push('Removed homepage elements remain '+width);
- if(await page.locator('#guideGrid .guide').count()!==7)errors.push('Unexpected text-only guide count '+width);
+ if(await page.locator('#guideGrid .guide').count()!==8)errors.push('Unexpected text-only guide count '+width);
+ if(await page.locator('#guideGrid .guide[href="/guides/international-actors/"]').count()!==1)errors.push('International Actors guide card missing '+width);
  const feature=page.locator('.affiliate-editorial-card');
  if(await feature.count()!==1||!(await feature.isVisible())||await feature.locator('img').count()!==1)errors.push('Missing separate editorial feature '+width);
  await page.goto(base+'/guides/protect-your-online-identity-as-an-actor.html',{waitUntil:'domcontentloaded'});
